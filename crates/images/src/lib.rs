@@ -12,6 +12,7 @@ pub mod colour;
 mod eps;
 mod jpeg;
 mod psd;
+mod svg_loops;
 mod tone;
 pub use eps::{bounding_box as eps_bounding_box, eps_pixel_size, eps_png, eps_proxy, eps_size, is_eps};
 pub use tone::{Tone, tone};
@@ -342,7 +343,10 @@ fn svg_preflight(bytes: &[u8]) -> Option<()> {
                     }
                 }
             }
-            Event::Eof => return (depth == 0).then_some(()),
+            Event::Eof => {
+                // Loops of clip paths, masks, filters, patterns and links that usvg follows for ever.
+                return (depth == 0 && svg_loops::reference_loop(text).is_none()).then_some(());
+            }
             _ => {}
         }
     }

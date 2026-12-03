@@ -534,3 +534,22 @@ fn gif_tone_and_cmyk_inks_check_the_rgba_budget() {
     assert!(too_large_to_decode(&tiff));
     assert_eq!(decode_cmyk_tiff(&tiff), None);
 }
+
+/// Clip paths that refer to one another through three elements made usvg overflow the stack (an
+/// abort that took the whole app); such an SVG is refused, and one with a link to itself still loads.
+#[test]
+fn svg_reference_loops_are_refused_before_usvg_runs() {
+    let clip = |links: &str| {
+        format!(
+            r##"<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><defs>{links}</defs><rect clip-path="url(#a)" width="9" height="9"/></svg>"##
+        )
+    };
+    let ring = clip(
+        r##"<clipPath id="a"><rect clip-path="url(#b)" width="5" height="5"/></clipPath><clipPath id="b"><rect clip-path="url(#c)" width="5" height="5"/></clipPath><clipPath id="c"><rect clip-path="url(#a)" width="5" height="5"/></clipPath>"##,
+    );
+    assert!(svg_tree(ring.as_bytes()).is_none());
+    assert!(natural_size(ring.as_bytes()).is_none());
+    assert!(render_svg(ring.as_bytes(), 10).is_none());
+    let own = clip(r##"<clipPath id="a"><rect clip-path="url(#a)" width="5" height="5"/></clipPath>"##);
+    assert!(svg_tree(own.as_bytes()).is_some());
+}
