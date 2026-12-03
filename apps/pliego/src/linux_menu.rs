@@ -135,7 +135,7 @@ pub fn install(app: &DesignApp, ctx: &egui::Context) -> Option<GlobalMenu> {
     }
     let (menus, commands) = current_menus(app, ctx);
     let wake = app.native_action_notifier(ctx.clone());
-    let Some(exporter) = Exporter::start(&menus, move || wake()) else {
+    let Some(exporter) = Exporter::start(&menus, wake) else {
         log::info!("global menu: no session bus; the menus stay in the window");
         return None;
     };
