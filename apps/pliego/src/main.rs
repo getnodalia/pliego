@@ -13,8 +13,6 @@
 #![cfg_attr(all(target_os = "windows", not(debug_assertions)), windows_subsystem = "windows")]
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 
-#[cfg(target_os = "macos")]
-mod apple_events;
 mod control_server;
 mod gpu;
 mod gpu_limits;
@@ -23,6 +21,7 @@ mod linux_menu;
 mod logging;
 #[cfg(target_os = "macos")]
 mod native_menu;
+mod open_requests;
 #[cfg(target_os = "macos")]
 mod pointer;
 mod profile;
@@ -40,9 +39,8 @@ struct App {
     global_menu: Option<Option<linux_menu::GlobalMenu>>,
     /// The window's start: the adapter and backend chosen for it; see `gpu`.
     startup: std::sync::Arc<gpu::Startup>,
-    /// Documents and quit requests from Finder, the Dock and Open With.
-    #[cfg(target_os = "macos")]
-    apple_events: fmv_macos_events::Inbox,
+    /// Documents and quit requests from the file manager, the Dock and Open With.
+    open_requests: nodalia_open::Inbox,
     /// The window's `movable` flag as last set; see `nodalia_window::title_bar`.
     #[cfg(target_os = "macos")]
     movable: Option<bool>,
@@ -92,8 +90,6 @@ impl eframe::App for App {
                 if let Some(m) = &mut self.menu {
                     m.poll(&mut self.app, ui.ctx());
                 }
-                // Noted for a start again after a graphics failure, which reopens them (`gpu::restart`).
-                self.startup.opening(apple_events::poll(&self.apple_events, &mut self.app, ui.ctx()));
             }
             #[cfg(target_os = "linux")]
             {
@@ -104,6 +100,8 @@ impl eframe::App for App {
                 }
             }
         }
+        // Noted for a start again after a graphics failure, which reopens them (`gpu::restart`).
+        self.startup.opening(open_requests::poll(&self.open_requests, &mut self.app, ui.ctx()));
         self.app.ui(ui);
         self.startup.leave();
         #[cfg(target_os = "macos")]
@@ -313,6 +311,20 @@ fn main() -> std::process::ExitCode {
             },
         }
     }
+    // Registered before the event loop starts, so it catches the Finder event that launched the app
+    // as well as later ones, and on Linux and Windows hands a launch that only names files to the
+    // Pliego already running (before any log or recovery state is touched). An automation run
+    // (`--control`) keeps a window of its own. Lives until the event loop returns; the app creator
+    // only borrows it.
+    let opener = match nodalia_open::Config::new("dev.danielmiguelt.Pliego")
+        .hand_over(control_port.is_none())
+        .handle_quit(true)
+        .start(std::env::args_os().skip(1))
+    {
+        nodalia_open::Launch::Forwarded => return std::process::ExitCode::SUCCESS,
+        nodalia_open::Launch::Run(opener) => opener,
+    };
+    let opener = &opener;
     // A portable.txt whose PliegoData folder cannot be written: the platform folders are used
     // instead (see `profile`), and the user is told, in the log and in the status bar.
     let portable_note = profile::unwritable_portable_dir().map(|dir| {
@@ -402,12 +414,6 @@ fn main() -> std::process::ExitCode {
             builder.with_close_requested_on_terminate(true);
         }));
     }
-    // Registered before the event loop starts, so it catches the Finder event that launched the app
-    // as well as later ones. Lives until the event loop returns; the app creator only borrows it.
-    #[cfg(target_os = "macos")]
-    let apple_events = apple_events::AppleEvents::install();
-    #[cfg(target_os = "macos")]
-    let events = &apple_events;
     let created = startup.clone();
     // A panic that ends the window (egui-wgpu's own) is caught here: never a crash.
     let run = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
@@ -492,8 +498,11 @@ fn main() -> std::process::ExitCode {
                     #[cfg(target_os = "linux")]
                     global_menu: None,
                     startup: created,
-                    #[cfg(target_os = "macos")]
-                    apple_events: events.connect(&cc.egui_ctx),
+                    open_requests: {
+                        let ctx = cc.egui_ctx.clone();
+                        opener.set_wake(move || ctx.request_repaint());
+                        opener.inbox()
+                    },
                     #[cfg(target_os = "macos")]
                     movable: None,
                     frames: 0,
@@ -506,8 +515,7 @@ fn main() -> std::process::ExitCode {
     // The window's end, or a graphics failure that starts the app again. A failure is logged:
     // standard error and the log file, since a Windows start has no console to show it.
     // Documents that arrived after the last frame, for a start again to open too.
-    #[cfg(target_os = "macos")]
-    startup.opening(apple_events.queued());
+    startup.opening(open_requests::queued(&opener.inbox()));
     match gpu::finish(run, &startup) {
         Ok(()) => std::process::ExitCode::SUCCESS,
         Err(e) => {
