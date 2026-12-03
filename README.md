@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://getnodalia.com">
-    <img src="https://raw.githubusercontent.com/danielmigueltejedor/nodalia-web/main/assets/brand/nodalia-wordmark-badge.svg" width="150" alt="Nodalia">
+    <img src="https://raw.githubusercontent.com/getnodalia/nodalia-web/main/assets/brand/nodalia-wordmark-badge.svg" width="150" alt="Nodalia">
   </a>
   <br><br>
-  <img src="https://raw.githubusercontent.com/danielmigueltejedor/pliego/main/assets/app-icon/hicolor/512x512/apps/dev.danielmiguelt.Pliego.png" width="192" alt="Pliego">
+  <img src="https://raw.githubusercontent.com/getnodalia/pliego/main/assets/app-icon/hicolor/512x512/apps/dev.danielmiguelt.Pliego.png" width="192" alt="Pliego">
   <h1>Pliego</h1>
   <p><strong>The editorial layout application of the Nodalia suite.</strong></p>
 
