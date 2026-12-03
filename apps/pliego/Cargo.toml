@@ -61,9 +61,8 @@ objc2-foundation = { version = "0.3", default-features = false, features = ["std
 nodalia-window = { workspace = true }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-# The desktop's global menu (src/linux_menu.rs): the menus served over D-Bus. MIT, already in the
-# build through accesskit. Pinned exactly: review the diff before bumping.
-zbus = "=5.19.0"
+# The desktop's global menu (src/linux_menu.rs): the shared exporter from nodalia-design.
+nodalia-global-menu = { git = "https://github.com/getnodalia/nodalia-design", rev = "fa9f561bd22930a4f75dad023234125e4f8192ae" }
 # Native GNOME/Wayland controls without a bundled title font.
 winit = { version = "0.30", default-features = false, features = ["wayland-csd-adwaita-notitle"] }
 
