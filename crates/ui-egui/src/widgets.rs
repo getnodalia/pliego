@@ -715,6 +715,7 @@ pub fn overflow_scrolling(ui: &mut Ui) {
     let s = &mut style.spacing.scroll;
     *s = egui::style::ScrollStyle::floating();
     s.bar_width = 6.0;
+    s.kinetic.rubber_band = false;
     // A faint handle while the pointer is elsewhere: the bar shows there is more.
     s.dormant_handle_opacity = 0.5;
 }
