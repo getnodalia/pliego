@@ -27,8 +27,8 @@ interactive results, scope validation and remaining acceptance checks with real 
 The shared crate includes reusable linking, full UI, option/upgrade/launch and x86 test runners.
 Windows Settings now uses a separate MSI-owned entry whose uninstall command selects full UI,
 including the completion screen. Its quiet command and direct `/qn`, `/qb`, `/passive` commands
-remain unattended. The main feature references `CraftInstallerSettings`; the shared snapshot
+remain unattended. The main feature references `NodaliaInstallerSettings`; the shared snapshot
 owns this registration and hides the native MSI entry while retaining MSI repair/upgrade APIs.
 
-The Settings display name appends `(Craft Apps)` for compatibility with older Launchers; the
+The Settings display name appends `(Nodalia)` for compatibility with older Launchers; the
 hidden native MSI name stays unchanged. Existing ARP Modify policy is retained explicitly.
