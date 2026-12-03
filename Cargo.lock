@@ -3175,6 +3175,15 @@ version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
 
 [[package]]
+name = "nodalia-global-menu"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=fa9f561bd22930a4f75dad023234125e4f8192ae#fa9f561bd22930a4f75dad023234125e4f8192ae"
+dependencies = [
+ "serde",
+ "zbus",
+]
+
+[[package]]
 name = "nodalia-i18n"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
@@ -4034,6 +4043,7 @@ dependencies = [
  "egui",
  "log",
  "muda",
+ "nodalia-global-menu",
  "nodalia-open",
  "nodalia-window",
  "objc2 0.6.5",
@@ -4047,7 +4057,6 @@ dependencies = [
  "winit",
  "winresource",
  "winsafe",
- "zbus",
 ]
 
 [[package]]
