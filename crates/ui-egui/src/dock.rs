@@ -197,7 +197,7 @@ mod visual_regressions {
     /// Opt-in evidence for native screenshot review; ordinary test runs stay headless and fast.
     #[test]
     fn capture_dock_visual_fixtures() {
-        let Some(directory) = std::env::var_os("CRAFT_UI_VISUAL_FIXTURES").map(std::path::PathBuf::from) else { return };
+        let Some(directory) = std::env::var_os("NODALIA_UI_VISUAL_FIXTURES").map(std::path::PathBuf::from) else { return };
         std::fs::create_dir_all(&directory).unwrap();
         for brightness in crate::theme::Brightness::ALL {
             for width in [800.0, 1280.0] {

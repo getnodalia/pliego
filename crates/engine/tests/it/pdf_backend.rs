@@ -50,7 +50,7 @@ fn rendered(bytes: &[u8]) -> pliego_render::Rendered {
 
 // Optional local evidence output; no binary fixtures are checked in.
 fn evidence(name: &str, bytes: &[u8]) {
-    if let Some(dir) = std::env::var_os("CRAFT_PDF_EVIDENCE_DIR") {
+    if let Some(dir) = std::env::var_os("NODALIA_PDF_EVIDENCE_DIR") {
         std::fs::create_dir_all(&dir).unwrap();
         std::fs::write(std::path::Path::new(&dir).join(name), bytes).unwrap();
     }
