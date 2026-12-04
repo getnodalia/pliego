@@ -9,6 +9,8 @@ mod collection_state_atomicity;
 mod combined_close_glyph;
 mod distribute_locks;
 mod export_page_input;
+#[cfg(not(target_arch = "wasm32"))]
+mod file_associations;
 mod insert_pages_bounds;
 mod param_keys;
 mod pdf_backend;
