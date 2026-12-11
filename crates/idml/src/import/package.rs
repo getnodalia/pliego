@@ -54,7 +54,15 @@ impl<'a> Package<'a> {
             return Err(too_big());
         }
         let mut buf = Vec::new();
-        f.take(limit.saturating_add(1)).read_to_end(&mut buf).map_err(|e| IdmlError::Part { part: part.clone(), msg: e.to_string() })?;
+        if let Err(e) = f.take(limit.saturating_add(1)).read_to_end(&mut buf) {
+            // zip 9 stops a part that holds more than its header claims (InvalidData); that is
+            // an oversized part, not a damaged one.
+            return Err(if e.kind() == std::io::ErrorKind::InvalidData {
+                too_big()
+            } else {
+                IdmlError::Part { part: part.clone(), msg: e.to_string() }
+            });
+        }
         let n = buf.len() as u64;
         if n > limit {
             return Err(too_big());
