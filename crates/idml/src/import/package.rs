@@ -27,11 +27,11 @@ impl<'a> Package<'a> {
         }
         let mut lenient: HashMap<String, String> = HashMap::new();
         for i in 0..zip.len() {
-            let Some(name) = zip.name_for_index(i) else { continue };
+            let Some(Ok(name)) = zip.name_for_index(i) else { continue };
             if name.ends_with('/') {
                 continue;
             }
-            lenient.entry(normalize_part_name(name)).or_insert_with(|| name.to_string());
+            lenient.entry(normalize_part_name(&name)).or_insert_with(|| name.to_string());
         }
         Ok(Package { zip, lenient, left: MAX_TOTAL_BYTES })
     }
@@ -44,7 +44,7 @@ impl<'a> Package<'a> {
             return Ok(None);
         };
         let f = self.zip.by_index(i).map_err(|e| IdmlError::NotIdml(e.to_string()))?;
-        let part = f.name().to_string();
+        let part = f.name().map_err(|e| IdmlError::NotIdml(e.to_string()))?.to_string();
         let limit = MAX_PART_BYTES.min(self.left);
         let too_big = || IdmlError::Part {
             part: part.clone(),
@@ -54,7 +54,15 @@ impl<'a> Package<'a> {
             return Err(too_big());
         }
         let mut buf = Vec::new();
-        f.take(limit.saturating_add(1)).read_to_end(&mut buf).map_err(|e| IdmlError::Part { part: part.clone(), msg: e.to_string() })?;
+        if let Err(e) = f.take(limit.saturating_add(1)).read_to_end(&mut buf) {
+            // zip 9 stops a part that holds more than its header claims (InvalidData); that is
+            // an oversized part, not a damaged one.
+            return Err(if e.kind() == std::io::ErrorKind::InvalidData {
+                too_big()
+            } else {
+                IdmlError::Part { part: part.clone(), msg: e.to_string() }
+            });
+        }
         let n = buf.len() as u64;
         if n > limit {
             return Err(too_big());

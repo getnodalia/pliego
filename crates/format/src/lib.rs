@@ -220,7 +220,15 @@ fn read_entry(
     left: &mut u64,
     stored_left: &mut u64,
 ) -> Result<Option<Vec<u8>>, FormatError> {
-    let Ok(f) = z.by_name(name) else { return Ok(None) };
+    let f = match z.by_name(name) {
+        Ok(f) => f,
+        Err(zip::result::ZipError::FileNotFound) => return Ok(None),
+        Err(e) => {
+            return Err(FormatError::Io(format!(
+                "{name} cannot be read from the archive (it exceeds the size limit or its header is inconsistent): {e}"
+            )));
+        }
+    };
     let stored = f.compression() == zip::CompressionMethod::Stored;
     let limit = if !stored {
         limit.min(*left)
@@ -234,8 +242,10 @@ fn read_entry(
         return Err(too_big());
     }
     let mut v = Vec::new();
-    if f.take(limit.saturating_add(1)).read_to_end(&mut v).is_err() {
-        return Ok(None);
+    if let Err(e) = f.take(limit.saturating_add(1)).read_to_end(&mut v) {
+        // zip 9 stops a read that runs past the size the header claims: an entry that lies about
+        // its size is refused and the limit named, never reported as a missing part.
+        return Err(FormatError::Io(format!("{name} cannot be read within the {limit}-byte limit: {e}")));
     }
     let n = v.len() as u64;
     if n > limit {
@@ -274,7 +284,7 @@ fn load_zip_within(bytes: &[u8], limits: Limits) -> Result<Document, FormatError
     let mut v: Value = serde_json::from_slice(&json).map_err(|e| FormatError::NotOurs(e.to_string()))?;
     upgrade_json(&mut v);
     let mut doc: Document = serde_json::from_value(v).map_err(|e| FormatError::NotOurs(e.to_string()))?;
-    let names: Vec<String> = z.file_names().map(str::to_string).collect();
+    let names: Vec<String> = z.file_names().filter_map(|n| n.ok().map(|n| n.to_string())).collect();
     // Files saved with one copy per placement: identical copies share one buffer as they are
     // read, so memory holds each distinct file once.
     let fingerprint = std::collections::hash_map::RandomState::new();
