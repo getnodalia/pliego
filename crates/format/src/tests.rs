@@ -34,7 +34,7 @@ fn place(d: &mut Document, asset: AssetId, crop: f64) -> pliego_doc::ItemId {
 
 fn asset_entries(bytes: &[u8]) -> usize {
     let z = zip::ZipArchive::new(Cursor::new(bytes)).unwrap();
-    z.file_names().filter(|n| n.starts_with("assets/")).count()
+    z.file_names().filter(|n| n.as_ref().is_ok_and(|n| n.starts_with("assets/"))).count()
 }
 
 /// Zip `d` the way files were saved with one asset per placement (nothing merged or pruned).
