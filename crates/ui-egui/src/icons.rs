@@ -1268,6 +1268,7 @@ static NDL_NAMES: &[(&str, &str)] = &[
     ("double-chevron-left", "chevrons-left"),
     ("double-chevron-right", "chevrons-right"),
     ("eye", "view"),
+    ("eye-off", "eye-off"),
     ("find-format", "replace"),
     ("first", "skip-previous"),
     ("flip-horizontal", "flip"),
