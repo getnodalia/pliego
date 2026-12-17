@@ -57,6 +57,16 @@ fn c32(c: [u8; 3]) -> Color32 {
     Color32::from_rgb(c[0], c[1], c[2])
 }
 
+/// What the eye cell draws: the eye when visible; when hidden, a crossed eye in the faint ink in
+/// the Nodalia themes (an empty cell reads as a missing icon there) and nothing in the others.
+fn eye_glyph(visible: bool, nodalia: bool, ink: egui::Color32, faint: egui::Color32) -> Option<(&'static str, egui::Color32)> {
+    match (visible, nodalia) {
+        (true, _) => Some(("eye", ink)),
+        (false, true) => Some(("eye-off", faint)),
+        (false, false) => None,
+    }
+}
+
 /// Eye and lock cells (with column rules). Returns (eye clicked, lock clicked).
 fn eye_lock(
     ui: &mut Ui,
@@ -74,8 +84,8 @@ fn eye_lock(
         ui.painter().line_segment([r.right_top(), r.right_bottom()], Stroke::new(1.0, t.border));
     }
     let col = if dim { t.text_disabled } else { t.icon };
-    if visible {
-        icons::paint(ui.painter(), Rect::from_center_size(eye.center(), vec2(15.0, 15.0)), "eye", col);
+    if let Some((glyph, tint)) = eye_glyph(visible, t.nodalia, col, t.text_disabled) {
+        icons::paint(ui.painter(), Rect::from_center_size(eye.center(), vec2(15.0, 15.0)), glyph, tint);
     }
     if locked {
         icons::paint(ui.painter(), Rect::from_center_size(lock.center(), vec2(13.0, 13.0)), "lock", col);
@@ -607,6 +617,16 @@ fn start_rename(ui: &Ui, key: RenameKey, name: &str) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_hidden_row_shows_a_crossed_eye_in_the_nodalia_themes_only() {
+        let (ink, faint) = (egui::Color32::WHITE, egui::Color32::GRAY);
+        assert_eq!(eye_glyph(true, true, ink, faint), Some(("eye", ink)));
+        assert_eq!(eye_glyph(true, false, ink, faint), Some(("eye", ink)));
+        assert_eq!(eye_glyph(false, true, ink, faint), Some(("eye-off", faint)));
+        assert_eq!(eye_glyph(false, false, ink, faint), None);
+        assert!(crate::icons::ndl_name("eye-off").is_some(), "Nodalia Design draws the crossed eye");
+    }
 
     #[test]
     fn text_frames_are_labelled_with_their_first_words() {
