@@ -1,10 +1,10 @@
 # Pliego roadmap
 
-**Stage: pre-alpha** · next: alpha, ~5–7 h away; beta ~28 points and ~420–750 h beyond that (the core-workflow gate, not the percentage: ready for real work is already ~47%)
+**Stage: pre-alpha** · next: alpha, ~1–2 h away; beta ~28 points and ~420–750 h beyond that (the core-workflow gate, not the percentage: ready for real work is already ~47%)
 - 2026-10-23: placed-artwork layer options survive IDML and native round trips per placement, independently of shared assets. Unsupported visibility overrides are explicit import/preflight/PDF warnings; format 4 prevents older native readers from silently discarding them. Rendering parity is still open; see [graphic-layer-options.md](docs/graphic-layer-options.md).
 - FID1: PDF export normalizes mixed emitted gradient color spaces to RGB with an explicit warning; homogeneous device-space gradients retain their components. Linear/radial, midpoint, archival and print policies have synthetic regression coverage.
 
-> **Last reviewed:** 2026-10-11 · **Last updated:** 2026-11-04 · **Change:** minor (Pages panel parents and alternate layouts; File ▸ Export Layouts and Versions; placed graphic layer-option preservation and explicit rendering warnings; File ▸ Open Recent; .indd and .indt open through indd-utils; text threads by hand; the alpha gate waits on Primary Text Frame page fixes; Japanese print, import and table controls localized; Live corners (#186); Optical kerning from outlines (#181); window and menu quit confirmation; failed writes preserve live save and collection state; spring-loaded Zoom navigation; orderly native exit recovery; Pages panel parents; cancelable macOS Dock Quit; text stroke behind fill; Based on Parent; object styles carry effects; table anchors keep their own paragraphs; grouped HTML/EPUB reading order; Links source paths; XLSX cached cell values retain numeric precision and text) · **Target:** Adobe InDesign 2026
+> **Last reviewed:** 2026-10-11 · **Last updated:** 2026-12-21 · **Change:** minor (Primary Text Frame page fix; Pages panel parents and alternate layouts; File ▸ Export Layouts and Versions; placed graphic layer-option preservation and explicit rendering warnings; File ▸ Open Recent; .indd and .indt open through indd-utils; text threads by hand; the alpha gate waits on Primary Text Frame page fixes; Japanese print, import and table controls localized; Live corners (#186); Optical kerning from outlines (#181); window and menu quit confirmation; failed writes preserve live save and collection state; spring-loaded Zoom navigation; orderly native exit recovery; Pages panel parents; cancelable macOS Dock Quit; text stroke behind fill; Based on Parent; object styles carry effects; table anchors keep their own paragraphs; grouped HTML/EPUB reading order; Links source paths; XLSX cached cell values retain numeric precision and text) · **Target:** Adobe InDesign 2026
 - AR1.1: Kashida justification tests verify space fallback without Tatweel fonts using an isolated font database, while retaining elongation assertions when fonts support it.
 
 - AR1: Arabic IDML controls now retain character direction, kashida switches, diacritic offsets/forms, paragraph policy values and independent story/table directions. Shaping preserves joining context and script/language selection; paragraph-level bidi, contextual digit conversion, mark-safe elongation, RTL columns/tables and physical column insertion have regression coverage. Vendor-specific justification and diacritic presets remain explicit preflight warnings; see docs/arabic-typography.md.
@@ -285,10 +285,10 @@ format + IDML), scriptable by agents (MCP), and available on the web.
 
 **Why pre-alpha:** it fails one of InDesign's core workflows, the alpha gate in
 [docs/roadmap.md](docs/roadmap.md#alpha-gate). Text threads by hand (click a port, then click or
-draw a frame; thread and unthread commands), but Primary Text Frame autoflow adds pages users
-can't delete (#165). Everything else in the gate works end to end on macOS (document setup,
+draw a frame; thread and unthread commands), and Primary Text Frame autoflow no longer
+adds pages without end, but that fix has not been followed by hand on macOS (#165). Everything else in the gate works end to end on macOS (document setup,
 styles, images, object editing, PDF export, save and reopen), and ready for real work (~47%) is
-above the alpha bar, so the Primary Text Frame page fixes are the whole distance to alpha.
+above the alpha bar, so that check is the whole distance to alpha.
 Beyond that, beta needs INDD and IDML proven on real files, composition compared with
 InDesign's, and basic editing fixed on Windows and Linux. Details:
 [docs/target-app-parity.md](docs/target-app-parity.md).
@@ -366,7 +366,7 @@ Also shipped (2026-11-04 `i18n-report`, of 2,939): Czech (69%), Italian (68%), U
 Ranked; detail and estimates in [docs/roadmap.md](docs/roadmap.md), the full list in
 [docs/gaps.md](docs/gaps.md).
 
-1. **Alpha gate:** Primary Text Frame page fixes: autoflow adds pages users can't delete (#165) (5–7 h)
+1. **Alpha gate:** check the Primary Text Frame page fix by hand on macOS (#165) (1–2 h)
 2. Basic editing on every platform: copy/paste, context menus, caret formatting (30–50 h)
 3. CI running `cargo xtask ci` on pull requests (4–8 h)
 4. INDD real-file corpus: measure what `.indd` files keep through indd-utils (10–30 h)
@@ -387,6 +387,7 @@ list) · [roadmap.md](docs/roadmap.md) (milestones, plan) · [parity-checklist.m
 
 ## Progress log
 
+- **2026-12-21** · Smart Text Reflow no longer adds pages for text no page can hold (it added up to 500, again after every edit, so deleting them never lasted) and removes the empty ones; one large character could hold the app for many seconds. Autoflow on Place stops the same way. No readiness percentage change.
 - **2026-11-18** · Pliego 0.1.0, the first release: Nodalia Design with the creator suite's app bar and Home, the desktop's global menu on Linux, Gutenberg's portrait as the icon and a designed DMG window. No readiness percentage change.
 - **2026-11-04** · Striped strokes retain out-and-back cubic segments whose second control point is away from the coincident endpoints and first control point. A geometry regression checks the offset extent and both stripe bands. No readiness percentage change.
 - **2026-11-04** · Esperanto is a text language (Character › Language, `type.char {language: "Esperanto"}`, IDML `$ID/Esperanto`): tag `eo`, English-style quotes; not hyphenated yet (#1201). No readiness percentage change.
@@ -859,3 +860,4 @@ The shared craft-installer UI preserves this revision's install options and prov
 - **2026-10-15** · Windows recovery folders validate the identity of the live locked file without reading it through a second handle. Missing or replaced locks disable writes and cleanup; regression tests cover retained exclusive locking and replacement-file protection. No readiness percentage change.
 
 - PDF reader infrastructure: pinned shared parsing/rasterization, transformed page-box geometry and explicit failures for known incomplete layered-PDF exports. Application ownership and parity targets are unchanged.
+| 2026-12-21 | minor | Primary Text Frame page bug fixed; alpha distance 5–7 h → 1–2 h (check by hand on macOS, #165) |

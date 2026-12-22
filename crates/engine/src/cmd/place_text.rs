@@ -265,6 +265,10 @@ fn same_rect(a: Rect, b: Rect) -> bool {
     [a.x0 - b.x0, a.y0 - b.y0, a.x1 - b.x1, a.y1 - b.y1].iter().all(|v| v.abs() < 0.01)
 }
 
+/// Rounds of new pages that may leave the text where it was: a paragraph that starts on the next
+/// odd or even page skips one page, and may first have to leave the page it is on.
+const MAX_STUCK_ROUNDS: usize = 3;
+
 /// Thread new frames until the story fits: first into the columns after the last frame's column
 /// on its page (when it sits in one), then one frame per column on each page that follows it,
 /// whatever else the page holds, and on each page it adds at the end of the document, as InDesign
@@ -272,6 +276,8 @@ fn same_rect(a: Rect, b: Rect) -> bool {
 /// the last frame's page, each with one frame on the live area with the page's columns instead.
 /// Empty frames it made at the end of the thread are removed again; a page it added that holds
 /// only such a frame goes with it. Returns pages added.
+/// Text no page can hold (a character larger than the page, a new page all of whose room is
+/// wrapped away) stays overset, as in InDesign: more pages wouldn't show it.
 /// A story on a parent spread doesn't autoflow: its frames thread only on that parent. Errors
 /// name `cmd`, the command that autoflows.
 pub(crate) fn autoflow(d: &mut Document, sid: StoryId, max_pages: usize, cmd: &str, primary: bool) -> Result<usize> {
@@ -286,6 +292,8 @@ pub(crate) fn autoflow(d: &mut Document, sid: StoryId, max_pages: usize, cmd: &s
     let mut made = Vec::new();
     let mut new_pages = Vec::new();
     let mut first = true;
+    // Where the text stayed overset, and for how many rounds of new pages in a row.
+    let mut stuck = (None, 0);
     // The next page of the document autoflow may set frames on; it only moves forward.
     let mut following = 0;
     loop {
@@ -327,12 +335,17 @@ pub(crate) fn autoflow(d: &mut Document, sid: StoryId, max_pages: usize, cmd: &s
             }
             continue;
         }
+        stuck = if stuck.0 == Some(at) { (Some(at), stuck.1 + 1) } else { (Some(at), 0) };
+        if stuck.1 >= MAX_STUCK_ROUNDS {
+            break;
+        }
         if added >= max_pages {
             return Err(bad(cmd, format!("autoflow stopped after {max_pages} pages")));
         }
         // Past the following pages, `page` is the document's last: autoflow adds pages at its end.
         let per_page = if vertical { 1 } else { d.page(page).map_or(1, |p| p.column_rects().len().max(1)) };
-        let pages = want.div_ceil(per_page).clamp(1, max_pages - added);
+        // Smart Text Reflow runs with every command, so it tries one page before it adds many.
+        let pages = if stuck.1 > 0 || (primary && added == 0) { 1 } else { want.div_ceil(per_page).clamp(1, max_pages - added) };
         let parent = d.page_loc(page).and_then(|(si, pi)| d.spreads[si].pages[pi].parent);
         new_pages.extend(d.insert_pages(Some(page), pages, parent)?);
         for pg in page + 1..=page + pages {
@@ -627,6 +640,86 @@ mod reflow_tests {
         s.execute("text.select", &json!({"story": sid.0, "anchor": 0, "focus": n})).unwrap();
         s.execute("text.delete", &json!({})).unwrap();
         assert_eq!(s.doc().unwrap().doc.page_count(), 1);
+    }
+
+    fn typed(text: &str) -> Session {
+        let mut s = Session::new();
+        s.execute("file.new", &json!({"pages": 1, "primaryTextFrame": true, "facingPages": false})).unwrap();
+        select(&mut s, 0, 0);
+        s.execute("text.insert", &json!({"text": text})).unwrap();
+        s
+    }
+
+    fn select(s: &mut Session, anchor: usize, focus: usize) {
+        let sid = s.doc().unwrap().doc.settings.primary_story.expect("primary story").0;
+        s.execute("text.select", &json!({"story": sid, "anchor": anchor, "focus": focus})).unwrap();
+    }
+
+    fn pages(s: &Session) -> usize {
+        s.doc().unwrap().doc.page_count()
+    }
+
+    /// A character no page can hold stays overset. It used to add 500 pages, and 500 more with
+    /// every command after it, so nobody could delete them.
+    #[test]
+    fn text_no_page_can_hold_adds_no_pages() {
+        let words = "Words keep coming and the page fills up quickly with them. ".repeat(100);
+        for at in [0, words.len() / 2, words.len() - 3] {
+            let mut s = typed(&words);
+            let before = pages(&s);
+            select(&mut s, at, at + 1);
+            s.execute("type.char", &json!({"attrs": {"size": 1200}})).unwrap();
+            assert!(pages(&s) <= before, "at {at}: {} pages", pages(&s));
+            let (held, doc) = (pages(&s), s.doc().unwrap().doc.clone());
+            select(&mut s, at, at);
+            assert!(std::sync::Arc::ptr_eq(&doc, &s.doc().unwrap().doc), "at {at}: a command that edits nothing changed the document");
+            s.execute("layout.pages.insert", &json!({"after": held - 1, "count": 2})).unwrap();
+            s.execute("layout.pages.delete", &json!({"pages": [held, held + 1]})).unwrap();
+            assert_eq!(pages(&s), held, "at {at}: the pages the user deletes stay deleted");
+            s.doc().unwrap().doc.check().unwrap();
+            // Once the character fits, the text flows on as before.
+            select(&mut s, at, at + 1);
+            s.execute("type.char", &json!({"attrs": {"size": 12}})).unwrap();
+            assert_eq!(pages(&s), before, "at {at}");
+        }
+    }
+
+    /// Documents an earlier version filled with empty pages lose them with the next command.
+    #[test]
+    fn empty_pages_of_text_that_does_not_fit_are_removed() {
+        let mut s = typed("W");
+        s.execute("prefs.set", &json!({"smartTextReflow": false})).unwrap();
+        select(&mut s, 0, 1);
+        s.execute("type.char", &json!({"attrs": {"size": 1200}})).unwrap();
+        let sid = s.doc().unwrap().doc.settings.primary_story.unwrap();
+        s.edit(|d, _| {
+            for page in 0..40 {
+                let last = *d.story(sid).unwrap().frames.last().unwrap();
+                d.insert_pages(Some(page), 1, None)?;
+                let (si, _) = d.page_loc(page + 1).unwrap();
+                let r = d.page(page + 1).unwrap().margin_rect();
+                super::add_flow_frame(d, si, r, d.default_layer(), last)?;
+            }
+            Ok(json!(null))
+        })
+        .unwrap();
+        assert_eq!(pages(&s), 41);
+        s.execute("prefs.set", &json!({"smartTextReflow": true})).unwrap();
+        select(&mut s, 0, 0);
+        s.execute("frame.create", &json!({"rect": [10, 10, 20, 20]})).unwrap();
+        assert_eq!(pages(&s), 1);
+        s.doc().unwrap().doc.check().unwrap();
+    }
+
+    /// A chapter that starts on an odd page still gets the blank page before it.
+    #[test]
+    fn smart_text_reflow_skips_a_page_for_a_chapter() {
+        let mut s = typed("One\nTwo");
+        select(&mut s, 5, 5);
+        s.execute("type.para", &json!({"attrs": {"startParagraph": "nextOddPage"}})).unwrap();
+        assert_eq!(pages(&s), 3);
+        s.execute("frame.create", &json!({"rect": [10, 10, 20, 20]})).unwrap();
+        assert_eq!(pages(&s), 3);
     }
 
     /// Placing text into the primary frame adds only the pages the text needs, also when a wrap

@@ -746,22 +746,18 @@ impl Session {
         }
         let mut d = (*st.doc).clone();
         if overset {
+            // Past 500 pages it stops with what it has; the next command goes on from there.
             let _ = cmd::place_text_autoflow(&mut d, sid, 500, "Smart Text Reflow", true);
-        } else {
-            // Drop the last pages while all they hold is empty frames of the story.
-            while let Some(story) = d.story(sid) {
-                let Some(&last) = story.frames.last() else { break };
-                let Some(page) = d.page_of_item(last) else { break };
-                let cs = pliego_compose::compose_story(&d, sid, &Default::default());
-                let on_page: Vec<_> =
-                    d.spreads.iter().flat_map(|sp| sp.items.iter()).map(|i| i.id).filter(|id| d.page_of_item(*id) == Some(page)).collect();
-                let empty = |id: &pliego_doc::ItemId| story.frames.contains(id) && cs.frame(*id).is_none_or(|ft| ft.range.is_empty());
-                if page + 1 != d.page_count() || d.page_count() < 2 || !on_page.iter().all(empty) || on_page.len() >= story.frames.len() {
-                    break;
-                }
-                if on_page.iter().any(|id| d.remove_item(*id).is_err()) || d.delete_pages(&[page]).is_err() {
-                    break;
-                }
+        }
+        // Text no page can hold gets no frame, and must leave the document as it was: this runs
+        // with every command.
+        if d.story(sid).is_none_or(|s| s.frames.len() <= story.frames.len()) {
+            if !empty_tail {
+                return;
+            }
+            d = (*st.doc).clone();
+            if !drop_empty_pages(&mut d, sid, |f| cs.frame(f).is_none_or(|ft| ft.range.is_empty())) {
+                return;
             }
         }
         if let Some(st) = self.active_mut() {
@@ -813,6 +809,26 @@ impl Session {
         self.reset_find_scope();
         Ok(r)
     }
+}
+
+/// Remove the pages at the end of the document while all they hold is frames of story `sid` that
+/// `empty` says show no text. True when it removed any.
+fn drop_empty_pages(d: &mut Document, sid: pliego_doc::StoryId, empty: impl Fn(pliego_doc::ItemId) -> bool) -> bool {
+    let mut dropped = false;
+    while let Some(story) = d.story(sid) {
+        let Some(&last) = story.frames.last() else { break };
+        let Some(page) = d.page_of_item(last) else { break };
+        let on_page: Vec<_> = d.spreads.iter().flat_map(|sp| sp.items.iter()).map(|i| i.id).filter(|id| d.page_of_item(*id) == Some(page)).collect();
+        let bare = on_page.iter().all(|id| story.frames.contains(id) && empty(*id));
+        if page + 1 != d.page_count() || d.page_count() < 2 || !bare || on_page.len() >= story.frames.len() {
+            break;
+        }
+        if on_page.iter().any(|id| d.remove_item(*id).is_err()) || d.delete_pages(&[page]).is_err() {
+            break;
+        }
+        dropped = true;
+    }
+    dropped
 }
 
 fn push_undo(st: &mut DocState, e: HistoryEntry) {
