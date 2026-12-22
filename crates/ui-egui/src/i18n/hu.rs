@@ -3123,6 +3123,9 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Story {story} ← story {parent}", "{story} történet ← {parent} történet"),
     ("Subject:", "Tárgy:"),
     ("Includes work by other open-source authors (see NOTICE).", "Más nyílt forráskódú szerzők munkáját is tartalmazza (lásd: NOTICE)."),
+    ("No style named {name}", "Nincs {name} nevű stílus"),
+    ("page {n}", "{n}. oldal"),
+    ("{name} → process", "{name} → alapszín"),
 ];
 
 pub(super) const CONTEXT: &[(&str, &str, &str)] =

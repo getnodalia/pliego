@@ -291,7 +291,10 @@ pub fn preflight_panel(app: &mut DesignApp, ui: &mut egui::Ui) {
         let text = format!("{}  {}", if i.severity == "error" { "⛔" } else { "⚠" }, i.message);
         let resp = ui.add(egui::Button::new(egui::RichText::new(text).size(11.0)).frame(false));
         if let Some(pg) = &page {
-            crate::rtl::label(ui, egui::RichText::new(format!("   page {pg}")).size(10.0).color(t.text_dim));
+            crate::rtl::label(
+                ui,
+                egui::RichText::new(format!("   {}", crate::i18n::tr(&app.ui.language, "page {n}").replace("{n}", pg))).size(10.0).color(t.text_dim),
+            );
         }
         if resp.clicked() {
             if let Some(id) = i.item {

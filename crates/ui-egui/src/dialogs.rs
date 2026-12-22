@@ -5463,7 +5463,7 @@ fn paragraph_style_options(app: &mut DesignApp, ui: &mut egui::Ui, d: &mut Dialo
         },
         Some(s) => s.clone(),
         None => {
-            ui.label(format!("No style named {name}"));
+            ui.label(crate::i18n::tr(&app.ui.language, "No style named {name}").replace("{name}", &name));
             return;
         }
     };

@@ -3087,6 +3087,9 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("−LOC", "−LOC"),
     ("⚠ {chord} is used by {label}", "⚠ يستخدم {label} الاختصار {chord}"),
     ("Includes work by other open-source authors (see NOTICE).", "يتضمن أعمال مؤلفين آخرين مفتوحة المصدر (انظر NOTICE)."),
+    ("No style named {name}", "لا يوجد نمط باسم {name}"),
+    ("page {n}", "الصفحة {n}"),
+    ("{name} → process", "{name} ← ألوان المعالجة"),
 ];
 
 /// Contexts whose Arabic caption differs from the shared label.

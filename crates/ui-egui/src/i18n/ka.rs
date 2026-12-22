@@ -3117,4 +3117,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("« Add", "« დამატება"),
     ("“{file}” already exists. Do you want to replace it?", "„{file}“ უკვე არსებობს. გსურთ მისი ჩანაცვლება?"),
     ("Includes work by other open-source authors (see NOTICE).", "შეიცავს სხვა ღია კოდის ავტორთა ნამუშევარს (იხ. NOTICE)."),
+    ("No style named {name}", "სტილი სახელით {name} არ არსებობს"),
+    ("page {n}", "გვერდი {n}"),
+    ("{name} → process", "{name} → პროცესის ფერი"),
 ];
