@@ -2661,7 +2661,7 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                         crate::rtl::label(ui, egui::RichText::new(crate::i18n::tr(&lang, "Window")).font(semibold(12.0)));
                         check(ui, d, "loadingBanner", crate::i18n::tr(&lang, "Show the Loading Banner"));
                         ui.horizontal(|ui| {
-                            crate::rtl::label(ui, crate::i18n::tr(&lang, "Keep the banner on screen"));
+                            let name = crate::rtl::label(ui, crate::i18n::tr(&lang, "Keep the banner on screen"));
                             translated_combo(
                                 &lang,
                                 ui,
@@ -2674,7 +2674,8 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                                     ("3", "At least 3 s"),
                                     ("5", "At least 5 s"),
                                 ],
-                            );
+                            )
+                            .labelled_by(name.id);
                         });
                         // Only Linux draws Nodalia's window controls; macOS and Windows keep their own.
                         if cfg!(not(any(target_os = "macos", target_os = "windows"))) {
