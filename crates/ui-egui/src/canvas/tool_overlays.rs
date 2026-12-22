@@ -286,4 +286,28 @@ mod pencil_preview_tests {
         let view = app.view_info();
         assert!(app.session.overlays(view).is_empty(), "the preview is gone");
     }
+
+    /// A pen reports many points a frame: the stroke goes through each. Half a circle inside one
+    /// frame was a flat line, and the path it left too.
+    #[test]
+    fn the_pencil_follows_every_point_of_a_quick_stroke() {
+        use egui::{Event, Modifiers, Pen, PointerButton};
+        let mut app = crate::DesignApp::new(pliego_engine::Session::new(), crate::Services::default());
+        app.run("file.new", serde_json::json!({})).unwrap();
+        app.run("tool.select", serde_json::json!({"tool": "pencil"})).unwrap();
+        let mut h = crate::test_window::open(app, vec2(1400.0, 900.0));
+        let at = |k: usize| pos2(600.0, 420.0) + 80.0 * egui::Vec2::angled(std::f32::consts::PI * (1.0 + k as f32 / 60.0));
+        let pen = |pressure: f32| Event::Pen(Some(Pen { in_contact: pressure > 0.0, pressure: Some(pressure), ..Default::default() }));
+        let button = |pos, pressed| Event::PointerButton { pos, button: PointerButton::Primary, pressed, modifiers: Modifiers::NONE };
+        let moves = (1..=60).flat_map(|k| [pen(0.5), Event::PointerMoved(at(k))]).collect();
+        for events in [vec![pen(0.0), Event::PointerMoved(at(0))], vec![pen(0.5), button(at(0), true)], moves, vec![pen(0.0), button(at(60), false)]] {
+            events.into_iter().for_each(|e| h.event(e));
+            h.run_steps(1);
+        }
+        h.run_steps(2);
+        let doc = &h.state().app.session.doc().unwrap().doc;
+        let item = doc.spreads[0].items.last().expect("the stroke");
+        let b = item.bounds();
+        assert!((b.height() / b.width() - 0.5).abs() < 0.03, "a half circle: {b:?}");
+    }
 }

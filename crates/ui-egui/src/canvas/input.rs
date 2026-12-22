@@ -359,6 +359,13 @@ pub(super) fn handle_input(app: &mut DesignApp, ui: &mut egui::Ui, resp: &egui::
         && ((resp.dragged() && resp.drag_delta() != egui::Vec2::ZERO) || place_drag)
         && let Some(p) = latest
     {
+        // What is drawn or erased by hand follows every point the pointer went through, from the press
+        // on when egui has just called it a drag: with one a frame, a quick stroke has corners.
+        if matches!(app.session.tool_id(), "pencil" | "smooth" | "erase") {
+            let path = if resp.drag_started() { ui.input(|i| i.pointer_press_path().to_vec()) } else { ui.input(egui::InputState::pointer_path) };
+            let moved = path.iter().filter(|q| q.kind == egui::PointerPathKind::Moved);
+            events.extend(moved.map(|q| PointerEvent { kind: PointerKind::Drag, pos: pos(q.pos), mods: m, clicks: 1 }));
+        }
         events.push(PointerEvent { kind: PointerKind::Drag, pos: pos(p), mods: m, clicks: 1 });
     }
     // Power Zoom: holding the Hand tool still for half a second turns the press into one.
