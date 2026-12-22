@@ -1,7 +1,7 @@
 use super::object::{anchor_transform_section, appearance_section};
 use super::{
     Arrowhead, Cap, DesignApp, Join, SelInfo, Sense, Stroke, StrokeAlign, StrokeType, Tokens, Ui, Value, caption, divider, full_width, icon_toggle,
-    icons, json, measure, number, outline_button, pos2, rule, section, section_row, sel_info, text_attrs, units, vec2, widgets,
+    icons, json, measure, number, pos2, push_button, rule, section, section_row, sel_info, text_attrs, units, vec2, widgets,
 };
 
 /// Stroke panel: weight, cap, miter limit, join, alignment, type, arrowheads, gap colour.
@@ -391,7 +391,7 @@ pub(super) fn anchor_point_sections(app: &mut DesignApp, ui: &mut Ui, i: &SelInf
     rule(ui);
     section(ui, crate::i18n::tr(&app.ui.language, "Quick Actions"), true);
     let fw = full_width(ui);
-    if outline_button(ui, crate::i18n::tr(&app.ui.language, "Delete Point(s)"), fw).clicked() {
+    if push_button(ui, crate::i18n::tr(&app.ui.language, "Delete Point(s)"), fw).clicked() {
         let _ = app.run("path.deletePoints", json!({}));
     }
 }

@@ -1,6 +1,6 @@
 use super::{
     CornerShape, DesignApp, FIELD_H, NumField, Rect, SelInfo, Sense, Stroke, StrokeKind, Tokens, Ui, Unit, Value, block, full_width, icon_toggle,
-    icons, json, link_label, measure, more_options, outline_button, place, pos2, set_temp_bool, show_panel, sub, temp_bool, units, vec2, widgets,
+    icons, json, link_label, measure, more_options, place, pos2, push_button, set_temp_bool, show_panel, sub, temp_bool, units, vec2, widgets,
 };
 
 // ---------------------------------------------------------------- Objects
@@ -15,7 +15,7 @@ pub(crate) fn ref_point_proxy(ui: &mut Ui, r: Rect, cur: u8) -> Option<u8> {
         let sq = Rect::from_center_size(c, vec2(6.0, 6.0));
         let resp = ui.interact(sq.expand(1.5), ui.scope_id().with(("refpt", i)), Sense::click());
         if i == cur {
-            ui.painter().rect_filled(sq.expand(0.5), 0.0, egui::Color32::WHITE);
+            ui.painter().rect_filled(sq.expand(0.5), 0.0, t.text_strong);
         } else {
             ui.painter().rect_stroke(sq, 0.0, Stroke::new(1.0, if resp.hovered() { t.text_strong } else { t.icon }), StrokeKind::Inside);
         }
@@ -330,12 +330,15 @@ pub(super) fn preview_dropdown(ui: &mut Ui, w: f32, label: &str, paint: impl FnO
     let (r, resp) = ui.allocate_exact_size(vec2(w, FIELD_H), Sense::click());
     resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::ComboBox, true, label));
     let face = Rect::from_min_max(r.min, pos2(r.max.x - widgets::SEG_W, r.max.y));
-    ui.painter().rect_filled(face, 0.0, egui::Color32::from_gray(0xdf));
+    let round = t.corner(0.0) as u8;
+    let (left, right) =
+        (egui::CornerRadius { nw: round, sw: round, ..Default::default() }, egui::CornerRadius { ne: round, se: round, ..Default::default() });
+    ui.painter().rect_filled(face, left, egui::Color32::from_gray(0xdf));
     paint(ui.painter(), face);
     let seg = Rect::from_min_max(pos2(face.max.x, r.min.y), r.max);
-    ui.painter().rect_filled(seg, 0.0, if resp.hovered() { t.hover } else { t.input });
+    ui.painter().rect_filled(seg, right, t.field_fill(resp.hovered()));
     widgets::chevron_down(ui.painter(), seg.center(), t.icon);
-    ui.painter().rect_stroke(r, 0.0, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    ui.painter().rect_stroke(r, 0.0, t.outline(), StrokeKind::Inside);
     resp
 }
 
@@ -493,7 +496,7 @@ pub(super) fn appearance_section(app: &mut DesignApp, ui: &mut Ui, i: &SelInfo) 
     }
     let more = sub(b, 147.0, 0.0, 18.0, FIELD_H);
     let mresp = ui.interact(more, ui.scope_id().with("opmore"), Sense::click());
-    ui.painter().rect(more, 0.0, if mresp.hovered() { t.hover } else { t.input }, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    ui.painter().rect(more, t.corner(0.0), t.field_fill(mresp.hovered()), t.outline(), StrokeKind::Inside);
     icons::paint(ui.painter(), more.shrink(4.0), "chevron-right", t.icon);
     mresp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::tr(&app.ui.language, "Opacity")));
     opacity_slider(app, &mresp, i.opacity);
@@ -828,36 +831,36 @@ pub(super) fn quick_actions_object(app: &mut DesignApp, ui: &mut Ui, i: &SelInfo
     if i.is_text {
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 10.0;
-            let r = outline_button(ui, crate::i18n::tr(&app.ui.language, "Convert Shape"), hw);
+            let r = push_button(ui, crate::i18n::tr(&app.ui.language, "Convert Shape"), hw);
             convert_shape_menu(app, &r);
-            let r = outline_button(ui, crate::i18n::tr(&app.ui.language, "Arrange"), hw);
+            let r = push_button(ui, crate::i18n::tr(&app.ui.language, "Arrange"), hw);
             arrange_menu(app, &r);
         });
         ui.add_space(4.0);
-        if outline_button(ui, crate::i18n::tr(&app.ui.language, "Fill with Placeholder Text"), fw).clicked() {
+        if push_button(ui, crate::i18n::tr(&app.ui.language, "Fill with Placeholder Text"), fw).clicked() {
             let _ = app.run("type.fillWithPlaceholder", json!({}));
         }
         ui.add_space(4.0);
-        if outline_button(ui, crate::i18n::tr(&app.ui.language, "Edit in Story Editor"), fw).clicked() {
+        if push_button(ui, crate::i18n::tr(&app.ui.language, "Edit in Story Editor"), fw).clicked() {
             let _ = app.run("app.storyEditor", json!({}));
         }
         return;
     }
     ui.horizontal(|ui| {
         ui.spacing_mut().item_spacing.x = 10.0;
-        let r = outline_button(ui, crate::i18n::tr(&app.ui.language, "Arrange"), hw);
+        let r = push_button(ui, crate::i18n::tr(&app.ui.language, "Arrange"), hw);
         arrange_menu(app, &r);
-        if outline_button(ui, crate::i18n::tr(&app.ui.language, if i.count > 1 { "Group" } else { "Lock" }), hw).clicked() {
+        if push_button(ui, crate::i18n::tr(&app.ui.language, if i.count > 1 { "Group" } else { "Lock" }), hw).clicked() {
             let _ = app.run(if i.count > 1 { "object.group" } else { "object.lock" }, json!({}));
         }
     });
     ui.add_space(4.0);
     if i.kind == "<group>" {
-        if outline_button(ui, crate::i18n::tr(&app.ui.language, "Ungroup"), fw).clicked() {
+        if push_button(ui, crate::i18n::tr(&app.ui.language, "Ungroup"), fw).clicked() {
             let _ = app.run("object.ungroup", json!({}));
         }
     } else {
-        let r = outline_button(ui, crate::i18n::tr(&app.ui.language, "Convert Shape"), fw);
+        let r = push_button(ui, crate::i18n::tr(&app.ui.language, "Convert Shape"), fw);
         convert_shape_menu(app, &r);
     }
 }

@@ -102,16 +102,20 @@ fn split_button(ui: &mut Ui, icon: &str, label: &str) -> (egui::Response, egui::
     let seg = Rect::from_min_max(pos2(main.max.x, r.min.y), r.max);
     let mr = ui.interact(main, ui.scope_id().with(("split", label)), Sense::click());
     let sr = ui.interact(seg, ui.scope_id().with(("splitseg", label)), Sense::click());
+    let round = t.corner(0.0);
+    if t.nodalia {
+        ui.painter().rect_filled(r, round, t.button);
+    }
     for (rr, resp) in [(main, &mr), (seg, &sr)] {
         if resp.hovered() {
-            ui.painter().rect_filled(rr, 0.0, t.hover);
+            ui.painter().rect_filled(rr, round, if t.nodalia { t.button_hover } else { t.hover });
         }
     }
     icons::paint(ui.painter(), Rect::from_min_size(main.min + vec2(5.0, 2.5), vec2(16.0, 16.0)), icon, t.icon);
     ui.painter().galley(pos2(main.min.x + 26.0, main.center().y - g.size().y / 2.0), g, t.text);
     widgets::chevron_down(ui.painter(), seg.center(), t.icon);
-    ui.painter().rect_stroke(r, 0.0, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
-    ui.painter().line_segment([seg.left_top(), seg.left_bottom()], Stroke::new(1.0, t.field_border));
+    ui.painter().rect_stroke(r, round, t.outline(), StrokeKind::Inside);
+    ui.painter().line_segment([seg.left_top(), seg.left_bottom()], t.outline());
     (mr, sr)
 }
 
@@ -246,7 +250,7 @@ fn object_controls(app: &mut DesignApp, ui: &mut Ui) {
             let _ = app.run(cmd, json!({}));
         }
     }
-    if i.count > 1 && widgets::outline_button(ui, crate::i18n::tr(&app.ui.language, "Group"), 52.0).clicked() {
+    if i.count > 1 && widgets::push_button(ui, crate::i18n::tr(&app.ui.language, "Group"), 52.0).clicked() {
         let _ = app.run("object.group", json!({}));
     }
 }

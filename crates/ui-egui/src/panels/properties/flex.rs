@@ -1,7 +1,7 @@
 use super::object::preview_dropdown;
 use super::{
-    DesignApp, FIELD_H, NumField, Rect, Sense, Stroke, StrokeKind, Tokens, Ui, Value, block, icons, json, place, section, set_temp_bool, sub,
-    temp_bool, units, vec2, widgets,
+    DesignApp, FIELD_H, NumField, Rect, Sense, StrokeKind, Tokens, Ui, Value, block, icons, json, place, section, set_temp_bool, sub, temp_bool,
+    units, vec2, widgets,
 };
 
 // ---------------------------------------------------------------- Flex Layout
@@ -56,7 +56,7 @@ fn flex_grid_choice(f: Option<&pliego_doc::FlexLayout>) -> ((usize, usize), Opti
 fn flex_grid(ui: &mut Ui, r: Rect, f: Option<&pliego_doc::FlexLayout>) -> Option<u8> {
     let t = Tokens::get(ui.ctx());
     let resp = ui.interact(r, ui.scope_id().with("flex_grid"), Sense::click());
-    ui.painter().rect_stroke(r, 2.0, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    ui.painter().rect(r, t.corner(2.0), if t.nodalia { t.input } else { egui::Color32::TRANSPARENT }, t.outline(), StrokeKind::Inside);
     let cell = r.width() / 3.0;
     let (chosen, spread_row) = flex_grid_choice(f);
     let mut picked = None;

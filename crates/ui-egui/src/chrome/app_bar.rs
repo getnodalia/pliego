@@ -34,7 +34,7 @@ pub(super) fn search_field(app: &mut DesignApp, ui: &mut egui::Ui) {
     // Nodalia: a field as tall as the bar's other controls, rounded like the suite's fields.
     let (size, round, pad, font) = if t.nodalia { (vec2(NDL_SEARCH_W, 28.0), 8.0, 8.0, 12.5) } else { (vec2(125.0, 18.0), 1.0, 3.0, 11.0) };
     let (r, _) = ui.allocate_exact_size(size, Sense::hover());
-    ui.painter().rect(r, round, t.input, Stroke::new(1.0, t.field_border), egui::StrokeKind::Inside);
+    ui.painter().rect(r, round, if t.nodalia { t.bar_field } else { t.input }, t.outline(), egui::StrokeKind::Inside);
     let glyph = egui::Rect::from_min_size(egui::pos2(r.min.x + pad, r.center().y - 7.0), vec2(14.0, 14.0));
     icons::paint(ui.painter(), glyph, "search", if t.nodalia { t.text_dim } else { t.icon });
     let focused = ui.memory(|m| m.has_focus(id));

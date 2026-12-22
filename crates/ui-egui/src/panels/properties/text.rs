@@ -2,7 +2,7 @@ use super::object::{open_color_picker, swatch_menu};
 use super::typography::{para_field_min, show_typography_panel};
 use super::{
     Align, DesignApp, FIELD_H, NumField, Rect, Sense, Stroke, StrokeKind, Tokens, Ui, Value, block, full_width, icon_toggle, icons, json, link_label,
-    more_options, outline_button, place, pos2, section, set_temp_bool, show_panel, sub, temp_bool, text_attrs, units, vec2, widgets,
+    more_options, place, pos2, push_button, section, set_temp_bool, show_panel, sub, temp_bool, text_attrs, units, vec2, widgets,
 };
 
 // ---------------------------------------------------------------- Text
@@ -332,7 +332,7 @@ fn character_more(app: &mut DesignApp, ui: &mut Ui, c: &Value, fw: f32) {
         ui.set_min_width(half);
         egui::ScrollArea::vertical().max_height(320.0).show(ui, |ui| language_menu(app, ui, &lang));
     });
-    if place(ui, sub(row, half + 10.0, 0.0, half, FIELD_H), |ui| widgets::outline_button(ui, &tr("OpenType"), half)).clicked() {
+    if place(ui, sub(row, half + 10.0, 0.0, half, FIELD_H), |ui| widgets::push_button(ui, &tr("OpenType"), half)).clicked() {
         show_typography_panel(app);
     }
     // The case and position buttons.
@@ -485,7 +485,7 @@ pub(super) fn bullets_section(app: &mut DesignApp, ui: &mut Ui) {
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
             ui.add_space(8.0);
             // As InDesign's: the Bullets and Numbering dialog for the selected paragraphs.
-            if outline_button(ui, crate::i18n::tr(&app.ui.language, "Options"), 66.0).clicked() {
+            if push_button(ui, crate::i18n::tr(&app.ui.language, "Options"), 66.0).clicked() {
                 let _ = app.run("app.bulletsNumberingDialog", json!({}));
             }
         });
@@ -497,7 +497,7 @@ pub(super) fn quick_actions_text(app: &mut DesignApp, ui: &mut Ui) {
     let hw = (fw - 10.0) / 2.0;
     ui.horizontal(|ui| {
         ui.spacing_mut().item_spacing.x = 10.0;
-        let r = outline_button(ui, crate::i18n::tr(&app.ui.language, "Change Case"), hw);
+        let r = push_button(ui, crate::i18n::tr(&app.ui.language, "Change Case"), hw);
         egui::Popup::menu(&r).show(|ui| {
             for (label, v) in [("UPPERCASE", "allCaps"), ("Small Caps", "smallCaps"), ("Normal", "normal")] {
                 if ui.button(crate::rtl::widget(ui, crate::i18n::tr(&app.ui.language, label))).clicked() {
@@ -506,12 +506,12 @@ pub(super) fn quick_actions_text(app: &mut DesignApp, ui: &mut Ui) {
                 }
             }
         });
-        if outline_button(ui, crate::i18n::tr(&app.ui.language, "Story Editor"), hw).clicked() {
+        if push_button(ui, crate::i18n::tr(&app.ui.language, "Story Editor"), hw).clicked() {
             let _ = app.run("app.storyEditor", json!({}));
         }
     });
     ui.add_space(4.0);
-    if outline_button(ui, crate::i18n::tr(&app.ui.language, "Fill with Placeholder Text"), fw).clicked() {
+    if push_button(ui, crate::i18n::tr(&app.ui.language, "Fill with Placeholder Text"), fw).clicked() {
         let _ = app.run("type.fillWithPlaceholder", json!({}));
     }
 }
@@ -537,7 +537,7 @@ pub(super) fn text_frame_section(app: &mut DesignApp, ui: &mut Ui) {
         let _ = app.run("object.textFrameOptions", json!({"gutter": v}));
     }
     let ow = (b.max.x - 8.0) - (b.min.x + 164.0);
-    if place(ui, sub(b, 164.0, 0.5, ow, 20.0), |ui| outline_button(ui, crate::i18n::tr(&app.ui.language, "Options"), ow)).clicked() {
+    if place(ui, sub(b, 164.0, 0.5, ow, 20.0), |ui| push_button(ui, crate::i18n::tr(&app.ui.language, "Options"), ow)).clicked() {
         app.ui.dialog = Some(crate::dialogs::Dialog::new("textFrameOptions", json!({})));
     }
 }
