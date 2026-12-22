@@ -2486,7 +2486,7 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                     ui.horizontal(|ui| {
                         crate::rtl::label(ui, crate::i18n::tr(&app.ui.language, "Font Size:"));
                         let mut v = d.n("storyEditorSize").unwrap_or(14.0);
-                        if ui.add(egui::Slider::new(&mut v, 8.0..=36.0).step_by(1.0).suffix(" pt")).changed() {
+                        if ui.add(nodalia_theme::slider::Slider::new(&mut v, 8.0..=36.0).step_by(1.0).suffix(" pt")).changed() {
                             d.fields.insert("storyEditorSize".into(), json!(v));
                         }
                     });
@@ -2672,7 +2672,7 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                     ui.horizontal(|ui| {
                         crate::rtl::label(ui, crate::i18n::tr(&app.ui.language, "UI Size:"));
                         let mut v = d.n("uiScale").unwrap_or(100.0);
-                        if ui.add(egui::Slider::new(&mut v, 50.0..=200.0).step_by(5.0).suffix("%")).changed() {
+                        if ui.add(nodalia_theme::slider::Slider::new(&mut v, 50.0..=200.0).step_by(5.0).suffix("%")).changed() {
                             d.fields.insert("uiScale".into(), json!(v));
                         }
                     });
@@ -7814,7 +7814,7 @@ fn hyphenation(lang: &str, ui: &mut egui::Ui, d: &mut Dialog, prefix: &str, curr
                 if mixed {
                     ui.multiply_opacity(0.4);
                 }
-                ui.add(egui::Slider::new(&mut step, 0.0..=10.0).step_by(1.0).show_value(false).handle_shape(egui::style::HandleShape::Circle))
+                ui.add(nodalia_theme::slider::Slider::new(&mut step, 0.0..=10.0).step_by(1.0).show_value(false))
             })
             .inner;
         // The tick marks under the track.

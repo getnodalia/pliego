@@ -670,6 +670,7 @@ pub fn apply(ctx: &egui::Context, t: &Tokens) {
     v.menu_corner_radius = CornerRadius::same(4);
     v.selection.bg_fill = t.accent_strong;
     v.selection.stroke = Stroke::new(1.0, t.text_strong);
+    nodalia_theme::slider::set_accent(ctx, t.accent);
     v.hyperlink_color = t.accent;
     v.override_text_color = Some(t.text);
     nodalia_ui::theme::WidgetPalette { noninteractive: t.panel, inactive: t.button, hovered: t.hover, active: t.tool_active, open: t.hover }
