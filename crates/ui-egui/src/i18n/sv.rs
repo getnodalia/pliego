@@ -3105,6 +3105,9 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("{count} shortcuts are reserved by the system and were left out.", "{count} kortkommandon är reserverade av systemet och utelämnades."),
     ("“{file}” already exists. Do you want to replace it?", "”{file}” finns redan. Vill du ersätta den?"),
     ("Includes work by other open-source authors (see NOTICE).", "Innehåller andra öppen källkod-författares arbete (se NOTICE)."),
+    ("No style named {name}", "Det finns inget format med namnet {name}"),
+    ("page {n}", "sida {n}"),
+    ("{name} → process", "{name} → processfärg"),
 ];
 
 pub(super) const CONTEXT: &[(&str, &str, &str)] = &[

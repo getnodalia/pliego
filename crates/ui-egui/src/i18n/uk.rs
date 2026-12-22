@@ -3106,6 +3106,9 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("−LOC", "−LOC"),
     ("⚠ {chord} is used by {label}", "⚠ {chord} використовується в {label}"),
     ("Includes work by other open-source authors (see NOTICE).", "Містить роботу інших авторів відкритого коду (див. NOTICE)."),
+    ("No style named {name}", "Немає стилю з назвою {name}"),
+    ("page {n}", "сторінка {n}"),
+    ("{name} → process", "{name} → тріадний"),
 ];
 
 /// Contexts whose Ukrainian noun differs from the shared action/text-layout label.
