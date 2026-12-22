@@ -135,7 +135,7 @@ pub fn edge_proxy(ui: &mut Ui, id: &str, edges: &mut Edges, lang: &str) -> bool 
     let p = ui.painter();
     p.rect_filled(r, 0.0, t.input);
     p.rect_filled(r.shrink(PROXY_INSET), 0.0, egui::Color32::from_gray(0xf2));
-    p.rect_stroke(r, 0.0, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    p.rect_stroke(r, 0.0, t.outline(), StrokeKind::Inside);
     for (i, (a, b)) in proxy_lines(r).into_iter().enumerate() {
         let on = edges.get(i).copied().unwrap_or(false);
         let w = if hit == Some(i) {

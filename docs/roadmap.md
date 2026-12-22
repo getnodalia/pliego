@@ -1,6 +1,6 @@
 # Pliego roadmap (detail)
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-11-01 · **Change:** minor (independent parent page resizing, #1620; .indd and .indt open through indd-utils; text threads by hand; the gate waits on the Primary Text Frame page fixes) · **Target:** Adobe InDesign 2026 (21.6)
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-21 · **Change:** minor (Primary Text Frame page fix; the gate waits on a check on macOS; independent parent page resizing, #1620; .indd and .indt open through indd-utils; text threads by hand; the gate waits on the Primary Text Frame page fixes) · **Target:** Adobe InDesign 2026 (21.6)
 
 Forward-looking plan. The one-page summary is [ROADMAP.md](../ROADMAP.md); numbers are in
 [target-app-parity.md](target-app-parity.md); the work list is [gaps.md](gaps.md). Hours are
@@ -18,7 +18,7 @@ but are next in line.
 | Core workflow | Works end to end? | Evidence | Hours to pass |
 |---|---|---|---|
 | Set up a document (size, margins, columns, parent pages, page numbers, sections); save and reopen | yes | New Document, Document Setup, independently sized parent pages (Properties and Page Tool, #1620), parent overrides, Numbering & Section Options; `.pliego` round-trip tests; recovery | 0 |
-| Flow a long story across frames and pages: thread, unthread, autoflow | **no** | threading by hand works (ports, loaded text cursor, `text.thread`/`text.unthread`/`text.removeFromThread`); Primary Text Frame autoflow adds pages users can't delete (#165) | 5–7 |
+| Flow a long story across frames and pages: thread, unthread, autoflow | **no** | threading by hand works (ports, loaded text cursor, `text.thread`/`text.unthread`/`text.removeFromThread`); Primary Text Frame no longer adds pages without end (2026-12-21, engine tests); not yet followed by hand on macOS (#165) | 1–2 |
 | Format text with paragraph and character styles | partial (not blocking) | Paragraph/Character Style Options, Quick Apply, based-on, nested/GREP styles work; style edit/delete from the panel reported (#169); formatting set at a caret is discarded (#289) | 6–12 |
 | Place, crop and fit images; wrap text around them | yes | place gun, frame fitting and Fitting Options, content grabber, text wrap, Links panel | 0 |
 | Arrange and edit objects: select, move, transform, duplicate, copy/paste, align, layers | partial (not blocking on macOS) | all present and working on macOS; Paste in Place lands on page 1 (#348); right-click menus fail for some macOS users (#160, #238); copy/paste and context menus fail on Windows/Linux (#351, #185, #164) | 10–20 |
@@ -28,15 +28,15 @@ Exchanging files with InDesign users (open INDD, round-trip IDML) is a beta requ
 of the alpha gate: IDML works both ways today, INDD opens through indd-utils, and measuring both
 on real files is gaps 2 and 3.
 
-**Distance to alpha:** ~5–7 h (the threading row: Primary Text Frame page fixes). Ready for real work (~47%) is already above
+**Distance to alpha:** ~1–2 h (the threading row: check the Primary Text Frame page fix by hand on macOS). Ready for real work (~47%) is already above
 the ~40% alpha bar.
 
 ## Current focus
 
 In order. Each closes a beta blocker from [gaps.md](gaps.md).
 
-0. **Alpha gate: Primary Text Frame page fixes** (gap 0): autoflow adds pages users can't
-   delete (#165). 5–7 h.
+0. **Alpha gate: confirm the Primary Text Frame page fix** (gap 0) by hand on macOS (#165).
+   1–2 h.
 1. **Basic editing works on every platform** (gap 1): object copy/paste, Paste in Place, context menus, caret formatting, reproduced and pinned with control-channel tests on
    macOS, Windows and Linux. 30–50 h.
 2. **CI on pull requests** (gap 7): `cargo xtask ci` on every PR, at least macOS and Linux;
@@ -72,7 +72,7 @@ set exists; depth gaps are in gaps.md.
 | M12 | Interactive & digital (EPUB, HTML, interactive PDF) | present; HTML basic (#314), fixed-layout EPUB as images |
 | M13 | Automation (scripts, batch) | ✅ own command scripts, CLI, MCP; ExtendScript/UXP compatibility ✗ |
 | M14 | 1.0 polish & packaging | packaging ✅ (macOS, Windows x64/ARM64, Linux deb/AppImage/FreeBSD, web); polish not started |
-| **A1** | **Alpha** (core-workflow gate) | blocked by the Primary Text Frame page fixes (#165); see Alpha gate |
+| **A1** | **Alpha** (core-workflow gate) | blocked by the check on macOS of the Primary Text Frame page fix (#165); see Alpha gate |
 | **B1** | **Beta** (ready ≥ 75%, INDD/IDML reliable) | not started as a milestone; see below |
 
 ## To beta
@@ -111,6 +111,7 @@ output intent · EPS place") is done except Books depth and EPS (preview only).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-21 | minor | Threading row: the Primary Text Frame page bug is fixed in the engine; the gate waits on a check by hand on macOS, 1–2 h |
 | 2026-10-13 | minor | INDD and INDT open through the `indd` converter; focus item 3 shrinks to a real-file corpus (10–30 h) |
 | 2026-10-12 | minor | Threading row: threading by hand works; the gate waits on the Primary Text Frame page fixes (#165), 5–7 h |
 | 2026-10-10 | trivial | Ready figure 42% → 47%; beta distance 28 points |

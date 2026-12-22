@@ -75,8 +75,13 @@ pub struct Tokens {
     pub radius: u8,
     /// 1 pt chrome edges.
     pub border: Color32,
-    /// Outline of fields and buttons.
+    /// Outline of fields and buttons in High Contrast (see [`Tokens::outline`]), and of colour chips.
     pub field_border: Color32,
+    /// A button under the pointer, and pressed. `button` is its fill at rest.
+    pub button_hover: Color32,
+    pub button_down: Color32,
+    /// A field on the application bar, whose colour isn't the panels'.
+    pub bar_field: Color32,
     /// Active tool / toggle well.
     pub well: Color32,
     pub well_rim: Color32,
@@ -121,6 +126,7 @@ impl Tokens {
     pub fn nodalia(b: Brightness) -> Self {
         let p = ndl_palette(b);
         let c = ndl;
+        let [button, button_hover, button_down] = nodalia_theme::for_egui::control_fills(&p);
         let dark = matches!(b, Brightness::Dark | Brightness::MediumDark);
         let base = Self::classic(if dark { Brightness::Dark } else { Brightness::Light });
         let overlay = p.surface_overlay;
@@ -130,7 +136,9 @@ impl Tokens {
             app_bar: c(p.surface_window),
             panel: c(p.surface_panel),
             panel_darker: c(p.control_bg),
-            input: c(p.control_field_bg),
+            // A shade off the panel in both palettes: the dark palette's own field colour is too close
+            // to the panel's to show a field without an outline.
+            input: c(p.control_bg),
             input_border: c(p.border_default),
             divider: c(p.border_subtle),
             text: c(p.text_primary),
@@ -147,13 +155,17 @@ impl Tokens {
             ruler: c(p.surface_panel),
             ruler_tick: c(p.text_tertiary),
             tab_inactive: c(p.surface_panel),
-            button: c(p.control_bg),
+            button: c(button),
+            button_hover: c(button_hover),
+            button_down: c(button_down),
+            bar_field: c(if dark { p.control_bg } else { p.surface_panel }),
             radius: nodalia_theme::component::CONTROL_RADIUS as u8,
             card_radius: ISLAND_RADIUS as u8,
             border: c(p.border_subtle),
             field_border: c(p.border_default),
-            well: c(p.accent_subtle),
-            well_rim: c(p.border_default),
+            // Without a rim the light accent tint is too faint to tell a toggle that is on.
+            well: if dark { c(p.accent_subtle) } else { c(p.control_bg_pressed) },
+            well_rim: Color32::TRANSPARENT,
             ruler_text: c(p.text_secondary),
             section_divider: c(p.border_subtle),
             tab_strip: c(p.surface_panel),
@@ -162,6 +174,26 @@ impl Tokens {
             caption_close: c(WINDOW_CLOSE),
             caption_close_text: c(nodalia_theme::window_color::CLOSE_ICON),
             ..base
+        }
+    }
+
+    /// The outline of a button, field or dropdown, and the rule between its segments: none in the
+    /// Nodalia look, where the fill alone marks a control; High Contrast draws them.
+    pub fn outline(&self) -> Stroke {
+        if self.nodalia { Stroke::NONE } else { Stroke::new(1.0, self.field_border) }
+    }
+
+    /// The corner radius of a button or field in a panel; `classic` outside the Nodalia look.
+    pub fn corner(&self, classic: f32) -> f32 {
+        if self.nodalia { 6.0 } else { classic }
+    }
+
+    /// The fill of a dropdown or picker at rest or under the pointer.
+    pub fn field_fill(&self, hovered: bool) -> Color32 {
+        match (hovered, self.nodalia) {
+            (false, _) => self.input,
+            (true, true) => self.button_hover,
+            (true, false) => self.hover,
         }
     }
 
@@ -196,6 +228,9 @@ impl Tokens {
             radius: 1,
             border: hex(0x1e1e1e),
             field_border: hex(0x5a5a5a),
+            button_hover: hex(0x303030),
+            button_down: hex(0x303030),
+            bar_field: hex(0x1d1d1d),
             well: hex(0x1b1b1b),
             well_rim: hex(0x3a3a3a),
             ruler_text: hex(0xd8d8d8),
@@ -653,6 +688,7 @@ pub fn apply(ctx: &egui::Context, t: &Tokens) {
         v.widgets.hovered.bg_stroke = Stroke::NONE;
         v.widgets.active.bg_stroke = Stroke::NONE;
         v.widgets.inactive.weak_bg_fill = t.button;
+        v.widgets.hovered.weak_bg_fill = t.button_hover;
         v.widgets.inactive.bg_fill = t.input;
         v.selection.stroke = Stroke::new(1.0, t.text);
     } else {
@@ -772,7 +808,7 @@ impl Tokens {
         p.control_bg = rgba(self.panel_darker);
         p.control_bg_hover = rgba(self.hover);
         p.control_bg_disabled = rgba(self.input);
-        p.control_field_bg = rgba(self.input);
+        p.control_field_bg = rgba(self.bar_field);
         p.border_default = rgba(self.input_border);
         p.border_subtle = rgba(self.divider);
         p.accent_default = rgba(self.accent);
@@ -1087,5 +1123,31 @@ mod readout_tests {
         let hc = Tokens::for_brightness(Brightness::HighContrast);
         assert_eq!(hc.readout_bg, egui::Color32::BLACK);
         assert!(contrast(hc.readout_text, hc.readout_bg) >= 4.5);
+    }
+}
+
+#[cfg(test)]
+mod control_fill_tests {
+    use super::*;
+
+    /// A control has no outline in the Nodalia look, so a fill of its surface's colour would hide it.
+    #[test]
+    fn controls_without_outlines_stand_out_from_what_they_sit_on() {
+        for b in [Brightness::Dark, Brightness::MediumDark, Brightness::MediumLight, Brightness::Light] {
+            let t = Tokens::for_brightness(b);
+            assert_eq!(t.outline(), Stroke::NONE, "{b:?}");
+            for (name, fill) in [("field", t.input), ("button", t.button), ("toggle", t.well)] {
+                assert_ne!(fill, t.panel, "{b:?}: {name}");
+            }
+            assert_ne!(t.bar_field, t.app_bar, "{b:?}: field on the bar");
+            assert_ne!(t.button, t.button_hover, "{b:?}: pointing at a button shows");
+            assert_ne!(t.button_hover, t.button_down, "{b:?}: pressing a button shows");
+        }
+    }
+
+    #[test]
+    fn high_contrast_keeps_its_outlines() {
+        let t = Tokens::for_brightness(Brightness::HighContrast);
+        assert_eq!(t.outline(), Stroke::new(1.0, t.field_border));
     }
 }

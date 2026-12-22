@@ -12,7 +12,7 @@ use super::{SelInfo, sel_info, text_attrs};
 use crate::theme::Tokens;
 use crate::widgets::{
     self, FIELD_H, NumField, button_pair, caption, divider, dropdown, full_width, icon_toggle, link_label, measure, more_options, number,
-    outline_button, rule, section, section_row, selection_band,
+    push_button, rule, section, section_row, selection_band,
 };
 use crate::{DesignApp, icons};
 
@@ -211,7 +211,7 @@ pub fn show(app: &mut DesignApp, ui: &mut egui::Ui) {
                     }
                 }
                 // Frame Fitting Options…, as InDesign's Options button beside the fitting buttons.
-                if outline_button(ui, crate::i18n::tr(&app.ui.language, "Options"), 64.0).clicked() {
+                if push_button(ui, crate::i18n::tr(&app.ui.language, "Options"), 64.0).clicked() {
                     crate::menus::activate(app, "app.fittingOptions", &Value::Null);
                 }
             });
