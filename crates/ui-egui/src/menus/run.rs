@@ -578,6 +578,8 @@ fn run_ui_part2(app: &mut DesignApp, id: &str, p: &Value) -> Option<Result<Value
             });
             f["uiScale"] = json!((app.ui.ui_scale * 100.0).round());
             f["systemTitleBar"] = json!(app.ui.system_title_bar);
+            f["loadingBanner"] = json!(app.ui.loading_banner);
+            f["loadingBannerStay"] = json!(app.ui.loading_banner_stay);
             f["autoCollapseIconicPanels"] = json!(app.ui.dock_auto_collapse);
             // Interface: Cancel goes back to the theme Preferences opened with.
             f["brightness"] = json!(app.ui.brightness.id());
