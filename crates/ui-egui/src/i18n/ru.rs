@@ -3103,6 +3103,9 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("−LOC", "−LOC"),
     ("⚠ {chord} is used by {label}", "⚠ {chord} используется в {label}"),
     ("Includes work by other open-source authors (see NOTICE).", "Включает работу других авторов открытого кода (см. NOTICE)."),
+    ("No style named {name}", "Нет стиля с именем {name}"),
+    ("page {n}", "страница {n}"),
+    ("{name} → process", "{name} → триадный"),
 ];
 
 /// Contexts whose Russian noun differs from the shared action/text-layout label.

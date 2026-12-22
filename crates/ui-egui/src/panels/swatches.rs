@@ -140,7 +140,7 @@ pub fn show(app: &mut DesignApp, ui: &mut egui::Ui) {
                         let name = ink["name"].as_str().unwrap_or("").to_string();
                         let mut process = ink["process"].as_bool().unwrap_or(false);
                         ui.add_enabled_ui(!all, |ui| {
-                            if ui.checkbox(&mut process, format!("{name} → process")).changed() {
+                            if ui.checkbox(&mut process, crate::i18n::tr(&app.ui.language, "{name} → process").replace("{name}", &name)).changed() {
                                 let _ = app.run("ink.options", json!({"ink": name, "toProcess": process}));
                                 ui.close();
                             }
