@@ -3099,6 +3099,9 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("⚠ {chord} is used by {label}", "⚠ {chord} jest używane przez {label}"),
     ("Document Chapter Numbering", "Numeracja rozdziałów dokumentu"),
     ("Includes work by other open-source authors (see NOTICE).", "Zawiera prace innych autorów open source (zob. NOTICE)."),
+    ("No style named {name}", "Nie ma stylu o nazwie {name}"),
+    ("page {n}", "strona {n}"),
+    ("{name} → process", "{name} → procesowy"),
 ];
 
 /// Contexts whose Polish noun differs from the shared action/text-layout label.

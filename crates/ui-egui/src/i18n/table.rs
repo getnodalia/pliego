@@ -5262,4 +5262,16 @@ pub(super) const TABLE: &[(&str, [&str; 5])] = &[
             "按字母顺序排列条目",
         ],
     ),
+    (
+        "No style named {name}",
+        [
+            "Kein Format namens {name}",
+            "Aucun style nommé {name}",
+            "No hay ningún estilo llamado {name}",
+            "「{name}」というスタイルはありません",
+            "没有名为 {name} 的样式",
+        ],
+    ),
+    ("page {n}", ["Seite {n}", "page {n}", "página {n}", "ページ {n}", "第 {n} 页"]),
+    ("{name} → process", ["{name} → Prozessfarbe", "{name} → quadri", "{name} → cuatricromía", "{name} → プロセスカラー", "{name} → 印刷色"]),
 ];
