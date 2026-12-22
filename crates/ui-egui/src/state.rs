@@ -254,6 +254,11 @@ pub struct UiState {
     /// Preferences › Interface › Use the Desktop's Title Bar (Linux): the desktop draws the
     /// window's frame instead of Nodalia's round window controls. Read when Pliego starts.
     pub system_title_bar: bool,
+    /// Preferences › Interface › Show the Loading Banner: the desktop app shows its banner while it
+    /// gets ready.
+    pub loading_banner: bool,
+    /// Preferences › Interface › Keep the banner on screen: seconds it stays at least.
+    pub loading_banner_stay: String,
     /// Home › Recent Files as a list instead of cards.
     pub home_recent_list: bool,
     /// Preferences › Appearance of Black: 100% K on screen as rich black (InDesign's default,
@@ -437,6 +442,8 @@ impl Default for UiState {
             display_quality: pliego_render::DisplayQuality::High,
             ui_scale: 1.0,
             system_title_bar: false,
+            loading_banner: true,
+            loading_banner_stay: "0".into(),
             home_recent_list: false,
             rich_black: true,
             overprint_preview: false,
