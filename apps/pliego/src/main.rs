@@ -25,6 +25,7 @@ mod open_requests;
 #[cfg(target_os = "macos")]
 mod pointer;
 mod profile;
+mod splash;
 mod window_frame;
 
 use pliego_engine::Session;
@@ -209,6 +210,15 @@ fn draws_own_frame() -> bool {
     !saved.is_some_and(|read| read.ui.system_title_bar)
 }
 
+/// The UI state kept by the last run, for what the window needs before the app is there.
+fn saved_ui() -> Option<pliego_ui_egui::UiState> {
+    if no_prefs() {
+        return None;
+    }
+    let bytes = prefs_path().and_then(|p| std::fs::read(p).ok())?;
+    pliego_ui_egui::UiState::read_preferences(&bytes).ok().map(|read| read.ui)
+}
+
 fn load_prefs(app: &mut DesignApp) {
     if no_prefs() {
         return;
@@ -314,8 +324,8 @@ fn main() -> std::process::ExitCode {
     // Registered before the event loop starts, so it catches the Finder event that launched the app
     // as well as later ones, and on Linux and Windows hands a launch that only names files to the
     // Pliego already running (before any log or recovery state is touched). An automation run
-    // (`--control`) keeps a window of its own. Lives until the event loop returns; the app creator
-    // only borrows it.
+    // (`--control`) keeps a window of its own. Lives until the event loop returns; the app
+    // shares it.
     let opener = match nodalia_open::Config::new("dev.danielmiguelt.Pliego")
         .hand_over(control_port.is_none())
         .handle_quit(true)
@@ -324,7 +334,8 @@ fn main() -> std::process::ExitCode {
         nodalia_open::Launch::Forwarded => return std::process::ExitCode::SUCCESS,
         nodalia_open::Launch::Run(opener) => opener,
     };
-    let opener = &opener;
+    let opener = std::rc::Rc::new(opener);
+    let requests = opener.clone();
     // A portable.txt whose PliegoData folder cannot be written: the platform folders are used
     // instead (see `profile`), and the user is told, in the log and in the status bar.
     let portable_note = profile::unwritable_portable_dir().map(|dir| {
@@ -454,60 +465,70 @@ fn main() -> std::process::ExitCode {
                         ));
                     }
                 }
-                let mut session = Session::new();
-                // Crash recovery: reopen what a previous run left unsaved, then keep it current.
-                session.recovery_dir = profile::recovery_dir();
-                let recovered = session.execute("file.recovery.open", &serde_json::json!({})).ok();
-                let mut app = DesignApp::new(session, services());
-                app.set_startup_update_check(true);
-                if let Some(line) = restarted.or_else(|| created.status_line()) {
-                    app.status(line);
+                let window_frame = window_frame::service(cc, own_frame);
+                // An agent's run (`--control`) gets the app at once.
+                let banner = if control_port.is_none() { splash::banner() } else { None };
+                // The banner's own first frame is what the watchdog waits for.
+                if banner.is_some() {
+                    created.ready();
                 }
-                // Recovered documents matter more than the graphics note; both are in the log.
-                if let Some(n) = recovered.as_ref().and_then(|r| r["opened"].as_array()).map(Vec::len).filter(|n| *n > 0) {
-                    app.status(format!("Recovered {n} unsaved document{} from the last session.", if n == 1 { "" } else { "s" }));
-                }
-                load_prefs(&mut app);
-                // After `load_prefs`, which replaces the UI state and with it the status line.
-                if let Some(note) = portable_note {
-                    app.status(note);
-                }
-                app.integrated_titlebar = cfg!(target_os = "macos");
-                app.custom_titlebar = own_frame;
-                // The custom title bar's undecorated window must stay borderless, or its caption
-                // and border offset the content and the pointer on some Windows systems (#1295).
-                app.services.window_frame = window_frame::service(cc, app.custom_titlebar);
-                if let Some(port) = control_port {
-                    let rx = control_server::start(port, cc.egui_ctx.clone());
-                    app = app.with_control(rx);
-                }
-                if sample {
-                    let _ = app.run("file.newSample", serde_json::json!({}));
-                }
-                for f in files {
-                    if let Err(e) = app.open_file("file.open", serde_json::json!({"path": f})) {
-                        log::warn!("{f}: {e}");
+                let load = move |ctx: &egui::Context, ()| {
+                    let mut session = Session::new();
+                    // Crash recovery: reopen what a previous run left unsaved, then keep it current.
+                    session.recovery_dir = profile::recovery_dir();
+                    let recovered = session.execute("file.recovery.open", &serde_json::json!({})).ok();
+                    let mut app = DesignApp::new(session, services());
+                    app.set_startup_update_check(true);
+                    if let Some(line) = restarted.or_else(|| created.status_line()) {
+                        app.status(line);
                     }
-                }
-                // The first frame is due from now (`gpu::watch_first_frame`).
-                created.ready();
-                Ok(Box::new(App {
-                    app,
-                    #[cfg(target_os = "macos")]
-                    menu: None,
-                    #[cfg(target_os = "linux")]
-                    global_menu: None,
-                    startup: created,
-                    open_requests: {
-                        let ctx = cc.egui_ctx.clone();
-                        opener.set_wake(move || ctx.request_repaint());
-                        opener.inbox()
-                    },
-                    #[cfg(target_os = "macos")]
-                    movable: None,
-                    frames: 0,
-                    log_errors_after_startup: device,
-                }))
+                    // Recovered documents matter more than the graphics note; both are in the log.
+                    if let Some(n) = recovered.as_ref().and_then(|r| r["opened"].as_array()).map(Vec::len).filter(|n| *n > 0) {
+                        app.status(format!("Recovered {n} unsaved document{} from the last session.", if n == 1 { "" } else { "s" }));
+                    }
+                    load_prefs(&mut app);
+                    // After `load_prefs`, which replaces the UI state and with it the status line.
+                    if let Some(note) = portable_note {
+                        app.status(note);
+                    }
+                    app.integrated_titlebar = cfg!(target_os = "macos");
+                    app.custom_titlebar = own_frame;
+                    // The custom title bar's undecorated window must stay borderless, or its caption
+                    // and border offset the content and the pointer on some Windows systems (#1295).
+                    app.services.window_frame = window_frame;
+                    if let Some(port) = control_port {
+                        let rx = control_server::start(port, ctx.clone());
+                        app = app.with_control(rx);
+                    }
+                    if sample {
+                        let _ = app.run("file.newSample", serde_json::json!({}));
+                    }
+                    for f in files {
+                        if let Err(e) = app.open_file("file.open", serde_json::json!({"path": f})) {
+                            log::warn!("{f}: {e}");
+                        }
+                    }
+                    // The first frame is due from now (`gpu::watch_first_frame`).
+                    created.ready();
+                    App {
+                        app,
+                        #[cfg(target_os = "macos")]
+                        menu: None,
+                        #[cfg(target_os = "linux")]
+                        global_menu: None,
+                        startup: created,
+                        open_requests: {
+                            let ctx = ctx.clone();
+                            opener.set_wake(move || ctx.request_repaint());
+                            opener.inbox()
+                        },
+                        #[cfg(target_os = "macos")]
+                        movable: None,
+                        frames: 0,
+                        log_errors_after_startup: device,
+                    }
+                };
+                Ok(Box::new(nodalia_splash::Boot::start(&cc.egui_ctx, banner, |_| (), load)))
             }),
         )
     }))
@@ -515,7 +536,7 @@ fn main() -> std::process::ExitCode {
     // The window's end, or a graphics failure that starts the app again. A failure is logged:
     // standard error and the log file, since a Windows start has no console to show it.
     // Documents that arrived after the last frame, for a start again to open too.
-    startup.opening(open_requests::queued(&opener.inbox()));
+    startup.opening(open_requests::queued(&requests.inbox()));
     match gpu::finish(run, &startup) {
         Ok(()) => std::process::ExitCode::SUCCESS,
         Err(e) => {
