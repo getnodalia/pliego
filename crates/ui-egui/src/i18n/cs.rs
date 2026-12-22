@@ -3104,6 +3104,9 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("⚠ {chord} is used by {label}", "⚠ {chord} používá {label}"),
     ("Pos", "Poz."),
     ("Includes work by other open-source authors (see NOTICE).", "Obsahuje práci dalších autorů open source (viz NOTICE)."),
+    ("No style named {name}", "Žádný styl s názvem {name}"),
+    ("page {n}", "strana {n}"),
+    ("{name} → process", "{name} → výtažková"),
 ];
 
 /// Czech count captions: English noun → [one (1), few (2–4), other (0, 5 and more)].

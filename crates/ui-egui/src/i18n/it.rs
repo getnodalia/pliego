@@ -3112,4 +3112,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("−LOC", "−LOC"),
     ("⚠ {chord} is used by {label}", "⚠ {chord} è usato da {label}"),
     ("Includes work by other open-source authors (see NOTICE).", "Include il lavoro di altri autori open source (vedi NOTICE)."),
+    ("No style named {name}", "Nessuno stile di nome {name}"),
+    ("page {n}", "pagina {n}"),
+    ("{name} → process", "{name} → quadricromia"),
 ];
