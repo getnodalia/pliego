@@ -1,7 +1,7 @@
 # Shared PDF backend
 
 Pliego pins `nodalia-pdf`, patched Krilla 0.8.2 and the six Hayro reader crates (with
-`hayro-cmap` and `hayro-postscript`) to nodalia-libs revision `65a463571dd29bc67bee88b9c096b96888c2c3c3`. `nodalia-ui`,
+`hayro-cmap` and `hayro-postscript`) to nodalia-libs revision `cb68c6089884721ed70052a560e0bcf8b92a9fe6`. `nodalia-ui`,
 `nodalia-print` and the other nodalia-libs crates are pinned to the same revision. The reader migration is reviewed on top of the separate writer change.
 
 ## Writing
