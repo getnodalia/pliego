@@ -618,10 +618,10 @@ pub(crate) fn swatch_field(ui: &mut egui::Ui, doc: &pliego_doc::Document, cur: &
         info
     });
     let p = ui.painter();
-    p.rect_filled(r, 0.0, if resp.hovered() { t.hover } else { t.input });
-    p.rect_stroke(r, 0.0, Stroke::new(1.0, t.field_border), egui::StrokeKind::Inside);
+    p.rect_filled(r, t.corner(0.0), t.field_fill(resp.hovered()));
+    p.rect_stroke(r, t.corner(0.0), t.outline(), egui::StrokeKind::Inside);
     let seg = egui::Rect::from_min_max(egui::pos2(r.max.x - crate::widgets::SEG_W, r.min.y), r.max);
-    p.line_segment([seg.left_top(), seg.left_bottom()], Stroke::new(1.0, t.field_border));
+    p.line_segment([seg.left_top(), seg.left_bottom()], t.outline());
     icons::paint(p, egui::Rect::from_center_size(seg.center(), vec2(12.0, 12.0)), "chevron-down", t.icon);
     let (c, g) = crate::widgets::swatch_colors(doc, cur, 1.0);
     let chip = egui::Rect::from_min_size(egui::pos2(r.min.x + 4.0, r.center().y - 6.0), vec2(12.0, 12.0));

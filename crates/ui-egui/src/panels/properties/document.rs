@@ -1,6 +1,6 @@
 use super::{
     DesignApp, FIELD_H, NumField, Rect, Sense, Tokens, Ui, Value, block, button_pair, divider, dropdown, full_width, icon_toggle, icons, json,
-    number, outline_button, place, pos2, rule, section, section_row, set_temp_bool, sub, temp_bool, units, vec2, widgets,
+    number, place, pos2, push_button, rule, section, section_row, set_temp_bool, sub, temp_bool, units, vec2, widgets,
 };
 
 // ---------------------------------------------------------------- No Selection
@@ -79,7 +79,7 @@ pub(super) fn page_sections(app: &mut DesignApp, ui: &mut Ui, spread: pliego_doc
         t.text_strong,
     );
     let back = place(ui, Rect::from_min_size(pos2(band.max.x - 58.0, band.center().y - 10.0), vec2(54.0, 20.0)), |ui| {
-        outline_button(ui, crate::i18n::tr(&lang, "Back"), 54.0).clicked()
+        push_button(ui, crate::i18n::tr(&lang, "Back"), 54.0).clicked()
     });
     rule(ui);
     if back {
@@ -141,7 +141,7 @@ pub(super) fn page_sections(app: &mut DesignApp, ui: &mut Ui, spread: pliego_doc
     }
     ui.add_space(6.0);
     let fw = full_width(ui);
-    if outline_button(ui, crate::i18n::tr(&lang, "Margins and Columns"), fw).clicked() {
+    if push_button(ui, crate::i18n::tr(&lang, "Margins and Columns"), fw).clicked() {
         match spread {
             pliego_doc::SpreadRef::Doc(si) => crate::canvas::go_to_page(app, d.first_page_of_spread(si) + page),
             pliego_doc::SpreadRef::Parent(_) => crate::canvas::show_spread(app, spread),
@@ -150,7 +150,7 @@ pub(super) fn page_sections(app: &mut DesignApp, ui: &mut Ui, spread: pliego_doc
     }
     divider(ui);
     section(ui, crate::i18n::tr(&lang, "Quick Actions"), true);
-    if outline_button(ui, crate::i18n::tr(&lang, "Import File"), fw).clicked() {
+    if push_button(ui, crate::i18n::tr(&lang, "Import File"), fw).clicked() {
         let _ = app.run("app.placeDialog", json!({}));
     }
 }
@@ -317,7 +317,7 @@ pub(super) fn document_sections(app: &mut DesignApp, ui: &mut Ui) {
     let cur = crate::canvas::current_page(app).unwrap_or(0);
     ui.add_space(6.0);
     let fw = full_width(ui);
-    if outline_button(ui, crate::i18n::tr(&app.ui.language, "Adjust Layout"), fw).clicked() {
+    if push_button(ui, crate::i18n::tr(&app.ui.language, "Adjust Layout"), fw).clicked() {
         crate::dialogs::open_document_setup(app);
     }
     divider(ui);
@@ -338,7 +338,7 @@ pub(super) fn document_sections(app: &mut DesignApp, ui: &mut Ui) {
         let _ = crate::dialogs::delete_pages(app, vec![cur]);
     }
     ui.add_space(3.0);
-    if outline_button(ui, crate::i18n::tr(&app.ui.language, "Edit Page"), fw).clicked() {
+    if push_button(ui, crate::i18n::tr(&app.ui.language, "Edit Page"), fw).clicked() {
         // As in InDesign: the Page tool on this page; Properties shows the page's own settings.
         app.select_tool("page");
         let _ = app.run("layout.selectPage", json!({"page": cur + 1}));

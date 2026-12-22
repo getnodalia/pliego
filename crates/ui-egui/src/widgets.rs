@@ -195,13 +195,12 @@ impl<'a> NumField<'a> {
         let clamp = |v: f64| v.clamp(self.range.0, self.range.1);
         let mut out = None;
         let seg = Rect::from_min_size(rect.min, vec2(SEG_W, FIELD_H));
-        ui.painter().rect_filled(seg, 0.0, t.input);
         let up = Rect::from_min_max(seg.min, pos2(seg.max.x, seg.center().y));
         let down = Rect::from_min_max(pos2(seg.min.x, seg.center().y), seg.max);
         for (r, dir) in [(up, 1.0), (down, -1.0)] {
             let resp = ui.interact(r, key.with(("spin", dir as i32)), if enabled { Sense::click() } else { Sense::hover() });
             if resp.hovered() && enabled {
-                ui.painter().rect_filled(r.shrink(1.0), 0.0, t.hover);
+                ui.painter().rect_filled(r.shrink(1.0), t.corner(0.0) - if t.nodalia { 2.0 } else { 0.0 }, t.field_fill(true));
             }
             let c = r.center();
             let (a, b) = if dir > 0.0 { (2.5, -1.5) } else { (-2.5, 1.5) };
@@ -237,9 +236,14 @@ impl<'a> NumField<'a> {
         let mut text_rect = rect;
         let focused_id = key.with("te");
         let focused = ui.memory(|m| m.has_focus(focused_id));
-        let (bg, fg, border) =
-            if focused { (Color32::WHITE, Color32::from_gray(20), Color32::from_rgb(0x45, 0xa0, 0xf5)) } else { (t.input, t.text, t.field_border) };
+        let (bg, fg, border) = match (focused, t.nodalia) {
+            (true, true) => (t.input, t.text, Stroke::new(1.5, t.accent)),
+            (true, false) => (Color32::WHITE, Color32::from_gray(20), Stroke::new(1.0, Color32::from_rgb(0x45, 0xa0, 0xf5))),
+            (false, _) => (t.input, t.text, t.outline()),
+        };
         let fg = if enabled { fg } else { t.text_disabled };
+        let round = t.corner(0.0);
+        ui.painter().rect_filled(rect, round, t.input);
         // Spinner segment.
         if self.spinner {
             text_rect.min.x = rect.min.x + SEG_W;
@@ -251,13 +255,17 @@ impl<'a> NumField<'a> {
             let seg = Rect::from_min_max(pos2(rect.max.x - SEG_W, rect.min.y), rect.max);
             text_rect.max.x = seg.min.x;
             let resp = ui.interact(seg, key.with("presets"), if enabled { Sense::click() } else { Sense::hover() });
-            ui.painter().rect_filled(seg, 0.0, if resp.hovered() && enabled { t.hover } else { t.input });
+            if resp.hovered() && enabled {
+                ui.painter().rect_filled(seg, round, t.field_fill(true));
+            }
             chevron_down(ui.painter(), seg.center(), if enabled { t.icon } else { t.text_disabled });
             resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, enabled, format!("{name} presets")));
             preset_resp = Some(resp);
         }
         // Value.
-        ui.painter().rect_filled(text_rect, 0.0, bg);
+        if bg != t.input {
+            ui.painter().rect_filled(text_rect, 0.0, bg);
+        }
         let mut buf: String = ui.data(|d| d.get_temp::<String>(key)).unwrap_or_else(|| self.value.map(|v| self.fmt(v)).unwrap_or_default());
         let mut te = egui::TextEdit::singleline(&mut buf)
             .id(focused_id)
@@ -325,12 +333,12 @@ impl<'a> NumField<'a> {
         }
         // Frame: outer border plus segment rules.
         let p = ui.painter();
-        p.rect_stroke(rect, 0.0, Stroke::new(1.0, border), StrokeKind::Inside);
+        p.rect_stroke(rect, round, border, StrokeKind::Inside);
         if self.spinner {
-            p.line_segment([pos2(rect.min.x + SEG_W, rect.min.y), pos2(rect.min.x + SEG_W, rect.max.y)], Stroke::new(1.0, t.field_border));
+            p.line_segment([pos2(rect.min.x + SEG_W, rect.min.y), pos2(rect.min.x + SEG_W, rect.max.y)], t.outline());
         }
         if !self.presets.is_empty() {
-            p.line_segment([pos2(rect.max.x - SEG_W, rect.min.y), pos2(rect.max.x - SEG_W, rect.max.y)], Stroke::new(1.0, t.field_border));
+            p.line_segment([pos2(rect.max.x - SEG_W, rect.min.y), pos2(rect.max.x - SEG_W, rect.max.y)], t.outline());
         }
         if let Some(resp) = preset_resp
             && enabled
@@ -401,10 +409,10 @@ pub fn dropdown_h(ui: &mut Ui, text: &str, width: f32, h: f32) -> Response {
     let t = Tokens::get(ui.ctx());
     let (r, resp) = ui.allocate_exact_size(vec2(width, h), Sense::click());
     let p = ui.painter();
-    p.rect_filled(r, 0.0, if resp.hovered() { t.hover } else { t.input });
-    p.rect_stroke(r, 0.0, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    p.rect_filled(r, t.corner(0.0), t.field_fill(resp.hovered()));
+    p.rect_stroke(r, t.corner(0.0), t.outline(), StrokeKind::Inside);
     let seg = Rect::from_min_max(pos2(r.max.x - SEG_W, r.min.y), r.max);
-    p.line_segment([seg.left_top(), seg.left_bottom()], Stroke::new(1.0, t.field_border));
+    p.line_segment([seg.left_top(), seg.left_bottom()], t.outline());
     chevron_down(p, seg.center(), t.icon);
     let clip = Rect::from_min_max(r.min, pos2(seg.min.x - 2.0, r.max.y));
     p.with_clip_rect(clip).text(pos2(r.min.x + 7.0, r.center().y), egui::Align2::LEFT_CENTER, text, label_font(), t.text);
@@ -431,17 +439,21 @@ pub fn dropdown_list(ui: &mut Ui, text: &str, width: f32, items: &[String], curr
     out
 }
 
-/// A 20 pt outline button (1 pt `#747474`, transparent fill, centred label).
-pub fn outline_button(ui: &mut Ui, label: &str, width: f32) -> Response {
+/// A 20 pt push button with a centred label: a fill without an outline in the Nodalia look, a
+/// 1 pt outline in High Contrast.
+pub fn push_button(ui: &mut Ui, label: &str, width: f32) -> Response {
     let t = Tokens::get(ui.ctx());
     let (r, resp) = ui.allocate_exact_size(vec2(width, BUTTON_H), Sense::click());
     let p = ui.painter();
+    let round = t.corner(2.0);
     if resp.is_pointer_button_down_on() {
-        p.rect_filled(r, 2.0, t.well);
+        p.rect_filled(r, round, if t.nodalia { t.button_down } else { t.well });
     } else if resp.hovered() {
-        p.rect_filled(r, 2.0, t.hover);
+        p.rect_filled(r, round, if t.nodalia { t.button_hover } else { t.hover });
+    } else if t.nodalia {
+        p.rect_filled(r, round, t.button);
     }
-    p.rect_stroke(r, 2.0, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    p.rect_stroke(r, round, t.outline(), StrokeKind::Inside);
     crate::rtl::paint(p, r.center(), egui::Align2::CENTER_CENTER, label, label_font(), t.text);
     // Screen readers (and tests) find it by its label.
     resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, label));
@@ -454,8 +466,8 @@ pub fn button_pair(ui: &mut Ui, a: &str, b: &str) -> (bool, bool) {
     let mut out = (false, false);
     ui.horizontal(|ui| {
         ui.spacing_mut().item_spacing.x = 10.0;
-        out.0 = outline_button(ui, a, w).clicked();
-        out.1 = outline_button(ui, b, w).clicked();
+        out.0 = push_button(ui, a, w).clicked();
+        out.1 = push_button(ui, b, w).clicked();
     });
     out
 }
@@ -638,9 +650,9 @@ pub fn icon_toggle_sized(ui: &mut Ui, icon: &str, on: bool, tip: &str, size: egu
     let t = Tokens::get(ui.ctx());
     let (r, resp) = ui.allocate_exact_size(size, Sense::click());
     if on {
-        ui.painter().rect(r, 2.0, t.well, Stroke::new(1.0, t.well_rim), StrokeKind::Inside);
+        ui.painter().rect(r, t.corner(2.0), t.well, Stroke::new(1.0, t.well_rim), StrokeKind::Inside);
     } else if resp.hovered() {
-        ui.painter().rect_filled(r, 2.0, t.hover);
+        ui.painter().rect_filled(r, t.corner(2.0), t.hover);
     }
     let s = (size.y - 4.0).min(17.0);
     crate::icons::paint(ui.painter(), Rect::from_center_size(r.center(), vec2(s, s)), icon, if on { t.text_strong } else { t.icon });
@@ -682,25 +694,29 @@ pub fn checkbox(ui: &mut Ui, on: &mut bool, label: &str) -> Response {
 pub fn segmented(ui: &mut Ui, labels: &[&str], active: usize, width: f32) -> Option<usize> {
     let t = Tokens::get(ui.ctx());
     let (r, _) = ui.allocate_exact_size(vec2(width, BUTTON_H), Sense::hover());
+    let round = t.corner(0.0);
+    if t.nodalia {
+        ui.painter().rect_filled(r, round, t.input);
+    }
     let w = width / labels.len() as f32;
     let mut out = None;
     for (i, l) in labels.iter().enumerate() {
         let sr = Rect::from_min_size(pos2(r.min.x + w * i as f32, r.min.y), vec2(w, BUTTON_H));
         let resp = ui.interact(sr, ui.scope_id().with(("seg", l)), Sense::click());
         if i == active {
-            ui.painter().rect_filled(sr, 0.0, t.well);
+            ui.painter().rect_filled(sr, round, t.well);
         } else if resp.hovered() {
-            ui.painter().rect_filled(sr, 0.0, t.hover);
+            ui.painter().rect_filled(sr, round, t.hover);
         }
         crate::rtl::paint(ui.painter(), sr.center(), egui::Align2::CENTER_CENTER, l, label_font(), if i == active { t.accent } else { t.text });
         if i > 0 {
-            ui.painter().line_segment([sr.left_top(), sr.left_bottom()], Stroke::new(1.0, t.field_border));
+            ui.painter().line_segment([sr.left_top(), sr.left_bottom()], t.outline());
         }
         if resp.clicked() {
             out = Some(i);
         }
     }
-    ui.painter().rect_stroke(r, 0.0, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    ui.painter().rect_stroke(r, round, t.outline(), StrokeKind::Inside);
     out
 }
 

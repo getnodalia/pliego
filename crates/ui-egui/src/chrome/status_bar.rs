@@ -119,7 +119,7 @@ pub fn status_bar(app: &mut DesignApp, ui: &mut egui::Ui) {
             let pb = crate::canvas::page_box(app);
             let name = pb.as_ref().map_or_else(String::new, |b| b.current_name().to_string());
             let (fr, fresp) = ui.allocate_exact_size(vec2(80.0, 14.0), Sense::click());
-            ui.painter().rect(fr, 0.0, t.input, Stroke::new(1.0, t.field_border), egui::StrokeKind::Inside);
+            ui.painter().rect(fr, t.corner(0.0), t.field_fill(fresp.hovered()), t.outline(), egui::StrokeKind::Inside);
             // A long parent name is cut at the arrow.
             ui.painter().with_clip_rect(egui::Rect::from_min_max(fr.min, egui::pos2(fr.max.x - 14.0, fr.max.y))).text(
                 fr.left_center() + vec2(5.0, 0.0),

@@ -582,9 +582,9 @@ fn nudge(d: &mut Dialog, key: &str, dir: f64, step: Step) {
 fn spin(ui: &mut Ui, d: &mut Dialog, key: &str, width: f32, step: Step) -> bool {
     let t = Tokens::get(ui.ctx());
     let (r, _) = ui.allocate_exact_size(vec2(width, FIELD_H), Sense::hover());
-    ui.painter().rect(r, 2.0, t.input, Stroke::new(1.0, t.field_border), StrokeKind::Inside);
+    ui.painter().rect(r, t.corner(2.0), t.input, t.outline(), StrokeKind::Inside);
     let seg = Rect::from_min_size(r.min, vec2(18.0, FIELD_H));
-    ui.painter().line_segment([seg.right_top(), seg.right_bottom()], Stroke::new(1.0, t.field_border));
+    ui.painter().line_segment([seg.right_top(), seg.right_bottom()], t.outline());
     let mut changed = false;
     for (dir, half) in
         [(1.0, Rect::from_min_max(seg.min, pos2(seg.max.x, seg.center().y))), (-1.0, Rect::from_min_max(pos2(seg.min.x, seg.center().y), seg.max))]

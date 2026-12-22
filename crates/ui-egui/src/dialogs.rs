@@ -2067,9 +2067,9 @@ fn setup_spin(ui: &mut egui::Ui, d: &mut Dialog, key: &str, width: f32, min: f64
     let t = crate::theme::Tokens::get(ui.ctx());
     let h = 22.0;
     let (r, _) = ui.allocate_exact_size(egui::vec2(width, h), egui::Sense::hover());
-    ui.painter().rect(r, 2.0, t.input, egui::Stroke::new(1.0, t.field_border), egui::StrokeKind::Inside);
+    ui.painter().rect(r, t.corner(2.0), t.input, t.outline(), egui::StrokeKind::Inside);
     let seg = egui::Rect::from_min_size(r.min, egui::vec2(18.0, h));
-    ui.painter().line_segment([seg.right_top(), seg.right_bottom()], egui::Stroke::new(1.0, t.field_border));
+    ui.painter().line_segment([seg.right_top(), seg.right_bottom()], t.outline());
     let units = setup_units(d);
     let step = if matches!(units, Unit::Millimeters | Unit::Centimeters) { pliego_geom::units::PT_PER_MM } else { 1.0 };
     let mut changed = false;
@@ -4186,7 +4186,7 @@ fn format_box(lang: &str, ui: &mut egui::Ui, d: &mut Dialog, find: bool) {
     crate::rtl::label(ui, crate::i18n::tr(lang, label));
     ui.horizontal_top(|ui| {
         let t = crate::theme::Tokens::get(ui.ctx());
-        egui::Frame::new().fill(t.input).stroke(egui::Stroke::new(1.0, t.input_border)).inner_margin(6.0).show(ui, |ui| {
+        egui::Frame::new().fill(t.input).corner_radius(t.corner(0.0)).stroke(t.outline()).inner_margin(6.0).show(ui, |ui| {
             ui.set_width(340.0);
             ui.set_min_height(40.0);
             let summary = format_summary(lang, d.fields.get(key));
