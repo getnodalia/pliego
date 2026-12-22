@@ -2656,7 +2656,7 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                         translated_combo(&lang, ui, d, "toolsColumns", &[("single", "Single Column"), ("double", "Double Column")])
                             .labelled_by(name.id);
                     });
-                    // Only Linux draws Nodalia's window controls; macOS and Windows keep their own.
+                    // Only Linux gives a choice: macOS keeps its own controls and Windows has them in the bar.
                     if cfg!(not(any(target_os = "macos", target_os = "windows", target_arch = "wasm32"))) {
                         ui.add_space(8.0);
                         crate::rtl::label(ui, egui::RichText::new(crate::i18n::tr(&lang, "Window")).font(semibold(12.0)));

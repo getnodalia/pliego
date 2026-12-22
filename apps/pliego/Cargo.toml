@@ -17,6 +17,7 @@ path = "src/main.rs"
 workspace = true
 
 [dependencies]
+nodalia-caption = { workspace = true }
 nodalia-open = { workspace = true }
 pliego-engine = { workspace = true }
 pliego-ui-egui = { workspace = true }
