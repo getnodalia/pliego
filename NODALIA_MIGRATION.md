@@ -36,8 +36,8 @@ getnodalia/nodalia-design (theme, icons).
 
 Done in #32: Nodalia Design tokens and islands, the creator suite's app bar with its workspace
 selector and its Home, the hamburger menu with About, Preferences and Keyboard shortcuts, the
-theme selector only in Preferences, NDL window controls on Linux only (native ones on macOS and
-Windows), and the menus exported over D-Bus to the desktop's global menu on Linux. The app icon is
+theme selector only in Preferences, NDL window controls on Linux only (native ones on
+macOS, Windows-style buttons in the app's own bar on Windows (`nodalia-caption`)), and the menus exported over D-Bus to the desktop's global menu on Linux. The app icon is
 Benjamin Franklin's portrait; the macOS DMG opens its own designed window (#33).
 
 ## Risks and priorities

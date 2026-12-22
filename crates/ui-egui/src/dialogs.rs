@@ -2677,7 +2677,7 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                             )
                             .labelled_by(name.id);
                         });
-                        // Only Linux draws Nodalia's window controls; macOS and Windows keep their own.
+                        // Only Linux gives a choice: macOS keeps its own controls and Windows has them in the bar.
                         if cfg!(not(any(target_os = "macos", target_os = "windows"))) {
                             check(ui, d, "systemTitleBar", crate::i18n::tr(&lang, "Use the Desktop's Title Bar"));
                         }
