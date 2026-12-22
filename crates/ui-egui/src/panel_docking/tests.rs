@@ -1164,7 +1164,7 @@ fn a_canvas_click_leaves_an_open_flyout_open() {
 #[test]
 fn panel_icons_are_painted_in_code() {
     let mut app = app();
-    let mut content = PanelContent { app: &mut app };
+    let mut content = PanelContent { app: &mut app, groups: Vec::new() };
     let ctx = egui::Context::default();
     let mut paint = |panel: &str| {
         let mut painted = false;

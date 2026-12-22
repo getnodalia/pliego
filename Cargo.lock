@@ -2125,7 +2125,7 @@ dependencies = [
 [[package]]
 name = "hayro"
 version = "0.7.1"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "bytemuck",
  "hayro-interpret",
@@ -2145,7 +2145,7 @@ checksum = "9f4d0e94ddd48749f06bbe4e5389fb9799a0c45bcaf00495042076ef05e3241a"
 [[package]]
 name = "hayro-cmap"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "brotli",
  "hayro-postscript",
@@ -2154,7 +2154,7 @@ dependencies = [
 [[package]]
 name = "hayro-interpret"
 version = "0.7.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "bitflags 2.13.2",
  "hayro-cmap",
@@ -2172,7 +2172,7 @@ dependencies = [
 [[package]]
 name = "hayro-jbig2"
 version = "0.3.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "fearless_simd",
  "hayro-ccitt",
@@ -2190,12 +2190,12 @@ dependencies = [
 [[package]]
 name = "hayro-postscript"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 
 [[package]]
 name = "hayro-syntax"
 version = "0.7.2"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "flate2",
  "hayro-ccitt",
@@ -2790,7 +2790,7 @@ dependencies = [
 [[package]]
 name = "krilla"
 version = "0.8.2"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "base64 0.22.1",
  "bumpalo",
@@ -3139,7 +3139,7 @@ dependencies = [
 [[package]]
 name = "nodalia-atomic"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "rustix 1.1.5",
 ]
@@ -3147,7 +3147,7 @@ dependencies = [
 [[package]]
 name = "nodalia-cms"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "rayon",
 ]
@@ -3168,12 +3168,12 @@ dependencies = [
 [[package]]
 name = "nodalia-docpath"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 
 [[package]]
 name = "nodalia-fonts-build"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 
 [[package]]
 name = "nodalia-global-menu"
@@ -3187,7 +3187,7 @@ dependencies = [
 [[package]]
 name = "nodalia-i18n"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "fixed_decimal",
  "icu_decimal",
@@ -3210,7 +3210,7 @@ dependencies = [
 [[package]]
 name = "nodalia-keymap"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "egui",
  "nodalia-i18n",
@@ -3233,7 +3233,7 @@ dependencies = [
 [[package]]
 name = "nodalia-pdf"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "bytemuck",
  "hayro",
@@ -3246,7 +3246,7 @@ dependencies = [
 [[package]]
 name = "nodalia-prepress"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "kurbo",
  "linesweeper",
@@ -3259,7 +3259,7 @@ dependencies = [
 [[package]]
 name = "nodalia-print"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "miniz_oxide 0.9.1",
  "nodalia-winprint-gdi",
@@ -3280,7 +3280,7 @@ dependencies = [
 [[package]]
 name = "nodalia-ui"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "egui",
  "epaint",
@@ -3312,7 +3312,7 @@ dependencies = [
 [[package]]
 name = "nodalia-window"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=65a463571dd29bc67bee88b9c096b96888c2c3c3#65a463571dd29bc67bee88b9c096b96888c2c3c3"
+source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
 dependencies = [
  "egui",
  "objc2 0.6.5",
