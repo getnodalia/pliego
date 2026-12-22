@@ -17,6 +17,7 @@ path = "src/main.rs"
 workspace = true
 
 [dependencies]
+nodalia-caption = { workspace = true }
 nodalia-open = { workspace = true }
 # The loading banner (NDL), shared by the Engineering and Creator apps.
 nodalia-splash = { workspace = true, features = ["boot", "jpeg"] }

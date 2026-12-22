@@ -190,12 +190,15 @@ fn keep_unreadable_prefs(path: &std::path::Path, bytes: &[u8]) {
     KEEP_UI_PREFS.store(true, std::sync::atomic::Ordering::Relaxed);
 }
 
-/// Whether Pliego draws the window's own frame with Nodalia's round window controls: on Linux
-/// and the BSDs, unless Preferences › Interface › Use the Desktop's Title Bar is on (read from the
+/// Whether Pliego draws the window's own frame. Always on Windows, with Windows-style buttons in
+/// the app bar; with Nodalia's round window controls on Linux and the BSDs, unless Preferences › Interface › Use the Desktop's Title Bar is on (read from the
 /// saved preferences before the window opens) or `PLIEGO_TITLEBAR=system` asks for the desktop's.
-/// macOS and Windows always keep their native window controls.
+/// macOS always keeps its native window controls.
 fn draws_own_frame() -> bool {
-    if cfg!(any(target_os = "macos", target_os = "windows")) {
+    if nodalia_caption::WANTED {
+        return true;
+    }
+    if cfg!(target_os = "macos") {
         return false;
     }
     match std::env::var("PLIEGO_TITLEBAR").ok().as_deref() {
