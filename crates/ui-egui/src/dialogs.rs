@@ -2656,11 +2656,31 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                         translated_combo(&lang, ui, d, "toolsColumns", &[("single", "Single Column"), ("double", "Double Column")])
                             .labelled_by(name.id);
                     });
-                    // Only Linux gives a choice: macOS keeps its own controls and Windows has them in the bar.
-                    if cfg!(not(any(target_os = "macos", target_os = "windows", target_arch = "wasm32"))) {
+                    if cfg!(not(target_arch = "wasm32")) {
                         ui.add_space(8.0);
                         crate::rtl::label(ui, egui::RichText::new(crate::i18n::tr(&lang, "Window")).font(semibold(12.0)));
-                        check(ui, d, "systemTitleBar", crate::i18n::tr(&lang, "Use the Desktop's Title Bar"));
+                        check(ui, d, "loadingBanner", crate::i18n::tr(&lang, "Show the Loading Banner"));
+                        ui.horizontal(|ui| {
+                            let name = crate::rtl::label(ui, crate::i18n::tr(&lang, "Keep the banner on screen"));
+                            translated_combo(
+                                &lang,
+                                ui,
+                                d,
+                                "loadingBannerStay",
+                                &[
+                                    ("0", "Until the app is ready"),
+                                    ("1", "At least 1 s"),
+                                    ("2", "At least 2 s"),
+                                    ("3", "At least 3 s"),
+                                    ("5", "At least 5 s"),
+                                ],
+                            )
+                            .labelled_by(name.id);
+                        });
+                        // Only Linux gives a choice: macOS keeps its own controls and Windows has them in the bar.
+                        if cfg!(not(any(target_os = "macos", target_os = "windows"))) {
+                            check(ui, d, "systemTitleBar", crate::i18n::tr(&lang, "Use the Desktop's Title Bar"));
+                        }
                         crate::rtl::label(
                             ui,
                             egui::RichText::new(crate::i18n::tr(&lang, "Takes effect the next time Pliego starts.")).color(t.text_dim),
@@ -4878,6 +4898,12 @@ fn confirm_part4(app: &mut DesignApp, d: Dialog) -> Result<Value, String> {
             }
             if d.fields.contains_key("systemTitleBar") {
                 app.ui.system_title_bar = d.b("systemTitleBar");
+            }
+            if d.fields.contains_key("loadingBanner") {
+                app.ui.loading_banner = d.b("loadingBanner");
+            }
+            if d.fields.contains_key("loadingBannerStay") {
+                app.ui.loading_banner_stay = d.s("loadingBannerStay");
             }
             if let Some(v) = d.n("uiScale") {
                 app.run("window.uiScale", json!({"scale": v / 100.0}))?;
