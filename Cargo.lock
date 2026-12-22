@@ -1199,7 +1199,7 @@ checksum = "92773504d58c093f6de2459af4af33faa518c13451eb8f2b5698ed3d36e7c813"
 [[package]]
 name = "ecolor"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "bytemuck",
  "emath",
@@ -1208,7 +1208,7 @@ dependencies = [
 [[package]]
 name = "eframe"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -1243,7 +1243,7 @@ dependencies = [
 [[package]]
 name = "egui"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "accesskit",
  "ahash",
@@ -1262,7 +1262,7 @@ dependencies = [
 [[package]]
 name = "egui-wgpu"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -1281,7 +1281,7 @@ dependencies = [
 [[package]]
 name = "egui-winit"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "accesskit_winit",
  "arboard",
@@ -1307,7 +1307,7 @@ dependencies = [
 [[package]]
 name = "egui_extras"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "ahash",
  "egui",
@@ -1320,7 +1320,7 @@ dependencies = [
 [[package]]
 name = "egui_glow"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "bytemuck",
  "egui",
@@ -1333,7 +1333,7 @@ dependencies = [
 [[package]]
 name = "egui_kittest"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "dify",
  "eframe",
@@ -1359,7 +1359,7 @@ checksum = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be"
 [[package]]
 name = "emath"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "bytemuck",
 ]
@@ -1428,7 +1428,7 @@ dependencies = [
 [[package]]
 name = "epaint"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -1454,7 +1454,7 @@ dependencies = [
 [[package]]
 name = "epaint_default_fonts"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 
 [[package]]
 name = "equivalent"
@@ -4047,7 +4047,7 @@ checksum = "b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6"
 
 [[package]]
 name = "pliego"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "arboard",
  "eframe",
@@ -4073,7 +4073,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-cli"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "image",
  "pliego-color",
@@ -4090,7 +4090,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-color"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "kurbo",
  "nodalia-cms",
@@ -4102,7 +4102,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-compose"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "fancy-regex",
  "hypher",
@@ -4122,7 +4122,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-doc"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "chrono",
  "pliego-color",
@@ -4135,7 +4135,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-engine"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "caseless",
  "hayro-cmap",
@@ -4175,7 +4175,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-epub"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "chrono",
  "pliego-color",
@@ -4185,7 +4185,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-fonts"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "core-text",
  "harfrust 0.13.3",
@@ -4198,7 +4198,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-format"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "pliego-doc",
  "pliego-images",
@@ -4210,7 +4210,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-geom"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "flo_curves",
  "kurbo",
@@ -4223,7 +4223,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-idml"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "log",
  "pliego-color",
@@ -4238,7 +4238,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-images"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "flate2",
  "image",
@@ -4256,7 +4256,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-mcp"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "image",
  "log",
@@ -4269,7 +4269,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-pdf"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "chrono",
  "flate2",
@@ -4295,7 +4295,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-pptx"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "chrono",
  "image",
@@ -4313,7 +4313,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-render"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "image",
  "log",
@@ -4332,7 +4332,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-textimport"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "pliego-doc",
  "quick-xml",
@@ -4341,7 +4341,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-tools"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "pliego-color",
  "pliego-compose",
@@ -4353,7 +4353,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-ui-egui"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "egui",
  "egui_extras",
@@ -4388,7 +4388,7 @@ dependencies = [
 
 [[package]]
 name = "pliego-web"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "eframe",
  "egui",
@@ -7334,7 +7334,7 @@ checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
 [[package]]
 name = "winit"
 version = "0.30.13"
-source = "git+https://github.com/getnodalia/foundation?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 dependencies = [
  "ahash",
  "android-activity",
@@ -7372,6 +7372,7 @@ dependencies = [
  "wasm-bindgen-futures",
  "wayland-backend",
  "wayland-client",
+ "wayland-cursor",
  "wayland-protocols",
  "wayland-protocols-plasma",
  "web-sys",
@@ -7598,7 +7599,7 @@ checksum = "9440ea3e5aeabb0ac63af70daf835274065238cdd0cec83418f417eae38bacee"
 
 [[package]]
 name = "xtask"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "serde_json",
 ]
@@ -7939,14 +7940,14 @@ dependencies = [
 [[patch.unused]]
 name = "egui_demo_lib"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 
 [[patch.unused]]
 name = "egui_inspection"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
 
 [[patch.unused]]
 name = "egui_system_font_provider"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=3d30ea12fb3d5168fb85093ca5ebc742848f526a#3d30ea12fb3d5168fb85093ca5ebc742848f526a"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"

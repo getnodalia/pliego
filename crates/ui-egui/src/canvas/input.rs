@@ -298,6 +298,17 @@ fn note_release(ui: &egui::Ui, clicks_id: egui::Id, latest: Option<Pos2>, now: f
     }
 }
 
+/// The points of this frame's drag for a tool that draws or erases by hand, from the press on when
+/// egui has just called it a drag: with one point a frame, a quick stroke has corners. Empty for the
+/// other tools, which only need where the drag is now.
+fn freehand_points(app: &DesignApp, ui: &egui::Ui, resp: &egui::Response) -> Vec<Pos2> {
+    if !matches!(app.session.tool_id(), "pencil" | "smooth" | "erase") {
+        return Vec::new();
+    }
+    let path = if resp.drag_started() { ui.input(|i| i.pointer_press_path().to_vec()) } else { ui.input(egui::InputState::pointer_path) };
+    path.iter().filter(|q| q.kind == egui::PointerPathKind::Moved).map(|q| q.pos).collect()
+}
+
 /// Give an open menu priority, then handle wheel/zoom/pan, spring Zoom, guide drags and primary pointer routing.
 pub(super) fn handle_input(app: &mut DesignApp, ui: &mut egui::Ui, resp: &egui::Response, rect: Rect) {
     // While a context menu is open (in either pane), the click that closes it and the keys go to the menu.
@@ -359,13 +370,8 @@ pub(super) fn handle_input(app: &mut DesignApp, ui: &mut egui::Ui, resp: &egui::
         && ((resp.dragged() && resp.drag_delta() != egui::Vec2::ZERO) || place_drag)
         && let Some(p) = latest
     {
-        // What is drawn or erased by hand follows every point the pointer went through, from the press
-        // on when egui has just called it a drag: with one a frame, a quick stroke has corners.
-        if matches!(app.session.tool_id(), "pencil" | "smooth" | "erase") {
-            let path = if resp.drag_started() { ui.input(|i| i.pointer_press_path().to_vec()) } else { ui.input(egui::InputState::pointer_path) };
-            let moved = path.iter().filter(|q| q.kind == egui::PointerPathKind::Moved);
-            events.extend(moved.map(|q| PointerEvent { kind: PointerKind::Drag, pos: pos(q.pos), mods: m, clicks: 1 }));
-        }
+        let between = freehand_points(app, ui, resp).into_iter();
+        events.extend(between.map(|q| PointerEvent { kind: PointerKind::Drag, pos: pos(q), mods: m, clicks: 1 }));
         events.push(PointerEvent { kind: PointerKind::Drag, pos: pos(p), mods: m, clicks: 1 });
     }
     // Power Zoom: holding the Hand tool still for half a second turns the press into one.
