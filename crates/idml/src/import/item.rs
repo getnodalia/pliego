@@ -157,6 +157,10 @@ impl<'r> Importer<'r> {
             }
             it.wrap = tw;
         }
+        if let Some(o) = self.with_style(e, "ObjectExportOption") {
+            export_options_in(&o, &mut it);
+        }
+        script_label_in(e, &mut it);
         // Type on a path.
         if tag != "TextFrame"
             && let Some(tp) = e.find("TextPath")
@@ -369,6 +373,11 @@ impl<'r> Importer<'r> {
         });
         let name =
             uri.as_deref().and_then(|p| p.rsplit(['/', '\\']).next()).filter(|n| !n.is_empty()).map(str::to_string).unwrap_or_else(|| "image".into());
+        let qr = g.find("PlainTextQRCode").and_then(|q| {
+            let text = q.prop("PlainText").filter(|t| !t.is_empty())?;
+            let color = q.prop("QrCodeSwatch").unwrap_or_default();
+            Some(pliego_doc::QrCode { text, swatch: qr_swatch_in(&color) })
+        });
         let fresh = AssetId(self.alloc());
         let link_path = uri.filter(|p| p.contains('/') || p.contains('\\'));
         let id = self.asset_index.insert_asset(
@@ -382,6 +391,7 @@ impl<'r> Importer<'r> {
                 data: preview.cloned().unwrap_or_else(|| Arc::new(data)),
                 pixels,
                 pdf_crop,
+                qr,
                 ..Default::default()
             },
         );
@@ -389,6 +399,52 @@ impl<'r> Importer<'r> {
             self.linked_assets.insert(key, id);
         }
         graphic(id, size)
+    }
+}
+
+/// A QR code names its swatch as the Swatches panel shows it, without the brackets of the
+/// built-in ones.
+fn qr_swatch_in(name: &str) -> String {
+    match name.trim() {
+        "" | "Black" | "[Black]" => swatch::BLACK.into(),
+        "Paper" => swatch::PAPER.into(),
+        "Registration" => swatch::REGISTRATION.into(),
+        n => n.into(),
+    }
+}
+
+/// Object Export Options: the alternative text typed for the object (text taken from the XML
+/// structure or the file's metadata is not in the element) and the options Pliego has.
+fn export_options_in(o: &El, it: &mut Item) {
+    if o.get("AltTextSourceType") == Some("SourceCustom") {
+        it.alt_text = o.prop("CustomAltText").filter(|t| t != "$ID/").unwrap_or_default();
+    }
+    let x = &mut it.export_options;
+    x.artifact = o.get("ApplyTagType") == Some("TagArtifact");
+    x.rasterize = o.get("PreserveAppearanceFromLayout") == Some("PreserveAppearanceRasterizeContainer");
+    // `CustomLayout` since CC 2014; `CustomImageAlignment` before it.
+    if ["CustomLayout", "CustomImageAlignment"].iter().any(|k| o.boolean(k) == Some(true)) {
+        x.align = match o.get("ImageAlignment") {
+            Some("AlignCenter") => "center",
+            Some("AlignRight") => "right",
+            _ => "left",
+        }
+        .into();
+    }
+    x.page_break_before =
+        o.boolean("UseImagePageBreak") == Some(true) && matches!(o.get("ImagePageBreak"), None | Some("PageBreakBefore" | "PageBreakBeforeAndAfter"));
+}
+
+/// The Script Label (key `Label`), and the values scripts keep under keys of their own.
+fn script_label_in(e: &El, it: &mut Item) {
+    let Some(l) = e.prop_el("Label") else { return };
+    for kv in l.find_all("KeyValuePair") {
+        let (Some(k), Some(v)) = (kv.get("Key"), kv.get("Value")) else { continue };
+        if k == "Label" {
+            it.label = v.to_string();
+        } else {
+            it.script_data.insert(k.to_string(), v.to_string());
+        }
     }
 }
 

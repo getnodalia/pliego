@@ -1,6 +1,6 @@
 # Where Pliego falls short of InDesign
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-21 · **Change:** minor (gap 0 shrunk: Smart Text Reflow no longer adds pages without end; gap 21 shrunk: pt-BR translates the whole interface; placed graphic layer-option preservation and explicit rendering warnings; gap 16 shrunk: File › File Info; gap 16: Convert Variable to Text; gap 28 added: placed-PDF font repair remains after visible unembedded font detection, #909; gap 26 shrunk: autoflow fills the following pages before it adds pages at the end; gap 6 shrunk: Type › Reload Fonts reads fonts installed, edited or removed while running (#328); gap 3: Package links are relative, #340; gap 27 closed: the loaded text cursor threads into a frame inside a group (#1075); .indd and .indt open through indd-utils; gap 0 shrunk: text threads by hand; threading gaps added; Optical kerning from outlines (#181); gap 6: macOS lists fonts that font services and managers activate; shared print spooler; image clipping paths from IDML; Tabs panel listed as present (#343); book chapter update safety; gap 16: Based on Parent leftovers; bounded control click/drag input; swatches on placed greyscale and bitmap images) · **Target:** Adobe InDesign 2026 (21.6)
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-23 · **Change:** minor (gaps 2 and 3: first results on real files; gap 0 shrunk: Smart Text Reflow no longer adds pages without end; gap 21 shrunk: pt-BR translates the whole interface; placed graphic layer-option preservation and explicit rendering warnings; gap 16 shrunk: File › File Info; gap 16: Convert Variable to Text; gap 28 added: placed-PDF font repair remains after visible unembedded font detection, #909; gap 26 shrunk: autoflow fills the following pages before it adds pages at the end; gap 6 shrunk: Type › Reload Fonts reads fonts installed, edited or removed while running (#328); gap 3: Package links are relative, #340; gap 27 closed: the loaded text cursor threads into a frame inside a group (#1075); .indd and .indt open through indd-utils; gap 0 shrunk: text threads by hand; threading gaps added; Optical kerning from outlines (#181); gap 6: macOS lists fonts that font services and managers activate; shared print spooler; image clipping paths from IDML; Tabs panel listed as present (#343); book chapter update safety; gap 16: Based on Parent leftovers; bounded control click/drag input; swatches on placed greyscale and bitmap images) · **Target:** Adobe InDesign 2026 (21.6)
 
 Every known shortfall against InDesign 2026, one entry each, ranked by how much it stops an
 InDesign professional from doing real work. This is the work list: agents pick from the top.
@@ -47,18 +47,23 @@ Kind: **F** feature · **U** UI/UX · **T** typography · **FF** file format · 
   InDesign's IDML values reproduced on ~650 INDD/IDML pairs and 0 failures on ~4,300 files; what
   Pliego draws from those files is unmeasured, and it inherits the IDML importer's open bugs
   (gap 3).
+  15 small public `.indd` files (2026-12-23, by hand) give the same document as the IDML saved
+  beside them but for two values: one paragraph's justification and one stroke type.
 - **Impact:** a client's `.indd` opens, but nobody knows how close it comes to the original.
 - **Estimate:** 10–30 h (corpus pinned in `getnodalia/nodalia-corpus`, metric,
   fixes in indd-utils or the IDML importer).
 - **Doc:** [file-format-parity.md](file-format-parity.md)
 
 ### 3. IDML round-trip isn't proven on real files (FF)
-- **Missing:** a corpus test of real InDesign-authored IDML (via `getnodalia/nodalia-corpus` or
-  a sibling) measuring what survives import → export → reopen in InDesign. Open bugs: frames not
+- **Missing:** a corpus test of real InDesign-authored IDML in CI (via `getnodalia/nodalia-corpus` or
+  a sibling) and a reopen of the result in InDesign. Open bugs: frames not
   rendered without a warning (#193), `$ID/` font names reported missing (#338), no
-  `PDFAttribute` on export (#339), drag-drop open of IDML on the app icon (#211).
-- **Evidence:** importer coverage is broad (styles, tables, footnotes, xrefs, index, CJK, Arabic,
-  verified in InDesign 2026 with synthetic files), but nothing is measured on real documents.
+  `PDFAttribute` on export (#339), drag-drop open of IDML on the app icon (#211). Still lost on
+  export: the XML structure and tags of a file, and slanted hash strokes become straight ones.
+- **Evidence:** 64 public InDesign-authored files (2026-12-23, by hand, not in CI) open and export with
+  their story text unchanged, and keep their 930 custom alt texts, 874 QR codes and 161 script label
+  values, which every export dropped before. Importer coverage is broad (styles, tables, footnotes,
+  xrefs, index, CJK, Arabic, verified in InDesign 2026 with synthetic files).
 - **Impact:** IDML is the main interchange format until INDD lands, and the only one that goes
   back to InDesign.
 - **Estimate:** 60–100 h (corpus, metric, fixes).
@@ -277,6 +282,7 @@ Cue. These are excluded from every percentage.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-23 | minor | Gaps 2 and 3: first results on real files (64 IDML, 15 INDD); IDML export keeps alt text, export options, script labels and QR code content |
 | 2026-11-04 | trivial | Gap 21 shrunk: pt-BR translates 2,936 of 2,939 strings, all but three Control panel captions (61% before) |
 | 2026-10-22 | minor | Gap 26 shrunk: autoflow threads a frame per column on the pages that follow the story's last frame, then adds pages at the end of the document |
 | 2026-10-19 | minor | Gap 28 added for remaining placed-PDF font embedding, substitution or outlining; visible unembedded font detection now ships in PDF/X-4 export and `validate-pdf`, with invisible text exempt and operation- or depth-limited checks reported incomplete (#909) |

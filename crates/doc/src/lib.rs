@@ -584,6 +584,19 @@ pub struct Asset {
     /// measured yet (`pliego_render::shown_box` measures it when the graphic is drawn).
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub pdf_box: Option<[f64; 4]>,
+    /// This art is a QR code InDesign generated: what it encodes, so that it stays editable.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub qr: Option<QrCode>,
+}
+
+/// The content of a placed QR code.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct QrCode {
+    /// The string a scanner reads.
+    pub text: String,
+    /// Swatch name of the code's colour.
+    pub swatch: String,
 }
 
 impl Asset {
