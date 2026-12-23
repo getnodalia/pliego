@@ -2478,6 +2478,13 @@ Story Options	Indstillinger for tekststrøm
 Story {story} ← story {parent}	Tekststrøm {story} ← tekststrøm {parent}
 Straight Double Quotation Marks	Lige dobbelte anførselstegn
 Straight Hash	Lige streg
+Left Slant Hash	Venstreskrå streger
+Right Slant Hash	Højreskrå streger
+Triple	Tredobbelt
+White Diamond	Hvide ruder
+Japanese Dots	Japanske prikker
+Dashed (3 and 2)	Stiplet (3 og 2)
+Dashed (4 and 4)	Stiplet (4 og 4)
 Straight Single Quotation Mark (Apostrophe)	Lige enkelt anførselstegn (apostrof)
 Strikethrough	Gennemstreget
 Strikethrough On	Gennemstreg til

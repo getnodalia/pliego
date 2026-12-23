@@ -1446,10 +1446,11 @@ pub fn paint(p: &Painter, r: Rect, name: &str, c: Color32) {
     if nodalia && let Some(drawing) = drawn(name) {
         return nodalia_theme::icons::suite::paint_drawing(p, square, drawing, c, accent);
     }
-    if nodalia && let Some(icon) = ndl_name(name).and_then(nodalia_theme::icons::get) {
-        if nodalia_theme::icons::suite::paint_tool(p, square, icon, c, accent) {
-            return;
-        }
+    if nodalia
+        && let Some(icon) = ndl_name(name).and_then(nodalia_theme::icons::get)
+        && nodalia_theme::icons::suite::paint_tool(p, square, icon, c, accent)
+    {
+        return;
     }
     let mut pen = Pen { p, r, c, w: if nodalia { 1.7 } else { 1.3 } };
     if !(paint_tools(&mut pen, name)

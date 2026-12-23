@@ -2478,6 +2478,13 @@ Story Options	Opțiuni flux de text
 Story {story} ← story {parent}	Flux {story} ← flux {parent}
 Straight Double Quotation Marks	Ghilimele drepte duble
 Straight Hash	Diagonală dreaptă
+Left Slant Hash	Hașură înclinată la stânga
+Right Slant Hash	Hașură înclinată la dreapta
+Triple	Triplu
+White Diamond	Romburi albe
+Japanese Dots	Puncte japoneze
+Dashed (3 and 2)	Întrerupt (3 și 2)
+Dashed (4 and 4)	Întrerupt (4 și 4)
 Straight Single Quotation Mark (Apostrophe)	Ghilimea dreaptă simplă (apostrof)
 Strikethrough	Tăiere (barat)
 Strikethrough On	Tăiere activată
