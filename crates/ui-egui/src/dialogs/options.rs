@@ -191,7 +191,7 @@ pub fn swatch_options(app: &DesignApp, ui: &mut egui::Ui, d: &mut Dialog) {
                 ui.end_row();
                 caption(ui, lang, "Tint:");
                 let mut v = d.n("tint").unwrap_or(100.0);
-                if ui.add(egui::Slider::new(&mut v, 0.0..=100.0).suffix("%").integer()).accessible_name(tr(lang, "Tint")).changed() {
+                if ui.add(nodalia_theme::slider::Slider::new(&mut v, 0.0..=100.0).suffix("%").integer()).accessible_name(tr(lang, "Tint")).changed() {
                     d.fields.insert("tint".into(), json!(v));
                 }
                 ui.end_row();
