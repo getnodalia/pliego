@@ -238,6 +238,9 @@ impl<'r> Importer<'r> {
             }
             _ => {
                 if let Some(g) = e.elements().find(|c| matches!(c.local(), "Image" | "PDF" | "EPS" | "ImportedPage" | "WMF" | "PICT" | "SVG")) {
+                    if let Some(s) = g.get("Self") {
+                        self.graphic_items.insert(s.to_string(), item.id);
+                    }
                     item.content = self.graphic(g);
                     let fill = self.image_fill(g);
                     if let Content::Graphic(gr) = &mut item.content {

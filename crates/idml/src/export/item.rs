@@ -146,7 +146,7 @@ impl<'a> Ex<'a> {
                     );
                 }
                 if let Some(asset) = d.assets.get(&g.asset) {
-                    let e = self.image_el(asset, g);
+                    let e = self.image_el(it.id, asset, g);
                     el.push(e);
                 }
             }
@@ -242,7 +242,7 @@ impl<'a> Ex<'a> {
         out
     }
 
-    fn image_el(&mut self, asset: &pliego_doc::Asset, g: &pliego_doc::Graphic) -> El {
+    fn image_el(&mut self, frame: pliego_doc::ItemId, asset: &pliego_doc::Asset, g: &pliego_doc::Graphic) -> El {
         let is_pdf = asset.mime == "application/pdf";
         let is_eps = asset.mime == "application/postscript" || pliego_images::is_eps(&asset.data);
         let mut el = El::new(if is_eps {
@@ -252,7 +252,7 @@ impl<'a> Ex<'a> {
         } else {
             "Image"
         })
-        .attr("Self", self.fresh());
+        .attr("Self", self.xml_graphic_self(frame).unwrap_or_else(|| self.fresh()));
         // A PDF is vector: its page size in `pixels` isn't a resolution, and a cropped graphic
         // spans less than the page. An EPS's `pixels` is its preview raster, so it still counts.
         if let Some((pw, ph)) = asset.pixels.filter(|_| !is_pdf)
