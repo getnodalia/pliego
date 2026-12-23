@@ -844,6 +844,7 @@ Newest first.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-23 | minor | 0.8.0: Nodalia's own icon set (`nodalia_theme::icons::suite`) draws the tools and the panels, and the app icon is redrawn. Scores unchanged |
 | 2026-10-12 | minor | Manual text threading landed; alpha distance 15–25 h → 5–7 h (Primary Text Frame page fixes, #165) |
 | 2026-10-11 | minor | Localized Japanese print, import and table controls; readiness estimates unchanged |
 | 2026-10-10 | minor | Full number 42% → 47% (plain weighted sum, no new evidence); readiness table with hours per audience |
