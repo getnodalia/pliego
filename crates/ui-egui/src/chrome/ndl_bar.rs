@@ -129,6 +129,30 @@ fn drag_area(app: &mut DesignApp, ui: &egui::Ui, rect: egui::Rect) {
     app.flush_window_commands(&ctx);
 }
 
+/// Windows-style window buttons at the end of `bar`, for Windows.
+fn windows_captions(app: &mut DesignApp, ui: &egui::Ui, bar: egui::Rect) {
+    let lang = app.ui.language.clone();
+    let labels = nodalia_caption::Labels {
+        minimize: crate::i18n::tr(&lang, "Minimize"),
+        maximize: crate::i18n::tr(&lang, "Maximize"),
+        restore: crate::i18n::tr(&lang, "Restore"),
+        close: crate::i18n::tr(&lang, "Close"),
+    };
+    match nodalia_caption::show(ui, bar, labels) {
+        Some(egui::ViewportCommand::Minimized(_)) => {
+            let _ = app.run("window.minimize", json!({}));
+        }
+        Some(egui::ViewportCommand::Maximized(on)) => {
+            let _ = app.run("window.maximize", json!({"on": on}));
+        }
+        Some(egui::ViewportCommand::Close) => {
+            let _ = app.run("window.close", json!({}));
+        }
+        _ => {}
+    }
+    app.flush_window_commands(ui.ctx());
+}
+
 /// Nodalia's round window controls in `rect`, which the bar placed at the desktop's side.
 fn window_controls(app: &mut DesignApp, ui: &egui::Ui, rect: egui::Rect, side: Side) {
     let t = Tokens::get(ui.ctx());
@@ -161,8 +185,9 @@ fn window_controls(app: &mut DesignApp, ui: &egui::Ui, rect: egui::Rect, side: S
     app.flush_window_commands(ui.ctx());
 }
 
-/// Room the window controls take at the bar's right end, with their gap to the window's edge.
-pub const CONTROLS_W: f32 = nodalia_theme::window_controls::WIDTH + 8.0;
+/// Room the window controls take at the bar's end, with their gap to the window's edge (the
+/// Windows ones have none).
+pub const CONTROLS_W: f32 = if nodalia_caption::WANTED { nodalia_caption::WIDTH } else { nodalia_theme::window_controls::WIDTH + 8.0 };
 
 pub(super) fn ndl_app_bar(app: &mut DesignApp, ui: &mut egui::Ui) {
     let t = Tokens::get(ui.ctx());
@@ -170,7 +195,7 @@ pub(super) fn ndl_app_bar(app: &mut DesignApp, ui: &mut egui::Ui) {
     let custom = app.custom_titlebar;
     // Nodalia's controls take the end of the bar the desktop keeps its own at: the right unless
     // its button layout says left.
-    let side = if custom { nodalia_theme::titlebar::system_side() } else { Side::Right };
+    let side = if custom && !nodalia_caption::WANTED { nodalia_theme::titlebar::system_side() } else { Side::Right };
     let controls_left = custom && side == Side::Left;
     let left = if mac {
         MAC_CONTENT_LEFT as i8
@@ -192,7 +217,11 @@ pub(super) fn ndl_app_bar(app: &mut DesignApp, ui: &mut egui::Ui) {
             }
             if custom {
                 drag_area(app, ui, outer);
-                window_controls(app, ui, Placement::nodalia(side).controls_rect(outer), side);
+                if nodalia_caption::WANTED {
+                    windows_captions(app, ui, outer);
+                } else {
+                    window_controls(app, ui, Placement::nodalia(side).controls_rect(outer), side);
+                }
             }
             let right_edge = full.max.x - if custom && !controls_left { CONTROLS_W + 8.0 } else { 10.0 };
             let mut menus_end = full.min.x;

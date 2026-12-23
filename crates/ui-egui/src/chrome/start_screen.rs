@@ -198,23 +198,60 @@ pub(super) fn recent_file_stat_at(ctx: &egui::Context, path: &str, now: f64) -> 
     st
 }
 
-/// The texture of a recent file's saved first-page picture, decoded once per file version.
+/// A recent file's picture: being made, or made (`None`: the file has none).
+#[derive(Clone)]
+enum Thumb {
+    Pending(std::sync::Arc<std::sync::Mutex<Option<Option<pliego_engine::cmd::RecentPreview>>>>),
+    Ready(Option<egui::TextureHandle>),
+}
+
+/// The texture of a recent file's first-page picture, made once per file version. It is read, or
+/// drawn, away from the UI thread, one file at a time.
 fn recent_preview_texture(ctx: &egui::Context, path: &str, modified: Option<std::time::SystemTime>) -> Option<egui::TextureHandle> {
-    type Cached = (Option<std::time::SystemTime>, Option<egui::TextureHandle>);
+    type Cached = (Option<std::time::SystemTime>, Thumb);
     let key = egui::Id::unique(("recent_preview", path));
-    if let Some((m, tex)) = ctx.data(|d| d.get_temp::<Cached>(key))
-        && m == modified
-    {
-        return tex;
-    }
-    let tex = pliego_engine::cmd::recent_preview(path).and_then(|p| {
+    let cached = ctx.data(|d| d.get_temp::<Cached>(key)).filter(|(m, _)| *m == modified).map(|(_, t)| t);
+    let slot = match cached {
+        Some(Thumb::Ready(tex)) => return tex,
+        Some(Thumb::Pending(slot)) => slot,
+        None => {
+            let slot = std::sync::Arc::default();
+            start_preview(ctx, path, &slot);
+            ctx.data_mut(|d| d.insert_temp::<Cached>(key, (modified, Thumb::Pending(std::sync::Arc::clone(&slot)))));
+            slot
+        }
+    };
+    let done = slot.lock().unwrap_or_else(std::sync::PoisonError::into_inner).take()?;
+    let tex = done.and_then(|p| {
         let size = [usize::try_from(p.width).ok()?, usize::try_from(p.height).ok()?];
         (size[0].checked_mul(size[1])?.checked_mul(4)? == p.rgba.len()).then(|| {
             ctx.load_texture(format!("recent_preview:{path}"), egui::ColorImage::from_rgba_unmultiplied(size, &p.rgba), egui::TextureOptions::LINEAR)
         })
     });
-    ctx.data_mut(|d| d.insert_temp::<Cached>(key, (modified, tex.clone())));
+    ctx.data_mut(|d| d.insert_temp::<Cached>(key, (modified, Thumb::Ready(tex.clone()))));
     tex
+}
+
+/// Make `path`'s picture into `slot` and ask for a repaint.
+fn start_preview(ctx: &egui::Context, path: &str, slot: &std::sync::Arc<std::sync::Mutex<Option<Option<pliego_engine::cmd::RecentPreview>>>>) {
+    let (ctx, path, slot) = (ctx.clone(), path.to_string(), std::sync::Arc::clone(slot));
+    let work = move || {
+        let preview = pliego_engine::cmd::recent_preview(&path);
+        *slot.lock().unwrap_or_else(std::sync::PoisonError::into_inner) = Some(preview);
+        ctx.request_repaint();
+    };
+    // The web build has no files to read here, and no threads.
+    #[cfg(target_arch = "wasm32")]
+    work();
+    #[cfg(not(target_arch = "wasm32"))]
+    {
+        static ONE_AT_A_TIME: std::sync::Mutex<()> = std::sync::Mutex::new(());
+        // If no thread can be started the card keeps its blank page.
+        let _ = std::thread::Builder::new().name("recent-preview".into()).spawn(move || {
+            let _turn = ONE_AT_A_TIME.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
+            work();
+        });
+    }
 }
 
 /// The Home screen in the Nodalia Design Language: the creator suite's Home

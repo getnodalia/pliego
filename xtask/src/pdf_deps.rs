@@ -5,7 +5,7 @@ use std::process::Command;
 use serde_json::Value;
 
 const REPO: &str = "https://github.com/getnodalia/foundation";
-const REV: &str = "65a463571dd29bc67bee88b9c096b96888c2c3c3";
+const REV: &str = "cb68c6089884721ed70052a560e0bcf8b92a9fe6";
 const PACKAGES: &[(&str, &str)] = &[
     ("nodalia-pdf", "0.1.0"),
     ("krilla", "0.8.2"),

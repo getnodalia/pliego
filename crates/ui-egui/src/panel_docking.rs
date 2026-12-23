@@ -1059,8 +1059,10 @@ pub(crate) fn show(app: &mut DesignApp, ui: &mut egui::Ui) {
     if let Some(panel) = raise {
         dock = dock.raise_panel(panel);
     }
-    let mut output = dock.show_content(ui, &layout, &style, &mut PanelContent { app: &mut *app });
-    round_dock_islands(ui);
+    let mut content = PanelContent { app: &mut *app, groups: Vec::new() };
+    let mut output = dock.show_content(ui, &layout, &style, &mut content);
+    let groups = content.groups;
+    round_dock_islands(ui, &groups, style.column_bar_height);
     for event in std::mem::take(&mut output.events) {
         match event {
             nodalia_ui::docking::DockEvent::ToggleAutoCollapse => app.ui.dock_auto_collapse = !app.ui.dock_auto_collapse,
@@ -1128,8 +1130,10 @@ pub(crate) fn inspect(app: &DesignApp, ctx: &egui::Context) -> Value {
 }
 
 /// Nodalia: the docked panels beside the canvas as rounded islands. The canvas island is the one
-/// the dock drew this frame; the docks are the bands of the dock area on each side of it.
-fn round_dock_islands(ui: &egui::Ui) {
+/// the dock drew this frame; the docks are the bands of the dock area on each side of it. Each
+/// group stacked in a column is an island, the top one with its column's bar, and so is a column
+/// collapsed to icons; a band without any is one.
+fn round_dock_islands(ui: &egui::Ui, groups: &[egui::Rect], column_bar: f32) {
     let t = crate::theme::Tokens::get(ui.ctx());
     if !t.nodalia {
         return;
@@ -1144,7 +1148,18 @@ fn round_dock_islands(ui: &egui::Ui) {
     ];
     for band in bands {
         if band.width() > 2.0 * g && band.height() > 2.0 * g {
-            crate::theme::round_island_corners(ui.painter(), &t, band);
+            let mut stacked = false;
+            for group in groups.iter().filter(|g| band.expand(1.0).contains_rect(**g)) {
+                stacked = true;
+                let mut island = *group;
+                if island.min.y - band.min.y <= column_bar + 1.0 {
+                    island.min.y = band.min.y;
+                }
+                crate::theme::round_island_corners(ui.painter(), &t, island);
+            }
+            if !stacked {
+                crate::theme::round_island_corners(ui.painter(), &t, band);
+            }
         }
     }
 }
@@ -1156,6 +1171,8 @@ fn dock_style(ui: &egui::Ui, language: &str) -> nodalia_ui::docking::DockStyle {
     if t.nodalia {
         // Islands: window-coloured gaps between the canvas and the docked panels.
         style.gap = crate::theme::ISLAND_GAP;
+        // Each panel group stacked in a column is an island of its own.
+        style.stack_gap = crate::theme::ISLAND_GAP;
     }
     style.background = t.panel;
     style.tab_background = t.tab_strip;
@@ -1296,8 +1313,15 @@ fn panel_icon(panel: &str) -> Option<&'static str> {
 /// The panels' content and icons.
 struct PanelContent<'a> {
     app: &'a mut DesignApp,
+    /// Where the docked groups and the columns collapsed to icons were drawn this pass.
+    groups: Vec<egui::Rect>,
 }
 impl nodalia_ui::docking::DockContent<String> for PanelContent<'_> {
+    fn group_rect(&mut self, _ctx: &egui::Context, _panels: &[String], rect: egui::Rect) {
+        if rect.is_positive() {
+            self.groups.push(rect);
+        }
+    }
     fn body(&mut self, ui: &mut egui::Ui, id: &String) {
         if id == CANVAS {
             let fill = crate::theme::Tokens::get(ui.ctx()).pasteboard;
