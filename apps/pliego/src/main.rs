@@ -435,6 +435,8 @@ fn main() -> std::process::ExitCode {
             "Pliego",
             options,
             Box::new(move |cc| {
+                // Number fields and sliders follow the system's decimal mark.
+                cc.egui_ctx.options_mut(|o| o.decimal_separator = nodalia_region::system().decimal);
                 let mut restarted = None;
                 let mut device = None;
                 if let Some(rs) = &cc.wgpu_render_state {
