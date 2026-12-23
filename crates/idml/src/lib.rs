@@ -27,7 +27,8 @@
 //!
 //! ## TODO (ignored on import / not written on export)
 //! - Tables, footnotes, anchored/inline objects, notes, tracked changes, hyperlinks, index and
-//!   cross-reference markers, text variables, conditions, XML structure (`XML/*` parts).
+//!   cross-reference markers, text variables, conditions. Of the XML structure, `XMLContent` that
+//!   names a table, tags in footnote text, comments, processing instructions and the DTD.
 //! - Page-item overrides of parent items (only the page's `OverrideList` is read),
 //!   parent-of-parent page mapping beyond `AppliedMaster`, alternate layouts, liquid object constraints.
 //! - Nested/GREP/line styles, bullets & numbering details (bullet glyph, number format), OpenType

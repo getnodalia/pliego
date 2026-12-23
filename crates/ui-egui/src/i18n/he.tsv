@@ -1,0 +1,3040 @@
+# Pliego interface strings (he): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  סגור
+  New file \s	  קובץ חדש
+  OK \s	  אישור
+  Open \s	  פתח
+  Open sample magazine \s	  פתח מגזין לדוגמה
+  Save \s	  שמור
+  Update \s	  עדכן
+ (auto)	 (אוטומטי)
+% of all commits	% מכלל ההתחייבויות
+(Paragraph Font)	(גופן פסקה)
+(Text Color)	(צבע טקסט)
+(Top Level)	(רמה עליונה)
+(any)	(כלשהו)
+(cycles)	(מחזורים)
+(import)	(ייבוא)
+(modified)	(שונה)
+(no effects)	(ללא אפקטים)
+(unchanged)	(ללא שינוי)
++ Add Version	+ הוסף גרסה
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	תו אב אחד
+1 Ruby Character	תו רובי אחד
+1 Ruby Character Aki	תו רובי אחד אקי
+1-2-1 (JIS) Rule	כלל 1-2-1 (JIS)
+1-2-1 Aki	1-2-1 אקי
+1/2 Parent Character	חצי תו אב
+1/2 Ruby Character	חצי תו רובי
+180°	180°
+90° CCW	90° נגד כיוון השעון
+90° CW	90° עם כיוון השעון
+A PNG or JPEG file; left empty, the first page is the cover.	קובץ PNG או JPEG; אם השדה ריק, העמוד הראשון הוא השער.
+A command can have at most {n} shortcuts	לפקודה יכולים להיות עד {n} קיצורי מקלדת לכל היותר
+A file per layout	קובץ לכל פריסה
+A set with this name exists	קיים סט בשם זה
+A, B, C, D...	A, B, C, D...
+About	אודות
+About Pliego	אודות Pliego
+Above/Right	למעלה/ימין
+Absolute Colorimetric	קולורימטרי מוחלט
+Absolute Numbering (instead of Section Numbering)	מספור מוחלט (במקום מספור מקטעים)
+Absorb Ideographic Space at Line End	בליעת רווח אידאוגרפי בסוף שורה
+Accept	קבלה
+Accept All	קבל הכול
+Accept All Changes	קבלת כל השינויים
+Accept Change	קבל שינוי
+Across the Line:	לרוחב השורה:
+Action	פעולה
+Activate Document	הפעל מסמך
+Activate Panel	הפעל פאנל
+Actual Size	גודל בפועל
+Add	הוסף
+Add Anchor	הוסף עוגן
+Add Anchor Point	הוסף נקודת עוגן
+Add Anchor Point Tool	כלי הוספת נקודת עוגן
+Add CMYK Swatch	הוסף דגימת צבע CMYK
+Add Document	הוסף מסמך
+Add Document…	הוסף מסמך…
+Add Hyphenation Exception	הוסף חריג למקפים
+Add Item	הוסף פריט
+Add Page to Spread	הוסף עמוד לפריסה
+Add Selection	הוסף בחירה
+Add Selection to Article	הוסף בחירה למאמר
+Add Tab	הוסף כרטיסייה
+Add Unnamed Colors	הוסף צבעים ללא שם
+Add a shortcut to {label}	הוסף קיצור מקלדת ל-{label}
+Add an object effect to the selected target	הוסף אפקט אובייקט ליעד הנבחר
+Add and remove pages as the primary text frame's story grows and shrinks	הוסף והסר עמודים כשהסיפור של מסגרת הטקסט הראשית גדל ומתכווץ
+Add at least one version.	הוסף לפחות גרסה אחת.
+Add the selection	הוסף את הבחירה
+Add to Dictionary	הוסף למילון
+Add to Flex Layout	הוסף לפריסה גמישה
+Add to Previous Spread	הוסף לפריסה הקודמת
+Add to Swatches	הוסף לדוגמיות
+Add to the name	הוסף לשם
+Added	נוסף
+Added Text (highlighted)	טקסט שנוסף (מודגש)
+Added swatch	דגימת הצבע נוספה
+Address:	כתובת:
+Adjust Layout	התאם פריסה
+Adjust Layout (objects follow the new page size)	התאם פריסה (אובייקטים עוקבים אחר גודל העמוד החדש)
+Adjust Rotation	התאם סיבוב
+Adjust Tsume	התאם צומה
+Adjust layout	התאם פריסה
+Adjust page elements to document changes	התאם את אלמנטי העמוד לשינויים במסמך
+Adjustment When Ruby Is Longer Than Parent	התאמה כשהרובי ארוך מהאב
+Advance seconds	שניות קידום
+Advanced	מתקדם
+Advanced Character Formats	עיצוב תווים מתקדם
+Advanced Type	טיפוגרפיה מתקדמת
+Affix in	הצמד ב
+After	אחרי
+After First:	אחרי הראשונה:
+After Page	אחרי העמוד
+Agates	אגטים
+Align	יישור
+Align Center	יישור למרכז
+Align From:	יישור מ:
+Align Left	יישור לשמאל
+Align Left Edge	יישר לקצה השמאלי
+Align On:	יישר ב:
+Align Only First Line to Grid	יישר רק את השורה הראשונה לרשת
+Align Right	יישור לימין
+Align Stroke:	יישור קו:
+Align To	יישר ל
+Align away from spine	יישור מכיוון הגב
+Align bottom edges	יישור הקצוות התחתונים
+Align center	יישור למרכז
+Align horizontal centers	יישר מרכזים אופקיים
+Align left	יישור לשמאל
+Align left edges	יישר קצוות שמאליים
+Align right	יישור לימין
+Align right edges	יישר קצוות ימניים
+Align to Baseline Grid	יישור לרשת קו הבסיס
+Align to Grid:	יישר לרשת:
+Align to Key Object	יישר לאובייקט מפתח
+Align to Margins	יישר לשוליים
+Align to Object Centers	יישור למרכזי אובייקטים
+Align to Object Edges	יישור לקצוות אובייקטים
+Align to Page	יישר לעמוד
+Align to Selection	יישר לבחירה
+Align to Spread	יישר לפריסה
+Align to baseline grid	יישור לרשת קו הבסיס
+Align top edges	יישור הקצוות העליונים
+Align towards spine	יישור לכיוון הגב
+Align vertical centers	יישור המרכזים האנכיים
+Align:	יישור:
+Alignment	יישור
+Alignment:	יישור:
+All	הכול
+All Caps	אותיות גדולות
+All Classes	כל הסוגים
+All Commands	כל הפקודות
+All Documents	כל המסמכים
+All Inks	כל הדיו
+All Lines in Paragraph	כל השורות בפסקה
+All Spots to Process	כל צבעי הספוט לתהליך
+All layouts in one PDF	כל הפריסות ב-PDF אחד
+All pages	כל העמודים
+All records	כל הרשומות
+Allow	אפשר
+Allow Selected Spread to Shuffle	אפשר ערבוב של הפריסה הנבחרת
+Allow Spread to Shuffle	אפשר ערבוב פריסה
+Along the Line:	לאורך השורה:
+Alpha Channel	ערוץ אלפא
+Also used by {label}	משמש גם את {label}
+Alt	Alt
+Alt-click clears overrides	Alt-לחיצה מנקה עקיפות
+Alternate Layout Options…	אפשרויות פריסה חלופית…
+Alternate layout	פריסה חלופית
+Alternating Row Fills	מילוי שורות מתחלף
+Anchor	עוגן
+Anchor Point(s)	נקודות עוגן
+Anchored Object	אובייקט מעוגן
+Anchored Object Options	אפשרויות אובייקט מעוגן
+Anchored Object Options…	אפשרויות אובייקט מעוגן…
+Anchored Objects	אובייקטים מעוגנים
+Angle	זווית
+Angle:	זווית:
+Any Previous Level	כל רמה קודמת
+Anywhere	בכל מקום
+Appearance	מראה
+Appearance of Black	מראה השחור
+Application	יישום
+Applies to fill	חל על המילוי
+Applies to text	חל על הטקסט
+Apply	החל
+Apply "{name}", Clear Overrides	החל "{name}", נקה עקיפות
+Apply Attributes (Eyedropper	החל מאפיינים (טיפת צבע
+Apply Attributes (Eyedropper)	החל מאפיינים (טיפת צבע)
+Apply Bullets	החל תבליטים
+Apply Cell Style	החל סגנון תא
+Apply Character Style	החלת סגנון תווים
+Apply Color	החל צבע
+Apply Color (,)	החל צבע (,)
+Apply Condition	החל תנאי
+Apply Gradient	החל מעבר צבע
+Apply Gradient (.)	החל מעבר צבע (.)
+Apply None	החל ללא
+Apply None (/)	החל ללא (/)
+Apply Normal	החל רגיל
+Apply Numbering & Section Options	החל אפשרויות מספור ומקטעים
+Apply Numbers	החל מספור
+Apply Object Style	החל סגנון אובייקט
+Apply Paragraph Style	החל סגנון פסקה
+Apply Parent	החל אב
+Apply Parent to Pages	החל אב על עמודים
+Apply Parent to Pages…	החל אב על עמודים…
+Apply Style to Selection	החל סגנון על הבחירה
+Apply Style:	החל סגנון:
+Apply Subscript	החל כתב תחתי
+Apply Superscript	החל כתב עילי
+Apply Table Style	החל סגנון טבלה
+Apply Text Attributes (Eyedropper)	החל מאפייני טקסט (טיפת צבע)
+Apply To:	החל על:
+Apply the changes; objects follow the new page size and margins	החל את השינויים; האובייקטים עוקבים אחר גודל העמוד והשוליים החדשים
+Apply to All Spreads	החל על כל הפריסות
+Apply to Stroke	החל על הקו
+Apply to:	החלה על:
+Approximated	מקורב
+Arabic	ערבית
+Arrange	סדר
+Arrangement	סידור
+Art	אמנות
+Article Options	אפשרויות מאמר
+Articles	מאמרים
+Artifact	ארטיפקט
+Ascent	עלייה
+Asset	נכס
+Assets	נכסים
+Assign	הקצה
+Assign to Selected	הקצה לנבחר
+Assign {chord} to {label}	הקצה {chord} ל-{label}
+At End of Document	בסוף המסמך
+At Least	לפחות
+At Start of Document	בתחילת המסמך
+At Start/End of Paragraph	בתחילת/בסוף פסקה
+At end	בסוף
+At least 1 s	לפחות שנייה אחת
+At least 2 s	לפחות 2 שניות
+At least 3 s	לפחות 3 שניות
+At least 5 s	לפחות 5 שניות
+Attributes	מאפיינים
+Attrs	מאפיינים
+Author	מחבר
+Auto	אוטומטי
+Auto Align at Line Start/End	יישור אוטומטי בתחילת/סוף שורה
+Auto Rename	שנה שם אוטומטית
+Auto Size	גודל אוטומטי
+Auto Tate-Chu-Yoko	Tate-Chu-Yoko אוטומטי
+Auto Tate-chu-yoko Settings	הגדרות Tate-chu-yoko אוטומטיות
+Auto fit	התאמה אוטומטית
+Auto size	גודל אוטומטי
+Auto size reference	הפניה לגודל אוטומטי
+Auto-Collapse Iconic Panels	כווץ אוטומטית לוחות אייקוניים
+Auto-Fit	התאמה אוטומטית
+Auto-Size	גודל אוטומטי
+Auto-Sizing	שינוי גודל אוטומטי
+Autocorrect	תיקון אוטומטי
+Automatic Chapter Numbering	מספור פרקים אוטומטי
+Automatic Page Numbering	מספור עמודים אוטומטי
+Axis	ציר
+Back	חזרה
+Balance Columns	איזון עמודות
+Balance Ragged Lines	איזון שורות לא מיושרות
+Bands	רצועות
+Bar	פס
+Barbed	משונן
+Base Color:	צבע בסיס:
+Based On	מבוסס על
+Based On:	מבוסס על:
+Based on Paragraph Style Export Tags	מבוסס על תגי ייצוא של סגנון פסקה
+Based on Parent:	מבוסס על האב:
+Based on:	מבוסס על:
+Baseline	קו בסיס
+Baseline Grid	רשת קו בסיס
+Baseline Options	אפשרויות קו בסיס
+Baseline Shift	הזזת קו בסיס
+Baseline Shift:	הזזת קו בסיס:
+Basic Blending	מיזוג בסיסי
+Basic Character Formats	עיצוב תווים בסיסי
+Basic Feather	נוצה בסיסית
+Before	לפני
+Before Last:	לפני האחרונה:
+Before Page	לפני העמוד
+Below/Left	למטה/שמאל
+Better Spacing	רווח טוב יותר
+Between Entry and Number:	בין הכניסה למספר:
+Between syllables (not only at spaces)	בין הברות (לא רק ברווחים)
+Bevel	משופע
+Bevel and Emboss	גזירה וגילוף
+Beveled Rectangle	מלבן מופחת פינות
+Binary assets added	נוספו נכסים בינאריים
+Binary assets removed	נכסים בינאריים שהוסרו
+Bind to frame	קשור למסגרת
+Binding	כריכה
+Binding:	כריכה:
+Black	שחור
+Black Circle	עיגול שחור
+Black Triangle	משולש שחור
+Blank Document Presets	הגדרות מסמך ריק מוגדרות מראש
+Bleed	גלישה
+Bleed Marks	סימני דימום
+Bleed and Slug	דימום וסימון חיתוך
+Bleed, no marks	דימום, ללא סימנים
+Bleed:	דימום:
+Blending	מיזוג
+Blinds	תריסים
+Blue	כחול
+Body Rows	שורות גוף
+Bold	מודגש
+Book	ספר
+Book Name:	שם הספר:
+Bookmarks	סימניות
+Bookmarks panel	לוח סימניות
+Border	מסגרת
+Both	שניהם
+Both Sides	שני הצדדים
+Both pages of the parent spread	שני העמודים של הפריסה האב
+Both pages of the spread	שני העמודים בפריסה
+Bottom	תחתון
+Bottom Edge:	קצה תחתון:
+Bottom Inset	הזחה תחתונה
+Bottom Left Corner	פינה תחתונה שמאלית
+Bottom Left:	שמאל תחתון:
+Bottom Right Corner	פינה תחתונה ימנית
+Bottom Right:	ימין תחתון:
+Bottom:	תחתון:
+Bounding Box (All Layers)	תיבה תוחמת (כל השכבות)
+Bounding Box (Visible Layers Only)	תיבה תוחמת (שכבות נראות בלבד)
+Box	תיבה
+Break Link to Style	נתק קישור לסגנון
+Break Thread	שבור שרשור
+Bring Forward	הבא קדימה
+Bring to Front	הבא לחזית
+Brown	חום
+Built-in sets cannot be changed	לא ניתן לשנות הגדרות מובנות
+Bullet Character	תו תבליט
+Bullet Character:	תו תבליט:
+Bulleted & Numbered Lists	רשימות עם תבליטים ומספור
+Bulleted List	רשימת תבליטים
+Bulleted and Numbered Lists	רשימות עם תבליטים ומספור
+Bullets	תבליטים
+Bullets and Numbering	תבליטים ומספור
+Bullets and Numbering…	תבליטים ומספור…
+Bullseye	עין השור
+Bundled	מצורף
+Bunri-Kinshi	Bunri-Kinshi
+Business Card	כרטיס ביקור
+Butt	בלי בולטות
+Buttons	כפתורים
+Buttons act in interactive PDF export.	כפתורים פועלים בייצוא PDF אינטראקטיבי.
+Buttons and Forms	כפתורים וטפסים
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	לא ניתן לפתוח את הקובץ
+Can't Place the File	לא ניתן להטמיע את הקובץ
+Cancel	ביטול
+Cancel Import	בטל ייבוא
+Cancel Preview	בטל תצוגה מקדימה
+Cancel the new shortcut	בטל את הקיצור החדש
+Cancelled: the document the dialog was for has closed	בוטל: המסמך שאליו התייחסה תיבת הדו-שיח נסגר
+Cannot be edited	לא ניתן לעריכה
+Cap Height	גובה אותיות גדולות
+Cap:	קצה:
+Caps Lock	Caps Lock
+Captions	כיתובים
+Capture	לכידה
+Case	רישיות
+Case sensitive	הבחנה בין אותיות גדולות וקטנות
+Case:	אותיות:
+Cell Fill	מילוי תא
+Cell Number:	מספר תא:
+Cell Options	אפשרויות תא
+Cell Stroke	קו תא
+Cell Style	סגנון תא
+Cell Style Options…	אפשרויות סגנון תא…
+Cell Text	טקסט תא
+Cell Type	סוג תא
+Cell edges	קצוות תא
+Center	מרכז
+Center Content	מרכז תוכן
+Center in frame	מרכז במסגרת
+Centered	ממורכז
+Centered tab	כרטיסייה ממורכזת
+Centimeters	סנטימטרים
+Change	החלפה
+Change All	שנה הכול
+Change All (Object	שנה הכול (אובייקט
+Change All (Object)	החלף הכול (אובייקט)
+Change Case	שנה אותיות
+Change Format Settings	הגדרות עיצוב להחלפה
+Change Format:	עיצוב להחלפה:
+Change Panel Layout	שנה פריסת פאנלים
+Change Tab	שנה כרטיסייה
+Change To	החלף ל
+Change fill to:	שנה מילוי ל:
+Change to:	החלף ל:
+Change/Find	החלפה/חיפוש
+Changed	שונה
+Changes	שינויים
+Character	תו
+Character Color	צבע תו
+Character Formatting	עיצוב תווים
+Character Formatting Controls	בקרי עיצוב תווים
+Character Settings	הגדרות תווים
+Character Style	סגנון תווים
+Character Style Options	אפשרויות סגנון תווים
+Character Style Options…	אפשרויות סגנון תו…
+Character Style:	סגנון תו:
+Character Styles	סגנונות תווים
+Character Styles panel	לוח סגנונות תו
+Character:	תו:
+Characters	תווים
+Characters After Break:	תווים אחרי השבירה:
+Characters Before Break:	תווים לפני השבירה:
+Characters:	תווים:
+Check Box	תיבת סימון
+Check Spelling	בדיקת איות
+Check Spelling…	בדיקת איות…
+Check for Updates…	בדוק עדכונים…
+Checked by default	מסומן כברירת מחדל
+Chinese	סינית
+Chinese: Simplified	סינית: פשוטה
+Chinese: Traditional	סינית: מסורתית
+Choices	בחירות
+Choke:	חנק:
+Choose Image…	בחר תמונה…
+Choose a command…	בחר פקודה…
+Choose a link.	בחר קישור.
+Choose at least one layout.	בחר לפחות פריסה אחת.
+Choose…	בחר…
+Ciceros	סיצרו
+Circle	עיגול
+Circle - Solid	עיגול - מלא
+Class:	מחלקה:
+Clear	נקה
+Clear All	נקה הכול
+Clear All Tabs	נקה את כל הטאבים
+Clear Conveyor	נקה מסוע
+Clear Frame Fitting Options	נקה אפשרויות התאמת מסגרת
+Clear Object Style Overrides	נקה עקיפות של סגנון אובייקט
+Clear Recent Files	נקה קבצים אחרונים
+Clear Rotation	נקה סיבוב
+Clear Transformations	נקה טרנספורמציות
+Clear overrides	נקה עקיפות
+Clear specified attributes	נקה את המאפיינים שצוינו
+Click a key to see its shortcuts	לחץ על מקש כדי לראות את קיצורי המקשים שלו
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	לחץ על שורה כדי לכלול או לא לכלול אותה. לחיצה כפולה בוחרת את כל השורות החיצוניות או הפנימיות; לחיצה משולשת בוחרת או מנקה את כל השורות.
+Click to pin the object relative to the page edge.	לחץ כדי לנעוץ את האובייקט ביחס לקצה העמוד.
+Clip to Frame	חתוך למסגרת
+Clipping Path	נתיב גזירה
+Clipping Path Options…	אפשרויות נתיב חיתוך…
+Clipping Path…	נתיב גזירה…
+Close	סגור
+Close Book	סגור ספר
+Close Library	סגור ספרייה
+Close Other Panels in Group	סגור לוחות אחרים בקבוצה
+Close Panel	סגור לוח
+Close Path	סגור נתיב
+Close Tab Group	סגור קבוצת כרטיסיות
+Close Window	סגור חלון
+Close panel window	סגור חלון פאנל
+Closed Path	נתיב סגור
+Col ←	עמודה ←
+Col →	עמודה →
+Collapse to Icons	כווץ לסמלים
+Collect	אסוף
+Collect objects with the Content Collector (B); place them with the Content Placer.	אסוף אובייקטים עם איסוף התוכן (B); הטמע אותם עם מטמיע התוכן.
+Color	צבע
+Color Blindness – Deuteranopia	עיוורון צבעים – דאוטרנופיה
+Color Blindness – Protanopia	עיוורון צבעים – פרוטנופיה
+Color Group Options	אפשרויות קבוצת צבעים
+Color Group Options…	אפשרויות קבוצת צבעים…
+Color Mode	מצב צבע
+Color Mode:	מצב צבע:
+Color Picker	בוחר צבעים
+Color Settings	הגדרות צבע
+Color Settings…	הגדרות צבע…
+Color Theme	ערכת צבעים
+Color Theme Tool	כלי ערכת צבעים
+Color Theme:	ערכת צבעים:
+Color Theme…	ערכת צבעים…
+Color Type	סוג צבע
+Color Type:	סוג צבע:
+Color font	גופן צבע
+Color spectrum	ספקטרום צבעים
+Color:	צבע:
+Colors and Inks	צבעים ודיו
+Colors and Inks: {process} process, {spot} spot	צבעים ודיו: תהליך {process}, ספוט {spot}
+Colour	צבע
+Colour Picker	בוחר צבעים
+Column	עמודה
+Column Break	מעבר עמודה
+Column Gutter	רווח עמודות
+Column Rules	קווי עמודות
+Column Separator	מפריד עמודות
+Column Width	רוחב עמודה
+Column gutter	רווח עמודות
+Column spacing	מרווח בין עמודות
+Column width	רוחב עמודה
+Columns	עמודות
+Columns first	עמודות קודם
+Columns kind	סוג עמודות
+Columns:	עמודות:
+Comb	מסרק
+Combo Box	תיבה משולבת
+Comma	פסיק
+Command	פקודה
+Command for {item}	פקודה עבור {item}
+Commands	פקודות
+Commercial Printing	הדפסה מסחרית
+Commit Preview	אשר תצוגה מקדימה
+Commits	התחייבויות
+Community	קהילה
+Community & Project Links	קישורים לקהילה ולפרויקט
+Company	חברה
+Company:	חברה:
+Composer	מעצב
+Composer:	מרכיב:
+Composition	עימוד
+Compress Images	כווץ תמונות
+Compress images	כווץ תמונות
+Compression	דחיסה
+Condition Options…	אפשרויות תנאי…
+Conditional Text	טקסט מותנה
+Conditions	תנאים
+Conflicts	התנגשויות
+Constrain proportions	שמור על פרופורציות
+Constrain proportions for width and height	שמור על פרופורציות לרוחב ולגובה
+Contact:	איש קשר:
+Container	מיכל
+Content	תוכן
+Content Collector Tool	כלי איסוף תוכן
+Content Fitting	התאמת תוכן
+Content Placer Tool	כלי מיקום תוכן
+Content:	תוכן:
+Context:	הקשר:
+Contextual Alternates	חלופות הקשריות
+Contextual Task Bar	סרגל משימות הקשרי
+Continue	המשך
+Continue Numbering	המשך מספור
+Continue across stories	המשך בין סיפורים
+Continue from Previous Number	המשך ממספר קודם
+Contributors	תורמים
+Control	בקרה
+Controlled by Parent	נשלט על ידי האב
+Convert Bullets and Numbering to Text	המר תבליטים ומספור לטקסט
+Convert Cell Type	המר סוג תא
+Convert Cell to Graphic Cell	המר תא לתא גרפי
+Convert Cell to Graphic Cell…	המר תא לתא גרפי…
+Convert Cell to Text Cell	המר תא לתא טקסט
+Convert Color	המר צבע
+Convert Direction Point	המר נקודת כיוון
+Convert Direction Point Tool	כלי המר נקודת כיוון
+Convert Note to Text	המר הערה לטקסט
+Convert Point	המר נקודה
+Convert Point:	המר נקודה:
+Convert Points	המר נקודות
+Convert Rows	המר שורות
+Convert Selection to Multi-State Object	המר בחירה לאובייקט רב-מצבי
+Convert Shape	המר צורה
+Convert Shape:	המר צורה:
+Convert Table to Text	המר טבלה לטקסט
+Convert Table to Text…	המר טבלה לטקסט…
+Convert Text to Table	המרת טקסט לטבלה
+Convert Text to Table…	המרת טקסט לטבלה…
+Convert Variable to Text	המר משתנה לטקסט
+Convert to Button	המר לכפתור
+Convert to Flex Layout	המר לפריסה גמישה
+Convert to Form Field	המר לשדה טופס
+Convert to Liquid Guide	המר למדריך נוזלי
+Convert to Note	המר להערה
+Convert to Object	המר לאובייקט
+Convert to Text	המר לטקסט
+Conveyor	מסוע
+Copies	עותקים
+Copies:	עותקים:
+Copy	העתק
+Copy Link(s	העתק קישור/ים (
+Copy Link(s) To…	העתק קישור/ים אל…
+Copy Report	העתק דוח
+Copyright Symbol	סמל זכויות יוצרים
+Corner	פינה
+Corner Options	אפשרויות פינה
+Corner Options…	אפשרויות פינה…
+Corner Shape	צורת פינה
+Corner Size	גודל פינה
+Corner Size and Shape	גודל וצורת פינה
+Corner Size and Shape:	גודל וצורת פינה:
+Corners	פינות
+Corners:	פינות:
+Couldn't write recovery data: {error}	לא ניתן לכתוב נתוני שחזור: {error}
+Count	ספירה
+Count:	ספירה:
+Cover	כיסוי
+Cover Image:	תמונת שער:
+Cover image	תמונת שער
+Create	צור
+Create Alternate Layout	צור פריסה חלופית
+Create Alternate Layout…	צור פריסה חלופית…
+Create Flex Layout	צור פריסה גמישה
+Create Frame	צור מסגרת
+Create Guides	צור מדריכים
+Create Guides…	צור מדריכים…
+Create Line	צור קו
+Create Links When Placing Text Files	צור קישורים בעת הטמעת קובצי טקסט
+Create Merged Document…	צור מסמך ממוזג…
+Create New Layer	צור שכבה חדשה
+Create New Style from Selection	צור סגנון חדש מהבחירה
+Create Outlines	צור מתארים
+Create PDF Bookmarks	צור סימניות ל-PDF
+Create Path	צור נתיב
+Create Printing Instructions	צור הוראות הדפסה
+Create Table	צור טבלה
+Create Table…	צור טבלה…
+Create as a grid	צור כרשת
+Create new page	צור עמוד חדש
+Create new style	צור סגנון חדש
+Crop	חיתוך
+Crop Amount	כמות חיתוך
+Crop Marks	סימני חיתוך
+Crop to:	חתוך ל:
+Cross-Reference Format	עיצוב הפניה צולבת
+Cross-Reference Formats	עיצובי הפניות צולבות
+Cross-References	הפניות צולבות
+Ctrl	Ctrl
+Current Page Number	מספר העמוד הנוכחי
+Current shortcuts	קיצורי מקלדת נוכחיים
+Current shortcuts:	קיצורי מקלדת נוכחיים:
+Currently Rendered With	מוצג כעת באמצעות
+Currently assigned to:	מוקצה כרגע ל:
+Cursor Key:	מקש סמן:
+Curved	מעוקל
+Custom	מותאם אישית
+Custom Page Size…	גודל עמוד מותאם אישית…
+Custom Tracking/Kerning	מעקב/קרנינג מותאם אישית
+Cut	גזור
+Cyan	ציאן
+Czech	צ'כית
+Danish	דנית
+Dark	כהה
+Dark Green	ירוק כהה
+Dashed	מקווקו
+Data Fields	שדות נתונים
+Data Merge	מיזוג נתונים
+Data Merge Fields	שדות מיזוג נתונים
+Data Merge Options	אפשרויות מיזוג נתונים
+Decorative	דקורטיבי
+Decrease Point Size	הקטן גודל נקודה
+Default	ברירת מחדל
+Default Figure Style	סגנון ספרות ברירת מחדל
+Default Fill and Stroke	מילוי וקו מתאר ברירת מחדל
+Default Fill and Stroke (D)	מילוי וקו מתאר ברירת מחדל (D)
+Default Rules	כללי ברירת מחדל
+Default View:	תצוגת ברירת מחדל:
+Default: {chord}	ברירת מחדל: {chord}
+Define Cross-Reference Format	הגדר עיצוב הפניה צולבת
+Define Cross-Reference Format…	הגדר עיצוב הפניה צולבת…
+Define Lists	הגדר רשימות
+Define Lists…	הגדר רשימות…
+Define Text Variable	הגדר משתנה טקסט
+Define Text Variable…	הגדר משתנה טקסט…
+Definition	הגדרה
+Delete	מחק
+Delete All Guides on Spread	מחק את כל המדריכים בפריסה
+Delete Alternate Layout	מחק פריסה חלופית
+Delete Anchor Point	מחק נקודת עוגן
+Delete Anchor Point Tool	כלי מחיקת נקודת עוגן
+Delete Article	מחק מאמר
+Delete Bookmark	מחיקת סימנייה
+Delete Character Style	מחק סגנון תווים
+Delete Character Style…	מחק סגנון תו…
+Delete Column	מחק עמודה
+Delete Condition	מחק תנאי
+Delete DTD	מחק DTD
+Delete Document Preset	מחק הגדרה מוגדרת מראש למסמך
+Delete Endnote	מחק הערת סיום
+Delete Export Preset	מחק הגדרה מוגדרת מראש לייצוא
+Delete Footnote	מחק הערת שוליים
+Delete Guide	מחק מדריך
+Delete Hyperlink	מחק היפר-קישור
+Delete Item	מחק פריט
+Delete Layer	מחק שכבה
+Delete List	מחק רשימה
+Delete Note	מחק הערה
+Delete Page	מחק עמוד
+Delete Pages	מחק עמודים
+Delete Paragraph Style	מחק סגנון פסקה
+Delete Paragraph Style…	מחק סגנון פסקה…
+Delete Parent	מחק אב
+Delete Point(s)	מחק נקודה/ות
+Delete Points	מחק נקודות
+Delete Preset	מחק הגדרה מוגדרת מראש
+Delete Row	מחק שורה
+Delete Spread	מחק פריסה
+Delete Stroke Style	מחק סגנון קו
+Delete Surrounding Text	מחק את הטקסט שמסביב
+Delete Swatch	מחק דגימת צבע
+Delete Tab	מחק כרטיסייה
+Delete Table	מחיקת טבלה
+Delete Tag	מחק תג
+Delete Text	מחק טקסט
+Delete Text Variable	מחק משתנה טקסט
+Delete Type from Path	מחק סוג מנתיב
+Delete Unused Layers	מחק שכבות לא בשימוש
+Delete Workspace	מחק סביבת עבודה
+Delete Workspace…	מחק סביבת עבודה…
+Delete selected pages	מחק את העמודים הנבחרים
+Delete the character style "{name}"?	למחוק את סגנון התו "{name}"?
+Delete the paragraph style "{name}"?	למחוק את סגנון הפסקה "{name}"?
+Delete the set “{set}”?	למחוק את הסט “{set}”?
+Deleted	נמחק
+Depth:	עומק:
+Descent	ירידה
+Deselect All	בטל בחירה בהכול
+Deselect Guides	בטל בחירת מדריכים
+Desired	רצוי
+Desktop Printing	הדפסה שולחנית
+Detach All Objects from Parent	נתק את כל האובייקטים מהאב
+Detail pane size	גודל חלונית פירוט
+Detect Edges	זהה קצוות
+Dialog	תיבת דו-שיח
+Dictionary	מילון
+Differs from this document	שונה ממסמך זה
+Diffused	מפוזר
+Digital Publishing	הוצאה לאור דיגיטלית
+Digits	ספרות
+Digits:	ספרות:
+Dimensions Include Stroke Weight	מידות כוללות משקל קו
+Dir	תיקייה
+Direct Selection Tool	כלי בחירה ישירה
+Direction	כיוון
+Directional Feather	נוצה כיוונית
+Discretionary Hyphen	מקף רשותי
+Discretionary Ligatures	ליגטורות רשותיות
+Dismiss	ביטול
+Display All Blacks Accurately	הצג את כל השחורים במדויק
+Display All Blacks as Rich Black	הצג את כל השחורים כשחור עשיר
+Display Border if Paragraph Splits Across Frames/Columns	הצג מסגרת אם הפסקה מתפצלת בין מסגרות/עמודות
+Display Performance	ביצועי תצוגה
+Display name	שם תצוגה
+Dissolve	התמוססות
+Distance	מרחק
+Distance from Parent:	מרחק מהאב:
+Distance:	מרחק:
+Distribute	פזר
+Distribute Columns Evenly	פזר עמודות באופן שווה
+Distribute Rows Evenly	חלק שורות באופן שווה
+Distribute ↔	פזר ↔
+Distribute ↕	פזר ↕
+Do Not Align to Baseline Grid	אל תיישר לרשת קו הבסיס
+Do not Print or Export	אל תדפיס או תייצא
+Dock Panel	עגן פאנל
+Dock panel	עגן לוח
+Document	מסמך
+Document CMYK	CMYK מסמך
+Document Chapter Numbering	מספור פרקי מסמך
+Document Endnote Options	אפשרויות הערות סיום של המסמך
+Document Endnote Options…	אפשרויות הערות סיום של המסמך…
+Document Footnote Options	אפשרויות הערות שוליים של המסמך
+Document Footnote Options...	אפשרויות הערת שוליים של המסמך...
+Document Footnote Options…	אפשרויות הערות שוליים של המסמך…
+Document Grid	רשת מסמך
+Document Name	שם המסמך
+Document Preferences	העדפות מסמך
+Document Presets	הגדרות מוגדרות מראש למסמך
+Document RGB	RGB מסמך
+Document Recovery Data	נתוני שחזור מסמך
+Document Setup	הגדרות מסמך
+Document Setup…	הגדרות מסמך…
+Document…	מסמך…
+Don't Save	אל תשמור
+Don't show again	אל תציג שוב
+Done	סיום
+Dotted	מנוקד
+Double Circle	עיגול כפול
+Double Column	עמודה כפולה
+Double Left Quotation Marks	גרשיים כפולים שמאליים
+Double Right Quotation Marks	גרשיים כפולים ימניים
+Drag Rows or Columns	גרור שורות או עמודות
+Draw Missing Glyphs from Fallback Fonts	צייר גליפים חסרים מגופני גיבוי
+Drop Cap Number of Lines	מספר שורות לאות גדולה
+Drop Cap One or More Characters	תווים לאות גדולה (אחד או יותר)
+Drop Caps	אותיות גדולות
+Drop Caps and Nested Styles	אותיות גדולות וסגנונות מקוננים
+Drop Caps and Nested Styles…	אותיות גדולות וסגנונות מקוננים…
+Drop Chars	תווי אותיות גדולות
+Drop Lines	שורות אותיות גדולות
+Drop Shadow	צל הטלה
+Drop a Pliego, IDML or PDF file anywhere to open it.	גרור קובץ Pliego, IDML או PDF לכל מקום כדי לפתוח אותו.
+Dry run	הרצה יבשה
+Duplicate	שכפל
+Duplicate Alternate Layout	שכפל פריסה חלופית
+Duplicate Parent Spread	שכפל פריסת אב
+Duplicate Spread	שכפל פריסה
+Duplicate Spread at End of Document	שכפל פריסה בסוף המסמך
+Duplicate version	שכפל גרסה
+Dutch: 2005 Reform	הולנדית: רפורמת 2005
+Dynamic Spelling	איות דינמי
+EPUB Export Options	אפשרויות ייצוא EPUB
+EPUB Split Document	פיצול מסמך EPUB
+EPUB and HTML	EPUB ו-HTML
+Edge	קצה
+Edit	עריכה
+Edit "{name}"…	ערוך "{name}"…
+Edit Endnote	ערוך הערת סיום
+Edit Note	ערוך הערה
+Edit Page	ערוך עמוד
+Edit Parents	ערוך אבות
+Edit Story	ערוך סיפור
+Edit in Story Editor	ערוך בעורך הסיפורים
+Edit page size	ערוך גודל עמוד
+Edit the gradient's stops in the Gradient panel.	ערוך את עצירות מעבר הצבע בלוח מעבר הצבע.
+Edit/Interface Language	עריכה/שפת הממשק
+Edit/Spelling	עריכה/איות
+Edit/Transparency Blend Space	עריכה/מרחב מיזוג שקיפות
+Edit/Transparency Flattener Presets	עריכה/הגדרות מוגדרות מראש לשטוח שקיפות
+Editorial	מערכת
+Effects	אפקטים
+Effects: Drop Shadow	אפקטים: צל הטלה
+Effects…	אפקטים…
+Ellipse	אליפסה
+Ellipse Frame Tool	כלי מסגרת אליפסה
+Ellipse Tool	כלי אליפסה
+Ellipsis	שלוש נקודות
+Em Box Bottom	תחתית תיבת Em
+Em Box Bottom/Left	תחתית/שמאל של תיבת Em
+Em Box Center	מרכז תיבת Em
+Em Box Center (Down)	מרכז תיבת Em (למטה)
+Em Box Height	גובה תיבת Em
+Em Box Top	ראש תיבת Em
+Em Box Top/Right	עליון/ימין של תיבת Em
+Em Dash	מקף ארוך
+Em Space	רווח Em
+Email	דוא"ל
+Email Address:	כתובת דוא"ל:
+Email:	דוא"ל:
+Embed	הטמע
+Embed Link	הטמע קישור
+Embed fonts	הטמע גופנים
+Embedded	מוטמע
+Embedded images: {embedded}	תמונות מוטמעות: {embedded}
+En Dash	מקף בינוני
+En Space	רווח En
+Enable Autocorrect	אפשר תיקון אוטומטי
+Enable Dynamic Spelling (underline misspelled words)	אפשר איות דינמי (מסמן מילים שגויות בקו תחתון)
+End	סוף
+End Opacity:	אטימות בסוף:
+End:	סוף:
+Endnotes	הערות סיום
+English: Canadian	אנגלית: קנדית
+English: UK	אנגלית: בריטית
+English: USA	אנגלית: אמריקאית
+Entire Pasteboard	כל לוח העבודה
+Entire Publication	כל הפרסום
+Entry Style:	סגנון רשומה:
+Equal Aki	Equal Aki
+Equal fixed heights for the selected rows; cell text may become overset.	גבהים קבועים שווים לשורות הנבחרות; טקסט התא עלול לעבור את הגבול.
+Erase	מחק
+Erase Tool	כלי מחיקה
+Esperanto	אספרנטו
+Essentials	בסיסי
+Essentials Classic	Essentials Classic
+Even Page Break	מעבר עמוד זוגי
+Exactly	בדיוק
+Exclude Overlap	החרג חפיפה
+Expand	הרחב
+Expand Panels	הרחב פאנלים
+Export	ייצוא
+Export Book to PDF…	ייצא ספר ל-PDF…
+Export EPUB	ייצוא EPUB
+Export EPUB (Fixed Layout	ייצוא EPUB (פריסה קבועה
+Export EPUB (Fixed Layout)	ייצוא EPUB (פריסה קבועה)
+Export EPUB (Fixed Layout)…	ייצוא EPUB (פריסה קבועה)…
+Export EPUB (Reflowable	ייצוא EPUB (זורם
+Export EPUB (Reflowable)	ייצוא EPUB (זורם)
+Export EPUB (Reflowable)…	ייצוא EPUB (זורם)…
+Export EPUB…	ייצוא EPUB…
+Export HTML	ייצוא HTML
+Export HTML…	ייצוא HTML…
+Export IDML	ייצוא IDML
+Export IDML…	ייצוא IDML…
+Export Layouts and Versions	ייצוא פריסות וגרסאות
+Export Layouts and Versions…	ייצוא פריסות וגרסאות…
+Export Layout…	ייצוא פריסה…
+Export PDF	ייצוא PDF
+Export PDF (Interactive)	ייצוא PDF (אינטראקטיבי)
+Export PDF (Interactive)…	ייצוא PDF (אינטראקטיבי)…
+Export PDF…	ייצוא ל-PDF…
+Export Page as PNG	ייצוא עמוד כ-PNG
+Export Page as PNG…	ייצוא עמוד כ-PNG…
+Export PowerPoint…	ייצוא PowerPoint…
+Export Presets	ייצוא ערכות קבועות מראש
+Export Selection as Snippet	ייצא בחירה כקטע
+Export Tagging	ייצוא תיוג
+Export Text	ייצוא טקסט
+Export Text…	ייצוא טקסט…
+Export XML	ייצוא XML
+Export XML…	ייצוא ל-XML…
+Export a PDF, IDML or package to share — no cloud account needed.	ייצא PDF, IDML או חבילה לשיתוף — אין צורך בחשבון ענן.
+Export to Folder	ייצוא לתיקייה
+Exported {n} files	יוצאו {n} קבצים
+Export…	ייצוא…
+Extend Text Selection	הרחב בחירת טקסט
+Extension	סיומת
+Extra Large	גדול מאוד
+Extra Small	קטן מאוד
+Extract Color Theme	חלץ ערכת צבעים
+Extras	תוספות
+Eyedropper Tool	כלי טפטפת
+Eyedropper: drag it onto the page	טיפת צבע: גרור אותה אל העמוד
+Facing Pages	עמודים מול עמודים
+Facing pages	עמודים מול עמודים
+Fade	דהייה
+Family	משפחה
+Fancy	מעוטר
+Farsi	פרסית
+Fast	מהיר
+Fast Display	תצוגה מהירה
+Favorites	מועדפים
+Fax:	פקס:
+Feather Width:	רוחב נוצה:
+Feather Widths	רוחבי נוצה
+Fewer Hyphens	פחות מקפים
+Fewer Options	אפשרויות פחות
+Figure Space	רווח ספרות
+Figure Style:	סגנון ספרות:
+File	קובץ
+File Handling	טיפול בקבצים
+File Info	מידע על הקובץ
+File Info…	מידע על הקובץ…
+File/Export	קובץ/ייצוא
+Files to export: {n}	קבצים לייצוא: {n}
+Fill	מילוי
+Fill (X)	מילוי (X)
+Fill Frame Proportionally	מלא מסגרת ביחס
+Fill proportionally	מלא ביחס
+Fill with Placeholder Text	מלא בטקסט מציין מקום
+Filter:	סינון:
+Filters:	מסננים:
+Find	חיפוש
+Find All	חפש הכול
+Find Format Settings	הגדרות עיצוב לחיפוש
+Find Format:	עיצוב לחיפוש:
+Find Next	חפש הבא
+Find Object	מצא אובייקט
+Find What	חפש מה
+Find by Script Label	מצא לפי תווית כתב
+Find fill:	מילוי חיפוש:
+Find what:	חפש:
+Find/Change	חיפוש/החלפה
+Find/Change…	חיפוש/החלפה…
+Find/Replace Font	חפש/החלף גופן
+Find/Replace Font…	חפש/החלף גופן…
+Finnish	פינית
+First	ראשון
+First Baseline	קו בסיס ראשון
+First Line Indent:	הזחת שורה ראשונה:
+First Line Left Indent	הזחה שמאלית של שורה ראשונה
+First Object Above	האובייקט הראשון מעל
+First Page	עמוד ראשון
+First Spread	פריסה ראשונה
+First baseline	קו בסיס ראשון
+First baseline min	מינימום קו בסיס ראשון
+First commit	התחייבות ראשונה
+Fisheye	עין דג (Fisheye)
+Fit Content Proportionally	התאם תוכן ביחס
+Fit Content to Frame	התאם תוכן למסגרת
+Fit Frame to Content	התאם מסגרת לתוכן
+Fit Guides to:	התאם מדריכים ל:
+Fit Page in Window	התאם עמוד לחלון
+Fit Selection in Window	התאם בחירה לחלון
+Fit Spread in Window	התאם פריסה לחלון
+Fit Text	התאם טקסט
+Fit content to frame	התאם תוכן למסגרת
+Fit frame height to text	התאם גובה מסגרת לטקסט
+Fit proportionally	התאם ביחס
+Fit to	התאם ל
+Fit to Width	התאם לרוחב
+Fitting	התאמה
+Fitting:	התאמה:
+Fixed	קבוע
+Fixed Keys	מקשים קבועים
+Fixed Number	מספר קבוע
+Fixed Width	רוחב קבוע
+Fixed layout	פריסה קבועה
+Flatten	שטח
+Flattener Preview	תצוגה מקדימה של שיטוח
+Flattener preset	הגדרה מוגדרת מראש לשטוח
+Flex End	סוף גמיש
+Flex Layout	פריסה גמישה
+Flex Layout Options	אפשרויות פריסה גמישה
+Flex Start	התחלה גמישה
+Flip	היפוך
+Flip Horizontal	היפוך אופקי
+Flip Vertical	היפוך אנכי
+Float Panel	לוח צף
+Float Tab Group	קבוצת כרטיסיות צפה
+Float panel	הצף לוח
+Flush Space	רווח מיושר
+Folder name	שם תיקייה
+Font	גופן
+Font Family	משפחת גופנים
+Font Family:	משפחת גופנים:
+Font Size	גודל גופן
+Font Size:	גודל גופן:
+Font Style	סגנון גופן
+Font Style:	סגנון גופן:
+Font size	גודל גופן
+Fonts	גופנים
+Fonts in Document	גופנים במסמך
+Fonts in Document: {count}    Missing: {missing}	גופנים במסמך: {count}    חסרים: {missing}
+Fonts: {used} in use, {missing} unavailable	גופנים: {used} בשימוש, {missing} אינם זמינים
+Footer Rows	שורות כותרת תחתונה
+Footnote Formatting	עיצוב הערות שוליים
+Footnote Options	אפשרויות הערת שוליים
+Footnote Reference	הפניה להערת שוליים
+Footnote Reference Number in Text	מספר הערת שוליים בטקסט
+Footnote Text	טקסט הערת שוליים
+Footnotes	הערות שוליים
+Force	כפה
+Forced Line Break	מעבר שורה כפוי
+Form Field	שדה טופס
+Form Field Type	סוג שדה טופס
+Form Fields	שדות טופס
+Format	עיצוב
+Format:	עיצוב:
+Formatting Affects Text	עיצוב משפיע על הטקסט
+Formatting affects container (J)	העיצוב משפיע על המכל (J)
+Formatting affects text (J)	העיצוב משפיע על הטקסט (J)
+Found	נמצא
+Fractions	שברים
+Frame	מסגרת
+Frame Break	שבירת מסגרת
+Frame Edges	קצוות מסגרת
+Frame Fitting	התאמת מסגרת
+Frame Fitting Options	אפשרויות התאמת מסגרת
+Frame Fitting Options…	אפשרויות התאמת מסגרת…
+Free Transform Tool	כלי שינוי צורה חופשי
+French	צרפתית
+French: Canadian	צרפתית: קנדית
+From	מ:
+Full Justify	יישור מלא
+Full screen	מסך מלא
+GREP	GREP
+GREP Style	סגנון GREP
+GREP Styles	סגנונות GREP
+GREP Styles…	סגנונות GREP…
+Gap Color:	צבע רווח:
+Gap Tint:	גוון רווח:
+Gap Tool	כלי רווח
+General	כללי
+Generate Index	צור מפתח
+Generate Index…	צור מפתח…
+Generate Live Caption	צור כיתוב חי
+Generate QR Code	צור קוד QR
+Generate QR Code…	צור קוד QR…
+Generate Static Caption	צור כיתוב סטטי
+Georgian	גאורגית
+German: 2006 Reform	גרמנית: רפורמת 2006
+German: Swiss 2006 Reform	גרמנית: שוויצרית, רפורמת 2006
+Get Cell Stroke	קבל קו תא
+Get Help and Give Feedback…	קבל עזרה ושלח משוב…
+Get Story	קבל סיפור
+Get Table	קבל טבלה
+Get Tabs	קבל כרטיסיות
+Get help, share your layouts and shape what we build next.	קבל עזרה, שתף את הפריסות שלך ועזור לקבוע מה נבנה הבא.
+Global Light	אור גלובלי
+Global Light…	אור גלובלי…
+Glyph Scaling:	שינוי קנה מידה של גליפים:
+Glyphs	גליפים
+Glyphs…	גליפים…
+Go Back	חזור אחורה
+Go Forward	קדימה
+Go To	מעבר אל
+Go To First Page	עבור לעמוד הראשון
+Go To Last Page	עבור לעמוד האחרון
+Go To Link	עבור לקישור
+Go To Next Page	עבור לעמוד הבא
+Go To Page	עבור לעמוד
+Go To Previous Page	עבור לעמוד הקודם
+Go To Source	עבור למקור
+Go To URL	עבור לכתובת URL
+Go to Conflict	מעבר להתנגשות
+Go to Footnote Reference	עבור להפניה להערת שוליים
+Go to Page	עבור לעמוד
+Go to Page…	עבור לעמוד…
+Gold	זהב
+Grab bag	שק מעורב
+Gradient	מעבר צבע
+Gradient Feather	נוצה מעבר צבע
+Gradient Feather Tool	כלי נוצה מעבר צבע
+Gradient Stops	עצירות מעבר צבע
+Gradient Swatch Tool	כלי דגימת מעבר צבע
+Graphic	גרפיקה
+Graphic…	גרפי…
+Gray	אפור
+Greek	יוונית
+Green	ירוק
+Grep	Grep
+Grid Alignment:	יישור לרשת:
+Grid Settings	הגדרות רשת
+Grid view	תצוגת רשת
+Gridify	הפוך לרשת
+Grids	רשתות
+Grids & Guides	רשתות ומדריכים
+Grids in Back	רשתות מאחור
+Group	קבץ
+Group Ruby	קבץ רובי
+Group Tab Group with	קבץ קבוצת כרטיסיות עם
+Group Transparency	שקיפות קבוצה
+Group with	קבץ עם
+Group:	קבוצה:
+Guide-Based	מבוסס מדריך
+Guide-based	מבוסס מדריך
+Guides	מדריכים
+Guides & Pasteboard	מדריכים ולוח עבודה
+Gutter	מרווח כריכה
+Gutter:	מעבר בין עמודים:
+Gyoudori:	Gyoudori:
+H&J Violations	הפרות הברקה ויישור
+H:	ג:
+Hair Space	רווח שיער
+Hand Tool	כלי יד
+Hanging Type:	סוג תלוי:
+Hard Kinsoku	Kinsoku קשיח
+Header Rows	שורות כותרת
+Heading	כותרת
+Heading style	סגנון כותרת
+Hebrew	עברית
+Height	גובה
+Height Only	גובה בלבד
+Height and Width	גובה ורוחב
+Height and width	גובה ורוחב
+Height only	גובה בלבד
+Height:	גובה:
+Help	עזרה
+Hidden	מוסתר
+Hidden Characters	תווים נסתרים
+Hide	הסתר
+Hide Bar	הסתר סרגל
+Hide Guides	הסתר מדריכים
+Hide Menu Item	הסתר פריט תפריט
+Hide Others	הסתר אחרים
+Hide Rulers	הסתר סרגלים
+Hide Styles	הסתר סגנונות
+Hide/Lock Others	הסתר/נעל אחרים
+High Contrast	ניגודיות גבוהה
+High Quality	איכות גבוהה
+High Quality Display	תצוגה באיכות גבוהה
+High Resolution	רזולוציה גבוהה
+Highlight	הדגשה
+Highlight:	הדגשה:
+Hindi	הינדית
+Historical Forms	צורות היסטוריות
+History	היסטוריה
+Home	בית
+Horizontal	אופקי
+Horizontal Gridline Every:	קו רשת אופקי כל:
+Horizontal Kana	קאנה אופקי
+Horizontal Margins:	שוליים אופקיים:
+Horizontal Offset	היסט אופקי
+Horizontal Scale	קנה מידה אופקי
+Horizontal Scale:	קנה מידה אופקי:
+Horizontal Spacing	מרווח אופקי
+Horizontal:	אופקי:
+Hungarian	הונגרית
+Hyperlink Options…	אפשרויות היפר-קישור…
+Hyperlink from the selected text or frames	היפר-קישור מהטקסט או מהמסגרות שנבחרו
+Hyperlinks	היפר-קישורים
+Hyperlinks & Cross-References	היפר-קישורים והפניות צולבות
+Hyperlinks Cross-References	הפניות צולבות להיפר-קישורים
+Hyphen Limit:	הגבלת מקפים:
+Hyphenate	הפרד במקף
+Hyphenate Across Column	הפרד במקף בין עמודות
+Hyphenate Capitalized Words	מיקוף מילים באותיות רישיות
+Hyphenate Last Word	הפרד במקף את המילה האחרונה
+Hyphenation	מיקוף
+Hyphenation Exceptions	חריגים להברקה
+Hyphenation Settings	הגדרות מקפים
+Hyphenation Zone:	אזור מיקוף:
+Hyphenation…	מקפים…
+Hyphens and Dashes	מקפים ומקפים ארוכים
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF תחתון
+ICF Top	ICF עליון
+IT	IT
+Identifier	מזהה
+Idml	Idml
+Ids	מזהים
+Ignore	התעלם
+Ignore Optical Margin	התעלם מהשוליים האופטיים
+Ignore Text Wrap	התעלם מעטיפת טקסט
+Image	תמונה
+Import	ייבוא
+Import File	ייבוא קובץ
+Import InDesign Shortcut Set	ייבא סט קיצורי InDesign
+Import Options	אפשרויות ייבוא
+Import Options: Styles	אפשרויות ייבוא: סגנונות
+Import Warnings	אזהרות ייבוא
+Import XML	ייבוא XML
+Import XML…	ייבוא XML…
+Import as New Set	ייבא כסט חדש
+Import cancelled: the originating document has closed	הייבוא בוטל: המסמך המקורי נסגר
+Import “{set}”	ייבא “{set}”
+Imported	יובא
+Imported as “{set}”	יובא בשם “{set}”
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	יובאו {count} קיצורי מקלדת מ-“{set}”; {unmatched} פריטים לא הותאמו, {unreadable} לא קריאים.
+Import…	ייבוא…
+In Next Column	בעמודה הבאה
+In Next Frame	במסגרת הבאה
+In justified Arabic text	בטקסט ערבי מיושר
+Inches	אינצ'ים
+Inches Decimal	אינצ'ים עשרוניים
+Include Bleed	כלול דימום
+Include IDML	כלול IDML
+Include PDF (Print)	כלול PDF (הדפסה)
+Include Paragraph Styles:	כלול סגנונות פסקה:
+Include Prefix when Numbering Pages	כלול קידומת במספור עמודים
+Include Roman Characters	כלול תווים רומיים
+Include Stroke Weight	כלול משקל קו
+Include document bleed	כלול דימום של המסמך
+Include inside edges	כלול קצוות פנימיים
+Include prefix	כלול קידומת
+Include when exporting	כלול בעת ייצוא
+Includes work by other open-source authors (see NOTICE).	כולל עבודה של מחברי קוד פתוח אחרים (ראה NOTICE).
+Increase Point Size	הגדל גודל נקודה
+Increment Every:	הגדל כל:
+Indent	הזחה
+Indent to Here	הזחה עד כאן
+Indents and Spacing	כניסות וריווח
+Index	אינדקס
+Index Page References	הפניות לעמודים באינדקס
+Info	מידע
+Ink Limit	הגבלת דיו
+Ink Limit 300%	הגבלת דיו 300%
+Ink Manager	מנהל דיו
+Inner Glow	זוהר פנימי
+Inner Shadow	צל פנימי
+Insert	הוספה
+Insert Anchored Object	הוסף אובייקט מעוגן
+Insert Anchored Object…	הוסף אובייקט מעוגן…
+Insert Break Character	הוסף תו מעבר
+Insert Column	הוסף עמודה
+Insert Column Left	הוסף עמודה משמאל
+Insert Column Right	הוסף עמודה מימין
+Insert Column Rule	הוסף קו עמודה
+Insert Cross-Reference	הוסף הפניה צולבת
+Insert Cross-Reference…	הוסף הפניה צולבת…
+Insert Endnote	הוספת הערת סיום
+Insert Field	הוסף שדה
+Insert Footnote	הוספת הערת שוליים
+Insert Kashidas:	הוסף כשידות:
+Insert Math Expression	הוסף ביטוי מתמטי
+Insert Math Expression…	הוסף ביטוי מתמטי…
+Insert Page	הוסף עמוד
+Insert Page After	הוסף עמוד אחרי
+Insert Pages	הוסף עמודים
+Insert Pages…	הוסף עמודים…
+Insert Row	הוסף שורה
+Insert Row Above	הוסף שורה מעל
+Insert Row Below	הוסף שורה מתחת
+Insert Special Character	הוסף תו מיוחד
+Insert Table…	הוספת טבלה…
+Insert Variable	הוסף משתנה
+Insert White Space	הוסף רווח לבן
+Insert field	הוסף שדה
+Insert:	הוסף:
+Inset	מרווח פנימי
+Inset Spacing	מרווח פנימי
+Inset spacing	מרווח פנימי
+Inside	בפנים
+Inside Gutter:	שוליים פנימיים:
+Inside:	פנימי:
+Inspect Document	בדיקת מסמך
+Installed	מותקן
+Instructions	הוראות
+Instructions:	הוראות:
+Intent	כוונה (Intent)
+Intent:	כוונה:
+Interactive	אינטראקטיבי
+Interactive for PDF	אינטראקטיבי ל-PDF
+Interface	ממשק
+Interface Color Theme	ערכת צבעים של הממשק
+Interface Language	שפת הממשק
+Internet Standard RGB (sRGB)	RGB סטנדרטי לאינטרנט (sRGB)
+Intersect	חיתוך
+Invalid panel layout; restored the default dock	פריסת פאנלים לא תקינה; העוגן ברירת המחדל שוחזר
+Invalid value	ערך לא תקין
+Inverse Rounded	מעוגל הפוך
+Inverse Rounded Rectangle	מלבן מעוגל הפוך
+Invert	הפוך צבעים
+Inward	פנימה
+Isolate Blending	בידוד מיזוג
+Italian	איטלקית
+Italic	נטוי
+Japanese	יפנית
+Japanese Composition Settings	הגדרות הרכבה יפנית
+Join	חיבור
+Join Path	חבר נתיב
+Join our Discord	הצטרפות ל־Discord שלנו
+Join the Nodalia Discord	הצטרף ל-Discord של Nodalia
+Join the Nodalia Discord…	הצטרף ל-Discord של Nodalia…
+Join the Nodalia community	הצטרף לקהילת Nodalia
+Join the community	הצטרף לקהילה
+Join:	חיבור:
+Jumbo	ענק
+Jump Object	אובייקט קפיצה
+Jump to Next Column	קפוץ לעמודה הבאה
+Justification	יישור
+Justification Alternates	חלופות יישור
+Justification…	יישור מלא…
+Justify	יישור לשני הצדדים
+Justify Left	יישור לשמאל
+Justify all lines	יישור מלא לכל השורות
+Justify with last line aligned center	יישור מלא עם השורה האחרונה ממורכזת
+Justify with last line aligned left	יישור מלא עם השורה האחרונה מיושרת לשמאל
+Justify with last line aligned right	יישור מלא עם השורה האחרונה מיושרת לימין
+Kanji	קאנג'י
+Keep Both	שמור שניהם
+Keep In Frame	שמור במסגרת
+Keep Lines Together	שמירת שורות יחד
+Keep Options	אפשרויות שמירה
+Keep Options…	אפשרויות שמירה…
+Keep Violations	שמור הפרות
+Keep the banner on screen	השאר את הבאנר על המסך
+Keep with Next:	שמור עם הבא:
+Keep within column	שמור בתוך העמודה
+Kenten	Kenten
+Kenten Color	צבע Kenten
+Kenten Settings	הגדרות Kenten
+Kenten Type:	סוג Kenten:
+Kerning	קרנינג
+Kerning/Tracking Step	שלב קרנינג/מעקב
+Kerning/Tracking:	קרנינג/מעקב:
+Kerning:	קרנינג:
+Key Object	אובייקט מפתח
+Key: {key}	מקש: {key}
+Keyboard	מקלדת
+Keyboard Increments	הגדלות במקלדת
+Keyboard Shortcuts	קיצורי מקלדת
+Keyboard Shortcuts (JSON)	קיצורי מקלדת (JSON)
+Keyboard Shortcuts…	קיצורי מקלדת…
+Keyboard: US	מקלדת: ארה"ב
+Keyboard: US (macOS)	מקלדת: US (macOS)
+Kind	סוג
+Kind:	סוג:
+Kinsoku Set:	קבוצת Kinsoku:
+Kinsoku Type:	סוג Kinsoku:
+Knockout Group	קבוצת Knockout
+Korean	קוריאנית
+Korean Kinsoku	Kinsoku קוריאנית
+Korean Line Breaks:	שבירות שורה בקוריאנית:
+Lab	Lab
+Lab Color Space View	תצוגת מרחב צבע Lab
+Label	תווית
+Landscape	לרוחב
+Language	שפה
+Language:	שפה:
+Large	גדול
+Large Sample Text Size	גודל טקסט לדוגמה גדול
+Last	אחרון
+Last Line Right Indent	הזחה ימנית של שורה אחרונה
+Last Object Below	האובייקט האחרון מתחת
+Last Page	עמוד אחרון
+Last Spread	פריסה אחרונה
+Last commit	התחייבות אחרונה
+Latex	LaTeX
+Layer Options	אפשרויות שכבה
+Layer Options for "{name}"…	אפשרויות שכבה עבור "{name}"…
+Layer Options…	אפשרויות שכבה…
+Layers	שכבות
+Layout	פריסה
+Layout Options	אפשרויות פריסה
+Layout page	עמוד פריסה
+Layout/Index	פריסה/מפתח
+Layout/Pages	פריסה/עמודים
+Layouts:	פריסות:
+Layout…	פריסה…
+Leader:	מוביל:
+Leading	מרווח שורות
+Leading Model:	מודל מרווח שורות:
+Leading:	מרווח שורות:
+Learn	למד
+Left	שמאל
+Left Indent	הזחה שמאלית
+Left Indent:	הזחה שמאלית:
+Left to Right	משמאל לימין
+Left-aligned tab	כרטיסייה מיושרת לשמאל
+Left/Right Position:	מיקום שמאל/ימין:
+Left/Top	שמאל/עליון
+Left:	שמאל:
+Legacy Macintosh RGB	RGB ישן של Macintosh
+Legal	Legal
+Letter	אות
+Letter - Half	Letter - חצי
+Letter Spacing:	מרווח בין אותיות:
+Level:	רמה:
+Library	ספרייה
+Library Contents	תוכן הספרייה
+Library Items	פריטי ספרייה
+Ligatures	ליגטורות
+Light	בהיר
+Light Blue	כחול בהיר
+Limit	הגבלה
+Line	קו
+Line Break Options	אפשרויות שבירת שורה
+Line Spacing:	מרווח שורות:
+Line Tool	כלי קו
+Line breaks	שבירות שורה
+Line delta	שינוי שורות
+Linear	לינארי
+Lines +/−	שורות +/−
+Lines added	שורות שנוספו
+Lines deleted	שורות שנמחקו
+Lines:	שורות:
+Link To:	קשר אל:
+Link images	קשר תמונות
+Linked Stories	סיפורים מקושרים
+Links	קישורים
+Links and Images	קישורים ותמונות
+Links and Images: {found} linked, {modified} changed, {missing} not found	קישורים ותמונות: {found} מקושרים, {modified} שונו, {missing} לא נמצאו
+Liquid Layout	פריסה נוזלית
+Liquid Page Rule	כלל פריסה נוזלית לעמוד
+Liquid Page Rule:	כלל עמוד נוזלי:
+Liquid guides	מדריכים נוזליים
+List Box	תיבת רשימה
+List Composite Fonts	רשום גופנים מורכבים
+List Documents	רשום מסמכים
+List Styles	רשום סגנונות
+List Styles in File	סגנונות רשימה בקובץ
+List Tools	רשום כלים
+List Type:	סוג רשימה:
+List view	תצוגת רשימה
+List:	רשימה:
+Load All Text Styles…	טען את כל סגנונות הטקסט…
+Load Character Styles…	טען סגנונות תו…
+Load DTD	טען DTD
+Load DTD…	טען DTD…
+Load Paragraph Styles…	טען סגנונות פסקה…
+Load Place Cursor	טען סמן מיקום
+Load Profile…	טען פרופיל…
+Load Styles	טען סגנונות
+Load Styles…	טען סגנונות…
+Load Swatches	טען דגימות צבע
+Load Swatches…	טען דגימות צבע…
+Load cursor	סמן טעינה
+Loading fonts…	טוען גופנים…
+Load…	טען…
+Localized Forms	צורות מותאמות לשפה
+Location:	מיקום:
+Lock	נעל
+Lock Column Guides	נעל מדריכי עמודות
+Lock Guides	נעל מדריכים
+Lock Layer	נעל שכבה
+Lock Others	נעל אחרים
+Lock Workspace	נעל סביבת עבודה
+Lock Zero Point	נעל נקודת אפס
+Loop	לולאה
+Low Resolution	רזולוציה נמוכה
+Magenta	מג'נטה
+Magnification:	הגדלה:
+Main Menu	תפריט ראשי
+Make Compound	צור מורכב
+Make Compound Path	צור נתיב מורכב
+Make all settings the same	הפוך את כל ההגדרות לזהות
+Map Styles to Tags	מפה סגנונות לתגים
+Margins	שוליים
+Margins and Columns	שוליים ועמודות
+Margins and Columns…	שוליים ועמודות…
+Margins:	שוליים:
+Mark Positioning	מיקום סימנים
+Marker	סמן
+Markers	סמנים
+Marks	סימנים
+Marks and Bleeds	סימנים וגלישות
+Matched without change	הותאם ללא שינוי
+Math Expression SVG	ביטוי מתמטי SVG
+Maximize	הגדל
+Maximize Frame	הגדל מסגרת
+Maximize/Restore Window	הגדל/שחזר חלון
+Maximum	מקסימום
+Maximum:	מקסימום:
+Measure Tool	כלי מדידה
+Media	מדיה
+Media Options	אפשרויות מדיה
+Medium	בינוני
+Medium Dark	בינוני כהה
+Medium Light	בינוני בהיר
+Medium Resolution	רזולוציה בינונית
+Medium Sample Text Size	גודל טקסט לדוגמה בינוני
+Menu Customization	התאמה אישית של תפריטים
+Menus	תפריטים
+Menus…	תפריטים…
+Merge Cells	מיזוג תאים
+Merge Consecutive Borders and Shading	מזג גבולות והצללות רצופים
+Merge Layers	מזג שכבות
+Merge into Active Layer	מזג לשכבה הפעילה
+Merge options	אפשרויות מיזוג
+Merged PRs	בקשות מיזוג שמוזגו
+Message	הודעה
+Message:	הודעה:
+Metrics	מדדים (Metrics)
+Millimeters	מילימטרים
+Min:	מינימום:
+Minimize	הקטן
+Minimize Window	מזער חלון
+Minimum	מינימום
+Minimum Height	גובה מינימלי
+Minimum Scale:	קנה מידה מינימלי:
+Minimum Space Before First Footnote:	רווח מינימלי לפני הערת השוליים הראשונה:
+Minimum Width	רוחב מינימלי
+Minimum height	גובה מינימלי
+Minimum width	רוחב מינימלי
+Minus Back	מינוס אחורה
+Missing	חסר
+Missing Glyphs	גליפים חסרים
+Missing only	חסרים בלבד
+Misspelled word → Correction (one per line):	מילה שגויה → תיקון (אחת בכל שורה):
+Miter	שיפוע
+Miter Limit:	גבול חיתוך:
+Mobile	נייד
+Mobile 1080 × 1920	נייד 1080 × 1920
+Mobile 390 × 844	נייד 390 × 844
+Mode	מצב
+Mode:	מצב:
+Models	מודלים
+Modified	שונה
+Modifier on	מקש שינוי מופעל
+Mojikumi Set:	קבוצת Mojikumi:
+Monitor RGB	צג RGB
+Monospaced	ברוחב קבוע
+More	עוד
+More Nodalia apps	אפליקציות Nodalia נוספות
+More Options	אפשרויות נוספות
+Move	הזז
+Move Anchors	הזז עוגנים
+Move Caret	הזז סמן
+Move Column	הזז עמודה
+Move Column Guide	הזז מדריך עמודה
+Move Gap	הזז רווח
+Move Guide	הזז מדריך
+Move Guides	הזז מדריכים
+Move Layer	הזז שכבה
+Move Pages	הזז עמודים
+Move Pages…	הזז עמודים…
+Move Panel	הזז לוח
+Move Panel to New Window	הזז לוח לחלון חדש
+Move Row	הזז שורה
+Move Selection Here	הזז את הבחירה לכאן
+Move Tab	הזז כרטיסייה
+Move Window	הזז חלון
+Move panel column	הזז עמודת פאנלים
+Move panel window	הזז חלון פאנל
+Move tab group	הזז קבוצת לשוניות
+Move to Color Group	העבר לקבוצת צבעים
+Move to Group	העבר לקבוצה
+Move to Layer	העבר לשכבה
+Multiline	רב-שורתי
+Multiple Objects	אובייקטים מרובים
+Multiple records	רשומות מרובות
+N/A	לא זמין
+Name	שם
+Name (A–Z)	שם (A–Z)
+Name with Color Value	שם עם ערך צבע
+Name:	שם:
+Native	מקורי
+Nested Line Styles	סגנונות קו מקוננים
+Nested Styles	סגנונות מקוננים
+Never (continuous)	אף פעם (רציף)
+New	חדש
+New Article	מאמר חדש
+New Article from Selection	צור מאמר חדש מהבחירה
+New Book	ספר חדש
+New Bookmark	סימניה חדשה
+New Bookmark for This Page	סימניה חדשה לעמוד זה
+New Book…	ספר חדש…
+New Cell Style	סגנון תא חדש
+New Cell Style…	סגנון תא חדש…
+New Character Style	סגנון תו חדש
+New Character Style…	סגנון תו חדש…
+New Color Group	קבוצת צבעים חדשה
+New Color Group with Swatch	קבוצת צבעים חדשה עם דגימה
+New Color Swatch…	דגימת צבע חדשה…
+New Condition	תנאי חדש
+New Condition…	תנאי חדש…
+New Cross-Reference	הפניה צולבת חדשה
+New Document	מסמך חדש
+New Document…	מסמך חדש…
+New GREP Style	סגנון GREP חדש
+New Guide	מדריך חדש
+New Hyperlink	היפר-קישור חדש
+New Hyperlink Destination	יעד היפר-קישור חדש
+New Hyperlink Destination…	יעד היפר-קישור חדש…
+New Hyperlink…	היפר-קישור חדש…
+New Layer	שכבה חדשה
+New Layer…	שכבה חדשה…
+New Library	ספרייה חדשה
+New Library…	ספרייה חדשה…
+New Line Style	סגנון קו חדש
+New Nested Style	סגנון מקונן חדש
+New Note	הערה חדשה
+New Note at Cursor	צור הערה חדשה במיקום הסמן
+New Object Style…	סגנון אובייקט חדש…
+New Page Reference	הפניה לעמוד חדשה
+New Page Reference…	הפניה לעמוד חדשה…
+New Paragraph Style	סגנון פסקה חדש
+New Paragraph Style…	סגנון פסקה חדש…
+New Parent	אב חדש
+New Parent…	אב חדש…
+New Section	מקטע חדש
+New Set…	ערכה חדשה…
+New Stroke Style	סגנון קו חדש
+New Stroke Style…	סגנון קו חדש…
+New Swatch	דגימה חדשה
+New Table Style	סגנון טבלה חדש
+New Table Style…	סגנון טבלה חדש…
+New Tag	תג חדש
+New Window	חלון חדש
+New Workspace	סביבת עבודה חדשה
+New Workspace…	סביבת עבודה חדשה…
+New condition name	שם תנאי חדש
+New file	קובץ חדש
+New group…	קבוצה חדשה…
+New shortcut:	קיצור דרך חדש:
+New shortcut: {chord}	קיצור חדש: {chord}
+New tag	תג חדש
+Next	הבא
+Next Cell	התא הבא
+Next Document	המסמך הבא
+Next Note	ההערה הבאה
+Next Object Above	האובייקט הבא מעל
+Next Object Below	האובייקט הבא מתחת
+Next Object in Group	האובייקט הבא בקבוצה
+Next Page	העמוד הבא
+Next Page Number	מספר העמוד הבא
+Next Spread	הפריסה הבאה
+Next Style:	הסגנון הבא:
+No Adjustment	ללא התאמה
+No Break	ללא שבירה
+No Line Breaks	ללא שבירות שורה
+No Selection	אין בחירה
+No Text Wrap	ללא עטיפת טקסט
+No articles: exports follow page order.	אין מאמרים: הייצוא עוקב אחר סדר העמודים.
+No book open.	אין ספר פתוח.
+No bookmarks. They become the PDF outline.	אין סימניות. הן הופכות לתוכן העניינים של ה-PDF.
+No changes.	אין שינויים.
+No conditions. Create one, then select text and click it to apply.	אין תנאים. צור תנאי, בחר טקסט ולחץ עליו כדי להחיל אותו.
+No conflicts	אין התנגשויות
+No contributor data was built into this copy.	לא נכללו בעותק זה נתוני תורמים.
+No data source	אין מקור נתונים
+No document open	אין מסמך פתוח
+No document.	אין מסמך.
+No errors	אין שגיאות
+No fonts match	אין גופנים תואמים
+No hyperlinks. Select text or a frame, type a URL and click New.	אין היפר-קישורים. בחר טקסט או מסגרת, הקלד כתובת URL ולחץ על חדש.
+No library open.	אין ספרייה פתוחה.
+No matches	אין התאמות
+No matching commands	אין פקודות תואמות
+No model credits were built into this copy.	לא נכללו בעותק זה פרטי קרדיט של מודלים.
+No notes in this document.	אין הערות במסמך זה.
+No placed graphics.	אין גרפיקה מוטמעת.
+No scripts. Add one below.	אין סקריפטים. הוסף אחד למטה.
+No spot inks	אין דיו ספוט
+No style named {name}	אין סגנון בשם {name}
+No text anchors in this document.	אין עוגני טקסט במסמך זה.
+No text selected	לא נבחר טקסט
+Nodalia App Page	עמוד אפליקציות Nodalia
+Nodalia App Page…	עמוד אפליקציות Nodalia…
+Nodalia Website	אתר Nodalia
+Nodalia Website…	אתר Nodalia…
+Nonbreaking Hyphen	מקף לא נשבר
+Nonbreaking Space	רווח בלתי ניתן לשבירה
+None	ללא
+None (keep transparency)	ללא (שמור על שקיפות)
+Nonprinting	לא להדפסה
+Normal	רגיל
+Normal (W)	רגיל (W)
+Norwegian: Bokmål	נורווגית: בוקמול
+Not a button	לא כפתור
+Not a form field	לא שדה טופס
+Not assigned	לא הוקצה
+Not changed	לא שונה
+Not matched	לא הותאם
+Note Tool	כלי הערה
+Note text	טקסט הערה
+Notes	הערות
+Nothing uses this key	אין שימוש במקש זה
+Now used by {label}	משמש כעת את {label}
+Number	מספר
+Number of Columns	מספר עמודות
+Number of Pages	מספר עמודים
+Number of Pages:	מספר עמודים:
+Number of Recent Items to Display:	מספר הפריטים האחרונים להצגה:
+Number of Sides:	מספר צדדים:
+Number of columns	מספר עמודות
+Number:	מספר:
+Numbered List	רשימה ממוספרת
+Numbering	מספור
+Numbering & Section Options	אפשרויות מספור ומקטעים
+Numbering & Section Options…	אפשרויות מספור ומקטעים…
+Numbering and Formatting	מספור ועיצוב
+Numbers	מספרים
+OBJECT	אובייקט
+OK	אישור
+OK changes all: text and paragraph/character styles.	אישור משנה הכול: טקסט וסגנונות פסקה/תו.
+OVERSET	עודף טקסט
+Object	אובייקט
+Object & Layout	אובייקט ופריסה
+Object Constraints:	אילוצי אובייקט:
+Object Export Options	אפשרויות ייצוא אובייקט
+Object Export Options…	אפשרויות ייצוא אובייקט…
+Object Layer Options	אפשרויות שכבת אובייקט
+Object Layer Options…	אפשרויות שכבת אובייקט…
+Object Layers	שכבות אובייקט
+Object Liquid Settings	הגדרות נוזליות לאובייקט
+Object States	מצבי אובייקט
+Object Style	סגנון אובייקט
+Object Style Options…	אפשרויות סגנון אובייקט…
+Object Styles	סגנונות אובייקט
+Object is pinned relative to the page edge. Click to release.	האובייקט נעוץ ביחס לקצה העמוד. לחץ כדי לשחרר.
+Object point	נקודת אובייקט
+Object-Based	מבוסס אובייקט
+Object-based	מבוסס אובייקט
+Object/Anchored Object	אובייקט/אובייקט מעוגן
+Object/Arrange	אובייקט/סדר
+Object/Captions	אובייקט/כיתובים
+Object/Clipping Path	אובייקט/נתיב חיתוך
+Object/Content	אובייקט/תוכן
+Object/Convert Point	אובייקט/המר נקודה
+Object/Convert Shape	אובייקט/המר צורה
+Object/Effects	אובייקט/אפקטים
+Object/Fitting	אובייקט/התאמה
+Object/Pathfinder	אובייקט/מאתר נתיבים
+Object/Paths	אובייקט/נתיבים
+Object/Select	אובייקט/בחר
+Object/Transform	אובייקט/טרנספורמציה
+Object/Transform Again	אובייקט/טרנספורמציה שוב
+Object:	אובייקט:
+Odd Page Break	מעבר עמוד אי-זוגי
+Off	כבוי
+Offset	היסט
+Offset from Parent	היסט מהאב
+Offset:	היסט:
+Offsets	הזזות
+On	מופעל
+On Next Even Page	בעמוד זוגי הבא
+On Next Odd Page	בעמוד אי-זוגי הבא
+On Next Page	בעמוד הבא
+On Release	בשחרור
+On Release Action	פעולה בשחרור
+On Screen:	על המסך:
+On your computer	במחשב שלך
+One record	רשומה אחת
+Only Align First Line to Grid	יישר לרשת רק את השורה הראשונה
+Opacity	אטימות
+Opacity:	אטימות:
+Open	פתח
+Open Book	פתח ספר
+Open Bytes	פתח Bytes
+Open IDML	פתח IDML
+Open Library	פתח ספרייה
+Open Path	נתיב פתוח
+Open Recent	פתח אחרון
+Open Recent File	פתח קובץ אחרון
+Open source. No telemetry.	קוד פתוח. ללא טלמטריה.
+OpenType	OpenType
+OpenType All Small Caps	OpenType כל האותיות הקטנות
+OpenType Denominator	OpenType מכנה
+OpenType Features	תכונות OpenType
+OpenType Numerator	OpenType מונה
+OpenType Subscript	OpenType כתב תחתי
+OpenType Superscript	כתב עילי OpenType
+OpenType font	גופן OpenType
+Open…	פתח…
+Optical	אופטי
+Optical Margin Alignment	יישור שוליים אופטי
+Optical Margin Size	גודל שוליים אופטיים
+Option	אפשרות
+Options	אפשרויות
+Options for Black on RGB and Grayscale Devices	אפשרויות להדפסת שחור במכשירים RGB ובגווני אפור
+Orange	כתום
+Ordinal	סדורי
+Org	ארגון
+Organization:	ארגון:
+Orientation	כיוון
+Orientation:	כיוון:
+Origin:	מקור:
+Orthogonal Line	קו אורתוגונלי
+Other	אחר
+Other Styles:	סגנונות אחרים:
+Outer Glow	זוהר חיצוני
+Output	פלט
+Output All Blacks Accurately	הוצא את כל השחורים במדויק
+Output All Blacks as Rich Black	הוצא את כל השחורים כשחור עשיר
+Outside	בחוץ
+Outside Gutter:	מרווח כריכה חיצוני:
+Outside:	חיצוני:
+Overprint	הדפסה על גבי
+Overprint Fill	הדפסת-יתר של מילוי
+Overprint Gap	הדפסה על גבי רווח
+Overprint Preview	תצוגה מקדימה של הדפסת-יתר
+Overprint Stroke	הדפסת-יתר של קו מתאר
+Overprint [Black] Swatch at 100%	הדפס צבע [שחור] בעוצמה של 100%
+Override All Parent Page Items	עקוף את כל פריטי העמוד האב
+PDF Preset:	הגדרה מוגדרת מראש ל-PDF:
+PDF import cancelled: the originating document has closed	ייבוא PDF בוטל: המסמך המקורי נסגר
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	בקשות מיזוג
+Package	אריזה
+Packaged {count} files into {dir}	ארוזים {count} קבצים לתוך {dir}
+Package…	אריזה…
+Page	עמוד
+Page (1–{count}):	עמוד (1–{count}):
+Page Break	מעבר עמוד
+Page Information	מידע על העמוד
+Page Number:	מספר עמוד:
+Page Numbering	מספור עמודים
+Page Options	אפשרויות עמוד
+Page Range	טווח עמודים
+Page Range:	טווח עמודים:
+Page Size	גודל עמוד
+Page Size:	גודל עמוד:
+Page Tool	כלי עמוד
+Page Transition	מעבר עמוד
+Page Transitions	מעברי עמוד
+Page break before	מעבר עמוד לפני
+Page layout	פריסת עמוד
+Page layout for print and screen — fast, open and scriptable.	פריסת עמוד להדפסה ולמסך — מהירה, פתוחה וניתנת לסקריפט.
+Page · PPI	עמוד · PPI
+Page:	עמוד:
+Pages	עמודים
+Pages Fixed	עמודים קבועים
+Pages on Top	עמודים מעל
+Pages:	עמודים:
+Panel Layout	פריסת לוחות
+Panel Locations	מיקומי לוחות
+Panel Options	אפשרויות לוח
+Panel Options…	אפשרויות פאנל…
+Panel or context	לוח או הקשר
+Panels	לוחות
+Para style	סגנון פסקה
+Paragraph	פסקה
+Paragraph Border	גבול פסקה
+Paragraph Borders and Shading	גבולות והצללה של פסקה
+Paragraph Borders and Shading…	גבולות והצללה של פסקה…
+Paragraph Composer	מעצב פסקאות
+Paragraph Formatting	עיצוב פסקאות
+Paragraph Formatting Controls	בקרי עיצוב פסקאות
+Paragraph Layout:	פריסת פסקה:
+Paragraph Return	מעבר פסקה
+Paragraph Rules	כללי פסקה
+Paragraph Rules…	כללי פסקה…
+Paragraph Shading	הצללה של פסקה
+Paragraph Spacing Limit:	מגבלת רווח בין פסקאות:
+Paragraph Style	סגנון פסקה
+Paragraph Style Options	אפשרויות סגנון פסקה
+Paragraph Style Options…	אפשרויות סגנון פסקה…
+Paragraph Style:	סגנון פסקה:
+Paragraph Styles	סגנונות פסקה
+Paragraph Styles panel	לוח סגנונות פסקה
+Paragraph Symbol	סימן פסקה
+Paragraph alignment	יישור פסקה
+Paragraphs	פסקאות
+Parent	אב
+Parent Character Spacing:	רווח תווים של האב:
+Parent Options	אפשרויות אב
+Parent Options…	אפשרויות אב…
+Parent Page Size	גודל עמוד האב
+Parent Pages	עמודי אב
+Parent's Font	גופן האב
+Parent:	אב:
+Parents	אבות
+Parents Fixed	אבות קבועים
+Parents on Top	אבות מעל
+Part of the Nodalia suite of open creative tools.	חלק מחבילת הכלים היצירתיים הפתוחים של Nodalia.
+Pass csv, rows, or bytes from the control channel.	העבר CSV, שורות או בתים מערוץ הבקרה.
+Paste	הדבק
+Paste Into	הדבק לתוך
+Paste Vector Art	הדבק גרפיקה וקטורית
+Paste in Place	הדבק במקום
+Paste without Formatting	הדבק ללא עיצוב
+Pasteboard Options	אפשרויות לוח העבודה
+Path	נתיב
+Pathfinder	מאתר נתיבים
+Pathfinder:	מאתר נתיבים:
+Paths	נתיבים
+Paths:	נתיבים:
+Pattern	תבנית
+Pdf	PDF
+Pdf crop	חיתוך PDF
+Pdf page	עמוד PDF
+Pen Tool	כלי עט
+Pencil Tool	כלי עיפרון
+Per-Character Ruby	רובי לכל תו
+Perceptual	תפיסתי
+Phone	טלפון
+Phone:	טלפון:
+Picas	פיקה
+Pick a file in the folder holding the moved graphics	בחר קובץ בתיקייה שמכילה את הגרפיקה שהועברה
+Pin Bar Position	נעץ מיקום סרגל
+Pin bottom	נעץ למטה
+Pin left	נעץ משמאל
+Pin right	נעץ מימין
+Pin top	נעץ למעלה
+Pin:	נעץ:
+Pixels	פיקסלים
+Place	הטמע
+Place Caret	הצב סמן
+Place Item	הטמע פריט
+Place Loaded Graphic	הטמע גרפיקה שנטענה
+Place PDF	הטמע PDF
+Place Snippet	הטמע קטע
+Place and Link	הטמע וקשר
+Place the insertion point in a table, or create one.	מקם את סמן ההוספה בטבלה, או צור טבלה.
+Place with Import Options	הטמע עם אפשרויות ייבוא
+Place with Import Options…	הטמע עם אפשרויות ייבוא…
+Place…	הטמעה…
+Plain	פשוט
+Plain Text	טקסט פשוט
+Play on Page Load	הפעל בטעינת העמוד
+Plays in EPUB export; print and PDF show the poster.	מופעל בייצוא EPUB; הדפסה ו-PDF מציגים את הפוסטר.
+Pliego	Pliego
+Pliego Updates	עדכוני Pliego
+Pliego Website	אתר Pliego
+Pliego Website…	אתר Pliego…
+Pliego on GitHub	Pliego ב-GitHub
+Pliego on GitHub…	Pliego ב-GitHub…
+Pliego page	עמוד Pliego
+Points	נקודות
+Polish	פולנית
+Polygon	מצולע
+Polygon Frame Tool	כלי מסגרת מצולע
+Polygon Settings	הגדרות מצולע
+Polygon Settings…	הגדרות מצולע…
+Polygon Tool	כלי מצולע
+Portrait	לאורך
+Portuguese	פורטוגזית
+Portuguese: Brazilian	פורטוגזית: ברזילאית
+Pos	מיקום
+Position	מיקום
+Position panel above text frame	מקם לוח מעל מסגרת הטקסט
+Position:	מיקום:
+Postcard	גלויה
+Poster	פוסטר
+Precise	מדויק
+Preferences	העדפות
+Preferences…	העדפות…
+Prefix	קידומת
+Prefix:	קידומת:
+Preflight	בדיקה מקדימה
+Preflight Document	בדיקה מקדימה של המסמך
+Preflight Panel…	לוח בדיקה מקדימה…
+Presentation	מצגת
+Preset	ערכה קבועה מראש
+Preset Details	פרטי הגדרה מוגדרת מראש
+Preset Name	שם ההגדרה
+Preset name	שם הערכה הקבועה מראש
+Preset saved.	ההגדרה נשמרה.
+Preset:	ערכה קבועה מראש:
+Press keys…	הקש מקשים…
+Preview	תצוגה מקדימה
+Preview (W)	תצוגה מקדימה (W)
+Preview Change	תצוגה מקדימה של השינוי
+Preview Record	הקלטת תצוגה מקדימה
+Previous	הקודם
+Previous Cell	התא הקודם
+Previous Document	המסמך הקודם
+Previous Note	ההערה הקודמת
+Previous Object in Group	האובייקט הקודם בקבוצה
+Previous Page	העמוד הקודם
+Previous Page Number	מספר העמוד הקודם
+Previous Spread	הפריסה הקודמת
+Primary Text Frame	מסגרת טקסט ראשית
+Primary text frame	מסגרת טקסט ראשית
+Print	הדפסה
+Print Booklet	הדפס חוברת
+Print Booklet…	הדפס חוברת…
+Print Layer	שכבת הדפסה
+Print each layout separately	הדפס כל פריסה בנפרד
+Print: marks + bleed	הדפסה: סימנים + דימום
+Printer	מדפסת
+Printer's Marks	סימני מדפסת
+Printer:	מדפסת:
+Printers	מדפסות
+Printing / Exporting:	הדפסה / ייצוא:
+Printing Instructions	הוראות הדפסה
+Printing and Proofing	הדפסה והגהה
+Print…	הדפסה…
+Prioritize Adjustment Amount	עדיפות לכמות ההתאמה
+Process	תהליך
+Process Black	שחור תהליך
+Process Cyan	ציאן תהליך
+Process Magenta	מג'נטה תהליך
+Process Yellow	צהוב תהליך
+Projecting	בולט
+Proof Colors	צבעי הגהה
+Proof Setup	הגדרת הגהה
+Properties	מאפיינים
+Properties Panel	לוח מאפיינים
+Proportional	יחסי
+Proportional Lining	יחסי בגובה אחיד
+Proportional Metrics	מדדים פרופורציונליים
+Proportional Oldstyle	יחסי עתיק
+Punctuation Space	רווח פיסוק
+Push	דחיפה
+Push In First	הכנס קודם
+Push Out First	דחוף החוצה תחילה
+Push Out Only	הוצא בלבד
+Put each version in its own folder	שים כל גרסה בתיקייה משלה
+Quality\s	איכות
+Quarter Space	רבע רווח
+Quick Actions	פעולות מהירות
+Quick Apply	החלה מהירה
+Quick Apply…	החלה מהירה…
+Quit Pliego	יציאה מ-Pliego
+Quotation Marks	מירכאות
+RGB	RGB
+RGB Color Space View	תצוגת מרחב צבע RGB
+RGB:	RGB:
+Radial	רדיאלי
+Radio Button	לחצן בחירה
+Range	טווח
+Range:	טווח:
+Rasterize	הפוך לרסטר
+Re-center	מרכז מחדש
+Real name	שם אמיתי
+Recent	אחרונים
+Recent Files	קבצים אחרונים
+Recent files	קבצים אחרונים
+Recently Used	נעשה בו שימוש לאחרונה
+Record	הקלטה
+Records per page	רשומות בכל עמוד
+Recover Documents	שחזר מסמכים
+Recovery Data	נתוני שחזור
+Rect	מלבן
+Rectangle	מלבן
+Rectangle Frame Tool	כלי מסגרת מלבן
+Rectangle Tool	כלי מלבן
+Red	אדום
+Redefine Character Style	הגדר מחדש סגנון תווים
+Redefine Document Style	הגדר מחדש סגנון מסמך
+Redefine Paragraph Style	הגדר מחדש סגנון פסקה
+Redefine Style	הגדר סגנון מחדש
+Redefine styles	הגדר סגנונות מחדש
+Redo	בצע שוב
+Ref	הפניה
+Ref char style	סגנון תו להפניה
+Ref position	מיקום הפניה
+Reference Point	נקודת ייחוס
+Registered Trademark Symbol	סימן מסחרי רשום
+Reject	דחה
+Reject All	דחה הכול
+Reject All Changes	דחיית כל השינויים
+Reject Change	דחיית השינוי
+Relative Colorimetric	קולורימטרי יחסי
+Relative To:	יחסית ל:
+Release	שחרר
+Release Compound Path	שחרר נתיב מורכב
+Release State to Objects	שחרר מצב לאובייקטים
+Release to Objects	שחרר לאובייקטים
+Relink	קשר מחדש
+Relink to Folder	קשר מחדש לתיקייה
+Relink to Folder…	קשר מחדש לתיקייה…
+Relinked {count}	קושרו מחדש {count}
+Relink…	קשר מחדש…
+Reload Fonts	טען גופנים מחדש
+Remove	הסר
+Remove All Local Overrides	הסר את כל העקיפות המקומיות
+Remove Conditions from Selection	הסר תנאים מהבחירה
+Remove Data Source	הסר מקור נתונים
+Remove Document	הסר מסמך
+Remove Existing Ruler Guides	הסר מדריכי סרגל קיימים
+Remove Field	הסר שדה
+Remove Flex Layout	הסר פריסה גמישה
+Remove Frame from Thread	הסר מסגרת משרשור
+Remove Hyphenation Exception	הסר חריג להברקה
+Remove Styles and Formatting from Text and Tables	הסר סגנונות ועיצוב מטקסט ומטבלאות
+Remove existing	הסר קיים
+Remove from Article	הסר ממאמר
+Remove from Recent	הסר מהרשימה האחרונה
+Remove version	הסר גרסה
+Remove {chord} from {label}	הסר את {chord} מ-{label}
+Remove »	הסר »
+Rename	שנה שם
+Rename Bookmark	שנה שם סימנייה
+Rename…	שנה שם…
+Render	עיבוד (Render)
+Rensuuji	Rensuuji
+Reorder Objects	סדר מחדש אובייקטים
+Reorder in Flex Layout	סדר מחדש בפריסה גמישה
+Repeat	חזרה
+Repeat Header Rows	חזרה על שורות כותרת
+Repeat Tab	חזור על כרטיסייה
+Replace All	החלפת הכול
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	החלף הכול מעדכן את הגופן הזה בכל הטקסט והסגנונות. סיום משאיר את גופני הגיבוי שנותרו.
+Replace Existing Table of Contents	החלף תוכן עניינים קיים
+Replace File?	להחליף את הקובץ?
+Replace With	החלף ב
+Replace with:	החלפה ב:
+Report an Issue	דווח על תקלה
+Report an Issue…	דווח על תקלה…
+Report an issue	דווח על בעיה
+Required	נדרש
+Reset	אפס
+Reset All	אפס הכול
+Reset All to Defaults	אפס הכול לברירת המחדל
+Reset All…	איפוס הכול…
+Reset Bar Position	אפס מיקום סרגל
+Reset Indents	אפס הזחות
+Reset Shortcuts	אפס קיצורי מקלדת
+Reset To Base	אפס לבסיס
+Reset Workspace	אפס סביבת עבודה
+Resize	שנה גודל
+Resize Page	שנה גודל עמוד
+Resize Row or Column	שנה גודל שורה או עמודה
+Resize Window	שנה גודל חלון
+Resize height	שנה גובה
+Resize panel window	שנה גודל חלון פאנל
+Resize panels	שנה גודל לוחות
+Resize width	שנה רוחב
+Resize with Page:	שנה גודל עם העמוד:
+Resize:	שנה גודל:
+Restart	הפעל מחדש
+Restart Numbering	התחל מספור מחדש
+Restart Numbering Every:	התחל מספור מחדש כל:
+Restart Numbers at This Level After:	התחל מספרים מחדש ברמה זו אחרי:
+Restart/Continue Numbering	התחל/המשך מספור
+Restore	שחזר
+Restore Frame Size	שחזר גודל מסגרת
+Restore every default shortcut in this set?	לשחזר את כל קיצורי ברירת המחדל בסט זה?
+Restore the default for {label}	שחזר את ברירת המחדל עבור {label}
+Reverse	הפוך
+Reverse Column	הפוך עמודה
+Reverse Path	הפוך נתיב
+Reverse Row	הפוך שורה
+Reverse the gradient	הפוך את מעבר הצבע
+Reverse the order	הפוך את הסדר
+Revert	החזר לגרסה שמורה
+Revert Set	החזר סט לגרסה שמורה
+Right	ימין
+Right Indent	הזחה ימנית
+Right Indent Tab	טאב הזחה ימנית
+Right Indent:	הזחה ימנית:
+Right to Left	מימין לשמאל
+Right-aligned tab	כרטיסייה מיושרת לימין
+Right-click: stroke, groups	לחיצה ימנית: קו, קבוצות
+Right/Bottom	ימין/תחתון
+Right:	ימין:
+Roman Baseline	קו בסיס רומי
+Roman Italics	נטוי רומי
+Roman Word Break	שבירת מילה רומית
+Rotate	סיבוב
+Rotate 180°	סובב 180°
+Rotate 90° Clockwise	סובב 90° עם כיוון השעון
+Rotate 90° Counterclockwise	סובב 90° נגד כיוון השעון
+Rotate Roman Characters in Vertical Text	סובב תווים רומיים בטקסט אנכי
+Rotate Spread	סובב פריסה
+Rotate Tool	כלי סיבוב
+Rotation	סיבוב
+Rotation Angle	זווית סיבוב
+Round	עגול
+Rounded	מעוגל
+Rounded Rectangle	מלבן מעוגל
+Row	שורה
+Row Height	גובה שורה
+Row Separator	מפריד שורות
+Row gutter	מרווח שורות
+Row spacing	רווח שורות
+Row ↑	שורה ↑
+Row ↓	שורה ↓
+Rows	שורות
+Rows first	שורות קודם
+Rows:	שורות:
+Ruby	רובי
+Ruby Color	צבע רובי
+Ruby Font and Size	גופן וגודל רובי
+Ruby Overhang:	בליטת רובי:
+Ruby Placement and Spacing	מיקום ורווח רובי
+Ruby Type:	סוג רובי:
+Ruby:	רובי:
+Ruby…	רובי…
+Rule	קו
+Rule Above	קו מעל
+Rule Below	קו מתחת
+Rule On	קו פעיל
+Ruler Guide	מדריך סרגל
+Ruler Units	יחידות סרגל
+Ruler Zero Point	נקודת אפס סרגל
+Rulers	סרגלים
+Rulers & Grids	סרגלים ורשתות
+Run	הפעל
+Run Script	הפעל סקריפט
+Run in	שלב בפסקה
+Russian	רוסית
+Same as Previous Document in the Book	זהה למסמך הקודם בספר
+Sample	דוגמה
+Sample Color (Eyedropper)	דגום צבע (טיפת צבע)
+Sample Document	מסמך לדוגמה
+Sample Magazine	מגזין לדוגמה
+Sans Serif	Sans Serif
+Satin	סאטן
+Saturation	רוויה
+Save	שמור
+Save As	שמור בשם
+Save As…	שמור בשם…
+Save Document Preset	שמור הגדרה קבועה מראש של מסמך
+Save Document Preset As:	שמור הגדרה מוגדרת מראש למסמך בשם:
+Save Export Preset	שמור הגדרה לייצוא
+Save Preset	שמור הגדרה
+Save Recovery Data	שמור נתוני שחזור
+Save Swatches for Exchange	שמור דגימות צבע להחלפה
+Save Swatches for Exchange…	שמור דגימות צבע להחלפה…
+Save a Copy	שמור עותק
+Save a Copy…	שמור עותק…
+Save changes to “{set}”?	לשמור שינויים ב-“{set}”?
+Save recovery data every:	שמור נתוני שחזור כל:
+Saved	נשמר
+Saved Presets	הגדרות מוגדרות מראש שמורות
+Saved to {path}	נשמר ב-{path}
+Saves which bars show and where the panels are.	שומר אילו סרגלים מוצגים ואיפה נמצאים הלוחות.
+Scale	קנה מידה
+Scale Tool	כלי שינוי קנה מידה
+Scale X Percentage	אחוז קנה מידה X
+Scale Y Percentage	אחוז קנה מידה Y
+Scale for Descenders	קנה מידה לאותיות יורדות
+Scissors Tool	כלי מספריים
+Scope	היקף
+Scope:	היקף:
+Screen	מסך
+Screen Mode	מצב מסך
+Screen and Email	מסך ודואר אלקטרוני
+Script	סקריפט
+Script Label	תווית סקריפט
+Scripts	סקריפטים
+Search	חיפוש
+Search by key	חפש לפי מקש
+Search commands	חפש פקודות
+Search fonts	חפש גופנים
+Search styles and commands…	חפש סגנונות ופקודות…
+Search:	חיפוש:
+Search: character or U+code	חיפוש: תו או קוד U+
+Section	מקטע
+Section Marker	סמן מקטע
+Section Marker:	סמן מקטע:
+Section Prefix:	קידומת מקטע:
+Section Symbol	סימן סעיף
+Section headings	כותרות מקטעים
+Select	בחירה
+Select All	בחר הכול
+Select All Guides	בחר את כל המדריכים
+Select All on Layer	בחר הכול בשכבה
+Select Cells	בחר תאים
+Select Column	בחירת עמודה
+Select Data Source…	בחר מקור נתונים…
+Select Frame	בחר מסגרת
+Select Guide	בחר מדריך
+Select Page	בחר עמוד
+Select Paragraph	בחירת פסקה
+Select Parent Page	בחר עמוד אב
+Select Row	בחירת שורה
+Select Sentence	בחירת משפט
+Select Story	בחר סיפור
+Select Table	בחירת טבלה
+Select Text	בחירת טקסט
+Select Text Unit	בחר יחידת טקסט
+Select Tool	בחר כלי
+Select Word	בחירת מילה
+Select a command first	בחר פקודה תחילה
+Select a command to see and change its shortcuts	בחר פקודה כדי לראות ולשנות את קיצורי המקלדת שלה
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	בחר סרטון או צליל מוטמע (קובץ › הטמע קובץ .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	בחר אובייקט או טקסט כדי לצבוע את המילוי או הקו שלו.
+Select an object to color its fill or stroke.	בחר אובייקט כדי לצבוע את המילוי או הקו שלו.
+Select an object to give its fill a gradient.	בחר אובייקט כדי להעניק למילוי שלו מעבר צבע.
+Select an object to make it a button.	בחר אובייקט כדי להפוך אותו לכפתור.
+Select an object.	בחרו אובייקט.
+Select text or a text frame.	בחר טקסט או מסגרת טקסט.
+Select text to apply a condition	בחר טקסט כדי להחיל תנאי
+Select two or more objects (or a group) to make a multi-state object.	בחר שניים או יותר אובייקטים (או קבוצה) כדי ליצור אובייקט רב-מצבי.
+Select; drag to move the selection to another layer	בחר; גרור כדי להעביר את הבחירה לשכבה אחרת
+Selected Text	טקסט נבחר
+Selection	בחירה
+Selection Attributes	מאפייני הבחירה
+Selection Tool	כלי בחירה
+Send Backward	שלח אחורה
+Send to Back	שלח לאחור
+Sent {count} page(s) to {printer}	נשלחו {count} עמודים אל {printer}
+Sentence case	משפט
+Separated by commas	מופרדים בפסיקים
+Separating…	מפריד…
+Separations Preview	תצוגה מקדימה של הפרדות
+Separator	מפריד
+Separator:	מפריד:
+Serialize	סידור
+Serif	Serif
+Sesame Dot	נקודת שומשום
+Set	הגדר
+Set Active Layer	הגדר שכבה פעילה
+Set Anchor	קבע עוגן
+Set Composite Font	הגדר גופן מורכב
+Set Cross-Reference Format	הגדר עיצוב הפניה צולבת
+Set Footnote Text	הגדר טקסט הערת שוליים
+Set OpenType Features	הגדר תכונות OpenType
+Set Shortcut	הגדר קיצור
+Set Story Text	הגדר טקסט סיפור
+Set Visibility / Lock	הגדר נראות / נעילה
+Set name:	שם הסט:
+Set over the selected text; empty removes it.	מוצג מעל הטקסט שנבחר; ריק מסיר אותו.
+Set:	הגדר:
+Settings for:	הגדרות עבור:
+Settings…	הגדרות…
+Shading	הצללה
+Shadow:	צל:
+Shape	צורה
+Share	שיתוף
+Sharp	חד
+Shatai	Shatai
+Shear	הטיה
+Shear Tool	כלי הטיה
+Shear X Angle	זווית הטיה X
+Shift	Shift
+Shortcut	קיצור
+Shortcut Sets	סטים של קיצורי מקלדת
+Show	הצג
+Show / hide text with this condition	הצג / הסתר טקסט עם תנאי זה
+Show All Layers	הצג את כל השכבות
+Show All Menu Items	הצג את כל פריטי התפריט
+Show All on Spread	הצג הכול בפריסה
+Show Baseline Grid	הצג רשת קו בסיס
+Show CJK Features	הצג תכונות CJK
+Show Controls	הצג פקדים
+Show Document Grid	הצג רשת מסמך
+Show Favorites Only	הצג מועדפים בלבד
+Show Flex Controls	הצג בקרי גמישות
+Show Font Names in English	הצג שמות גופנים באנגלית
+Show Guides	הצג קווים מנחים
+Show Hidden Characters	הצג תווים נסתרים
+Show Layer	הצג שכבה
+Show Note Anchors in Layout View	הצג עוגני הערות בתצוגת פריסה
+Show Panel	הצג לוח
+Show Parent Page Overlay	הצג שכבת עמוד אב
+Show Prefix/Suffix in:	הצג קידומת/סיומת ב:
+Show Problems Only	הצג בעיות בלבד
+Show Recently Added	הצג שנוספו לאחרונה
+Show Rulers	הצג סרגלים
+Show Similar Fonts	הצג גופנים דומים
+Show State	הצג מצב
+Show Styles	הצג סגנונות
+Show Tag Markers	הצג סמני תגים
+Show Thumbnails	הצג תמונות ממוזערות
+Show Vertically	הצג אנכית
+Show in the text	הצג בטקסט
+Show the Loading Banner	הצג את באנר הטעינה
+Show the Typography panel	הצג את לוח הטיפוגרפיה
+Show/Hide Baseline Grid	הצג/הסתר רשת קו בסיס
+Show/Hide Depth Ruler	הצג/הסתר סרגל עומק
+Show/Hide Document Grid	הצג/הסתר רשת מסמך
+Show/Hide Frame Edges	הצג/הסתר קצוות מסגרת
+Show/Hide Guides	הצג/הסתר מדריכים
+Show/Hide Hidden Characters	הצג/הסתר תווים נסתרים
+Show/Hide Panels	הצג/הסתר פאנלים
+Show/Hide Panels Except Tools	הצג/הסתר לוחות מלבד כלים
+Show/Hide Rulers	הצג/הסתר סרגלים
+Show/Hide Tagged Frames	הצג/הסתר מסגרות מתוייגות
+Show/Hide Text Threads	הצג/הסתר שרשורי טקסט
+Show:	הצג:
+Shows the plates the exported PDF prints.	מציג את הלוחות שה-PDF המיוצא מדפיס.
+Shrink Ruby Width Automatically	כווץ רוחב רובי אוטומטית
+Signature	חתימה
+Signature Field	שדה חתימה
+Similar to {family}	דומה ל-{family}
+Simple	פשוט
+Simple - Wide	פשוט - רחב
+Simplified Chinese Kinsoku	Kinsoku סינית פשוטה
+Simulate Paper Color	הדמה צבע נייר
+Single Column	עמודה בודדת
+Single Left Quotation Mark	מירכאה בודדת שמאלית
+Single Paragraph Style	סגנון פסקה בודד
+Single Right Quotation Mark	מירכאה בודדת ימנית
+Single record	רשומה בודדת
+Single-line	שורה בודדת
+Single-line Composer	מעצב שורה בודדת
+Sixth Space	שישית הרווח
+Size	גודל
+Size:	גודל:
+Skew (False Italic)	הטיה (נטוי מדומה)
+Skew:	הטיה:
+Skipped	דולג
+Slab Serif	Slab Serif
+Slashed Zero	אפס מקווקו
+Slug	שוליים לחיתוך
+Slug:	חיתוך:
+Small	קטן
+Small Black Circle	עיגול שחור קטן
+Small Caps	אותיות רישיות קטנות
+Small Sample Text Size	גודל טקסט לדוגמה קטן
+Small White Circle	עיגול לבן קטן
+Smart Dimensions	מידות חכמות
+Smart Guide Options	אפשרויות קו עזר חכם
+Smart Guides	קווים מנחים חכמים
+Smart Spacing	רווח חכם
+Smart Text Reflow	זרימה חכמה מחדש של טקסט
+Smooth	חלק
+Smooth Tool	כלי החלקה
+Snap to Document Grid	הצמד לרשת המסמך
+Snap to Guides	הצמד למדריכים
+Snap to Zone	הצמד לאזור
+Soft Kinsoku	Kinsoku רך
+Softer	רך יותר
+Solid	מלא
+Sort	מיון
+Sort Entries in Alphabetical Order	מיין רשומות לפי סדר אלפביתי
+Source	מקור
+Source:	מקור:
+Space	רווח
+Space After	רווח אחרי
+Space After Span:	רווח אחרי טווח:
+Space After Split:	רווח אחרי פיצול:
+Space After:	רווח אחרי:
+Space Around	רווח סביב
+Space Before	רווח לפני
+Space Before Span:	רווח לפני טווח:
+Space Before Split:	רווח לפני פיצול:
+Space Before:	רווח לפני:
+Space Between	רווח בין
+Space Between Footnotes:	רווח בין הערות שוליים:
+Space Between Paragraphs Using Same Style	רווח בין פסקאות בעלות אותו סגנון
+Space Evenly	רווח שווה
+Space after	ריווח אחרי
+Space before	ריווח לפני
+Space between	רווח בין
+Spacing	ריווח
+Spacing Options	אפשרויות מרווח
+Span Columns	השתרעות על פני עמודות
+Span Columns…	השתרעות על פני עמודות…
+Span Footnotes Across Columns	השתרעות הערות שוליים על פני עמודות
+Span columns	השתרעות על פני עמודות
+Spanish	ספרדית
+Specify attributes to change	ציין מאפיינים להחלפה
+Specify attributes to find	ציין מאפיינים לחיפוש
+Speed	מהירות
+Spelling	איות
+Spine	גב
+Split	פיצול
+Split Cell Horizontally	פצל תא אופקית
+Split Cell Vertically	פצל תא אנכית
+Split Column	פצל עמודה
+Split Document	פצל מסמך
+Split Document (EPUB only)	פצל מסמך (EPUB בלבד)
+Split Note	פצל הערה
+Split Path	פצל נתיב
+Split Window	פצל חלון
+Spot	צבע ספוט
+Spread	התפשטות
+Spread:	פריסה:
+Spreads	פריסות
+Spreads of up to 10 pages	פריסות של עד 10 עמודים
+Square	ריבוע
+Square - Solid	ריבוע - מלא
+Standard	תקן
+Standard:	תקן:
+Star Inset:	מרווח פנימי של כוכב:
+Start	התחלה
+Start #	התחלה #
+Start At	התחל ב
+Start Chapter Numbering at:	התחל מספור פרקים ב:
+Start Opacity:	אטימות בהתחלה:
+Start Page #	מספר עמוד התחלה
+Start Page #:	עמוד התחלה מס':
+Start Page Numbering at:	התחל מספור עמודים ב:
+Start Paragraph:	התחל פסקה:
+Start Section	התחל מקטע
+Start a new document	התחל מסמך חדש
+Start at	התחל ב
+Start at:	התחל ב:
+Start number	מספר התחלה
+Start page	עמוד התחלה
+Start/End:	התחלה/סוף:
+Start:	התחלה:
+Starting…	מתחיל…
+State Options	אפשרויות מצב
+Status	מצב
+Step and Repeat	שכפל וחזור
+Step and Repeat…	שכפל וחזור…
+Stop Color:	צבע עצירה:
+Stop Preview	עצור תצוגה מקדימה
+Story	סיפור
+Story Column Direction	כיוון עמודת סיפור
+Story Direction	כיוון זרימת הטקסט
+Story Editor	עורך סיפור
+Story Editor Display	תצוגת עורך הסיפורים
+Story Editor — {count} words	עורך סיפור — {count} מילים
+Story Options	אפשרויות סיפור
+Story {story} ← story {parent}	סיפור {story} ← סיפור {parent}
+Straight Double Quotation Marks	מירכאות כפולות ישרות
+Straight Hash	קו מקווקו ישר
+Straight Single Quotation Mark (Apostrophe)	גרש בודד ישר (אפוסטרוף)
+Strikethrough	קו חוצה
+Strikethrough On	קו חוצה מופעל
+Strikethrough Options	אפשרויות קו חוצה
+Stripes	פסים
+Stroke	קו מתאר
+Stroke (X)	קו (X)
+Stroke Behind Fill	קו מאחורי המילוי
+Stroke Styles	סגנונות קו
+Stroke Type	סוג קו
+Stroke Weight	משקל קו
+Strokes and Fills…	קווים ומילויים…
+Structure	מבנה
+Style	סגנון
+Style Mapping	מיפוי סגנונות
+Style Name	שם סגנון
+Style Name Conflicts	התנגשויות שמות סגנונות
+Style Name:	שם סגנון:
+Style Options	אפשרויות סגנון
+Style Settings:	הגדרות סגנון:
+Style Source	מקור סגנון
+Style source	מקור הסגנון
+Style:	סגנון:
+Styles	סגנונות
+Styles in Table of Contents	סגנונות בתוכן העניינים
+Styles panel	לוח סגנונות
+Stylistic Alternates	חלופות סגנוניות
+Stylistic Set	סט סגנונות
+Stylistic Sets	ערכות סגנוניות
+Subdivisions:	חלוקות:
+Subject	נושא
+Subject:	נושא:
+Subpath	תת-נתיב
+Subscript	כתב תחתי
+Subscript:	כתב תחתי:
+Substituted	הוחלף
+Substituted Fonts	גופנים מוחלפים
+Subtract	חסר
+Suffix	סיומת
+Suffix:	סיומת:
+Suggestions	הצעות
+Suggestions ({n})	הצעות ({n})
+Summarize…	סכם…
+Summary	סיכום
+Super	עילי
+Superscript	כתב עילי
+Superscript:	כתב עילי:
+Suppress Text Wrap When Layer is Hidden	בטל עטיפת טקסט כשהשכבה מוסתרת
+Swap Fill and Stroke	החלף בין מילוי לקו מתאר
+Swap Fill and Stroke (Shift+X)	החלף בין מילוי לקו מתאר (Shift+X)
+Swap Text Fill and Stroke	החלף מילוי וקו של טקסט
+Swash	מעוקל
+Swatch Name	שם דגימה
+Swatch Name:	שם הדגימה:
+Swatch Options	אפשרויות דוגמית
+Swatch Options…	אפשרויות דוגמית…
+Swatches	דגימות צבע
+Swedish	שוודית
+Symbol	סמל
+Symbols	סמלים
+Symmetrical	סימטרי
+Synchronize	סנכרן
+Synchronize Book	סנכרן ספר
+System default	ברירת מחדל של המערכת
+Tab	טאב
+Tab Character	תו טאב
+Tab Position:	מיקום כרטיסייה:
+Tab aligned on a character	כרטיסייה מיושרת לתו
+Table	טבלה
+Table Dimensions	מידות טבלה
+Table Options	אפשרויות טבלה
+Table Panel	לוח טבלה
+Table Style	סגנון טבלה
+Table Style Options…	אפשרויות סגנון טבלה…
+Table of Contents	תוכן עניינים
+Table of Contents Entries	רשומות תוכן עניינים
+Table of Contents…	תוכן עניינים…
+Table/Convert Cell Type	טבלה/המר סוג תא
+Table/Delete	טבלה/מחק
+Table/Insert	טבלה/הוסף
+Table/Select	טבלה/בחר
+Tablet 1024 × 1366	טאבלט 1024 × 1366
+Tabloid	טבלואיד
+Tabs	טאבים
+Tabular Lining	טבלאי בגובה אחיד
+Tabular Oldstyle	טבלאי עתיק
+Tag Frame	תייג מסגרת
+Tag Text	תייג טקסט
+Tag the selection	תייג את הבחירה
+Tag:	תג:
+Tagged	מתויג
+Tagged PDF	PDF מתויג
+Tags	תגיות
+Take It	קבל
+Take It and Go to Conflict	קבל ועבור להתנגשות
+Taken from other commands	נלקח מפקודות אחרות
+Takes effect the next time Pliego starts.	ייכנס לתוקף בפעם הבאה ש-Pliego יופעל.
+Tan	שזוף
+Target	יעד
+Tate-Chu-Yoko	Tate-Chu-Yoko
+Tate-chu-yoko Digits:	ספרות Tate-chu-yoko:
+Tate-chu-yoko Settings	הגדרות טאטה-צ'ו-יוקו
+Teal	טורקיז
+Technique:	טכניקה:
+Text	טקסט
+Text After:	טקסט אחרי:
+Text Anchor	עוגן טקסט
+Text Anchors	עוגני טקסט
+Text Color	צבע טקסט
+Text Display Options	אפשרויות תצוגת טקסט
+Text Field	שדה טקסט
+Text Frame	מסגרת טקסט
+Text Frame Options	אפשרויות מסגרת טקסט
+Text Frame Options…	אפשרויות מסגרת טקסט…
+Text Message	הודעת טקסט
+Text Style	סגנון טקסט
+Text Variables	משתני טקסט
+Text Wrap	עטיפת טקסט
+Text:	טקסט:
+The affected page contains objects. Delete the page anyway?	העמוד המושפע מכיל אובייקטים. למחוק את העמוד בכל זאת?
+The affected pages contain objects. Delete the pages anyway?	העמודים המושפעים מכילים אובייקטים. למחוק את העמודים בכל זאת?
+The document has one layout: all its pages are exported.	למסמך יש פריסה אחת: כל העמודים שלו מיוצאים.
+The file is too large	הקובץ גדול מדי
+The fill isn't a gradient.	המילוי אינו מעבר צבע.
+The library is empty. Select objects and Add Selection.	הספרייה ריקה. בחר אובייקטים ולחץ הוסף בחירה.
+The name is empty, too long or has control characters	השם ריק, ארוך מדי או מכיל תווי בקרה
+The object changes height as the page changes height. Click to lock the object height.	האובייקט משנה גובה כשגובה העמוד משתנה. לחץ כדי לנעול את גובה האובייקט.
+The object changes width as the page changes width. Click to lock the object width.	האובייקט משנה רוחב כשרוחב העמוד משתנה. לחץ כדי לנעול את רוחב האובייקט.
+The object's height is locked. Click to let the object change height as the page changes height.	גובה האובייקט נעול. לחץ כדי לאפשר לאובייקט לשנות גובה כשגובה העמוד משתנה.
+The object's width is locked. Click to let the object change width as the page changes width.	רוחב האובייקט נעול. לחץ כדי לאפשר לאובייקט לשנות רוחב כשרוחב העמוד משתנה.
+The scope {scope} is unknown	ההיקף {scope} אינו ידוע
+The selected fonts have no OpenType features.	לגופנים שנבחרו אין תכונות OpenType.
+The set was not found	הסט לא נמצא
+The stroke isn't a gradient.	הקו אינו מעבר צבע.
+The structure is valid.	המבנה תקין.
+There are too many sets	יש יותר מדי סטים
+Thick - Thick	עבה - עבה
+Thick - Thin	עבה - דק
+Thick - Thin - Thick	עבה - דק - עבה
+Thin - Thick	דק - עבה
+Thin - Thick - Thin	דק - עבה - דק
+Thin - Thin	דק - דק
+Thin Space	רווח דק
+Third Space	שליש הרווח
+This PDF has no layers.	ל-PDF זה אין שכבות.
+This command is unknown	הפקודה אינה ידועה
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	מסמך זה משתמש בגופנים שאינם זמינים. בחר חלופות, או בחר סיום כדי להמשיך עם גופני גיבוי.
+This file is from a newer version (format {n})	קובץ זה מגרסה חדשה יותר (פורמט {n})
+This is not a nodalia-keymap file	זה אינו קובץ nodalia-keymap
+This is not a shortcut set file	זה אינו קובץ של סט קיצורי מקלדת
+This page	עמוד זה
+This page is	עמוד זה הוא
+This story was edited in the layout: you'll be asked before those edits are replaced	סיפור זה נערך בפריסה: תישאל לפני שעריכות אלו יוחלפו
+This style is in use. Text using it will be reassigned to:	הסגנון הזה בשימוש. טקסט שמשתמש בו יוקצה מחדש ל:
+This swatch can't be edited.	לא ניתן לערוך דגימה זו.
+Thread Text Frames	שרשר מסגרות טקסט
+Threshold	סף
+Tint	גוון
+Tint %	אחוז גוון %
+Tint:	גוון:
+Title	כותרת
+Title Case	אותיות ראשיות בכל מילה
+Title:	כותרת:
+Titling Alternates	חלופות כותרת
+To Body	לגוף הטקסט
+To Footer	לכותרת תחתונה
+To Header	לכותרת עליונה
+To Text:	לטקסט:
+To family	למשפחה
+To spread	לפריסה
+To style	לסגנון
+Toc title	כותרת תוכן העניינים
+Toggle Fill and Stroke	החלף בין מילוי לקו
+Toggle Normal/Preview	החלף בין רגיל לתצוגה מקדימה
+Toggle Presentation	החלף מצב הצגה
+Toggle Selection	החלף בחירה
+Toggle Text and Cell Selection	החלף בחירת טקסט ותא
+Toggle double column	החלף עמודה כפולה
+Tolerance	סובלנות
+Too many shortcuts are assigned	הוקצו יותר מדי קיצורי מקלדת
+Tools	כלים
+Tools Panel:	לוח כלים:
+Tools: Double Column	כלים: עמודה כפולה
+Top	עליון
+Top Edge:	קצה עליון:
+Top Inset	הזחה עליונה
+Top Left Corner	פינה עליונה שמאלית
+Top Left:	שמאל עליון:
+Top Margin	שוליים עליונים
+Top Right Corner	פינה עליונה ימנית
+Top Right:	ימין עליון:
+Top of Page	ראש העמוד
+Top:	עליון:
+Topics	נושאים
+Track Changes	מעקב אחר שינויים
+Track Changes in All Stories	עקוב אחר שינויים בכל הסיפורים
+Tracking	מעקב
+Tracking:	מעקב:
+Trademark Symbol	סימן מסחרי
+Traditional Chinese Kinsoku	Kinsoku סינית מסורתית
+Transform	שינוי צורה
+Transform Again	שינוי צורה חוזר
+Transform Again Individually	טרנספורמציה שוב בנפרד
+Transform Panel	פאנל שינוי צורה
+Transform Sequence Again	רצף טרנספורמציות שוב
+Transform Sequence Again Individually	רצף טרנספורמציות שוב בנפרד
+Transform Values	ערכי טרנספורמציה
+Transformations are Totals	טרנספורמציות הן סכומים
+Transition	מעבר
+Transitions play in interactive PDF (full-screen mode).	מעברים מופעלים ב-PDF אינטראקטיבי (מצב מסך מלא).
+Transparency	שקיפות
+Transparency Blend Space	מרחב מיזוג שקיפות
+Transparency Flattener	משטח שקיפות
+Transparency Flattener Presets	הגדרות קבועות מראש לשיטוח שקיפות
+Transparency…	שקיפות…
+Triangle	משולש
+Triangle - Wide	משולש - רחב
+Trim	חתוך
+TrueType font	גופן TrueType
+Turkish	טורקית
+Type	טיפוגרפיה
+Type & Tables	טיפוגרפיה וטבלאות
+Type Options	אפשרויות טקסט
+Type Tool	כלי טקסט
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	הקלד מילה עם ~ בכל נקודת שבירה מותרת (ex~am~ple); ללא ~ המילה לעולם לא תופרד במקף.
+Type on a Path	טקסט על נתיב
+Type on a Path Options	אפשרויות טקסט על נתיב
+Type on a Path Options…	אפשרויות טקסט על נתיב…
+Type on a Path Tool	כלי טקסט על נתיב
+Type/Bulleted and Numbered Lists	טקסט/רשימות עם תבליטים ומספור
+Type/Change Case	טקסט/שנה אותיות
+Type/Hyperlinks & Cross-References	טקסט/היפר-קישורים והפניות צולבות
+Type/Insert Break Character	טקסט/הוסף תו מעבר שורה
+Type/Insert Special Character/Hyphens and Dashes	טקסט/הוסף תו מיוחד/מקפים ומקפים ארוכים
+Type/Insert Special Character/Markers	טקסט/הוסף תו מיוחד/סמנים
+Type/Insert Special Character/Other	טקסט/הוסף תו מיוחד/אחר
+Type/Insert Special Character/Quotation Marks	טקסט/הוסף תו מיוחד/מירכאות
+Type/Insert Special Character/Symbols	טקסט/הוסף תו מיוחד/סמלים
+Type/Insert White Space	טקסט/הוסף רווח לבן
+Type/Proof Setup	טקסט/הגדרת הגהה
+Type/Rotate Spread	טקסט/סובב פריסה
+Type/Separations Preview	טקסט/תצוגה מקדימה של הפרדות
+Type/Story Direction	טקסט/כיוון סיפור
+Type/Text Variables	טקסט/משתני טקסט
+Type/Track Changes	טקסט/עקוב אחר שינויים
+Type/Type on a Path	טקסט/הקלדה על נתיב
+Type:	סוג:
+Type…	טקסט…
+Typical	טיפוסי
+Typical Display	תצוגה טיפוסית
+Typography	טיפוגרפיה
+UI Scaling	שינוי קנה מידה של הממשק
+UI Size:	גודל ממשק:
+UPPERCASE	אותיות גדולות
+URL:	כתובת URL:
+US Business Card	כרטיס ביקור אמריקאי
+Ukrainian	אוקראינית
+Unassigned	לא מוקצה
+Uncover	חשיפה
+Underline	קו תחתון
+Underline On	קו תחתון מופעל
+Underline Options	אפשרויות קו תחתון
+Undo	בטל
+Ungroup	בטל קיבוץ
+Ungroup Color Group	פרק קבוצת צבעים
+Units	יחידות
+Units & Increments	יחידות ותוספות
+Unlimited	ללא הגבלה
+Unlink	בטל קישור
+Unlock	בטל נעילה
+Unlock All Layers	בטל נעילה של כל השכבות
+Unlock All on Spread	בטל נעילה של הכול בפריסה
+Unlock Zero Point	בטל נעילת נקודת אפס
+Unmerge	בטל מיזוג
+Unmerge Cells	בטל מיזוג תאים
+Unreadable	לא קריא
+Unsaved Changes	שינויים שלא נשמרו
+Untag Selection	בטל סימון הבחירה
+Until the app is ready	עד שהאפליקציה מוכנה
+Up/Down Position:	מיקום למעלה/למטה:
+Update	עדכן
+Update Data Source	עדכן מקור נתונים
+Update Index	עדכון אינדקס
+Update Link	עדכן קישור
+Update Numbering	עדכן מספור
+Update Table of Contents	עדכן תוכן עניינים
+Update check is not supported in the web browser.	בדיקת עדכונים אינה נתמכת בדפדפן.
+Url	כתובת URL
+Use	השתמש
+Use Black Point Compensation	השתמש בפיצוי נקודה שחורה
+Use Custom Baseline Grid	השתמש ברשת קו בסיס מותאמת אישית
+Use Default	השתמש בברירת המחדל
+Use Document Style Definition	השתמש בהגדרת סגנון המסמך
+Use File Defaults	השתמש בברירות המחדל של הקובץ
+Use Global Light	השתמש באור גלובלי
+Use OpenType Pro Ruby Glyphs	השתמש בגליפים רובי של OpenType Pro
+Use Paragraph Gyoudori	השתמש ב-Gyoudori של פסקה
+Use Typographer's Quotes	השתמש בגרשיים טיפוגרפיים
+Use minimum height	השתמש בגובה מינימלי
+Use minimum width	השתמש ברוחב מינימלי
+Use the Desktop's Title Bar	השתמש בשורת הכותרת של שולחן העבודה
+User Dictionary	מילון משתמש
+User Dictionary (this document)	מילון משתמש (מסמך זה)
+User Dictionary Words	מילים במילון המשתמש
+User Dictionary…	מילון משתמש…
+Username	שם משתמש
+Utilities	כלי עזר
+VA	VA
+Validate	אמת
+Validate from Root Element	אמת מאלמנט השורש
+Value	ערך
+Variable Font	גופן משתנה
+Variable font	גופן משתנה
+Version	גרסה
+Versions	גרסאות
+Vertical	אנכי
+Vertical Gridline Every:	קו רשת אנכי כל:
+Vertical Justification	יישור אנכי
+Vertical Margins:	שוליים אנכיים:
+Vertical Scale	קנה מידה אנכי
+Vertical Scale:	קנה מידה אנכי:
+Vertical Spacing	רווח אנכי
+Vertical Type Tool	כלי טקסט אנכי
+Vertical Type on a Path Tool	כלי טקסט אנכי על נתיב
+Vertical justification	יישור אנכי
+Vertical:	אנכי:
+View	תצוגה
+View Options	אפשרויות תצוגה
+View Threshold:	סף תצוגה:
+View/Display Performance	תצוגה/ביצועי תצוגה
+View/Extras	תצוגה/תוספות
+View/Grids & Guides	תצוגה/רשתות ומדריכים
+View/Proof Setup	תצוגה/הגדרת הגהה
+View/Rotate Spread	תצוגה/סובב פריסה
+View/Screen Mode	תצוגה/מצב מסך
+View/Separations Preview	תצוגה/תצוגה מקדימה של הפרדות
+View/Structure	תצוגה/מבנה
+Violet	סגול
+Visible	גלוי
+W:	ר:
+Warichu	וריצ'ו
+Warichu Settings	הגדרות ווריצ'ו
+Warichu Size:	גודל Warichu:
+Warning	אזהרה
+Wavy	גלי
+Web	אינטרנט
+Web 1024 × 768	ווב 1024 × 768
+Web 1366 × 768	ווב 1366 × 768
+Web 1920 × 1080	ווב 1920 × 1080
+Web Hyperlink	היפר-קישור לאתר
+Website	אתר אינטרנט
+Weight	משקל
+Weight:	משקל:
+Welcome to Pliego	ברוכים הבאים ל-Pliego
+When Scaling	בעת שינוי קנה מידה
+White Circle	עיגול לבן
+White Sesame Dot	נקודת שומשום לבנה
+White Triangle	משולש לבן
+Whole word	מילה שלמה
+Width	רוחב
+Width Only	רוחב בלבד
+Width only	רוחב בלבד
+Width:	רוחב:
+Will change	ישתנה
+Win	Win
+Window	חלון
+Window/Arrange	חלון/סידור
+Window/Interactive	חלון/אינטראקטיבי
+Window/Interface Color Theme	חלון/ערכת צבעים של הממשק
+Window/Output	חלון/פלט
+Window/Panels	חלון/לוחות
+Window/Type & Tables	חלון/טיפוגרפיה וטבלאות
+Window/Utilities	חלון/כלי עזר
+Wipe	מחיקה
+With Shortcut	עם קיצור מקלדת
+With a Change Format and nothing in Change to, the found text stays and is only formatted	כאשר יש עיצוב להחלפה ושדה "החלף ב" ריק, הטקסט שנמצא נשאר ורק מעוצב מחדש
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	כאשר יש עיצוב לחיפוש, נמצא רק טקסט שיש לו את העיצוב; כאשר שדה "חפש" ריק, נמצא כל טקסט שיש לו את העיצוב
+Word	מילה
+Word Spacing:	רווח בין מילים:
+Words with at Least:	מילים עם לפחות:
+Words, one per line:	מילים, אחת בכל שורה:
+Working CMYK	CMYK עבודה
+Workspace	סביבת עבודה
+Wrap Around Bounding Box	עטיפה סביב מסגרת התוחמת
+Wrap Around Object Shape	עטיפה סביב צורת האובייקט
+Wrap Content	עטוף תוכן
+X Offset:	היסט X:
+X offset	היסט X
+X relative	X יחסי
+X:	X:
+Y Offset:	היסט Y:
+Y offset	היסט Y
+Y:	Y:
+Yellow	צהוב
+Your Recent Items	הפריטים האחרונים שלך
+Zoom In	הגדל
+Zoom Out	הקטן
+Zoom To	זום אל
+Zoom Tool	כלי זום
+[Any Style]	[כל סגנון]
+[Automatic]	[אוטומטי]
+[Basic Paragraph]	[פסקה בסיסית]
+[Basic] (working) ▾	[בסיסי] (בעבודה) ▾
+[Black] Overprint	[שחור] הדפסה על גבי
+[Custom]	[מותאם אישית]
+[Default]	[ברירת מחדל]
+[No Group]	[ללא קבוצה]
+[No Language]	[ללא שפה]
+[No Paragraph Style]	[ללא סגנון פסקה]
+[None]	[ללא]
+[None] — choose a colour on the ramp.	[ללא] — בחר צבע בסרגל.
+[Same style]	[אותו סגנון]
+a, b, c, d...	a, b, c, d...
+bottom	למטה
+center	מרכז
+characters	תווים
+chars	תווים
+digits	ספרות
+document	מסמך
+dropcap	אות גדולה
+emSpace	רווח em
+empty shortcut	קיצור מקלדת ריק
+enSpace	רווח en
+error	שגיאה
+errors	שגיאות
+for	עבור
+forcedLineBreak	שבירת שורה מאולצת
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — עזרה, משוב והצגת יצירות
+graphic	גרפיקה
+hyphens	מקפים
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	עריכת תמונות
+in a context that is not imported	בהקשר שאינו מיובא
+interface design and prototyping	עיצוב ממשקים ואב-טיפוס
+items	פריטים
+justify	יישור לשני הצדדים
+key sequences are not supported	רצפי מקשים אינם נתמכים
+layer	שכבה
+layers	שכבות
+letters	אותיות
+line	שורה
+line {n}	שורה {n}
+lines	שורות
+lowercase	אותיות קטנות
+modifier {key} given twice	המקש {key} הופיע פעמיים
+more than one command fits	יותר מפקודה אחת מתאימה
+motion graphics and visual effects	גרפיקה בתנועה ואפקטים חזותיים
+no command has this name	אין פקודה בשם זה
+not separated	לא מופרד
+numeric keypad key read as main key	מקש המקלדת המספרי נקרא כמקש הראשי
+objects	אובייקטים
+only a command of the other kind fits (tool or menu command)	מתאימה רק פקודה מסוג אחר (כלי או פקודת תפריט)
+page {n}	עמוד {n}
+pages	עמודים
+photo library and raw development	ספריית תמונות ועיבוד RAW
+press keys	הקש מקשים
+reading, organizing and protecting PDFs	קריאה, ארגון והגנה על קובצי PDF
+reserved by the system	שמור על ידי המערכת
+selection	בחירה
+sentences	משפטים
+stories	סיפורים
+story	סיפור
+tab	טאב
+taken by a later entry	תפוס על ידי רשומה מאוחרת
+taken by {label}	תפוס על ידי {label}
+text	טקסט
+the default printer	המדפסת שנבחרה כברירת מחדל
+the scope is unknown	ההיקף אינו ידוע
+the scope name is not valid	שם ההיקף אינו תקין
+the set's shortcuts could not be added	לא ניתן היה להוסיף את קיצורי הסט
+the shortcut has no key	לקיצור אין מקש
+the shortcut is too long	הקיצור ארוך מדי
+the shortcuts could not be removed	לא ניתן היה להסיר את הקיצורים
+through	עד
+top	למעלה
+unassigned	לא מוקצה
+unknown key {key}	מקש לא ידוע {key}
+unknown modifier {key}	מקש שינוי לא ידוע {key}
+unsupported modifier {key}	מקש שינוי לא נתמך {key}
+unused	לא בשימוש
+up to	עד
+vector illustration	איור וקטורי
+video editing, color and sound	עריכת וידאו, צבע וקול
+warnings	אזהרות
+words	מילים
+x Height	גובה x
+{chord} (Default)	{chord} (ברירת מחדל)
+{chord} (press again for a double press)	{chord} (לחץ שוב ללחיצה כפולה)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} שמור על ידי המערכת
+{chord} was removed from {label}	{chord} הוסר מ-{label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	תורמים: {contributors} · שינויים: {commits}
+{count} characters don't fit	{count} תווים אינם נכנסים
+{count} conflict(s): {names}	{count} התנגשות/ות: {names}
+{count} glyphs — click to insert at the text cursor	{count} גליפים — לחץ כדי להוסיף במיקום סמן הטקסט
+{count} match(es)	{count} התאמה/ות
+{count} replacement(s) made	בוצעו {count} החלפה/ות
+{count} shortcuts are reserved by the system and were left out.	{count} קיצורי מקלדת שמורים על ידי המערכת והושמטו.
+{key}: listed more than once	{key}: מופיע יותר מפעם אחת
+{key}: no command has this name	{key}: אין פקודה בשם זה
+{key}: part of the entry was dropped	{key}: חלק מהרשומה הושמט
+{key}: the scope in “{text}” is unknown	{key}: ההיקף ב-“{text}” אינו ידוע
+{key}: {text} is reserved by the system	{key}: {text} שמור על ידי המערכת
+{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” אינו קיצור מקלדת ({error})
+{label} (Changed)	{label} (שונה)
+{label} (cycles)	{label} (מחזורים)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, שניהם פועלים)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} שומר על קיצורי המקלדת שלו (הותאם לפי שם תפריט הלוח)
+{label}: press keys	{label}: הקש מקשים
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (משמש כעת את {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (לחיצה כפולה: בוחר צבעים)
+{menu} Menu	תפריט {menu}
+{name} → process	{name} → תהליך
+{name}: import cancelled while a dialog is open; choose the file again	{name}: הייבוא בוטל בזמן שתיבת דו-שיח פתוחה; בחר את הקובץ שוב
+{name}: {count} step(s) done	{name}: בוצעו {count} שלבים
+{n} command changed	{n} פקודה שונתה
+{n} command will change	{n} פקודה תשתנה
+{n} commands changed	{n} פקודות שונו
+{n} commands will change	{n} פקודות ישתנו
+{n} entries cut at a limit	{n} רשומות נחתכו בגבול
+{n} entries were ignored: too many commands	{n} רשומות התעלמו: יותר מדי פקודות
+{n} entry cut at a limit	{n} רשומה נחתכה בגבול
+{n} entry was ignored: too many commands	{n} רשומה התעלמה: יותר מדי פקודות
+{n} item could not be read	לא ניתן היה לקרוא {n} פריט
+{n} item not matched	{n} פריט לא הותאם
+{n} item without a shortcut	{n} פריט ללא קיצור מקלדת
+{n} items could not be read	לא ניתן היה לקרוא {n} פריטים
+{n} items not matched	{n} פריטים לא הותאמו
+{n} items without a shortcut	{n} פריטים ללא קיצור מקלדת
+{n} key read approximately	{n} מקש נקרא בקירוב
+{n} keys read approximately	{n} מקשים נקראו בקירוב
+{n} saved shortcut could not be used	לא ניתן היה להשתמש ב-{n} קיצור מקלדת שמור
+{n} saved shortcuts could not be used	לא ניתן היה להשתמש ב-{n} קיצורי מקלדת שמורים
+{n} shortcut also works in another scope	{n} קיצור מקלדת פועל גם בהיקף אחר
+{n} shortcut is assigned more than once	{n} קיצור מקלדת הוקצה יותר מפעם אחת
+{n} shortcuts also work in another scope	{n} קיצורי מקלדת פועלים גם בהיקף אחר
+{n} shortcuts are assigned more than once	{n} קיצורי מקלדת הוקצו יותר מפעם אחת
+{pages} Pages in {spreads} Spreads	{pages} עמודים ב-{spreads} פריסות
+{panel} Panel	לוח {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« הוסף
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	“{file}” כבר קיים. האם להחליף אותו?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}” נערך בפריסה זו. העדכון מחליף את העריכות בטקסט מהקובץ.
+“{}” has changes that are not saved. Save them before closing?	“{}” יש שינויים שלא נשמרו. לשמור אותם לפני הסגירה?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-לחיצה מנקה עקיפות
+▲ Modified	▲ שונה
+⚠ Missing	⚠ חסר
+⚠ out of date	⚠ לא עדכני
+⚠ {chord} is used by {label}	⚠ {chord} משמש את {label}

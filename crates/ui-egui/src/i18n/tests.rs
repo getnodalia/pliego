@@ -412,9 +412,9 @@ fn missing_translations_report() {
 }
 
 #[test]
-fn only_arabic_lays_out_right_to_left() {
+fn only_arabic_and_hebrew_lay_out_right_to_left() {
     for (code, _) in LANGUAGES {
-        assert_eq!(is_rtl(code), *code == "ar", "{code}");
+        assert_eq!(is_rtl(code), matches!(*code, "ar" | "he"), "{code}");
     }
 }
 
@@ -583,4 +583,28 @@ fn czech_counts_use_the_plural_form_for_the_number() {
     }
     // A noun without plural forms keeps the plain translation.
     assert_eq!(count_label("cs", "a new noun", 3), "3 a new noun");
+}
+
+/// Every language added as a TSV catalog translates every key the Rust tables have, keeps its
+/// placeholders and is what `tr` shows.
+#[test]
+fn tsv_catalogs_are_complete_and_keep_placeholders() {
+    let mut keys: HashSet<&str> = TABLE.iter().map(|(key, _)| *key).collect();
+    keys.extend(LANGUAGE_TABLES.iter().flat_map(|(_, table)| table.iter().map(|(key, _)| *key)));
+    let placeholders = |s: &str| {
+        let mut names: Vec<String> = s.split('{').skip(1).filter_map(|part| part.split_once('}').map(|(name, _)| name.to_owned())).collect();
+        names.sort_unstable();
+        names
+    };
+    for (lang, _) in tsv::CATALOGS {
+        assert!(LANGUAGES.iter().any(|(code, _)| code == lang), "{lang} is not in the picker");
+        for key in &keys {
+            let text = tsv::get(lang, key);
+            assert!(text.is_some_and(|t| !t.trim().is_empty()), "{lang}: no translation of {key:?}");
+            let text = tsv::get(lang, key).unwrap_or_default();
+            assert_eq!(placeholders(key), placeholders(text), "{lang}: placeholders of {key:?}");
+            assert_eq!(tr(lang, key), text, "{lang}: {key:?}");
+        }
+    }
+    assert_eq!(tsv::parse("a\\nb\tc\\s\n# comment\n\\h1\tx\n"), [("a\nb".to_owned(), "c ".to_owned()), ("#1".to_owned(), "x".to_owned())]);
 }

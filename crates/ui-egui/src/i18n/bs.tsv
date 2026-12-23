@@ -1,0 +1,3040 @@
+# Pliego interface strings (bs): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Zatvori
+  New file \s	  Nova datoteka
+  OK \s	  U redu \s
+  Open \s	  Otvori
+  Open sample magazine \s	  Otvori primjer časopisa
+  Save \s	  Sačuvaj
+  Update \s	  Ažuriraj
+ (auto)	 (automatski)
+% of all commits	% svih commitova
+(Paragraph Font)	(font pasusa)
+(Text Color)	(boja teksta)
+(Top Level)	(najviši nivo)
+(any)	(bilo koji)
+(cycles)	(ciklusi)
+(import)	(uvoz)
+(modified)	(izmijenjeno)
+(no effects)	(bez efekata)
+(unchanged)	(nepromijenjeno)
++ Add Version	+ Dodaj verziju
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 znak roditelja
+1 Ruby Character	1 ruby znak
+1 Ruby Character Aki	1 ruby znak Aki
+1-2-1 (JIS) Rule	Pravilo 1-2-1 (JIS)
+1-2-1 Aki	1-2-1 Aki
+1/2 Parent Character	1/2 znaka roditelja
+1/2 Ruby Character	1/2 ruby znaka
+180°	180°
+90° CCW	90° suprotno kazaljci
+90° CW	90° u smjeru kazaljki
+A PNG or JPEG file; left empty, the first page is the cover.	PNG ili JPEG datoteka; ako se ostavi prazno, prva stranica je naslovna.
+A command can have at most {n} shortcuts	Komanda može imati najviše {n} prečica
+A file per layout	Jedna datoteka po rasporedu
+A set with this name exists	Set s ovim imenom već postoji
+A, B, C, D...	A, B, C, D...
+About	O programu
+About Pliego	O programu Pliego
+Above/Right	Iznad/desno
+Absolute Colorimetric	Apsolutna kolorimetrija
+Absolute Numbering (instead of Section Numbering)	Apsolutna numeracija (umjesto numeracije sekcija)
+Absorb Ideographic Space at Line End	Upij ideografski razmak na kraju reda
+Accept	Prihvati
+Accept All	Prihvati sve
+Accept All Changes	Prihvati sve promjene
+Accept Change	Prihvati promjenu
+Across the Line:	Preko linije:
+Action	Radnja
+Activate Document	Aktiviraj dokument
+Activate Panel	Aktiviraj panel
+Actual Size	Stvarna veličina
+Add	Dodaj
+Add Anchor	Dodaj sidro
+Add Anchor Point	Dodaj sidrenu tačku
+Add Anchor Point Tool	Alat za dodavanje sidrene tačke
+Add CMYK Swatch	Dodaj CMYK uzorak
+Add Document	Dodaj dokument
+Add Document…	Dodaj dokument…
+Add Hyphenation Exception	Dodaj izuzetak za dijeljenje riječi
+Add Item	Dodaj stavku
+Add Page to Spread	Dodaj stranicu u raširenje
+Add Selection	Dodaj odabir
+Add Selection to Article	Dodaj odabir u članak
+Add Tab	Dodaj tabulator
+Add Unnamed Colors	Dodaj neimenovane boje
+Add a shortcut to {label}	Dodaj prečicu za {label}
+Add an object effect to the selected target	Dodaj efekat objekta odabranoj meti
+Add and remove pages as the primary text frame's story grows and shrinks	Dodaj i ukloni stranice kako se priča glavnog tekstualnog okvira širi i skuplja
+Add at least one version.	Dodajte barem jednu verziju.
+Add the selection	Dodaj odabir
+Add to Dictionary	Dodaj u rječnik
+Add to Flex Layout	Dodaj u fleks raspored
+Add to Previous Spread	Dodaj na prethodno raširenje
+Add to Swatches	Dodaj u uzorke boja
+Add to the name	Dodaj u naziv
+Added	Dodano
+Added Text (highlighted)	Dodani tekst (istaknut)
+Added swatch	Dodan uzorak
+Address:	Adresa:
+Adjust Layout	Prilagodi raspored
+Adjust Layout (objects follow the new page size)	Prilagodi raspored (objekti prate novu veličinu stranice)
+Adjust Rotation	Podesi rotaciju
+Adjust Tsume	Podesi tsume
+Adjust layout	Podesi raspored
+Adjust page elements to document changes	Prilagodi elemente stranice promjenama dokumenta
+Adjustment When Ruby Is Longer Than Parent	Podešavanje kada je ruby duži od roditelja
+Advance seconds	Sekunde pomaka
+Advanced	Napredno
+Advanced Character Formats	Napredni formati znakova
+Advanced Type	Napredna tipografija
+Affix in	Pričvrsti u
+After	Poslije
+After First:	Nakon prvog:
+After Page	Poslije stranice
+Agates	Agati
+Align	Poravnaj
+Align Center	Poravnaj na sredinu
+Align From:	Poravnaj od:
+Align Left	Poravnaj lijevo
+Align Left Edge	Poravnaj lijevu ivicu
+Align On:	Poravnaj na:
+Align Only First Line to Grid	Poravnaj samo prvi red s mrežom
+Align Right	Poravnaj desno
+Align Stroke:	Poravnaj potez:
+Align To	Poravnaj prema
+Align away from spine	Poravnaj od hrbta
+Align bottom edges	Poravnaj donje ivice
+Align center	Poravnaj po sredini
+Align horizontal centers	Poravnaj horizontalne centre
+Align left	Poravnaj lijevo
+Align left edges	Poravnaj lijeve ivice
+Align right	Poravnaj desno
+Align right edges	Poravnaj desne ivice
+Align to Baseline Grid	Poravnaj s mrežom osnovne linije
+Align to Grid:	Poravnaj s mrežom:
+Align to Key Object	Poravnaj s ključnim objektom
+Align to Margins	Poravnaj s marginama
+Align to Object Centers	Poravnaj sa središtima objekata
+Align to Object Edges	Poravnaj s ivicama objekata
+Align to Page	Poravnaj sa stranicom
+Align to Selection	Poravnaj prema odabiru
+Align to Spread	Poravnaj s raširenjem
+Align to baseline grid	Poravnaj s mrežom osnovne linije
+Align top edges	Poravnaj gornje ivice
+Align towards spine	Poravnaj prema hrbtu
+Align vertical centers	Poravnaj vertikalne centre
+Align:	Poravnaj:
+Alignment	Poravnanje
+Alignment:	Poravnanje:
+All	Sve
+All Caps	Sva velika slova
+All Classes	Sve klase
+All Commands	Sve naredbe
+All Documents	Svi dokumenti
+All Inks	Sve tinte
+All Lines in Paragraph	Svi redovi u pasusu
+All Spots to Process	Sve spot boje u procesne
+All layouts in one PDF	Svi rasporedi u jednom PDF-u
+All pages	Sve stranice
+All records	Svi zapisi
+Allow	Dozvoli
+Allow Selected Spread to Shuffle	Dozvoli miješanje odabranog raširenja
+Allow Spread to Shuffle	Dozvoli miješanje raširenja
+Along the Line:	Duž linije:
+Alpha Channel	Alfa kanal
+Also used by {label}	Također koristi {label}
+Alt	Alt
+Alt-click clears overrides	Alt-klik briše nadjačavanja
+Alternate Layout Options…	Opcije alternativnog rasporeda…
+Alternate layout	Alternativni raspored
+Alternating Row Fills	Naizmjenična popuna redova
+Anchor	Sidro
+Anchor Point(s)	Sidrene tačke
+Anchored Object	Sidreni objekat
+Anchored Object Options	Opcije sidrenog objekta
+Anchored Object Options…	Opcije sidrenog objekta…
+Anchored Objects	Sidreni objekti
+Angle	Ugao
+Angle:	Ugao:
+Any Previous Level	Bilo koji prethodni nivo
+Anywhere	Bilo gdje
+Appearance	Izgled
+Appearance of Black	Izgled crne
+Application	Aplikacija
+Applies to fill	Odnosi se na ispunu
+Applies to text	Odnosi se na tekst
+Apply	Primijeni
+Apply "{name}", Clear Overrides	Primijeni „{name}“, obriši nadjačavanja
+Apply Attributes (Eyedropper	Primijeni atribute (pipeta
+Apply Attributes (Eyedropper)	Primijeni atribute (pipeta)
+Apply Bullets	Primijeni oznake
+Apply Cell Style	Primijeni stil ćelije
+Apply Character Style	Primijeni stil znakova
+Apply Color	Primijeni boju
+Apply Color (,)	Primijeni boju (,)
+Apply Condition	Primijeni uslov
+Apply Gradient	Primijeni preliv
+Apply Gradient (.)	Primijeni preliv (.)
+Apply None	Primijeni bez
+Apply None (/)	Primijeni bez (/)
+Apply Normal	Primijeni normalno
+Apply Numbering & Section Options	Primijeni opcije numeracije i sekcija
+Apply Numbers	Primijeni brojeve
+Apply Object Style	Primijeni stil objekta
+Apply Paragraph Style	Primijeni stil pasusa
+Apply Parent	Primijeni roditelja
+Apply Parent to Pages	Primijeni roditelja na stranice
+Apply Parent to Pages…	Primijeni roditelja na stranice…
+Apply Style to Selection	Primijeni stil na odabir
+Apply Style:	Primijeni stil:
+Apply Subscript	Primijeni donji indeks
+Apply Superscript	Primijeni gornji indeks
+Apply Table Style	Primijeni stil tabele
+Apply Text Attributes (Eyedropper)	Primijeni atribute teksta (pipeta)
+Apply To:	Primijeni na:
+Apply the changes; objects follow the new page size and margins	Primijeni promjene; objekti prate novu veličinu stranice i margine
+Apply to All Spreads	Primijeni na sva raširenja
+Apply to Stroke	Primijeni na obrub
+Apply to:	Primijeni na:
+Approximated	Približno
+Arabic	Arapski
+Arrange	Rasporedi
+Arrangement	Raspored
+Art	Crtež
+Article Options	Opcije članka
+Articles	Članci
+Artifact	Artefakt
+Ascent	Uspon
+Asset	Resurs
+Assets	Resursi
+Assign	Dodijeli
+Assign to Selected	Dodijeli odabranom
+Assign {chord} to {label}	Dodijeli {chord} za {label}
+At End of Document	Na kraju dokumenta
+At Least	Najmanje
+At Start of Document	Na početku dokumenta
+At Start/End of Paragraph	Na početku/kraju pasusa
+At end	Na kraju
+At least 1 s	Najmanje 1 s
+At least 2 s	Najmanje 2 s
+At least 3 s	Najmanje 3 s
+At least 5 s	Najmanje 5 s
+Attributes	Atributi
+Attrs	Atributi
+Author	Autor
+Auto	Automatski
+Auto Align at Line Start/End	Automatsko poravnanje na početku/kraju reda
+Auto Rename	Automatsko preimenovanje
+Auto Size	Automatska veličina
+Auto Tate-Chu-Yoko	Automatski Tate-Chu-Yoko
+Auto Tate-chu-yoko Settings	Postavke automatskog Tate-chu-yoko
+Auto fit	Automatsko prilagođavanje
+Auto size	Automatska veličina
+Auto size reference	Referenca automatske veličine
+Auto-Collapse Iconic Panels	Automatski skupi panele ikona
+Auto-Fit	Automatsko prilagođavanje
+Auto-Size	Automatska veličina
+Auto-Sizing	Automatsko dimenzioniranje
+Autocorrect	Automatsko ispravljanje
+Automatic Chapter Numbering	Automatska numeracija poglavlja
+Automatic Page Numbering	Automatska numeracija stranica
+Axis	Osa
+Back	Nazad
+Balance Columns	Izjednači kolone
+Balance Ragged Lines	Izbalansiraj neporavnate redove
+Bands	Trake
+Bar	Traka
+Barbed	Bodljikavo
+Base Color:	Osnovna boja:
+Based On	Zasnovano na
+Based On:	Zasnovano na:
+Based on Paragraph Style Export Tags	Zasnovano na oznakama izvoza stila pasusa
+Based on Parent:	Zasnovano na roditelju:
+Based on:	Zasnovano na:
+Baseline	Osnovna linija
+Baseline Grid	Mreža osnovne linije
+Baseline Options	Opcije osnovne linije
+Baseline Shift	Pomak osnovne linije
+Baseline Shift:	Pomak osnovne linije:
+Basic Blending	Osnovno miješanje
+Basic Character Formats	Osnovni formati znakova
+Basic Feather	Osnovno stapanje
+Before	Prije
+Before Last:	Prije posljednjeg:
+Before Page	Prije stranice
+Below/Left	Ispod/lijevo
+Better Spacing	Bolji razmak
+Between Entry and Number:	Između stavke i broja:
+Between syllables (not only at spaces)	Između slogova (ne samo na razmacima)
+Bevel	Zakošenje
+Bevel and Emboss	Reljef i utiskivanje
+Beveled Rectangle	Pravougaonik sa kosim ivicama
+Binary assets added	Dodani binarni resursi
+Binary assets removed	Uklonjeni binarni resursi
+Bind to frame	Veži za okvir
+Binding	Povez
+Binding:	Povez:
+Black	Crna
+Black Circle	Crni krug
+Black Triangle	Crni trougao
+Blank Document Presets	Unaprijed podešeni prazni dokumenti
+Bleed	Prelijev
+Bleed Marks	Oznake prelijeva
+Bleed and Slug	Prelijev i naziv
+Bleed, no marks	Prelijev, bez oznaka
+Bleed:	Napust:
+Blending	Miješanje
+Blinds	Žaluzine
+Blue	Plava
+Body Rows	Redovi tijela
+Bold	Podebljano
+Book	Knjiga
+Book Name:	Naziv knjige:
+Bookmarks	Zabilješke
+Bookmarks panel	Panel oznaka
+Border	Okvir
+Both	Oboje
+Both Sides	Obje strane
+Both pages of the parent spread	Obje stranice roditeljskog raširenja
+Both pages of the spread	Obje stranice raširenja
+Bottom	Dno
+Bottom Edge:	Donja ivica:
+Bottom Inset	Donje uvlačenje
+Bottom Left Corner	Donji lijevi ugao
+Bottom Left:	Dolje lijevo:
+Bottom Right Corner	Donji desni ugao
+Bottom Right:	Dolje desno:
+Bottom:	Dno:
+Bounding Box (All Layers)	Ograničavajući okvir (svi slojevi)
+Bounding Box (Visible Layers Only)	Ograničavajući okvir (samo vidljivi slojevi)
+Box	Okvir
+Break Link to Style	Prekini vezu sa stilom
+Break Thread	Prekini nit
+Bring Forward	Pomakni naprijed
+Bring to Front	Postavi na vrh
+Brown	Smeđa
+Built-in sets cannot be changed	Ugrađeni setovi se ne mogu mijenjati
+Bullet Character	Znak oznake
+Bullet Character:	Znak oznake:
+Bulleted & Numbered Lists	Liste s oznakama i brojevima
+Bulleted List	Lista s oznakama
+Bulleted and Numbered Lists	Liste s oznakama i brojevima
+Bullets	Oznake
+Bullets and Numbering	Oznake i numerisanje
+Bullets and Numbering…	Oznake i numerisanje…
+Bullseye	Meta
+Bundled	Ugrađeno
+Bunri-Kinshi	Bunri-kinši
+Business Card	Posjetnica
+Butt	Ravno
+Buttons	Dugmad
+Buttons act in interactive PDF export.	Dugmad djeluju pri interaktivnom izvozu u PDF.
+Buttons and Forms	Dugmad i obrasci
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Datoteku nije moguće otvoriti
+Can't Place the File	Datoteku nije moguće ubaciti
+Cancel	Otkaži
+Cancel Import	Otkaži uvoz
+Cancel Preview	Otkaži pregled
+Cancel the new shortcut	Otkaži novu prečicu
+Cancelled: the document the dialog was for has closed	Otkazano: dokument za koji je dijalog zatvoren
+Cannot be edited	Ne može se uređivati
+Cap Height	Visina velikih slova
+Cap:	Završetak:
+Caps Lock	Caps Lock
+Captions	Naslovi
+Capture	Snimi
+Case	Velika/mala slova
+Case sensitive	Razlikuj velika i mala slova
+Case:	Velika/mala slova:
+Cell Fill	Ispuna ćelije
+Cell Number:	Broj ćelije:
+Cell Options	Opcije ćelije
+Cell Stroke	Obrub ćelije
+Cell Style	Stil ćelije
+Cell Style Options…	Opcije stila ćelije…
+Cell Text	Tekst ćelije
+Cell Type	Tip ćelije
+Cell edges	Ivice ćelije
+Center	Sredina
+Center Content	Centriraj sadržaj
+Center in frame	Centriraj u okviru
+Centered	Centrirano
+Centered tab	Centrirani tabulator
+Centimeters	Centimetri
+Change	Promijeni
+Change All	Promijeni sve
+Change All (Object	Promijeni sve (objekat
+Change All (Object)	Promijeni sve (objekat)
+Change Case	Promijeni veličinu slova
+Change Format Settings	Postavke formata promjene
+Change Format:	Format promjene:
+Change Panel Layout	Promijeni raspored panela
+Change Tab	Promijeni tabulator
+Change To	Promijeni u
+Change fill to:	Promijeni ispunu u:
+Change to:	Promijeni u:
+Change/Find	Promijeni/Pronađi
+Changed	Promijenjeno
+Changes	Promjene
+Character	Znak
+Character Color	Boja znakova
+Character Formatting	Oblikovanje znakova
+Character Formatting Controls	Kontrole oblikovanja znakova
+Character Settings	Postavke znakova
+Character Style	Stil znakova
+Character Style Options	Opcije stila znakova
+Character Style Options…	Opcije stila znakova…
+Character Style:	Stil znakova:
+Character Styles	Stilovi znakova
+Character Styles panel	Panel stilova znakova
+Character:	Znak:
+Characters	Znakovi
+Characters After Break:	Znakova nakon prijeloma:
+Characters Before Break:	Znakova prije prijeloma:
+Characters:	Znakovi:
+Check Box	Polje za potvrdu
+Check Spelling	Provjeri pravopis
+Check Spelling…	Provjeri pravopis…
+Check for Updates…	Provjeri ažuriranja…
+Checked by default	Označeno kao podrazumijevano
+Chinese	Kineski
+Chinese: Simplified	Kineski: pojednostavljeni
+Chinese: Traditional	Kineski: tradicionalni
+Choices	Izbori
+Choke:	Stezanje:
+Choose Image…	Odaberi sliku…
+Choose a command…	Odaberite komandu…
+Choose a link.	Odaberite vezu.
+Choose at least one layout.	Odaberite barem jedan raspored.
+Choose…	Odaberi…
+Ciceros	Cicero
+Circle	Krug
+Circle - Solid	Krug – puna
+Class:	Klasa:
+Clear	Očisti
+Clear All	Očisti sve
+Clear All Tabs	Očisti sve tabulatore
+Clear Conveyor	Obriši transporter
+Clear Frame Fitting Options	Obriši opcije prilagođavanja okvira
+Clear Object Style Overrides	Obriši nadjačavanja stila objekta
+Clear Recent Files	Očisti nedavne datoteke
+Clear Rotation	Obriši rotaciju
+Clear Transformations	Obriši transformacije
+Clear overrides	Obriši nadjačavanja
+Clear specified attributes	Obriši navedene atribute
+Click a key to see its shortcuts	Kliknite na taster da vidite njegove prečice
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Kliknite na liniju da je uključite ili isključite. Dvostruki klik odabire sve vanjske ili sve unutrašnje linije; trostruki klik odabire ili briše sve.
+Click to pin the object relative to the page edge.	Kliknite da zakačite objekat u odnosu na ivicu stranice.
+Clip to Frame	Izreži po okviru
+Clipping Path	Putanja isijecanja
+Clipping Path Options…	Opcije putanje obrezivanja…
+Clipping Path…	Putanja isijecanja…
+Close	Zatvori
+Close Book	Zatvori knjigu
+Close Library	Zatvori biblioteku
+Close Other Panels in Group	Zatvori ostale panele u grupi
+Close Panel	Zatvori panel
+Close Path	Zatvori putanju
+Close Tab Group	Zatvori grupu kartica
+Close Window	Zatvori prozor
+Close panel window	Zatvori prozor panela
+Closed Path	Zatvorena putanja
+Col ←	Kol. ←
+Col →	Kol. →
+Collapse to Icons	Skupi u ikone
+Collect	Prikupi
+Collect objects with the Content Collector (B); place them with the Content Placer.	Prikupi objekte alatom Sakupljač sadržaja (B); ubaci ih alatom Postavljač sadržaja.
+Color	Boja
+Color Blindness – Deuteranopia	Daltonizam – deuteranopija
+Color Blindness – Protanopia	Daltonizam – protanopija
+Color Group Options	Opcije grupe boja
+Color Group Options…	Opcije grupe boja…
+Color Mode	Način boja
+Color Mode:	Način boja:
+Color Picker	Birač boja
+Color Settings	Postavke boja
+Color Settings…	Postavke boja…
+Color Theme	Tema boja
+Color Theme Tool	Alat tema boja
+Color Theme:	Tema boja:
+Color Theme…	Tema boja…
+Color Type	Vrsta boje
+Color Type:	Vrsta boje:
+Color font	Font u boji
+Color spectrum	Spektar boja
+Color:	Boja:
+Colors and Inks	Boje i tinte
+Colors and Inks: {process} process, {spot} spot	Boje i tinte: {process} procesnih, {spot} spot
+Colour	Boja
+Colour Picker	Birač boja
+Column	Kolona
+Column Break	Prelom kolone
+Column Gutter	Razmak kolona
+Column Rules	Linije kolona
+Column Separator	Separator kolona
+Column Width	Širina kolone
+Column gutter	Razmak kolona
+Column spacing	Razmak između kolona
+Column width	Širina kolone
+Columns	Kolone
+Columns first	Prvo kolone
+Columns kind	Vrsta kolona
+Columns:	Kolone:
+Comb	Češalj
+Combo Box	Kombinovano polje
+Comma	Zarez
+Command	Naredba
+Command for {item}	Komanda za {item}
+Commands	Naredbe
+Commercial Printing	Komercijalna štampa
+Commit Preview	Primijeni pregled
+Commits	Commitovi
+Community	Zajednica
+Community & Project Links	Zajednica i linkovi projekta
+Company	Firma
+Company:	Firma:
+Composer	Kompozitor
+Composer:	Sastavljač:
+Composition	Kompozicija
+Compress Images	Komprimuj slike
+Compress images	Komprimuj slike
+Compression	Kompresija
+Condition Options…	Opcije uslova…
+Conditional Text	Uslovni tekst
+Conditions	Uslovi
+Conflicts	Sukobi
+Constrain proportions	Zadrži proporcije
+Constrain proportions for width and height	Ograniči proporcije za širinu i visinu
+Contact:	Kontakt:
+Container	Kontejner
+Content	Sadržaj
+Content Collector Tool	Alat Sakupljač sadržaja
+Content Fitting	Prilagođavanje sadržaja
+Content Placer Tool	Alat Postavljač sadržaja
+Content:	Sadržaj:
+Context:	Kontekst:
+Contextual Alternates	Kontekstualne alternative
+Contextual Task Bar	Kontekstualna traka zadataka
+Continue	Nastavi
+Continue Numbering	Nastavi numeraciju
+Continue across stories	Nastavi preko priča
+Continue from Previous Number	Nastavi od prethodnog broja
+Contributors	Saradnici
+Control	Kontrola
+Controlled by Parent	Kontroliše roditelj
+Convert Bullets and Numbering to Text	Pretvori oznake i numeraciju u tekst
+Convert Cell Type	Pretvori tip ćelije
+Convert Cell to Graphic Cell	Pretvori ćeliju u grafičku ćeliju
+Convert Cell to Graphic Cell…	Pretvori ćeliju u grafičku ćeliju…
+Convert Cell to Text Cell	Pretvori ćeliju u tekstualnu ćeliju
+Convert Color	Pretvori boju
+Convert Direction Point	Pretvori tačku smjera
+Convert Direction Point Tool	Alat Pretvori tačku smjera
+Convert Note to Text	Pretvori bilješku u tekst
+Convert Point	Pretvori tačku
+Convert Point:	Pretvori tačku:
+Convert Points	Pretvori tačke
+Convert Rows	Pretvori redove
+Convert Selection to Multi-State Object	Pretvori odabir u objekat s više stanja
+Convert Shape	Pretvori oblik
+Convert Shape:	Pretvori oblik:
+Convert Table to Text	Pretvori tabelu u tekst
+Convert Table to Text…	Pretvori tabelu u tekst…
+Convert Text to Table	Pretvori tekst u tabelu
+Convert Text to Table…	Pretvori tekst u tabelu…
+Convert Variable to Text	Pretvori varijablu u tekst
+Convert to Button	Pretvori u dugme
+Convert to Flex Layout	Pretvori u fleks raspored
+Convert to Form Field	Pretvori u polje obrasca
+Convert to Liquid Guide	Pretvori u fluidnu vodilicu
+Convert to Note	Pretvori u bilješku
+Convert to Object	Pretvori u objekat
+Convert to Text	Pretvori u tekst
+Conveyor	Transporter
+Copies	Kopije
+Copies:	Kopije:
+Copy	Kopiraj
+Copy Link(s	Kopiraj veze(
+Copy Link(s) To…	Kopiraj veze u…
+Copy Report	Kopiraj izvještaj
+Copyright Symbol	Simbol autorskih prava
+Corner	Ugao
+Corner Options	Opcije uglova
+Corner Options…	Opcije uglova…
+Corner Shape	Oblik ugla
+Corner Size	Veličina ugla
+Corner Size and Shape	Veličina i oblik ugla
+Corner Size and Shape:	Veličina i oblik ugla:
+Corners	Uglovi
+Corners:	Uglovi:
+Couldn't write recovery data: {error}	Podatke za oporavak nije moguće upisati: {error}
+Count	Broj
+Count:	Broj:
+Cover	Pokrij
+Cover Image:	Slika naslovnice:
+Cover image	Slika naslovnice
+Create	Kreiraj
+Create Alternate Layout	Kreiraj alternativni raspored
+Create Alternate Layout…	Kreiraj alternativni raspored…
+Create Flex Layout	Kreiraj fleks raspored
+Create Frame	Kreiraj okvir
+Create Guides	Kreiraj vodilice
+Create Guides…	Kreiraj vodilice…
+Create Line	Kreiraj liniju
+Create Links When Placing Text Files	Kreiraj veze pri ubacivanju tekstualnih datoteka
+Create Merged Document…	Kreiraj spojeni dokument…
+Create New Layer	Kreiraj novi sloj
+Create New Style from Selection	Kreiraj novi stil od odabira
+Create Outlines	Kreiraj obrise
+Create PDF Bookmarks	Kreiraj PDF oznake
+Create Path	Kreiraj putanju
+Create Printing Instructions	Kreiraj uputstva za štampu
+Create Table	Kreiraj tabelu
+Create Table…	Kreiraj tabelu…
+Create as a grid	Kreiraj kao mrežu
+Create new page	Kreiraj novu stranicu
+Create new style	Kreiraj novi stil
+Crop	Izreži okvir
+Crop Amount	Iznos obrezivanja
+Crop Marks	Oznake za izrezivanje
+Crop to:	Izreži na:
+Cross-Reference Format	Format unakrsne reference
+Cross-Reference Formats	Formati unakrsnih referenci
+Cross-References	Unakrsne reference
+Ctrl	Ctrl
+Current Page Number	Broj tekuće stranice
+Current shortcuts	Trenutne prečice
+Current shortcuts:	Trenutne prečice:
+Currently Rendered With	Trenutno iscrtano pomoću
+Currently assigned to:	Trenutno dodijeljeno:
+Cursor Key:	Taster za kursor:
+Curved	Zakrivljeno
+Custom	Prilagođeno
+Custom Page Size…	Prilagođena veličina stranice…
+Custom Tracking/Kerning	Prilagođeno praćenje/kerning
+Cut	Izreži
+Cyan	Cijan
+Czech	Češki
+Danish	Danski
+Dark	Tamno
+Dark Green	Tamnozelena
+Dashed	Isprekidano
+Data Fields	Polja podataka
+Data Merge	Spajanje podataka
+Data Merge Fields	Polja spajanja podataka
+Data Merge Options	Opcije spajanja podataka
+Decorative	Dekorativni
+Decrease Point Size	Smanji veličinu tačke
+Default	Zadano
+Default Figure Style	Podrazumijevani stil cifara
+Default Fill and Stroke	Zadana ispuna i potez
+Default Fill and Stroke (D)	Zadana ispuna i potez (D)
+Default Rules	Podrazumijevana pravila
+Default View:	Podrazumijevani prikaz:
+Default: {chord}	Podrazumijevano: {chord}
+Define Cross-Reference Format	Definiši format unakrsne reference
+Define Cross-Reference Format…	Definiši format unakrsne reference…
+Define Lists	Definiši liste
+Define Lists…	Definiši liste…
+Define Text Variable	Definiši tekstualnu varijablu
+Define Text Variable…	Definiši tekstualnu varijablu…
+Definition	Definicija
+Delete	Izbriši
+Delete All Guides on Spread	Obriši sve vodilice na raširenju
+Delete Alternate Layout	Obriši alternativni raspored
+Delete Anchor Point	Izbriši sidrenu tačku
+Delete Anchor Point Tool	Alat za brisanje sidrene tačke
+Delete Article	Obriši članak
+Delete Bookmark	Izbriši zabilješku
+Delete Character Style	Izbriši stil znakova
+Delete Character Style…	Obriši stil znakova…
+Delete Column	Izbriši kolonu
+Delete Condition	Obriši uslov
+Delete DTD	Obriši DTD
+Delete Document Preset	Obriši unaprijed podešeni dokument
+Delete Endnote	Obriši krajnju bilješku
+Delete Export Preset	Izbriši predložak izvoza
+Delete Footnote	Obriši fusnotu
+Delete Guide	Izbriši vodilicu
+Delete Hyperlink	Obriši hipervezu
+Delete Item	Obriši stavku
+Delete Layer	Izbriši sloj
+Delete List	Obriši listu
+Delete Note	Obriši bilješku
+Delete Page	Obriši stranicu
+Delete Pages	Obriši stranice
+Delete Paragraph Style	Izbriši stil pasusa
+Delete Paragraph Style…	Obriši stil pasusa…
+Delete Parent	Obriši roditelja
+Delete Point(s)	Obriši tačku(e)
+Delete Points	Obriši tačke
+Delete Preset	Izbriši predložak
+Delete Row	Izbriši red
+Delete Spread	Obriši raširenje
+Delete Stroke Style	Obriši stil poteza
+Delete Surrounding Text	Obriši okolni tekst
+Delete Swatch	Izbriši uzorak boje
+Delete Tab	Izbriši tabulator
+Delete Table	Izbriši tabelu
+Delete Tag	Obriši oznaku
+Delete Text	Obriši tekst
+Delete Text Variable	Obriši tekstualnu varijablu
+Delete Type from Path	Obriši tekst s putanje
+Delete Unused Layers	Obriši nekorištene slojeve
+Delete Workspace	Izbriši radni prostor
+Delete Workspace…	Izbriši radni prostor…
+Delete selected pages	Obriši odabrane stranice
+Delete the character style "{name}"?	Obrisati stil znakova „{name}“?
+Delete the paragraph style "{name}"?	Obrisati stil pasusa „{name}“?
+Delete the set “{set}”?	Obrisati set „{set}“?
+Deleted	Izbrisano
+Depth:	Dubina:
+Descent	Silazna linija
+Deselect All	Poništi sav odabir
+Deselect Guides	Poništi odabir vodilica
+Desired	Željeno
+Desktop Printing	Stoni štampač
+Detach All Objects from Parent	Odvoji sve objekte od roditelja
+Detail pane size	Veličina okna s detaljima
+Detect Edges	Detektuj ivice
+Dialog	Dijalog
+Dictionary	Rječnik
+Differs from this document	Razlikuje se od ovog dokumenta
+Diffused	Rasuto
+Digital Publishing	Digitalno izdavaštvo
+Digits	Cifre
+Digits:	Cifre:
+Dimensions Include Stroke Weight	Dimenzije uključuju debljinu obruba
+Dir	Smjer
+Direct Selection Tool	Alat za direktni odabir
+Direction	Smjer
+Directional Feather	Usmjereno stapanje
+Discretionary Hyphen	Neobavezna crtica
+Discretionary Ligatures	Diskrecione ligature
+Dismiss	Odbaci
+Display All Blacks Accurately	Prikaži sve crne tačno
+Display All Blacks as Rich Black	Prikaži sve crne kao bogatu crnu
+Display Border if Paragraph Splits Across Frames/Columns	Prikaži obrub ako se pasus dijeli između okvira/kolona
+Display Performance	Performanse prikaza
+Display name	Ime za prikaz
+Dissolve	Rastvaranje
+Distance	Udaljenost
+Distance from Parent:	Udaljenost od roditelja:
+Distance:	Udaljenost:
+Distribute	Rasporedi ravnomjerno
+Distribute Columns Evenly	Ravnomjerno rasporedi kolone
+Distribute Rows Evenly	Ravnomjerno rasporedi redove
+Distribute ↔	Rasporedi ↔
+Distribute ↕	Rasporedi ↕
+Do Not Align to Baseline Grid	Ne poravnavaj s mrežom osnovne linije
+Do not Print or Export	Ne štampaj niti izvozi
+Dock Panel	Usidri panel
+Dock panel	Zakači panel
+Document	Dokument
+Document CMYK	CMYK dokumenta
+Document Chapter Numbering	Numeracija poglavlja dokumenta
+Document Endnote Options	Opcije krajnjih bilješki dokumenta
+Document Endnote Options…	Opcije krajnjih bilješki dokumenta…
+Document Footnote Options	Opcije fusnota dokumenta
+Document Footnote Options...	Opcije fusnota dokumenta...
+Document Footnote Options…	Opcije fusnota dokumenta…
+Document Grid	Mreža dokumenta
+Document Name	Naziv dokumenta
+Document Preferences	Postavke dokumenta
+Document Presets	Predlošci dokumenta
+Document RGB	RGB dokumenta
+Document Recovery Data	Podaci za oporavak dokumenta
+Document Setup	Postavke dokumenta
+Document Setup…	Postavke dokumenta…
+Document…	Dokument…
+Don't Save	Nemoj sačuvati
+Don't show again	Ne prikazuj ponovo
+Done	Gotovo
+Dotted	Tačkasto
+Double Circle	Dvostruki krug
+Double Column	Dvostruka kolona
+Double Left Quotation Marks	Dvostruki lijevi navodnici
+Double Right Quotation Marks	Dvostruki desni navodnici
+Drag Rows or Columns	Prevucite redove ili kolone
+Draw Missing Glyphs from Fallback Fonts	Crtaj nedostajuće glifove iz rezervnih fontova
+Drop Cap Number of Lines	Broj redova inicijala
+Drop Cap One or More Characters	Inicijal od jednog ili više znakova
+Drop Caps	Inicijali
+Drop Caps and Nested Styles	Inicijali i ugniježđeni stilovi
+Drop Caps and Nested Styles…	Inicijali i ugniježđeni stilovi…
+Drop Chars	Znakovi inicijala
+Drop Lines	Redovi inicijala
+Drop Shadow	Sjena
+Drop a Pliego, IDML or PDF file anywhere to open it.	Prevucite Pliego, IDML ili PDF datoteku bilo gdje da je otvorite.
+Dry run	Probno pokretanje
+Duplicate	Dupliciraj
+Duplicate Alternate Layout	Dupliciraj alternativni raspored
+Duplicate Parent Spread	Dupliciraj roditeljsko raširenje
+Duplicate Spread	Dupliciraj raširenje
+Duplicate Spread at End of Document	Dupliciraj raširenje na kraju dokumenta
+Duplicate version	Dupliciraj verziju
+Dutch: 2005 Reform	Holandski: reforma 2005
+Dynamic Spelling	Dinamička provjera pravopisa
+EPUB Export Options	Opcije izvoza EPUB-a
+EPUB Split Document	Podijeli dokument za EPUB
+EPUB and HTML	EPUB i HTML
+Edge	Ivica
+Edit	Uredi
+Edit "{name}"…	Uredi „{name}“…
+Edit Endnote	Uredi krajnju bilješku
+Edit Note	Uredi bilješku
+Edit Page	Uredi stranicu
+Edit Parents	Uredi roditelje
+Edit Story	Uredi priču
+Edit in Story Editor	Uredi u uređivaču priča
+Edit page size	Uredi veličinu stranice
+Edit the gradient's stops in the Gradient panel.	Uredite tačke prelaza u panelu Preliv.
+Edit/Interface Language	Uređivanje/Jezik interfejsa
+Edit/Spelling	Uređivanje/Pravopis
+Edit/Transparency Blend Space	Uređivanje/Prostor miješanja prozirnosti
+Edit/Transparency Flattener Presets	Uređivanje/Unaprijed podešeni izravnavači prozirnosti
+Editorial	Uredništvo
+Effects	Efekti
+Effects: Drop Shadow	Efekti: sjena
+Effects…	Efekti…
+Ellipse	Elipsa
+Ellipse Frame Tool	Alat Eliptični okvir
+Ellipse Tool	Alat za elipsu
+Ellipsis	Tri tačke
+Em Box Bottom	Donja ivica em okvira
+Em Box Bottom/Left	Dno/lijevo em okvira
+Em Box Center	Središte em okvira
+Em Box Center (Down)	Centar em okvira (dolje)
+Em Box Height	Visina em okvira
+Em Box Top	Gornja ivica em okvira
+Em Box Top/Right	Vrh/desno em okvira
+Em Dash	Duga crtica
+Em Space	Široki razmak (em)
+Email	E-mail
+Email Address:	Adresa e-pošte:
+Email:	E-pošta:
+Embed	Ugradi
+Embed Link	Ugradi vezu
+Embed fonts	Ugradi fontove
+Embedded	Ugrađeno
+Embedded images: {embedded}	Ugrađene slike: {embedded}
+En Dash	Srednja crtica
+En Space	Polu-široki razmak (en)
+Enable Autocorrect	Uključi automatsko ispravljanje
+Enable Dynamic Spelling (underline misspelled words)	Uključi dinamičku provjeru pravopisa (podvuci pogrešne riječi)
+End	Kraj
+End Opacity:	Krajnja neprozirnost:
+End:	Kraj:
+Endnotes	Krajnje bilješke
+English: Canadian	Engleski: kanadski
+English: UK	Engleski: UK
+English: USA	Engleski: SAD
+Entire Pasteboard	Cijela radna površina
+Entire Publication	Cijela publikacija
+Entry Style:	Stil stavke:
+Equal Aki	Jednaki Aki
+Equal fixed heights for the selected rows; cell text may become overset.	Jednake fiksne visine za odabrane redove; tekst ćelija može postati prepunjen.
+Erase	Briši
+Erase Tool	Alat Gumica
+Esperanto	esperanto
+Essentials	Osnove
+Essentials Classic	Osnove klasično
+Even Page Break	Prelom parne stranice
+Exactly	Tačno
+Exclude Overlap	Isključi preklapanje
+Expand	Proširi
+Expand Panels	Proširi panele
+Export	Izvezi
+Export Book to PDF…	Izvezi knjigu u PDF…
+Export EPUB	Izvezi EPUB
+Export EPUB (Fixed Layout	Izvezi EPUB (fiksni raspored
+Export EPUB (Fixed Layout)	Izvezi EPUB (fiksni raspored)
+Export EPUB (Fixed Layout)…	Izvezi EPUB (fiksni raspored)…
+Export EPUB (Reflowable	Izvezi EPUB (prilagodljivi tekst
+Export EPUB (Reflowable)	Izvezi EPUB (prilagodljivi tekst)
+Export EPUB (Reflowable)…	Izvezi EPUB (prilagodljivi tekst)…
+Export EPUB…	Izvezi EPUB…
+Export HTML	Izvezi HTML
+Export HTML…	Izvezi HTML…
+Export IDML	Izvezi IDML
+Export IDML…	Izvezi IDML…
+Export Layouts and Versions	Izvezi rasporede i verzije
+Export Layouts and Versions…	Izvezi rasporede i verzije…
+Export Layout…	Izvezi raspored…
+Export PDF	Izvezi PDF
+Export PDF (Interactive)	Izvezi PDF (interaktivni)
+Export PDF (Interactive)…	Izvezi PDF (interaktivni)…
+Export PDF…	Izvezi PDF…
+Export Page as PNG	Izvezi stranicu kao PNG
+Export Page as PNG…	Izvezi stranicu kao PNG…
+Export PowerPoint…	Izvezi PowerPoint…
+Export Presets	Izvezi predloške
+Export Selection as Snippet	Izvezi odabir kao isječak
+Export Tagging	Izvoz označavanja
+Export Text	Izvezi tekst
+Export Text…	Izvezi tekst…
+Export XML	Izvezi XML
+Export XML…	Izvezi XML…
+Export a PDF, IDML or package to share — no cloud account needed.	Izvezite PDF, IDML ili paket za dijeljenje — nije potreban račun u oblaku.
+Export to Folder	Izvezi u fasciklu
+Exported {n} files	Izvezeno datoteka: {n}
+Export…	Izvezi…
+Extend Text Selection	Proširi odabir teksta
+Extension	Produžetak
+Extra Large	Ekstra veliko
+Extra Small	Vrlo mali
+Extract Color Theme	Izdvoji temu boja
+Extras	Dodaci prikaza
+Eyedropper Tool	Alat kapaljka
+Eyedropper: drag it onto the page	Pipeta: prevucite je na stranicu
+Facing Pages	Suprotne stranice
+Facing pages	Suprotne stranice
+Fade	Blijeđenje
+Family	Porodica
+Fancy	Ukrasni
+Farsi	Farsi
+Fast	Brzo
+Fast Display	Brzi prikaz
+Favorites	Omiljeno
+Fax:	Faks:
+Feather Width:	Širina stapanja:
+Feather Widths	Širine stapanja
+Fewer Hyphens	Manje dijeljenja
+Fewer Options	Manje opcija
+Figure Space	Razmak širine cifre
+Figure Style:	Stil cifara:
+File	Datoteka
+File Handling	Rukovanje datotekama
+File Info	Informacije o datoteci
+File Info…	Informacije o datoteci…
+File/Export	Datoteka/Izvezi
+Files to export: {n}	Datoteke za izvoz: {n}
+Fill	Ispuna
+Fill (X)	Ispuna (X)
+Fill Frame Proportionally	Proporcionalno popuni okvir
+Fill proportionally	Popuni proporcionalno
+Fill with Placeholder Text	Ispuni tekstom čuvara mjesta
+Filter:	Filter:
+Filters:	Filteri:
+Find	Pronađi
+Find All	Find All
+Find Format Settings	Postavke formata pretrage
+Find Format:	Format pretrage:
+Find Next	Pronađi sljedeće
+Find Object	Pronađi objekat
+Find What	Pronađi šta
+Find by Script Label	Pronađi po oznaci skripte
+Find fill:	Pronađi ispunu:
+Find what:	Pronađi šta:
+Find/Change	Pronađi/Zamijeni
+Find/Change…	Pronađi/Zamijeni…
+Find/Replace Font	Pronađi/Zamijeni font
+Find/Replace Font…	Pronađi/Zamijeni font…
+Finnish	Finski
+First	Prvo
+First Baseline	Prva osnovna linija
+First Line Indent:	Uvlaka prvog reda:
+First Line Left Indent	Lijevo uvlačenje prvog reda
+First Object Above	Prvi objekat iznad
+First Page	Prva stranica
+First Spread	Prvo raširenje
+First baseline	Prva osnovna linija
+First baseline min	Minimum prve osnovne linije
+First commit	Prvi commit
+Fisheye	Riblje oko
+Fit Content Proportionally	Proporcionalno prilagodi sadržaj
+Fit Content to Frame	Prilagodi sadržaj okviru
+Fit Frame to Content	Prilagodi okvir sadržaju
+Fit Guides to:	Prilagodi vodilice na:
+Fit Page in Window	Prilagodi stranicu prozoru
+Fit Selection in Window	Prilagodi odabir prozoru
+Fit Spread in Window	Prilagodi raširenje prozoru
+Fit Text	Prilagodi tekst
+Fit content to frame	Prilagodi sadržaj okviru
+Fit frame height to text	Prilagodi visinu okvira tekstu
+Fit proportionally	Prilagodi proporcionalno
+Fit to	Prilagodi na
+Fit to Width	Prilagodi širini
+Fitting	Prilagođavanje
+Fitting:	Prilagođavanje:
+Fixed	Fiksno
+Fixed Keys	Fiksni tasteri
+Fixed Number	Fiksni broj
+Fixed Width	Fiksna širina
+Fixed layout	Fiksni raspored
+Flatten	Spljošti
+Flattener Preview	Pregled spljoštavanja
+Flattener preset	Unaprijed podešeni izravnavač
+Flex End	Fleks kraj
+Flex Layout	Fleks raspored
+Flex Layout Options	Opcije fleks rasporeda
+Flex Start	Fleks početak
+Flip	Preokreni
+Flip Horizontal	Preokreni vodoravno
+Flip Vertical	Preokreni okomito
+Float Panel	Odvoji panel
+Float Tab Group	Plutajuća grupa kartica
+Float panel	Odvoji panel
+Flush Space	Razmak do ruba
+Folder name	Naziv fascikle
+Font	Font
+Font Family	Porodica fonta
+Font Family:	Porodica fonta:
+Font Size	Veličina fonta
+Font Size:	Veličina fonta:
+Font Style	Stil fonta
+Font Style:	Stil fonta:
+Font size	Veličina fonta
+Fonts	Fontovi
+Fonts in Document	Fontovi u dokumentu
+Fonts in Document: {count}    Missing: {missing}	Fontovi u dokumentu: {count}    Nedostaje: {missing}
+Fonts: {used} in use, {missing} unavailable	Fontovi: {used} u upotrebi, {missing} nedostupno
+Footer Rows	Redovi podnožja
+Footnote Formatting	Oblikovanje fusnote
+Footnote Options	Opcije fusnota
+Footnote Reference	Referenca fusnote
+Footnote Reference Number in Text	Broj reference fusnote u tekstu
+Footnote Text	Tekst fusnote
+Footnotes	Fusnote
+Force	Prisili
+Forced Line Break	Prisilni prelom reda
+Form Field	Polje obrasca
+Form Field Type	Tip polja obrasca
+Form Fields	Polja obrasca
+Format	Format
+Format:	Format:
+Formatting Affects Text	Oblikovanje utiče na tekst
+Formatting affects container (J)	Oblikovanje utiče na kontejner (J)
+Formatting affects text (J)	Oblikovanje utiče na tekst (J)
+Found	Pronađeno
+Fractions	Razlomci
+Frame	Okvir
+Frame Break	Prijelom okvira
+Frame Edges	Ivice okvira
+Frame Fitting	Prilagođavanje okvira
+Frame Fitting Options	Opcije prilagođavanja okvira
+Frame Fitting Options…	Opcije prilagođavanja okvira…
+Free Transform Tool	Alat za slobodnu transformaciju
+French	Francuski
+French: Canadian	Francuski: kanadski
+From	Od
+Full Justify	Potpuno obostrano poravnanje
+Full screen	Cijeli ekran
+GREP	GREP
+GREP Style	GREP stil
+GREP Styles	GREP stilovi
+GREP Styles…	GREP stilovi…
+Gap Color:	Boja praznine:
+Gap Tint:	Nijansa razmaka:
+Gap Tool	Alat Praznina
+General	Općenito
+Generate Index	Generiši indeks
+Generate Index…	Generiši indeks…
+Generate Live Caption	Generiši živi natpis
+Generate QR Code	Generiši QR kod
+Generate QR Code…	Generiši QR kod…
+Generate Static Caption	Generiši statični naslov
+Georgian	gruzijski
+German: 2006 Reform	Njemački: reforma 2006
+German: Swiss 2006 Reform	Njemački: švicarska reforma 2006
+Get Cell Stroke	Preuzmi obrub ćelije
+Get Help and Give Feedback…	Potraži pomoć i pošalji povratne informacije…
+Get Story	Uzmi priču
+Get Table	Uzmi tabelu
+Get Tabs	Preuzmi tabulatore
+Get help, share your layouts and shape what we build next.	Potražite pomoć, podijelite svoje rasporede i utičite na ono što ćemo graditi dalje.
+Global Light	Globalno svjetlo
+Global Light…	Globalno svjetlo…
+Glyph Scaling:	Skaliranje glifova:
+Glyphs	Glifovi
+Glyphs…	Glifovi…
+Go Back	Idi nazad
+Go Forward	Idi naprijed
+Go To	Idi na
+Go To First Page	Idi na prvu stranicu
+Go To Last Page	Idi na posljednju stranicu
+Go To Link	Idi na vezu
+Go To Next Page	Idi na sljedeću stranicu
+Go To Page	Idi na stranicu
+Go To Previous Page	Idi na prethodnu stranicu
+Go To Source	Idi na izvor
+Go To URL	Idi na URL
+Go to Conflict	Idi na konflikt
+Go to Footnote Reference	Idi na referencu fusnote
+Go to Page	Idi na stranicu
+Go to Page…	Idi na stranicu…
+Gold	Zlatna
+Grab bag	Svaštara
+Gradient	Gradijent
+Gradient Feather	Preliv pera
+Gradient Feather Tool	Alat Preliv pera
+Gradient Stops	Tačke prelaza
+Gradient Swatch Tool	Alat Uzorak preliva
+Graphic	Grafika
+Graphic…	Grafika…
+Gray	Siva
+Greek	Grčki
+Green	Zelena
+Grep	GREP
+Grid Alignment:	Poravnanje mreže:
+Grid Settings	Postavke mreže
+Grid view	Prikaz mreže
+Gridify	Pretvori u mrežu
+Grids	Mreže
+Grids & Guides	Mreže i vodilice
+Grids in Back	Mreže iza
+Group	Grupiši
+Group Ruby	Grupiši ruby
+Group Tab Group with	Grupiši grupu kartica s
+Group Transparency	Prozirnost grupe
+Group with	Grupiši sa
+Group:	Grupa:
+Guide-Based	Zasnovano na vodilici
+Guide-based	Zasnovano na vodilici
+Guides	Vodilice
+Guides & Pasteboard	Vodilice i radna površina
+Gutter	Međuprostor
+Gutter:	Međuprostor:
+Gyoudori:	Gyoudori:
+H&J Violations	Kršenja H&J
+H:	V:
+Hair Space	Vlasasti razmak
+Hand Tool	Alat ruka
+Hanging Type:	Vrsta visećeg teksta:
+Hard Kinsoku	Tvrdi Kinsoku
+Header Rows	Redovi zaglavlja
+Heading	Naslov
+Heading style	Stil naslova
+Hebrew	Hebrejski
+Height	Visina
+Height Only	Samo visina
+Height and Width	Visina i širina
+Height and width	Visina i širina
+Height only	Samo visina
+Height:	Visina:
+Help	Pomoć
+Hidden	Skriveno
+Hidden Characters	Skriveni znakovi
+Hide	Sakrij
+Hide Bar	Sakrij traku
+Hide Guides	Sakrij vodilice
+Hide Menu Item	Sakrij stavku menija
+Hide Others	Sakrij ostale
+Hide Rulers	Sakrij ravnala
+Hide Styles	Sakrij stilove
+Hide/Lock Others	Sakrij/zaključaj ostale
+High Contrast	Visoki kontrast
+High Quality	Visoki kvalitet
+High Quality Display	Prikaz visokog kvaliteta
+High Resolution	Visoka rezolucija
+Highlight	Istakni
+Highlight:	Isticanje:
+Hindi	Hindi
+Historical Forms	Istorijski oblici
+History	Historija
+Home	Početna
+Horizontal	Vodoravno
+Horizontal Gridline Every:	Horizontalna mrežna linija svakih:
+Horizontal Kana	Horizontalna kana
+Horizontal Margins:	Horizontalne margine:
+Horizontal Offset	Horizontalni pomak
+Horizontal Scale	Horizontalna skala
+Horizontal Scale:	Horizontalna skala:
+Horizontal Spacing	Horizontalni razmak
+Horizontal:	Vodoravno:
+Hungarian	mađarski
+Hyperlink Options…	Opcije hiperveze…
+Hyperlink from the selected text or frames	Hiperveza iz odabranog teksta ili okvira
+Hyperlinks	Hiperveze
+Hyperlinks & Cross-References	Hiperveze i unakrsne reference
+Hyperlinks Cross-References	Hiperveze i unakrsne reference
+Hyphen Limit:	Ograničenje crtica:
+Hyphenate	Rastavljaj riječi
+Hyphenate Across Column	Dijeli riječi preko kolone
+Hyphenate Capitalized Words	Rastavljaj riječi s velikim početnim slovom
+Hyphenate Last Word	Dijeli posljednju riječ
+Hyphenation	Rastavljanje riječi
+Hyphenation Exceptions	Izuzeci za dijeljenje riječi
+Hyphenation Settings	Postavke dijeljenja riječi
+Hyphenation Zone:	Zona rastavljanja:
+Hyphenation…	Rastavljanje riječi…
+Hyphens and Dashes	Crtice i razmaci
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF dolje
+ICF Top	ICF gore
+IT	IT
+Identifier	Identifikator
+Idml	IDML
+Ids	Identifikatori
+Ignore	Zanemari
+Ignore Optical Margin	Zanemari optičku marginu
+Ignore Text Wrap	Zanemari obtakanje teksta
+Image	Slika
+Import	Uvezi
+Import File	Uvezi datoteku
+Import InDesign Shortcut Set	Uvezi set prečica InDesign
+Import Options	Opcije uvoza
+Import Options: Styles	Opcije uvoza: stilovi
+Import Warnings	Upozorenja uvoza
+Import XML	Uvezi XML
+Import XML…	Uvezi XML…
+Import as New Set	Uvezi kao novi set
+Import cancelled: the originating document has closed	Uvoz je otkazan: izvorni dokument je zatvoren
+Import “{set}”	Uvezi „{set}“
+Imported	Uvezeno
+Imported as “{set}”	Uvezeno kao „{set}“
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	Uvezeno {count} prečica iz „{set}“; {unmatched} stavki nije podudarno, {unreadable} nečitljivo.
+Import…	Uvezi…
+In Next Column	U sljedećoj koloni
+In Next Frame	U sljedećem okviru
+In justified Arabic text	U poravnatom arapskom tekstu
+Inches	Inči
+Inches Decimal	Inči decimalno
+Include Bleed	Uključi napust
+Include IDML	Uključi IDML
+Include PDF (Print)	Uključi PDF (za štampu)
+Include Paragraph Styles:	Uključi stilove pasusa:
+Include Prefix when Numbering Pages	Uključi prefiks pri numerisanju stranica
+Include Roman Characters	Uključi rimske znakove
+Include Stroke Weight	Uključi debljinu obruba
+Include document bleed	Uključi prelijev dokumenta
+Include inside edges	Uključi unutrašnje ivice
+Include prefix	Uključi prefiks
+Include when exporting	Uključi pri izvozu
+Includes work by other open-source authors (see NOTICE).	Uključuje rad drugih autora otvorenog koda (pogledajte NOTICE).
+Increase Point Size	Povećaj veličinu tačke
+Increment Every:	Povećaj svakih:
+Indent	Uvlaka
+Indent to Here	Uvuci do ovdje
+Indents and Spacing	Uvlake i razmaci
+Index	Indeks
+Index Page References	Indeksiraj reference stranica
+Info	Informacije
+Ink Limit	Ograničenje tinte
+Ink Limit 300%	Ograničenje tinte 300%
+Ink Manager	Upravitelj tinti
+Inner Glow	Unutrašnji sjaj
+Inner Shadow	Unutrašnja sjena
+Insert	Umetni
+Insert Anchored Object	Umetni sidreni objekat
+Insert Anchored Object…	Umetni sidreni objekat…
+Insert Break Character	Umetni znak preloma
+Insert Column	Umetni kolonu
+Insert Column Left	Umetni kolonu lijevo
+Insert Column Right	Umetni kolonu desno
+Insert Column Rule	Umetni liniju kolone
+Insert Cross-Reference	Umetni unakrsnu referencu
+Insert Cross-Reference…	Umetni unakrsnu referencu…
+Insert Endnote	Umetni krajnju bilješku
+Insert Field	Umetni polje
+Insert Footnote	Umetni fusnotu
+Insert Kashidas:	Umetni kašide:
+Insert Math Expression	Umetni matematički izraz
+Insert Math Expression…	Umetni matematički izraz…
+Insert Page	Umetni stranicu
+Insert Page After	Umetni stranicu nakon
+Insert Pages	Umetni stranice
+Insert Pages…	Umetni stranice…
+Insert Row	Umetni red
+Insert Row Above	Umetni red iznad
+Insert Row Below	Umetni red ispod
+Insert Special Character	Umetni posebni znak
+Insert Table…	Umetni tabelu…
+Insert Variable	Umetni varijablu
+Insert White Space	Umetni bijeli prostor
+Insert field	Umetni polje
+Insert:	Umetni:
+Inset	Uvlačenje
+Inset Spacing	Razmak uvlačenja
+Inset spacing	Razmak uvlaka
+Inside	Unutra
+Inside Gutter:	Unutrašnji razmak:
+Inside:	Unutra:
+Inspect Document	Pregledaj dokument
+Installed	Instalirano
+Instructions	Uputstva
+Instructions:	Uputstva:
+Intent	Namjera
+Intent:	Namjena:
+Interactive	Interaktivno
+Interactive for PDF	Interaktivno za PDF
+Interface	Interfejs
+Interface Color Theme	Tema boja interfejsa
+Interface Language	Jezik interfejsa
+Internet Standard RGB (sRGB)	Internet standardni RGB (sRGB)
+Intersect	Presijeci
+Invalid panel layout; restored the default dock	Neispravan raspored panela; vraćen je podrazumijevani dok
+Invalid value	Nevažeća vrijednost
+Inverse Rounded	Obrnuto zaobljeno
+Inverse Rounded Rectangle	Obrnuti zaobljeni pravougaonik
+Invert	Obrni
+Inward	Prema unutra
+Isolate Blending	Izoliraj stapanje
+Italian	Italijanski
+Italic	Kurziv
+Japanese	Japanski
+Japanese Composition Settings	Postavke japanske kompozicije
+Join	Spoji
+Join Path	Spoji putanju
+Join our Discord	Pridružite nam se na Discordu
+Join the Nodalia Discord	Pridružite se Nodalia Discordu
+Join the Nodalia Discord…	Pridružite se Nodalia Discordu…
+Join the Nodalia community	Pridruži se Nodalia zajednici
+Join the community	Pridruži se zajednici
+Join:	Spoj:
+Jumbo	Džambo
+Jump Object	Objekat za skok
+Jump to Next Column	Skoči na sljedeću kolonu
+Justification	Obostrano poravnanje
+Justification Alternates	Alternative poravnanja
+Justification…	Poravnanje…
+Justify	Poravnaj obostrano
+Justify Left	Poravnaj lijevo
+Justify all lines	Obostrano poravnaj sve redove
+Justify with last line aligned center	Obostrano s posljednjim redom po sredini
+Justify with last line aligned left	Obostrano s posljednjim redom lijevo
+Justify with last line aligned right	Obostrano s posljednjim redom desno
+Kanji	Kanji
+Keep Both	Zadrži oba
+Keep In Frame	Zadrži u okviru
+Keep Lines Together	Zadrži redove zajedno
+Keep Options	Opcije zadržavanja
+Keep Options…	Opcije zadržavanja…
+Keep Violations	Zadrži kršenja
+Keep the banner on screen	Zadrži baner na ekranu
+Keep with Next:	Zadrži sa sljedećim:
+Keep within column	Zadrži unutar kolone
+Kenten	Kenten
+Kenten Color	Boja kenten
+Kenten Settings	Postavke kenten
+Kenten Type:	Vrsta kenten:
+Kerning	Podrezivanje
+Kerning/Tracking Step	Korak kerninga/praćenja
+Kerning/Tracking:	Kerning/praćenje:
+Kerning:	Kerning:
+Key Object	Ključni objekat
+Key: {key}	Taster: {key}
+Keyboard	Tastatura
+Keyboard Increments	Koraci tastature
+Keyboard Shortcuts	Prečice na tastaturi
+Keyboard Shortcuts (JSON)	Prečice tastature (JSON)
+Keyboard Shortcuts…	Prečice na tastaturi…
+Keyboard: US	Tastatura: US
+Keyboard: US (macOS)	Tastatura: US (macOS)
+Kind	Vrsta
+Kind:	Vrsta:
+Kinsoku Set:	Set Kinsoku:
+Kinsoku Type:	Vrsta Kinsoku:
+Knockout Group	Grupa izbijanja
+Korean	Korejski
+Korean Kinsoku	Korejski Kinsoku
+Korean Line Breaks:	Prijelomi reda na korejskom:
+Lab	Lab
+Lab Color Space View	Prikaz Lab prostora boja
+Label	Oznaka
+Landscape	Položeno
+Language	Jezik
+Language:	Jezik:
+Large	Veliko
+Large Sample Text Size	Velika veličina primjera teksta
+Last	Posljednje
+Last Line Right Indent	Desno uvlačenje posljednjeg reda
+Last Object Below	Posljednji objekat ispod
+Last Page	Posljednja stranica
+Last Spread	Posljednje raširenje
+Last commit	Posljednji commit
+Latex	Latex
+Layer Options	Opcije sloja
+Layer Options for "{name}"…	Opcije sloja „{name}“…
+Layer Options…	Opcije sloja…
+Layers	Slojevi
+Layout	Raspored
+Layout Options	Opcije rasporeda
+Layout page	Stranica rasporeda
+Layout/Index	Raspored/Indeks
+Layout/Pages	Raspored/Stranice
+Layouts:	Rasporedi:
+Layout…	Raspored…
+Leader:	Vodeći znak:
+Leading	Prored
+Leading Model:	Model proreda:
+Leading:	Prored:
+Learn	Učenje
+Left	Lijevo
+Left Indent	Lijeva uvlaka
+Left Indent:	Lijevo uvlačenje:
+Left to Right	S lijeva nadesno
+Left-aligned tab	Tabulator poravnat lijevo
+Left/Right Position:	Položaj lijevo/desno:
+Left/Top	Lijevo/gore
+Left:	Lijevo:
+Legacy Macintosh RGB	Naslijeđeni Macintosh RGB
+Legal	Legal
+Letter	Letter
+Letter - Half	Pismo – polovina
+Letter Spacing:	Razmak slova:
+Level:	Nivo:
+Library	Biblioteka
+Library Contents	Sadržaj biblioteke
+Library Items	Stavke biblioteke
+Ligatures	Ligature
+Light	Svijetlo
+Light Blue	Svijetloplava
+Limit	Ograničenje
+Line	Linija
+Line Break Options	Opcije prijeloma reda
+Line Spacing:	Razmak redova:
+Line Tool	Alat linija
+Line breaks	Prijelomi redova
+Line delta	Razlika u linijama
+Linear	Linearno
+Lines +/−	Linije +/−
+Lines added	Dodane linije
+Lines deleted	Izbrisane linije
+Lines:	Redovi:
+Link To:	Poveži s:
+Link images	Poveži slike
+Linked Stories	Povezane priče
+Links	Veze
+Links and Images	Veze i slike
+Links and Images: {found} linked, {modified} changed, {missing} not found	Veze i slike: {found} povezano, {modified} promijenjeno, {missing} nije pronađeno
+Liquid Layout	Fluidni raspored
+Liquid Page Rule	Pravilo tečne stranice
+Liquid Page Rule:	Pravilo fluidne stranice:
+Liquid guides	Fluidne vodilice
+List Box	Lista
+List Composite Fonts	Popis složenih fontova
+List Documents	Popis dokumenata
+List Styles	Popis stilova
+List Styles in File	Stilovi lista u datoteci
+List Tools	Popis alata
+List Type:	Vrsta liste:
+List view	Prikaz liste
+List:	Lista:
+Load All Text Styles…	Učitaj sve tekstualne stilove…
+Load Character Styles…	Učitaj stilove znakova…
+Load DTD	Učitaj DTD
+Load DTD…	Učitaj DTD…
+Load Paragraph Styles…	Učitaj stilove pasusa…
+Load Place Cursor	Učitaj kursor za postavljanje
+Load Profile…	Učitaj profil…
+Load Styles	Učitaj stilove
+Load Styles…	Učitaj stilove…
+Load Swatches	Učitaj uzorke
+Load Swatches…	Učitaj uzorke…
+Load cursor	Učitaj kursor
+Loading fonts…	Učitavanje fontova…
+Load…	Učitaj…
+Localized Forms	Lokalizovani oblici
+Location:	Lokacija:
+Lock	Zaključaj
+Lock Column Guides	Zaključaj vodilice kolona
+Lock Guides	Zaključaj vodilice
+Lock Layer	Zaključaj sloj
+Lock Others	Zaključaj ostale
+Lock Workspace	Zaključaj radni prostor
+Lock Zero Point	Zaključaj nultu tačku
+Loop	Petlja
+Low Resolution	Niska rezolucija
+Magenta	Magenta
+Magnification:	Uvećanje:
+Main Menu	Glavni meni
+Make Compound	Napravi složeni
+Make Compound Path	Napravi složenu putanju
+Make all settings the same	Učini sve postavke istim
+Map Styles to Tags	Mapiraj stilove na oznake
+Margins	Margine
+Margins and Columns	Margine i kolone
+Margins and Columns…	Margine i kolone…
+Margins:	Margine:
+Mark Positioning	Pozicioniranje oznaka
+Marker	Marker
+Markers	Markeri
+Marks	Oznake
+Marks and Bleeds	Oznake i napusti
+Matched without change	Podudaralo se bez promjene
+Math Expression SVG	SVG matematičkog izraza
+Maximize	Maksimiziraj
+Maximize Frame	Maksimiziraj okvir
+Maximize/Restore Window	Maksimizuj/vrati prozor
+Maximum	Maksimum
+Maximum:	Maksimum:
+Measure Tool	Alat za mjerenje
+Media	Mediji
+Media Options	Opcije medija
+Medium	Srednje
+Medium Dark	Srednje tamno
+Medium Light	Srednje svijetlo
+Medium Resolution	Srednja rezolucija
+Medium Sample Text Size	Srednja veličina primjera teksta
+Menu Customization	Prilagodba menija
+Menus	Meniji
+Menus…	Meniji…
+Merge Cells	Spoji ćelije
+Merge Consecutive Borders and Shading	Spoji uzastopne obrube i zasjenjenja
+Merge Layers	Spoji slojeve
+Merge into Active Layer	Spoji u aktivni sloj
+Merge options	Opcije spajanja
+Merged PRs	Spojeni PR-ovi
+Message	Poruka
+Message:	Poruka:
+Metrics	Metrika
+Millimeters	Milimetri
+Min:	Min:
+Minimize	Minimiziraj
+Minimize Window	Minimizuj prozor
+Minimum	Minimum
+Minimum Height	Minimalna visina
+Minimum Scale:	Minimalna skala:
+Minimum Space Before First Footnote:	Minimalni razmak prije prve fusnote:
+Minimum Width	Minimalna širina
+Minimum height	Minimalna visina
+Minimum width	Minimalna širina
+Minus Back	Minus pozadi
+Missing	Nedostaje
+Missing Glyphs	Nedostajući glifovi
+Missing only	Samo nedostajući
+Misspelled word → Correction (one per line):	Pogrešna riječ → ispravka (jedna po redu):
+Miter	Šiljasti spoj
+Miter Limit:	Ograničenje šiljastog spoja:
+Mobile	Mobilno
+Mobile 1080 × 1920	Mobilni 1080 × 1920
+Mobile 390 × 844	Mobilni 390 × 844
+Mode	Način
+Mode:	Način:
+Models	Modeli
+Modified	Izmijenjeno
+Modifier on	Modifikator uključen
+Mojikumi Set:	Set Mojikumi:
+Monitor RGB	RGB monitora
+Monospaced	Neproporcionalni
+More	Više
+More Nodalia apps	Više Nodalia aplikacija
+More Options	Više opcija
+Move	Pomakni
+Move Anchors	Pomjeri sidra
+Move Caret	Pomjeri kursor
+Move Column	Pomjeri kolonu
+Move Column Guide	Pomjeri vodilicu kolone
+Move Gap	Pomjeri razmak
+Move Guide	Pomjeri vodilicu
+Move Guides	Pomjeri vodilice
+Move Layer	Pomakni sloj
+Move Pages	Pomjeri stranice
+Move Pages…	Pomjeri stranice…
+Move Panel	Pomakni panel
+Move Panel to New Window	Premjesti panel u novi prozor
+Move Row	Pomjeri red
+Move Selection Here	Premjesti odabir ovdje
+Move Tab	Pomjeri karticu
+Move Window	Pomjeri prozor
+Move panel column	Pomakni kolonu panela
+Move panel window	Pomakni prozor panela
+Move tab group	Pomakni grupu kartica
+Move to Color Group	Premjesti u grupu boja
+Move to Group	Premjesti u grupu
+Move to Layer	Pomjeri u sloj
+Multiline	Višestruka linija
+Multiple Objects	Više objekata
+Multiple records	Više zapisa
+N/A	N/A
+Name	Naziv
+Name (A–Z)	Naziv (A–Z)
+Name with Color Value	Naziv s vrijednošću boje
+Name:	Naziv:
+Native	Izvorno
+Nested Line Styles	Ugniježđeni stilovi linija
+Nested Styles	Ugniježđeni stilovi
+Never (continuous)	Nikad (kontinuirano)
+New	Novo
+New Article	Novi članak
+New Article from Selection	Novi članak od odabira
+New Book	Nova knjiga
+New Bookmark	Nova oznaka stranice
+New Bookmark for This Page	Nova zabilješka za ovu stranicu
+New Book…	Nova knjiga…
+New Cell Style	Novi stil ćelije
+New Cell Style…	Novi stil ćelije…
+New Character Style	Novi stil znakova
+New Character Style…	Novi stil znakova…
+New Color Group	Nova grupa boja
+New Color Group with Swatch	Nova grupa boja s uzorkom
+New Color Swatch…	Novi uzorak boje…
+New Condition	Novi uslov
+New Condition…	Novi uslov…
+New Cross-Reference	Nova unakrsna referenca
+New Document	Novi dokument
+New Document…	Novi dokument…
+New GREP Style	Novi GREP stil
+New Guide	Nova vodilica
+New Hyperlink	Nova hiperveza
+New Hyperlink Destination	Novo odredište hiperveze
+New Hyperlink Destination…	Novo odredište hiperveze…
+New Hyperlink…	Nova hiperveza…
+New Layer	Novi sloj
+New Layer…	Novi sloj…
+New Library	Nova biblioteka
+New Library…	Nova biblioteka…
+New Line Style	Novi stil linije
+New Nested Style	Novi ugniježđeni stil
+New Note	Nova bilješka
+New Note at Cursor	Nova bilješka na kursoru
+New Object Style…	Novi stil objekta…
+New Page Reference	Nova referenca stranice
+New Page Reference…	Nova referenca stranice…
+New Paragraph Style	Novi stil pasusa
+New Paragraph Style…	Novi stil pasusa…
+New Parent	Novi roditelj
+New Parent…	Novi roditelj…
+New Section	Nova sekcija
+New Set…	Novi skup…
+New Stroke Style	Novi stil poteza
+New Stroke Style…	Novi stil poteza…
+New Swatch	Novi uzorak boje
+New Table Style	Novi stil tabele
+New Table Style…	Novi stil tabele…
+New Tag	Nova oznaka
+New Window	Novi prozor
+New Workspace	Novi radni prostor
+New Workspace…	Novi radni prostor…
+New condition name	Novi naziv uslova
+New file	Nova datoteka
+New group…	Nova grupa…
+New shortcut:	Nova prečica:
+New shortcut: {chord}	Nova prečica: {chord}
+New tag	Nova oznaka
+Next	Sljedeće
+Next Cell	Sljedeća ćelija
+Next Document	Sljedeći dokument
+Next Note	Sljedeća bilješka
+Next Object Above	Sljedeći objekat iznad
+Next Object Below	Sljedeći objekat ispod
+Next Object in Group	Sljedeći objekat u grupi
+Next Page	Sljedeća stranica
+Next Page Number	Broj sljedeće stranice
+Next Spread	Sljedeće raširenje
+Next Style:	Sljedeći stil:
+No Adjustment	Bez prilagođavanja
+No Break	Bez preloma
+No Line Breaks	Bez prijeloma redova
+No Selection	Nema odabira
+No Text Wrap	Bez obtakanja teksta
+No articles: exports follow page order.	Nema članaka: izvoz slijedi redoslijed stranica.
+No book open.	Nijedna knjiga nije otvorena.
+No bookmarks. They become the PDF outline.	Nema oznaka. Postaju sadržaj PDF-a.
+No changes.	Nema promjena.
+No conditions. Create one, then select text and click it to apply.	Nema uslova. Kreirajte jedan, zatim odaberite tekst i kliknite na njega da ga primijenite.
+No conflicts	Nema sukoba
+No contributor data was built into this copy.	U ovu kopiju nisu ugrađeni podaci o saradnicima.
+No data source	Nema izvora podataka
+No document open	Nijedan dokument nije otvoren
+No document.	Nema dokumenta.
+No errors	Nema grešaka
+No fonts match	Nijedan font ne odgovara
+No hyperlinks. Select text or a frame, type a URL and click New.	Nema hiperveza. Odaberite tekst ili okvir, unesite URL i kliknite Nova.
+No library open.	Nijedna biblioteka nije otvorena.
+No matches	Nema podudaranja
+No matching commands	Nema odgovarajućih naredbi
+No model credits were built into this copy.	U ovu kopiju nisu ugrađene zasluge za modele.
+No notes in this document.	Nema bilješki u ovom dokumentu.
+No placed graphics.	Nema ubačene grafike.
+No scripts. Add one below.	Nema skripti. Dodajte jednu ispod.
+No spot inks	Bez spot tinti
+No style named {name}	Nema stila pod nazivom {name}
+No text anchors in this document.	Nema tekstualnih sidara u ovom dokumentu.
+No text selected	Nije odabran tekst
+Nodalia App Page	Stranica aplikacije Nodalia
+Nodalia App Page…	Stranica aplikacije Nodalia…
+Nodalia Website	Web stranica Nodaliaa
+Nodalia Website…	Web stranica Nodalia…
+Nonbreaking Hyphen	Neprelomiva crtica
+Nonbreaking Space	Neprelomivi razmak
+None	Ništa
+None (keep transparency)	Ništa (zadrži prozirnost)
+Nonprinting	Neštampajuće
+Normal	Normalno
+Normal (W)	Normalno (W)
+Norwegian: Bokmål	Norveški: bokmål
+Not a button	Nije dugme
+Not a form field	Nije polje obrasca
+Not assigned	Nije dodijeljeno
+Not changed	Nije promijenjeno
+Not matched	Nije podudarno
+Note Tool	Alat bilješka
+Note text	Tekst bilješke
+Notes	Bilješke
+Nothing uses this key	Ništa ne koristi ovaj taster
+Now used by {label}	Sada koristi {label}
+Number	Broj
+Number of Columns	Broj kolona
+Number of Pages	Broj stranica
+Number of Pages:	Broj stranica:
+Number of Recent Items to Display:	Broj nedavnih stavki za prikaz:
+Number of Sides:	Broj strana:
+Number of columns	Broj kolona
+Number:	Broj:
+Numbered List	Numerisana lista
+Numbering	Numerisanje
+Numbering & Section Options	Numeracija i opcije sekcija
+Numbering & Section Options…	Numeracija i opcije sekcija…
+Numbering and Formatting	Numeracija i oblikovanje
+Numbers	Brojevi
+OBJECT	OBJEKAT
+OK	U redu
+OK changes all: text and paragraph/character styles.	„U redu” mijenja sve: tekst i stilove pasusa/znakova.
+OVERSET	PREPUNJENO
+Object	Objekat
+Object & Layout	Objekat i raspored
+Object Constraints:	Ograničenja objekta:
+Object Export Options	Opcije izvoza objekta
+Object Export Options…	Opcije izvoza objekta…
+Object Layer Options	Opcije sloja objekta
+Object Layer Options…	Opcije sloja objekta…
+Object Layers	Slojevi objekta
+Object Liquid Settings	Postavke fluidnog objekta
+Object States	Stanja objekata
+Object Style	Stil objekta
+Object Style Options…	Opcije stila objekta…
+Object Styles	Stilovi objekata
+Object is pinned relative to the page edge. Click to release.	Objekat je zakačen u odnosu na ivicu stranice. Kliknite da otkačite.
+Object point	Tačka objekta
+Object-Based	Zasnovano na objektu
+Object-based	Zasnovano na objektu
+Object/Anchored Object	Objekat/Sidreni objekat
+Object/Arrange	Objekat/Poredaj
+Object/Captions	Objekat/Naslovi
+Object/Clipping Path	Objekat/Putanja obrezivanja
+Object/Content	Objekat/Sadržaj
+Object/Convert Point	Objekat/Pretvori tačku
+Object/Convert Shape	Objekat/Pretvori oblik
+Object/Effects	Objekat/Efekti
+Object/Fitting	Objekat/Prilagođavanje
+Object/Pathfinder	Objekat/Pathfinder
+Object/Paths	Objekat/Putanje
+Object/Select	Objekat/Odaberi
+Object/Transform	Objekat/Transformiši
+Object/Transform Again	Objekat/Ponovi transformaciju
+Object:	Objekat:
+Odd Page Break	Prijelom neparne stranice
+Off	Isključeno
+Offset	Pomak
+Offset from Parent	Pomak od roditelja
+Offset:	Pomak:
+Offsets	Pomaci
+On	Uključeno
+On Next Even Page	Na sljedećoj parnoj stranici
+On Next Odd Page	Na sljedećoj neparnoj stranici
+On Next Page	Na sljedećoj stranici
+On Release	Pri otpuštanju
+On Release Action	Radnja pri otpuštanju
+On Screen:	Na ekranu:
+On your computer	Na vašem računaru
+One record	Jedan zapis
+Only Align First Line to Grid	Poravnaj samo prvi red s mrežom
+Opacity	Neprozirnost
+Opacity:	Neprozirnost:
+Open	Otvori
+Open Book	Otvori knjigu
+Open Bytes	Otvori bajtove
+Open IDML	Otvori IDML
+Open Library	Otvori biblioteku
+Open Path	Otvorena putanja
+Open Recent	Otvori nedavno
+Open Recent File	Otvori nedavnu datoteku
+Open source. No telemetry.	Otvoreni kod. Bez telemetrije.
+OpenType	OpenType
+OpenType All Small Caps	OpenType sve male kapitele
+OpenType Denominator	OpenType imenilac
+OpenType Features	OpenType funkcije
+OpenType Numerator	OpenType brojilac
+OpenType Subscript	OpenType donji indeks
+OpenType Superscript	OpenType gornji indeks
+OpenType font	OpenType font
+Open…	Otvori…
+Optical	Optičko
+Optical Margin Alignment	Optičko poravnanje margina
+Optical Margin Size	Veličina optičke margine
+Option	Opcija
+Options	Opcije
+Options for Black on RGB and Grayscale Devices	Opcije za crnu na RGB i sivim uređajima
+Orange	Narandžasta
+Ordinal	Redni
+Org	Org
+Organization:	Organizacija:
+Orientation	Orijentacija
+Orientation:	Orijentacija:
+Origin:	Početak:
+Orthogonal Line	Ortogonalna linija
+Other	Ostalo
+Other Styles:	Ostali stilovi:
+Outer Glow	Vanjski sjaj
+Output	Izlaz
+Output All Blacks Accurately	Izlaz svih crnih tačno
+Output All Blacks as Rich Black	Izlaz svih crnih kao bogata crna
+Outside	Vani
+Outside Gutter:	Vanjski razmak:
+Outside:	Vani:
+Overprint	Pretisak
+Overprint Fill	Pretisak ispune
+Overprint Gap	Nadštampa praznine
+Overprint Preview	Pregled pretiska
+Overprint Stroke	Pretisak poteza
+Overprint [Black] Swatch at 100%	Nadštampa uzorka [Crna] na 100%
+Override All Parent Page Items	Zamijeni sve stavke roditeljske stranice
+PDF Preset:	PDF predložak:
+PDF import cancelled: the originating document has closed	Uvoz PDF-a je otkazan: izvorni dokument je zatvoren
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR-ovi
+Package	Paket
+Packaged {count} files into {dir}	Spakovano {count} datoteka u {dir}
+Package…	Paket…
+Page	Stranica
+Page (1–{count}):	Stranica (1–{count}):
+Page Break	Prelom stranice
+Page Information	Podaci o stranici
+Page Number:	Broj stranice:
+Page Numbering	Numeracija stranica
+Page Options	Opcije stranice
+Page Range	Raspon stranica
+Page Range:	Raspon stranica:
+Page Size	Veličina stranice
+Page Size:	Veličina stranice:
+Page Tool	Alat Stranica
+Page Transition	Prijelaz stranice
+Page Transitions	Prijelazi stranica
+Page break before	Prelom stranice prije
+Page layout	Raspored stranice
+Page layout for print and screen — fast, open and scriptable.	Raspored stranica za štampu i ekran — brz, otvoren i podesiv skriptama.
+Page · PPI	Stranica · PPI
+Page:	Stranica:
+Pages	Stranice
+Pages Fixed	Stranice fiksirane
+Pages on Top	Stranice na vrhu
+Pages:	Stranice:
+Panel Layout	Raspored panela
+Panel Locations	Lokacije panela
+Panel Options	Opcije panela
+Panel Options…	Opcije panela…
+Panel or context	Panel ili kontekst
+Panels	Paneli
+Para style	Stil pasusa
+Paragraph	Pasus
+Paragraph Border	Obrub pasusa
+Paragraph Borders and Shading	Obrubi i zasjenjenje pasusa
+Paragraph Borders and Shading…	Obrubi i zasjenjenje pasusa…
+Paragraph Composer	Kompozitor pasusa
+Paragraph Formatting	Oblikovanje pasusa
+Paragraph Formatting Controls	Kontrole oblikovanja pasusa
+Paragraph Layout:	Raspored pasusa:
+Paragraph Return	Povratak pasusa
+Paragraph Rules	Linije pasusa
+Paragraph Rules…	Linije pasusa…
+Paragraph Shading	Zasjenjenje pasusa
+Paragraph Spacing Limit:	Ograničenje razmaka između pasusa:
+Paragraph Style	Stil pasusa
+Paragraph Style Options	Opcije stila pasusa
+Paragraph Style Options…	Opcije stila pasusa…
+Paragraph Style:	Stil pasusa:
+Paragraph Styles	Stilovi pasusa
+Paragraph Styles panel	Panel stilova pasusa
+Paragraph Symbol	Simbol pasusa
+Paragraph alignment	Poravnanje pasusa
+Paragraphs	Pasusi
+Parent	Roditelj
+Parent Character Spacing:	Razmak znakova roditelja:
+Parent Options	Opcije roditelja
+Parent Options…	Opcije roditelja…
+Parent Page Size	Veličina roditeljske stranice
+Parent Pages	Roditeljske stranice
+Parent's Font	Font roditelja
+Parent:	Roditelj:
+Parents	Roditelji
+Parents Fixed	Roditelji fiksirani
+Parents on Top	Roditelji na vrhu
+Part of the Nodalia suite of open creative tools.	Dio Nodalia paketa otvorenih kreativnih alata.
+Pass csv, rows, or bytes from the control channel.	Proslijedi csv, redove ili bajtove iz kontrolnog kanala.
+Paste	Zalijepi
+Paste Into	Zalijepi u
+Paste Vector Art	Zalijepi vektorsku grafiku
+Paste in Place	Zalijepi na mjesto
+Paste without Formatting	Zalijepi bez oblikovanja
+Pasteboard Options	Opcije radne površine
+Path	Putanja
+Pathfinder	Pathfinder
+Pathfinder:	Pathfinder:
+Paths	Putanje
+Paths:	Putanje:
+Pattern	Uzorak
+Pdf	PDF
+Pdf crop	Izrezivanje PDF-a
+Pdf page	Stranica PDF-a
+Pen Tool	Alat pero
+Pencil Tool	Alat olovka
+Per-Character Ruby	Ruby po znaku
+Perceptual	Perceptivno
+Phone	Telefon
+Phone:	Telefon:
+Picas	Pice
+Pick a file in the folder holding the moved graphics	Odaberi datoteku u fascikli sa premještenom grafikom
+Pin Bar Position	Položaj prikvačene trake
+Pin bottom	Zakači dolje
+Pin left	Zakači lijevo
+Pin right	Zakači desno
+Pin top	Zakači gore
+Pin:	Zakači:
+Pixels	Pikseli
+Place	Ubaci
+Place Caret	Postavi kursor
+Place Item	Ubaci stavku
+Place Loaded Graphic	Ubaci učitanu grafiku
+Place PDF	Postavi PDF
+Place Snippet	Ubaci isječak
+Place and Link	Ubaci i poveži
+Place the insertion point in a table, or create one.	Postavite tačku umetanja u tabelu ili kreirajte tabelu.
+Place with Import Options	Ubaci s opcijama uvoza
+Place with Import Options…	Ubaci s opcijama uvoza…
+Place…	Postavi…
+Plain	Obično
+Plain Text	Običan tekst
+Play on Page Load	Reproduciraj pri učitavanju stranice
+Plays in EPUB export; print and PDF show the poster.	U EPUB izvozu se reproducira; u štampi i PDF-u prikazuje se poster.
+Pliego	Pliego
+Pliego Updates	Ažuriranja Pliego
+Pliego Website	Web stranica Pliego
+Pliego Website…	Web stranica Pliego…
+Pliego on GitHub	Pliego na GitHubu
+Pliego on GitHub…	Pliego na GitHubu…
+Pliego page	Stranica Pliego
+Points	Tačke
+Polish	Poljski
+Polygon	Mnogougao
+Polygon Frame Tool	Alat Poligonalni okvir
+Polygon Settings	Postavke poligona
+Polygon Settings…	Postavke poligona…
+Polygon Tool	Alat mnogougao
+Portrait	Uspravno
+Portuguese	Portugalski
+Portuguese: Brazilian	Portugalski: brazilski
+Pos	Poz
+Position	Položaj
+Position panel above text frame	Pozicioniraj panel iznad tekstualnog okvira
+Position:	Položaj:
+Postcard	Razglednica
+Poster	Poster
+Precise	Precizno
+Preferences	Postavke
+Preferences…	Postavke…
+Prefix	Prefiks
+Prefix:	Prefiks:
+Preflight	Preflight
+Preflight Document	Preflight dokumenta
+Preflight Panel…	Panel preflight…
+Presentation	Prezentacija
+Preset	Unaprijed postavljeno
+Preset Details	Detalji prednastavke
+Preset Name	Naziv predloška
+Preset name	Naziv predloška
+Preset saved.	Prednastavka sačuvana.
+Preset:	Unaprijed postavljeno:
+Press keys…	Pritisnite tipke…
+Preview	Pregled
+Preview (W)	Pregled (W)
+Preview Change	Pregled promjene
+Preview Record	Pregled zapisa
+Previous	Prethodno
+Previous Cell	Prethodna ćelija
+Previous Document	Prethodni dokument
+Previous Note	Prethodna bilješka
+Previous Object in Group	Prethodni objekat u grupi
+Previous Page	Prethodna stranica
+Previous Page Number	Broj prethodne stranice
+Previous Spread	Prethodno raširenje
+Primary Text Frame	Glavni tekstualni okvir
+Primary text frame	Primarni tekstualni okvir
+Print	Štampaj
+Print Booklet	Štampaj knjižicu
+Print Booklet…	Štampaj knjižicu…
+Print Layer	Sloj za štampu
+Print each layout separately	Štampaj svaki raspored posebno
+Print: marks + bleed	Štampa: oznake + prelijev
+Printer	Štampač
+Printer's Marks	Štamparske oznake
+Printer:	Štampač:
+Printers	Štampači
+Printing / Exporting:	Štampa/izvoz:
+Printing Instructions	Uputstva za štampu
+Printing and Proofing	Štampanje i probni ispis
+Print…	Štampaj…
+Prioritize Adjustment Amount	Prioritet iznosa prilagođavanja
+Process	Proces
+Process Black	Procesna crna
+Process Cyan	Procesna cijan
+Process Magenta	Procesna magenta
+Process Yellow	Procesna žuta
+Projecting	Izbočeno
+Proof Colors	Probne boje
+Proof Setup	Postavke probnog prikaza
+Properties	Svojstva
+Properties Panel	Panel svojstava
+Proportional	Proporcionalno
+Proportional Lining	Proporcionalne linijske cifre
+Proportional Metrics	Proporcionalna metrika
+Proportional Oldstyle	Proporcionalne starinske cifre
+Punctuation Space	Razmak interpunkcije
+Push	Gurni
+Push In First	Najprije gurni unutra
+Push Out First	Prvo izbacivanje
+Push Out Only	Samo gurni van
+Put each version in its own folder	Svaku verziju stavi u vlastitu fasciklu
+Quality\s	Kvalitet
+Quarter Space	Četvrtina razmaka
+Quick Actions	Brze akcije
+Quick Apply	Brza primjena
+Quick Apply…	Brza primjena…
+Quit Pliego	Izađi iz Pliego
+Quotation Marks	Navodnici
+RGB	RGB
+RGB Color Space View	Prikaz RGB prostora boja
+RGB:	RGB:
+Radial	Radijalno
+Radio Button	Radio dugme
+Range	Raspon
+Range:	Raspon:
+Rasterize	Rasteriziraj
+Re-center	Ponovo centriraj
+Real name	Pravo ime
+Recent	Nedavno
+Recent Files	Nedavne datoteke
+Recent files	Nedavne datoteke
+Recently Used	Nedavno korišteno
+Record	Snimi
+Records per page	Zapisa po stranici
+Recover Documents	Oporavi dokumente
+Recovery Data	Podaci za oporavak
+Rect	Pravougaonik
+Rectangle	Pravougaonik
+Rectangle Frame Tool	Alat Pravougaoni okvir
+Rectangle Tool	Alat pravougaonik
+Red	Crvena
+Redefine Character Style	Ponovo definiši stil znakova
+Redefine Document Style	Ponovo definiši stil dokumenta
+Redefine Paragraph Style	Ponovo definiši stil pasusa
+Redefine Style	Ponovo definiši stil
+Redefine styles	Preodredi stilove
+Redo	Ponovi
+Ref	Ref
+Ref char style	Stil znakova reference
+Ref position	Pozicija reference
+Reference Point	Referentna tačka
+Registered Trademark Symbol	Simbol registrovane marke
+Reject	Odbij
+Reject All	Odbij sve
+Reject All Changes	Odbij sve promjene
+Reject Change	Odbij promjenu
+Relative Colorimetric	Relativna kolorimetrija
+Relative To:	Relativno prema:
+Release	Otpusti
+Release Compound Path	Oslobodi složenu putanju
+Release State to Objects	Otpusti stanje na objekte
+Release to Objects	Otpusti na objekte
+Relink	Ponovo poveži
+Relink to Folder	Ponovo poveži s fasciklom
+Relink to Folder…	Ponovo poveži s folderom…
+Relinked {count}	Ponovo povezano {count}
+Relink…	Ponovo poveži…
+Reload Fonts	Ponovo učitaj fontove
+Remove	Ukloni
+Remove All Local Overrides	Ukloni sva lokalna nadjačavanja
+Remove Conditions from Selection	Ukloni uslove iz odabira
+Remove Data Source	Ukloni izvor podataka
+Remove Document	Ukloni dokument
+Remove Existing Ruler Guides	Ukloni postojeće vodilice lenjira
+Remove Field	Ukloni polje
+Remove Flex Layout	Ukloni fleks raspored
+Remove Frame from Thread	Ukloni okvir iz niza
+Remove Hyphenation Exception	Ukloni izuzetak za dijeljenje
+Remove Styles and Formatting from Text and Tables	Ukloni stilove i oblikovanje iz teksta i tabela
+Remove existing	Ukloni postojeće
+Remove from Article	Ukloni iz članka
+Remove from Recent	Ukloni iz nedavnih
+Remove version	Ukloni verziju
+Remove {chord} from {label}	Ukloni {chord} iz {label}
+Remove »	Ukloni »
+Rename	Preimenuj
+Rename Bookmark	Preimenuj oznaku
+Rename…	Preimenuj…
+Render	Iscrtaj
+Rensuuji	Rensuuji
+Reorder Objects	Preraspodijeli objekte
+Reorder in Flex Layout	Preraspodijeli u fleks rasporedu
+Repeat	Ponavljaj
+Repeat Header Rows	Ponavljaj redove zaglavlja
+Repeat Tab	Ponavljajući tabulator
+Replace All	Zamijeni sve
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Zamijeni sve ažurira ovaj font kroz cijeli tekst i stilove. Gotovo zadržava preostale rezervne fontove.
+Replace Existing Table of Contents	Zamijeni postojeći sadržaj
+Replace File?	Zamijeniti datoteku?
+Replace With	Zamijeni sa
+Replace with:	Zamijeni sa:
+Report an Issue	Prijavi problem
+Report an Issue…	Prijavi problem…
+Report an issue	Prijavi problem
+Required	Obavezno
+Reset	Vrati na početno
+Reset All	Vrati sve
+Reset All to Defaults	Vrati sve na zadano
+Reset All…	Vrati sve na početno…
+Reset Bar Position	Vrati položaj trake na početno
+Reset Indents	Vrati uvlake
+Reset Shortcuts	Vrati prečice
+Reset To Base	Vrati na osnovno
+Reset Workspace	Vrati radni prostor na početno
+Resize	Promijeni veličinu
+Resize Page	Promijeni veličinu stranice
+Resize Row or Column	Promijeni veličinu reda ili kolone
+Resize Window	Promijeni veličinu prozora
+Resize height	Promijeni visinu
+Resize panel window	Promijeni veličinu prozora panela
+Resize panels	Promijeni veličinu panela
+Resize width	Promijeni širinu
+Resize with Page:	Promijeni sa stranicom:
+Resize:	Veličina:
+Restart	Ponovo pokreni
+Restart Numbering	Ponovo pokreni numeraciju
+Restart Numbering Every:	Ponovo pokreni numeraciju svakih:
+Restart Numbers at This Level After:	Ponovo pokreni brojeve na ovom nivou nakon:
+Restart/Continue Numbering	Ponovo pokreni/nastavi numeraciju
+Restore	Vrati
+Restore Frame Size	Vrati veličinu okvira
+Restore every default shortcut in this set?	Vratiti sve podrazumijevane prečice u ovom setu?
+Restore the default for {label}	Vrati podrazumijevano za {label}
+Reverse	Obrnuto
+Reverse Column	Obrni kolonu
+Reverse Path	Obrni putanju
+Reverse Row	Obrni red
+Reverse the gradient	Obrni preliv
+Reverse the order	Obrni redoslijed
+Revert	Vrati na sačuvano
+Revert Set	Vrati set
+Right	Desno
+Right Indent	Desna uvlaka
+Right Indent Tab	Tabulator desnog uvlačenja
+Right Indent:	Desno uvlačenje:
+Right to Left	S desna nalijevo
+Right-aligned tab	Tabulator poravnat desno
+Right-click: stroke, groups	Desni klik: potez, grupe
+Right/Bottom	Desno/dolje
+Right:	Desno:
+Roman Baseline	Latinična osnovna linija
+Roman Italics	Rimski kurziv
+Roman Word Break	Prijelom rimskih riječi
+Rotate	Rotiraj
+Rotate 180°	Rotiraj za 180°
+Rotate 90° Clockwise	Rotiraj za 90° u smjeru kazaljke na satu
+Rotate 90° Counterclockwise	Rotiraj 90° suprotno kazaljci
+Rotate Roman Characters in Vertical Text	Rotiraj rimske znakove u vertikalnom tekstu
+Rotate Spread	Rotiraj raširenje
+Rotate Tool	Alat za rotaciju
+Rotation	Rotacija
+Rotation Angle	Ugao rotacije
+Round	Okruglo
+Rounded	Zaobljeno
+Rounded Rectangle	Zaobljeni pravougaonik
+Row	Red
+Row Height	Visina reda
+Row Separator	Separator redova
+Row gutter	Razmak redova
+Row spacing	Razmak redova
+Row ↑	Red ↑
+Row ↓	Red ↓
+Rows	Redovi
+Rows first	Prvo redovi
+Rows:	Redovi:
+Ruby	Ruby
+Ruby Color	Boja ruby
+Ruby Font and Size	Font i veličina ruby
+Ruby Overhang:	Previs ruby:
+Ruby Placement and Spacing	Položaj i razmak ruby
+Ruby Type:	Vrsta ruby:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Linija
+Rule Above	Linija iznad
+Rule Below	Linija ispod
+Rule On	Linija uključena
+Ruler Guide	Vodilica za lenjir
+Ruler Units	Jedinice ravnala
+Ruler Zero Point	Nulta tačka lenjira
+Rulers	Ravnala
+Rulers & Grids	Ravnala i mreže
+Run	Pokreni
+Run Script	Pokreni skriptu
+Run in	Uvučeni
+Russian	Ruski
+Same as Previous Document in the Book	Isto kao prethodni dokument u knjizi
+Sample	Primjer
+Sample Color (Eyedropper)	Uzmi uzorak boje (pipeta)
+Sample Document	Primjer dokumenta
+Sample Magazine	Primjer časopisa
+Sans Serif	Bez serifa
+Satin	Saten
+Saturation	Zasićenje
+Save	Sačuvaj
+Save As	Sačuvaj kao
+Save As…	Sačuvaj kao…
+Save Document Preset	Sačuvaj predložak dokumenta
+Save Document Preset As:	Sačuvaj prednastavku dokumenta kao:
+Save Export Preset	Sačuvaj predložak izvoza
+Save Preset	Sačuvaj predložak
+Save Recovery Data	Sačuvaj podatke za oporavak
+Save Swatches for Exchange	Sačuvaj uzorke za razmjenu
+Save Swatches for Exchange…	Sačuvaj uzorke za razmjenu…
+Save a Copy	Sačuvaj kopiju
+Save a Copy…	Sačuvaj kopiju…
+Save changes to “{set}”?	Sačuvati promjene u „{set}“?
+Save recovery data every:	Sačuvaj podatke za oporavak svakih:
+Saved	Sačuvano
+Saved Presets	Sačuvane prednastavke
+Saved to {path}	Sačuvano u {path}
+Saves which bars show and where the panels are.	Čuva koje trake se prikazuju i gdje su paneli.
+Scale	Skaliraj
+Scale Tool	Alat za skaliranje
+Scale X Percentage	Procenat skale X
+Scale Y Percentage	Procenat skale Y
+Scale for Descenders	Skala za silazne
+Scissors Tool	Alat makaze
+Scope	Doseg
+Scope:	Obuhvat:
+Screen	Ekran
+Screen Mode	Način prikaza ekrana
+Screen and Email	Ekran i e-pošta
+Script	Skripta
+Script Label	Oznaka skripte
+Scripts	Skripte
+Search	Pretraga
+Search by key	Traži po tasteru
+Search commands	Pretraži naredbe
+Search fonts	Pretraži fontove
+Search styles and commands…	Pretraži stilove i komande…
+Search:	Pretraga:
+Search: character or U+code	Pretraga: znak ili U+kod
+Section	Sekcija
+Section Marker	Oznaka sekcije
+Section Marker:	Oznaka sekcije:
+Section Prefix:	Prefiks sekcije:
+Section Symbol	Simbol odjeljka
+Section headings	Naslovi sekcija
+Select	Odaberi
+Select All	Odaberi sve
+Select All Guides	Odaberi sve vodilice
+Select All on Layer	Odaberi sve na sloju
+Select Cells	Odaberi ćelije
+Select Column	Odaberi kolonu
+Select Data Source…	Odaberi izvor podataka…
+Select Frame	Odaberi okvir
+Select Guide	Odaberi vodilicu
+Select Page	Odaberi stranicu
+Select Paragraph	Odaberi pasus
+Select Parent Page	Odaberi roditeljsku stranicu
+Select Row	Odaberi red
+Select Sentence	Odaberi rečenicu
+Select Story	Odaberi priču
+Select Table	Odaberi tabelu
+Select Text	Odaberi tekst
+Select Text Unit	Odaberi jedinicu teksta
+Select Tool	Alat za odabir
+Select Word	Odaberi riječ
+Select a command first	Prvo odaberite komandu
+Select a command to see and change its shortcuts	Odaberite komandu da vidite i promijenite njene prečice
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Odaberite ubačeni video ili zvuk (Datoteka › Ubaci .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Odaberite objekat ili tekst da obojite njegovu ispunu ili obrub.
+Select an object to color its fill or stroke.	Odaberite objekat da obojite ispunu ili obrub.
+Select an object to give its fill a gradient.	Odaberite objekat da njegovoj ispuni dodate preliv.
+Select an object to make it a button.	Odaberite objekat da ga pretvorite u dugme.
+Select an object.	Odaberite objekat.
+Select text or a text frame.	Odaberi tekst ili tekstualni okvir.
+Select text to apply a condition	Odaberite tekst da primijenite uslov
+Select two or more objects (or a group) to make a multi-state object.	Odaberite dva ili više objekata (ili grupu) da napravite objekat s više stanja.
+Select; drag to move the selection to another layer	Odaberi; prevuci da pomjeriš odabir na drugi sloj
+Selected Text	Odabrani tekst
+Selection	Odabir
+Selection Attributes	Atributi odabira
+Selection Tool	Alat za odabir
+Send Backward	Pomakni nazad
+Send to Back	Postavi na dno
+Sent {count} page(s) to {printer}	Poslato {count} stranica na {printer}
+Sentence case	Veliko početno slovo rečenice
+Separated by commas	Odvojeno zarezima
+Separating…	Razdvajanje…
+Separations Preview	Pregled separacija
+Separator	Separator
+Separator:	Razdjelnik:
+Serialize	Serijalizuj
+Serif	Serifni
+Sesame Dot	Sezamska tačka
+Set	Postavi
+Set Active Layer	Postavi aktivni sloj
+Set Anchor	Postavi sidro
+Set Composite Font	Postavi složeni font
+Set Cross-Reference Format	Postavi format unakrsne reference
+Set Footnote Text	Postavi tekst fusnote
+Set OpenType Features	Postavi OpenType karakteristike
+Set Shortcut	Postavi prečicu
+Set Story Text	Postavi tekst priče
+Set Visibility / Lock	Postavi vidljivost / zaključavanje
+Set name:	Naziv seta:
+Set over the selected text; empty removes it.	Postavlja se iznad odabranog teksta; prazno ga uklanja.
+Set:	Skup:
+Settings for:	Postavke za:
+Settings…	Postavke…
+Shading	Sjenčenje
+Shadow:	Sjenka:
+Shape	Oblik
+Share	Podijeli
+Sharp	Oštro
+Shatai	Šatai
+Shear	Smicanje
+Shear Tool	Alat za smicanje
+Shear X Angle	Ugao kosine X
+Shift	Shift
+Shortcut	Prečica
+Shortcut Sets	Setovi prečica
+Show	Prikaži
+Show / hide text with this condition	Prikaži / sakrij tekst s ovim uslovom
+Show All Layers	Prikaži sve slojeve
+Show All Menu Items	Prikaži sve stavke menija
+Show All on Spread	Prikaži sve na raširenju
+Show Baseline Grid	Prikaži mrežu osnovne linije
+Show CJK Features	Prikaži CJK karakteristike
+Show Controls	Prikaži kontrole
+Show Document Grid	Prikaži mrežu dokumenta
+Show Favorites Only	Prikaži samo omiljene
+Show Flex Controls	Prikaži fleks kontrole
+Show Font Names in English	Prikaži nazive fontova na engleskom
+Show Guides	Prikaži vodilice
+Show Hidden Characters	Prikaži skrivene znakove
+Show Layer	Prikaži sloj
+Show Note Anchors in Layout View	Prikaži sidra bilješki u prikazu rasporeda
+Show Panel	Prikaži panel
+Show Parent Page Overlay	Prikaži prekrivanje roditeljske stranice
+Show Prefix/Suffix in:	Prikaži prefiks/sufiks u:
+Show Problems Only	Prikaži samo probleme
+Show Recently Added	Prikaži nedavno dodano
+Show Rulers	Prikaži ravnala
+Show Similar Fonts	Prikaži slične fontove
+Show State	Prikaži stanje
+Show Styles	Prikaži stilove
+Show Tag Markers	Prikaži oznake tagova
+Show Thumbnails	Prikaži sličice
+Show Vertically	Prikaži vertikalno
+Show in the text	Prikaži u tekstu
+Show the Loading Banner	Prikaži baner učitavanja
+Show the Typography panel	Prikaži panel tipografije
+Show/Hide Baseline Grid	Prikaži/sakrij baznu mrežu
+Show/Hide Depth Ruler	Prikaži/sakrij lenjir dubine
+Show/Hide Document Grid	Prikaži/sakrij mrežu dokumenta
+Show/Hide Frame Edges	Prikaži/sakrij ivice okvira
+Show/Hide Guides	Prikaži/sakrij vodilice
+Show/Hide Hidden Characters	Prikaži/sakrij skrivene znakove
+Show/Hide Panels	Prikaži/sakrij panele
+Show/Hide Panels Except Tools	Prikaži/sakrij panele osim alata
+Show/Hide Rulers	Prikaži/sakrij lenjire
+Show/Hide Tagged Frames	Prikaži/sakrij označene okvire
+Show/Hide Text Threads	Prikaži/sakrij tekstualne niti
+Show:	Prikaži:
+Shows the plates the exported PDF prints.	Prikazuje ploče koje izvezeni PDF štampa.
+Shrink Ruby Width Automatically	Automatski smanji širinu ruby
+Signature	Potpis
+Signature Field	Polje za potpis
+Similar to {family}	Slično {family}
+Simple	Jednostavno
+Simple - Wide	Jednostavno – široko
+Simplified Chinese Kinsoku	Kineski Kinsoku (pojednostavljeni)
+Simulate Paper Color	Simuliraj boju papira
+Single Column	Jedna kolona
+Single Left Quotation Mark	Jednostruki lijevi navodnik
+Single Paragraph Style	Jedinstveni stil pasusa
+Single Right Quotation Mark	Jednostruki desni navodnik
+Single record	Pojedinačni zapis
+Single-line	Jednolinijski
+Single-line Composer	Slagač jednog reda
+Sixth Space	Šestina razmaka
+Size	Veličina
+Size:	Veličina:
+Skew (False Italic)	Nagib (lažni kurziv)
+Skew:	Iskošenje:
+Skipped	Preskočeno
+Slab Serif	Pločasti serif
+Slashed Zero	Nula s kosom crtom
+Slug	Naziv (slug)
+Slug:	Naziv:
+Small	Malo
+Small Black Circle	Mali crni krug
+Small Caps	Mala velika slova
+Small Sample Text Size	Mala veličina primjera teksta
+Small White Circle	Mali bijeli krug
+Smart Dimensions	Pametne dimenzije
+Smart Guide Options	Opcije pametnih vodilica
+Smart Guides	Pametne vodilice
+Smart Spacing	Pametni razmak
+Smart Text Reflow	Pametno preoblikovanje teksta
+Smooth	Glatko
+Smooth Tool	Alat za zaglađivanje
+Snap to Document Grid	Prikvači za mrežu dokumenta
+Snap to Guides	Prikvači za vodilice
+Snap to Zone	Prikvači za zonu
+Soft Kinsoku	Meki Kinsoku
+Softer	Mekše
+Solid	Puna
+Sort	Sortiraj
+Sort Entries in Alphabetical Order	Sortiraj stavke po abecedi
+Source	Izvor
+Source:	Izvor:
+Space	Razmak
+Space After	Razmak poslije
+Space After Span:	Razmak nakon raspona:
+Space After Split:	Razmak nakon podjele:
+Space After:	Razmak poslije:
+Space Around	Razmak oko
+Space Before	Razmak prije
+Space Before Span:	Razmak prije raspona:
+Space Before Split:	Razmak prije podjele:
+Space Before:	Razmak prije:
+Space Between	Razmak između
+Space Between Footnotes:	Razmak između fusnota:
+Space Between Paragraphs Using Same Style	Razmak između pasusa sa istim stilom
+Space Evenly	Ravnomjerno razmakni
+Space after	Razmak poslije
+Space before	Razmak prije
+Space between	Razmak između
+Spacing	Razmak
+Spacing Options	Opcije razmaka
+Span Columns	Raspon kolona
+Span Columns…	Raspon kolona…
+Span Footnotes Across Columns	Fusnote preko kolona
+Span columns	Raspon kolona
+Spanish	Španski
+Specify attributes to change	Navedi atribute za promjenu
+Specify attributes to find	Navedi atribute za pretragu
+Speed	Brzina
+Spelling	Pravopis
+Spine	Hrbat
+Split	Razdvoji
+Split Cell Horizontally	Podijeli ćeliju horizontalno
+Split Cell Vertically	Podijeli ćeliju vertikalno
+Split Column	Podijeli kolonu
+Split Document	Podijeli dokument
+Split Document (EPUB only)	Podijeli dokument (samo EPUB)
+Split Note	Podijeli bilješku
+Split Path	Razdvoji putanju
+Split Window	Podijeljeni prozor
+Spot	Spot
+Spread	Širenje
+Spread:	Širenje:
+Spreads	Raširenja
+Spreads of up to 10 pages	Raširenja do 10 stranica
+Square	Kvadrat
+Square - Solid	Kvadrat – puna
+Standard	Standardno
+Standard:	Standardno:
+Star Inset:	Unutrašnje uvlačenje zvjezdice:
+Start	Početak
+Start #	Početak #
+Start At	Počni od
+Start Chapter Numbering at:	Počni numeraciju poglavlja od:
+Start Opacity:	Početna neprozirnost:
+Start Page #	Početna stranica #
+Start Page #:	Početna stranica #:
+Start Page Numbering at:	Počni numeraciju stranica od:
+Start Paragraph:	Početak pasusa:
+Start Section	Počni sekciju
+Start a new document	Započni novi dokument
+Start at	Počni od
+Start at:	Počni od:
+Start number	Početni broj
+Start page	Početna stranica
+Start/End:	Početak/kraj:
+Start:	Početak:
+Starting…	Pokretanje…
+State Options	Opcije stanja
+Status	Status
+Step and Repeat	Korak i ponavljanje
+Step and Repeat…	Korak i ponavljanje…
+Stop Color:	Boja zaustavljanja:
+Stop Preview	Zaustavi pregled
+Story	Priča
+Story Column Direction	Smjer kolone priče
+Story Direction	Smjer teksta
+Story Editor	Uređivač priča
+Story Editor Display	Prikaz uređivača priča
+Story Editor — {count} words	Uređivač priča — {count} riječi
+Story Options	Opcije priče
+Story {story} ← story {parent}	Priča {story} ← priča {parent}
+Straight Double Quotation Marks	Prave dvostruke navodnike
+Straight Hash	Prava šrafura
+Straight Single Quotation Mark (Apostrophe)	Pravi jednostruki navodnik (apostrof)
+Strikethrough	Precrtano
+Strikethrough On	Precrtano uključeno
+Strikethrough Options	Opcije precrtavanja
+Stripes	Pruge
+Stroke	Potez
+Stroke (X)	Obrub (X)
+Stroke Behind Fill	Obrub iza ispune
+Stroke Styles	Stilovi poteza
+Stroke Type	Vrsta poteza
+Stroke Weight	Debljina poteza
+Strokes and Fills…	Obrubi i ispune…
+Structure	Struktura
+Style	Stil
+Style Mapping	Mapiranje stilova
+Style Name	Naziv stila
+Style Name Conflicts	Sukobi imena stilova
+Style Name:	Naziv stila:
+Style Options	Opcije stila
+Style Settings:	Postavke stila:
+Style Source	Izvor stila
+Style source	Izvor stila
+Style:	Stil:
+Styles	Stilovi
+Styles in Table of Contents	Stilovi u sadržaju
+Styles panel	Panel stilova
+Stylistic Alternates	Stilske alternative
+Stylistic Set	Stilistički set
+Stylistic Sets	Stilski skupovi
+Subdivisions:	Podjele:
+Subject	Predmet
+Subject:	Predmet:
+Subpath	Podputanja
+Subscript	Indeks
+Subscript:	Indeks:
+Substituted	Zamijenjeno
+Substituted Fonts	Zamijenjeni fontovi
+Subtract	Oduzmi
+Suffix	Sufiks
+Suffix:	Sufiks:
+Suggestions	Prijedlozi
+Suggestions ({n})	Prijedlozi ({n})
+Summarize…	Sažmi…
+Summary	Sažetak
+Super	Super
+Superscript	Eksponent
+Superscript:	Eksponent:
+Suppress Text Wrap When Layer is Hidden	Potisni obtakanje teksta kad je sloj skriven
+Swap Fill and Stroke	Zamijeni ispunu i potez
+Swap Fill and Stroke (Shift+X)	Zamijeni ispunu i potez (Shift+X)
+Swap Text Fill and Stroke	Zamijeni ispunu i obrub teksta
+Swash	Ukrasni potez
+Swatch Name	Naziv uzorka
+Swatch Name:	Naziv uzorka boje:
+Swatch Options	Opcije uzorka boje
+Swatch Options…	Opcije uzorka boje…
+Swatches	Uzorci boja
+Swedish	Švedski
+Symbol	Simbol
+Symbols	Simboli
+Symmetrical	Simetrično
+Synchronize	Sinhronizuj
+Synchronize Book	Sinhronizuj knjigu
+System default	Zadano sistemom
+Tab	Tab
+Tab Character	Znak tabulatora
+Tab Position:	Pozicija tabulatora:
+Tab aligned on a character	Tabulator poravnat na znak
+Table	Tabela
+Table Dimensions	Dimenzije tabele
+Table Options	Opcije tabele
+Table Panel	Panel tabele
+Table Style	Stil tabele
+Table Style Options…	Opcije stila tabele…
+Table of Contents	Sadržaj
+Table of Contents Entries	Stavke sadržaja
+Table of Contents…	Sadržaj…
+Table/Convert Cell Type	Tabela/Pretvori tip ćelije
+Table/Delete	Tabela/Obriši
+Table/Insert	Tabela/Umetni
+Table/Select	Tabela/Odaberi
+Tablet 1024 × 1366	Tablet 1024 × 1366
+Tabloid	Tabloid
+Tabs	Tabulatori
+Tabular Lining	Tabelarne linijske cifre
+Tabular Oldstyle	Tabelarne starinske cifre
+Tag Frame	Označi okvir
+Tag Text	Označi tekst
+Tag the selection	Označi odabir
+Tag:	Oznaka:
+Tagged	Označeno
+Tagged PDF	PDF s oznakama
+Tags	Oznake
+Take It	Preuzmi
+Take It and Go to Conflict	Preuzmi i idi na sukob
+Taken from other commands	Zauzeto drugim komandama
+Takes effect the next time Pliego starts.	Stupa na snagu pri sljedećem pokretanju Pliego.
+Tan	Žutosmeđa
+Target	Cilj
+Tate-Chu-Yoko	Tate-Chu-Yoko
+Tate-chu-yoko Digits:	Cifre Tate-chu-yoko:
+Tate-chu-yoko Settings	Postavke za Tate-chu-yoko
+Teal	Tirkizna
+Technique:	Tehnika:
+Text	Tekst
+Text After:	Tekst nakon:
+Text Anchor	Tekstualno sidro
+Text Anchors	Tekstualna sidra
+Text Color	Boja teksta
+Text Display Options	Opcije prikaza teksta
+Text Field	Tekstualno polje
+Text Frame	Tekstualni okvir
+Text Frame Options	Opcije tekstualnog okvira
+Text Frame Options…	Opcije tekstualnog okvira…
+Text Message	Tekstualna poruka
+Text Style	Tekstualni stil
+Text Variables	Tekstualne varijable
+Text Wrap	Omotavanje teksta
+Text:	Tekst:
+The affected page contains objects. Delete the page anyway?	Zahvaćena stranica sadrži objekte. Svejedno obrisati stranicu?
+The affected pages contain objects. Delete the pages anyway?	Zahvaćene stranice sadrže objekte. Svejedno obrisati stranice?
+The document has one layout: all its pages are exported.	Dokument ima jedan raspored: izvoze se sve njegove stranice.
+The file is too large	Datoteka je prevelika
+The fill isn't a gradient.	Ispuna nije preliv.
+The library is empty. Select objects and Add Selection.	Biblioteka je prazna. Odaberite objekte i kliknite Dodaj odabir.
+The name is empty, too long or has control characters	Naziv je prazan, predug ili sadrži kontrolne znakove
+The object changes height as the page changes height. Click to lock the object height.	Objekat mijenja visinu kad se mijenja visina stranice. Kliknite da zaključate visinu objekta.
+The object changes width as the page changes width. Click to lock the object width.	Objekat mijenja širinu kad se mijenja širina stranice. Kliknite da zaključate širinu objekta.
+The object's height is locked. Click to let the object change height as the page changes height.	Visina objekta je zaključana. Kliknite da objekat mijenja visinu kad se mijenja visina stranice.
+The object's width is locked. Click to let the object change width as the page changes width.	Širina objekta je zaključana. Kliknite da objekat mijenja širinu kad se mijenja širina stranice.
+The scope {scope} is unknown	Opseg {scope} je nepoznat
+The selected fonts have no OpenType features.	Odabrani fontovi nemaju OpenType karakteristike.
+The set was not found	Set nije pronađen
+The stroke isn't a gradient.	Obrub nije preliv.
+The structure is valid.	Struktura je ispravna.
+There are too many sets	Ima previše setova
+Thick - Thick	Debela – debela
+Thick - Thin	Debela – tanka
+Thick - Thin - Thick	Debela – tanka – debela
+Thin - Thick	Tanka – debela
+Thin - Thick - Thin	Tanka – debela – tanka
+Thin - Thin	Tanka – tanka
+Thin Space	Tanki razmak
+Third Space	Trećina razmaka
+This PDF has no layers.	Ovaj PDF nema slojeva.
+This command is unknown	Ova komanda je nepoznata
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Dokument koristi nedostupne fontove. Izaberite zamjene ili odaberite Gotovo da nastavite s rezervnim fontovima.
+This file is from a newer version (format {n})	Ova datoteka je iz novije verzije (format {n})
+This is not a nodalia-keymap file	Ovo nije nodalia-keymap datoteka
+This is not a shortcut set file	Ovo nije datoteka seta prečica
+This page	Ova stranica
+This page is	Ova stranica je
+This story was edited in the layout: you'll be asked before those edits are replaced	Ova priča je uređivana u rasporedu: bićete upitani prije nego što se te izmjene zamijene
+This style is in use. Text using it will be reassigned to:	Ovaj stil je u upotrebi. Tekst koji ga koristi biće dodijeljen:
+This swatch can't be edited.	Ovaj uzorak se ne može uređivati.
+Thread Text Frames	Niz tekstualnih okvira
+Threshold	Prag
+Tint	Preliv
+Tint %	Nijansa %
+Tint:	Nijansa:
+Title	Naslov
+Title Case	Svaka Riječ Velikim Slovom
+Title:	Naslov:
+Titling Alternates	Alternative za naslove
+To Body	U tijelo
+To Footer	U podnožje
+To Header	U zaglavlje
+To Text:	U tekst:
+To family	U porodicu
+To spread	U raširenje
+To style	U stil
+Toc title	Naslov sadržaja
+Toggle Fill and Stroke	Prebaci ispunu i obrub
+Toggle Normal/Preview	Prebaci normalno/pregled
+Toggle Presentation	Prebaci prezentaciju
+Toggle Selection	Uključi/isključi odabir
+Toggle Text and Cell Selection	Prebaci odabir teksta i ćelija
+Toggle double column	Prebaci dvostruku kolonu
+Tolerance	Tolerancija
+Too many shortcuts are assigned	Dodijeljeno je previše prečica
+Tools	Alati
+Tools Panel:	Panel s alatima:
+Tools: Double Column	Alati: dvostruka kolona
+Top	Vrh
+Top Edge:	Gornja ivica:
+Top Inset	Gornje uvlačenje
+Top Left Corner	Gornji lijevi ugao
+Top Left:	Gore lijevo:
+Top Margin	Gornja margina
+Top Right Corner	Gornji desni ugao
+Top Right:	Gore desno:
+Top of Page	Vrh stranice
+Top:	Vrh:
+Topics	Teme
+Track Changes	Praćenje promjena
+Track Changes in All Stories	Prati promjene u svim pričama
+Tracking	Razmak slova
+Tracking:	Praćenje:
+Trademark Symbol	Simbol zaštitnog znaka
+Traditional Chinese Kinsoku	Kineski Kinsoku (tradicionalni)
+Transform	Transformiši
+Transform Again	Ponovo transformiši
+Transform Again Individually	Ponovi transformaciju pojedinačno
+Transform Panel	Panel transformacije
+Transform Sequence Again	Ponovi niz transformacija
+Transform Sequence Again Individually	Ponovi niz transformacija pojedinačno
+Transform Values	Vrijednosti transformacije
+Transformations are Totals	Transformacije su ukupne
+Transition	Prijelaz
+Transitions play in interactive PDF (full-screen mode).	Prijelazi se reproduciraju u interaktivnom PDF-u (režim cijelog ekrana).
+Transparency	Prozirnost
+Transparency Blend Space	Prostor miješanja prozirnosti
+Transparency Flattener	Izravnavač prozirnosti
+Transparency Flattener Presets	Predlošci spljoštavanja prozirnosti
+Transparency…	Prozirnost…
+Triangle	Trougao
+Triangle - Wide	Trougao – široko
+Trim	Obreži
+TrueType font	TrueType font
+Turkish	Turski
+Type	Vrsta
+Type & Tables	Tekst i tabele
+Type Options	Opcije teksta
+Type Tool	Alat za tekst
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Unesite riječ sa znakom ~ na svakom dozvoljenom prijelomu (pri~mjer); bez ~ riječ se nikada ne dijeli.
+Type on a Path	Tekst na putanji
+Type on a Path Options	Opcije teksta na putanji
+Type on a Path Options…	Opcije teksta na putanji…
+Type on a Path Tool	Alat tekst na putanji
+Type/Bulleted and Numbered Lists	Tekst/Liste s oznakama i brojevima
+Type/Change Case	Tekst/Promijeni velika/mala slova
+Type/Hyperlinks & Cross-References	Tekst/Hiperveze i unakrsne reference
+Type/Insert Break Character	Tekst/Umetni znak za prijelom
+Type/Insert Special Character/Hyphens and Dashes	Tekst/Umetni posebni znak/Crtice i razmaci
+Type/Insert Special Character/Markers	Tekst/Umetni posebni znak/Oznake
+Type/Insert Special Character/Other	Tekst/Umetni posebni znak/Ostalo
+Type/Insert Special Character/Quotation Marks	Tekst/Umetni posebni znak/Navodnici
+Type/Insert Special Character/Symbols	Tekst/Umetni posebni znak/Simboli
+Type/Insert White Space	Tekst/Umetni bijeli prostor
+Type/Proof Setup	Tekst/Postavke korekture
+Type/Rotate Spread	Tekst/Rotiraj raširenje
+Type/Separations Preview	Tekst/Pregled separacija
+Type/Story Direction	Tekst/Smjer priče
+Type/Text Variables	Tekst/Tekstualne varijable
+Type/Track Changes	Tekst/Prati promjene
+Type/Type on a Path	Tekst/Tekst po putanji
+Type:	Vrsta:
+Type…	Vrsta…
+Typical	Tipično
+Typical Display	Tipičan prikaz
+Typography	Tipografija
+UI Scaling	Skaliranje interfejsa
+UI Size:	Veličina korisničkog interfejsa:
+UPPERCASE	VELIKA SLOVA
+URL:	URL:
+US Business Card	Američka vizitka
+Ukrainian	Ukrajinski
+Unassigned	Nedodijeljeno
+Uncover	Otkrij
+Underline	Podvučeno
+Underline On	Podvučeno uključeno
+Underline Options	Opcije podvlačenja
+Undo	Poništi
+Ungroup	Razgrupiši
+Ungroup Color Group	Razgrupiši grupu boja
+Units	Jedinice
+Units & Increments	Jedinice i koraci
+Unlimited	Neograničeno
+Unlink	Prekini vezu
+Unlock	Otključaj
+Unlock All Layers	Otključaj sve slojeve
+Unlock All on Spread	Otključaj sve na raširenju
+Unlock Zero Point	Otključaj nultu tačku
+Unmerge	Razdvoji
+Unmerge Cells	Razdvoji spojene ćelije
+Unreadable	Nečitljivo
+Unsaved Changes	Nesačuvane promjene
+Untag Selection	Ukloni oznaku s odabira
+Until the app is ready	Dok aplikacija ne bude spremna
+Up/Down Position:	Pozicija gore/dolje:
+Update	Ažuriraj
+Update Data Source	Ažuriraj izvor podataka
+Update Index	Ažuriraj indeks
+Update Link	Ažuriraj vezu
+Update Numbering	Ažuriraj numeraciju
+Update Table of Contents	Ažuriraj sadržaj
+Update check is not supported in the web browser.	Provjera ažuriranja nije podržana u web pregledniku.
+Url	URL
+Use	Koristi
+Use Black Point Compensation	Koristi kompenzaciju crne tačke
+Use Custom Baseline Grid	Koristi prilagođenu mrežu osnovne linije
+Use Default	Koristi zadano
+Use Document Style Definition	Koristi definiciju stila dokumenta
+Use File Defaults	Koristi podrazumijevane vrijednosti datoteke
+Use Global Light	Koristi globalno svjetlo
+Use OpenType Pro Ruby Glyphs	Koristi OpenType Pro ruby glifove
+Use Paragraph Gyoudori	Koristi Gyoudori pasusa
+Use Typographer's Quotes	Koristi tipografske navodnike
+Use minimum height	Koristi minimalnu visinu
+Use minimum width	Koristi minimalnu širinu
+Use the Desktop's Title Bar	Koristi naslovnu traku radne površine
+User Dictionary	Korisnički rječnik
+User Dictionary (this document)	Korisnički rječnik (ovaj dokument)
+User Dictionary Words	Riječi korisničkog rječnika
+User Dictionary…	Korisnički rječnik…
+Username	Korisničko ime
+Utilities	Pomoćni alati
+VA	VA
+Validate	Provjeri
+Validate from Root Element	Provjeri od korijenskog elementa
+Value	Vrijednost
+Variable Font	Varijabilni font
+Variable font	Varijabilni font
+Version	Verzija
+Versions	Verzije
+Vertical	Okomito
+Vertical Gridline Every:	Vertikalna mrežna linija svakih:
+Vertical Justification	Vertikalno poravnanje
+Vertical Margins:	Vertikalne margine:
+Vertical Scale	Vertikalna skala
+Vertical Scale:	Vertikalna skala:
+Vertical Spacing	Vertikalni razmak
+Vertical Type Tool	Alat za okomiti tekst
+Vertical Type on a Path Tool	Alat okomiti tekst na putanji
+Vertical justification	Vertikalno poravnanje
+Vertical:	Okomito:
+View	Prikaz
+View Options	Opcije prikaza
+View Threshold:	Prag prikaza:
+View/Display Performance	Prikaz/Performanse prikaza
+View/Extras	Prikaz/Dodatno
+View/Grids & Guides	Prikaz/Mreže i vodilice
+View/Proof Setup	Prikaz/Postavke korekture
+View/Rotate Spread	Prikaz/Rotiraj raširenje
+View/Screen Mode	Prikaz/Režim ekrana
+View/Separations Preview	Prikaz/Pregled separacija
+View/Structure	Prikaz/Struktura
+Violet	Ljubičasta
+Visible	Vidljivo
+W:	Š:
+Warichu	Warichu
+Warichu Settings	Postavke za Warichu
+Warichu Size:	Veličina Warichu:
+Warning	Upozorenje
+Wavy	Talasasta
+Web	Web
+Web 1024 × 768	Web 1024 × 768
+Web 1366 × 768	Web 1366 × 768
+Web 1920 × 1080	Web 1920 × 1080
+Web Hyperlink	Web hiperveza
+Website	Web stranica
+Weight	Debljina
+Weight:	Debljina:
+Welcome to Pliego	Dobro došli u Pliego
+When Scaling	Pri skaliranju
+White Circle	Bijeli krug
+White Sesame Dot	Bijela sezamska tačka
+White Triangle	Bijeli trougao
+Whole word	Cijela riječ
+Width	Širina
+Width Only	Samo širina
+Width only	Samo širina
+Width:	Širina:
+Will change	Promijeniće se
+Win	Win
+Window	Prozor
+Window/Arrange	Prozor/Poredaj
+Window/Interactive	Prozor/Interaktivno
+Window/Interface Color Theme	Prozor/Tema boja interfejsa
+Window/Output	Prozor/Izlaz
+Window/Panels	Prozor/Paneli
+Window/Type & Tables	Prozor/Tekst i tabele
+Window/Utilities	Prozor/Pomoćni alati
+Wipe	Brisač
+With Shortcut	Sa prečicom
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Uz format promjene i praznim poljem „Promijeni u”, pronađeni tekst ostaje i samo se oblikuje
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Uz format pretrage pronalazi se samo tekst koji ga ima; ako je polje „Pronađi šta” prazno, pronalazi se sav tekst s tim formatom
+Word	Riječ
+Word Spacing:	Razmak riječi:
+Words with at Least:	Riječi s najmanje:
+Words, one per line:	Riječi, jedna po redu:
+Working CMYK	Radni CMYK
+Workspace	Radni prostor
+Wrap Around Bounding Box	Obtakanje oko okvira
+Wrap Around Object Shape	Obtakanje oko oblika objekta
+Wrap Content	Obtakanje sadržaja
+X Offset:	X pomak:
+X offset	X pomak
+X relative	X relativno
+X:	X:
+Y Offset:	Y pomak:
+Y offset	Y pomak
+Y:	Y:
+Yellow	Žuta
+Your Recent Items	Vaše nedavne stavke
+Zoom In	Uvećaj
+Zoom Out	Umanji
+Zoom To	Uvećaj na
+Zoom Tool	Alat za zumiranje
+[Any Style]	[Bilo koji stil]
+[Automatic]	[Automatski]
+[Basic Paragraph]	[Osnovni pasus]
+[Basic] (working) ▾	[Osnovno] (radno) ▾
+[Black] Overprint	[Crna] nadštampa
+[Custom]	[Prilagođeno]
+[Default]	[Zadano]
+[No Group]	[Bez grupe]
+[No Language]	[Bez jezika]
+[No Paragraph Style]	[Bez stila pasusa]
+[None]	[Nema]
+[None] — choose a colour on the ramp.	[Nema] — odaberite boju na skali.
+[Same style]	[Isti stil]
+a, b, c, d...	a, b, c, d...
+bottom	dno
+center	sredina
+characters	znakova
+chars	znakova
+digits	cifara
+document	dokument
+dropcap	inicijal
+emSpace	em razmak
+empty shortcut	prazna prečica
+enSpace	en razmak
+error	greška
+errors	grešaka
+for	za
+forcedLineBreak	prisilni prijelom reda
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — pomoć, povratne informacije i prikaz radova
+graphic	grafika
+hyphens	crtice
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	obrada slika
+in a context that is not imported	u kontekstu koji nije uvezen
+interface design and prototyping	dizajn interfejsa i prototipiranje
+items	stavki
+justify	obostrano
+key sequences are not supported	nizovi tastera nisu podržani
+layer	sloj
+layers	slojeva
+letters	slova
+line	red
+line {n}	red {n}
+lines	reda
+lowercase	mala slova
+modifier {key} given twice	modifikator {key} naveden dva puta
+more than one command fits	više od jedne komande odgovara
+motion graphics and visual effects	animirana grafika i vizuelni efekti
+no command has this name	nijedna komanda nema ovaj naziv
+not separated	nije odvojeno
+numeric keypad key read as main key	taster numeričke tastature pročitan kao glavni taster
+objects	objekti
+only a command of the other kind fits (tool or menu command)	odgovara samo komanda druge vrste (alat ili komanda iz menija)
+page {n}	stranica {n}
+pages	stranica
+photo library and raw development	biblioteka fotografija i obrada sirovih datoteka
+press keys	pritisnite tastere
+reading, organizing and protecting PDFs	čitanje, organizovanje i zaštita PDF-ova
+reserved by the system	rezervisano od sistema
+selection	odabir
+sentences	rečenica
+stories	priča
+story	priča
+tab	tabulator
+taken by a later entry	zauzeto kasnijim unosom
+taken by {label}	zauzeto od {label}
+text	tekst
+the default printer	podrazumijevani štampač
+the scope is unknown	opseg je nepoznat
+the scope name is not valid	naziv opsega nije ispravan
+the set's shortcuts could not be added	prečice seta nije moguće dodati
+the shortcut has no key	prečica nema taster
+the shortcut is too long	prečica je predugačka
+the shortcuts could not be removed	prečice nije moguće ukloniti
+through	do
+top	vrh
+unassigned	nedodijeljeno
+unknown key {key}	nepoznat taster {key}
+unknown modifier {key}	nepoznat modifikator {key}
+unsupported modifier {key}	nepodržan modifikator {key}
+unused	neiskorišteno
+up to	do
+vector illustration	vektorska ilustracija
+video editing, color and sound	montaža videa, boja i zvuk
+warnings	upozorenja
+words	riječi
+x Height	Visina malog slova x
+{chord} (Default)	{chord} (podrazumijevano)
+{chord} (press again for a double press)	{chord} (pritisnite ponovo za dvostruki pritisak)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} je rezervisano od sistema
+{chord} was removed from {label}	{chord} je uklonjeno iz {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	Saradnika: {contributors} · commitova: {commits}
+{count} characters don't fit	{count} znakova ne staje
+{count} conflict(s): {names}	{count} sukob(a): {names}
+{count} glyphs — click to insert at the text cursor	{count} glifova — kliknite za umetanje na kursor teksta
+{count} match(es)	{count} podudaranje(a)
+{count} replacement(s) made	Napravljeno {count} zamjena
+{count} shortcuts are reserved by the system and were left out.	{count} prečica je rezervisano od sistema i izostavljeno.
+{key}: listed more than once	{key}: navedeno više puta
+{key}: no command has this name	{key}: nijedna komanda nema ovaj naziv
+{key}: part of the entry was dropped	{key}: dio unosa je odbačen
+{key}: the scope in “{text}” is unknown	{key}: opseg u „{text}“ je nepoznat
+{key}: {text} is reserved by the system	{key}: {text} je rezervisano od sistema
+{key}: “{text}” is not a shortcut ({error})	{key}: „{text}“ nije prečica ({error})
+{label} (Changed)	{label} (promijenjeno)
+{label} (cycles)	{label} (ciklusi)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, rade oba)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} zadržava svoje prečice (podudaranje po nazivu menija panela)
+{label}: press keys	{label}: pritisnite tastere
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (sada koristi {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (dvostruki klik: birač boja)
+{menu} Menu	Meni {menu}
+{name} → process	{name} → proces
+{name}: import cancelled while a dialog is open; choose the file again	{name}: uvoz je otkazan dok je dijalog otvoren; ponovo odaberite datoteku
+{name}: {count} step(s) done	{name}: urađeno {count} korak(a)
+{n} command changed	{n} komanda promijenjena
+{n} command will change	{n} komanda će se promijeniti
+{n} commands changed	{n} komandi promijenjeno
+{n} commands will change	{n} komandi će se promijeniti
+{n} entries cut at a limit	{n} unosa skraćeno na granici
+{n} entries were ignored: too many commands	{n} unosa je zanemareno: previše komandi
+{n} entry cut at a limit	{n} unos skraćen na granici
+{n} entry was ignored: too many commands	{n} unos je zanemaren: previše komandi
+{n} item could not be read	{n} stavka nije mogla biti pročitana
+{n} item not matched	{n} stavka nije podudarna
+{n} item without a shortcut	{n} stavka bez prečice
+{n} items could not be read	{n} stavki nije moglo biti pročitano
+{n} items not matched	{n} stavki nije podudarno
+{n} items without a shortcut	{n} stavki bez prečice
+{n} key read approximately	{n} taster pročitan približno
+{n} keys read approximately	{n} tastera pročitano približno
+{n} saved shortcut could not be used	{n} sačuvana prečica nije mogla biti korištena
+{n} saved shortcuts could not be used	{n} sačuvanih prečica nije moglo biti korišteno
+{n} shortcut also works in another scope	{n} prečica radi i u drugom opsegu
+{n} shortcut is assigned more than once	{n} prečica je dodijeljena više puta
+{n} shortcuts also work in another scope	{n} prečica radi i u drugom opsegu
+{n} shortcuts are assigned more than once	{n} prečica je dodijeljeno više puta
+{pages} Pages in {spreads} Spreads	{pages} stranica u {spreads} raširenja
+{panel} Panel	Panel {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Dodaj
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	„{file}“ već postoji. Želite li ga zamijeniti?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	„{}“ je uređivan u ovom rasporedu. Ažuriranje zamjenjuje te izmjene tekstom iz datoteke.
+“{}” has changes that are not saved. Save them before closing?	„{}“ ima nesačuvane promjene. Sačuvati ih prije zatvaranja?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-klik briše nadjačavanja
+▲ Modified	▲ Izmijenjeno
+⚠ Missing	⚠ Nedostaje
+⚠ out of date	⚠ zastarjelo
+⚠ {chord} is used by {label}	⚠ {chord} koristi {label}

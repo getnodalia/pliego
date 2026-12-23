@@ -6,7 +6,7 @@ impl<'a> Ex<'a> {
 
     pub(super) fn designmap(&mut self, masters: &[(String, Vec<u8>)], spreads: &[(String, Vec<u8>)], stories: &[(String, Vec<u8>)]) -> Vec<u8> {
         let d = self.d;
-        let story_list: Vec<String> = d.stories.keys().map(|k| uid(k.0)).collect();
+        let story_list: Vec<String> = d.stories.keys().map(|k| uid(k.0)).chain(self.xml_story_self()).collect();
         let mut root = El::new("Document")
             .attr("xmlns:idPkg", PKG_NS)
             .attr("DOMVersion", DOM_VERSION)
@@ -152,6 +152,9 @@ impl<'a> Ex<'a> {
         // Formats before the stories whose sources apply them.
         for (i, f) in d.xref_formats.iter().enumerate() {
             root.push(xref_format_el(i, f));
+        }
+        for (kind, name) in self.xml_part_names() {
+            root.push(El::new(&format!("idPkg:{kind}")).attr("src", name));
         }
         for (name, _) in stories {
             root.push(El::new("idPkg:Story").attr("src", name));

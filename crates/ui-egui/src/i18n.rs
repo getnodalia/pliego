@@ -5,6 +5,7 @@
 use std::{collections::HashMap, sync::OnceLock};
 
 mod table;
+mod tsv;
 
 use table::TABLE;
 
@@ -42,6 +43,20 @@ pub const LANGUAGES: &[(&str, &str)] = &[
     ("ka", "ქართული"),
     ("hu", "Magyar"),
     ("sv", "Svenska"),
+    ("bg", "Български"),
+    ("bs", "Bosanski"),
+    ("da", "Dansk"),
+    ("fi", "Suomi"),
+    ("he", "עברית"),
+    ("id", "Bahasa Indonesia"),
+    ("ko", "한국어"),
+    ("nb", "Norsk bokmål"),
+    ("nl", "Nederlands"),
+    ("ro", "Română"),
+    ("sr", "Српски"),
+    ("tr", "Türkçe"),
+    ("vi", "Tiếng Việt"),
+    ("zh-tw", "繁體中文"),
 ];
 
 /// The interface languages in the order the Preferences picker lists them: English first (the
@@ -56,7 +71,7 @@ pub fn picker_languages() -> Vec<(&'static str, &'static str)> {
 
 /// Interface direction; independent of document binding and paragraph direction.
 pub fn is_rtl(lang: &str) -> bool {
-    lang == "ar"
+    matches!(lang, "ar" | "he")
 }
 
 /// A Japanese, Chinese or Korean interface language (`zh-tw` included): CJK features are shown by
@@ -79,8 +94,9 @@ fn column(lang: &str) -> Option<usize> {
 /// `s` in `lang` (English, or the string itself, when there's no translation).
 pub fn tr<'a>(lang: &str, s: &'a str) -> &'a str {
     let text = lookup(lang, s);
-    // An empty row is a translation nobody has written yet.
-    if text.trim().is_empty() { s } else { text }
+    // `lookup` hands `s` back when the Rust tables have no row; the TSV catalogs cover the
+    // languages added after them. An empty row is a translation nobody has written yet.
+    if std::ptr::eq(text, s) || text.trim().is_empty() { tsv::get(lang, s).unwrap_or(s) } else { text }
 }
 
 /// Looks up a label in lazily cached language tables, using the shared table where supported.
@@ -214,12 +230,12 @@ pub(crate) fn swedish_has(s: &str) -> bool {
     sv::TABLE.iter().any(|(key, _)| *key == s)
 }
 
-/// Ukrainian, Russian, Polish and Georgian put the category before the value in count captions
+/// Ukrainian, Russian, Polish, Bosnian, Serbian, Romanian and Georgian put the category before the value in count captions
 /// ("сторінок: 5", "страниц: 5", "Strony: 5", "გვერდი: 5"): every number stays grammatical in the
 /// languages with several plural forms, and Georgian nouns stay singular after numerals. Other
 /// languages keep the existing value-first caption.
 pub fn category_first(lang: &str) -> bool {
-    matches!(lang, "uk" | "ru" | "pl" | "ka")
+    matches!(lang, "uk" | "ru" | "pl" | "ka" | "bs" | "sr" | "ro")
 }
 
 /// Swedish singular for a count of one, where it differs from the catalog's plural ("1 sida",
