@@ -302,7 +302,7 @@ mod pencil_preview_tests {
         let moves = (1..=60).flat_map(|k| [pen(0.5), Event::PointerMoved(at(k))]).collect();
         for events in [vec![pen(0.0), Event::PointerMoved(at(0))], vec![pen(0.5), button(at(0), true)], moves, vec![pen(0.0), button(at(60), false)]]
         {
-            events.into_iter().for_each(|e| h.event(e));
+            h.input_mut().events.extend(events);
             h.run_steps(1);
         }
         h.run_steps(2);
