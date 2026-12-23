@@ -530,9 +530,7 @@ fn opacity_slider(app: &mut DesignApp, resp: &egui::Response, opacity: f64) {
         ui.spacing_mut().slider_width = 130.0;
         ui.spacing_mut().slider_rail_height = 2.0;
         let mut v = (opacity * 100.0).round();
-        let slider = ui.add(
-            egui::Slider::new(&mut v, 0.0..=100.0).integer().show_value(false).handle_shape(egui::style::HandleShape::Circle).trailing_fill(false),
-        );
+        let slider = ui.add(nodalia_theme::slider::Slider::new(&mut v, 0.0..=100.0).integer().show_value(false));
         // The slider has no visible caption (the field beside the arrow is the label), so it's
         // named for assistive technology only.
         let label = crate::i18n::tr(&app.ui.language, "Opacity");
