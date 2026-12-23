@@ -1425,14 +1425,28 @@ pub fn ndl_name(name: &str) -> Option<&'static str> {
     NDL_NAMES.binary_search_by(|(n, _)| (*n).cmp(name)).ok().and_then(|i| NDL_NAMES.get(i)).map(|(_, ndl)| *ndl)
 }
 
-/// Paint icon `name` into `r`: in the Nodalia look, NDL's bold icon where there is one.
+/// The Nodalia suite drawing behind the selection tools: a solid arrow for Selection, and for Direct
+/// Selection a hollow one with the point it picks.
+fn drawn(name: &str) -> Option<&'static nodalia_theme::icons::suite::SuiteIcon> {
+    let drawing = match name {
+        "tool-selection" => "select",
+        "tool-direct" => "select-direct",
+        _ => return None,
+    };
+    nodalia_theme::icons::suite::get(drawing)
+}
+
+/// Paint icon `name` into `r`: in the Nodalia look, NDL's icon where there is one.
 pub fn paint(p: &Painter, r: Rect, name: &str, c: Color32) {
     let t = crate::theme::Tokens::get(p.ctx());
     let nodalia = t.nodalia;
+    let side = r.width().min(r.height());
+    let square = Rect::from_center_size(r.center(), vec2(side, side));
+    let accent = if c == t.text_disabled { c } else { t.accent };
+    if nodalia && let Some(drawing) = drawn(name) {
+        return nodalia_theme::icons::suite::paint_drawing(p, square, drawing, c, accent);
+    }
     if nodalia && let Some(icon) = ndl_name(name).and_then(nodalia_theme::icons::get) {
-        let side = r.width().min(r.height());
-        let square = Rect::from_center_size(r.center(), vec2(side, side));
-        let accent = if c == t.text_disabled { c } else { t.accent };
         if nodalia_theme::icons::suite::paint_tool(p, square, icon, c, accent) {
             return;
         }
@@ -1558,20 +1572,13 @@ mod tests {
         assert_ne!(typography, drawing("panel-character"), "Typography draws the Character icon");
     }
 
-    /// Whether the arrow icon `name` paints is filled, from the fill of its one path shape.
-    fn arrow_filled(name: &str) -> bool {
-        let ctx = egui::Context::default();
-        let mut out = ctx.run_ui(egui::RawInput::default(), |ui| {
-            paint(ui.painter(), Rect::from_min_size(pos2(0.0, 0.0), vec2(20.0, 20.0)), name, Color32::WHITE);
-        });
-        out.textures_delta.clear();
-        out.shapes.iter().any(|s| matches!(&s.shape, Shape::Path(p) if p.fill != Color32::TRANSPARENT))
-    }
-
     #[test]
     fn selection_arrow_is_filled_and_direct_selection_hollow() {
-        assert!(arrow_filled("tool-selection"), "Selection draws a hollow arrow");
-        assert!(!arrow_filled("tool-direct"), "Direct Selection draws a filled arrow");
+        // The outline of each piece comes first; a second ring is a hole in it.
+        let holes = |name: &str| drawn(name).map(|d| d.shapes.iter().map(|s| s.rings.len() - 1).sum::<usize>());
+        assert_eq!(holes("tool-selection"), Some(0), "Selection draws a hollow arrow");
+        assert_eq!(holes("tool-direct"), Some(1), "Direct Selection draws a filled arrow");
+        assert_ne!(drawing("tool-selection"), drawing("tool-direct"));
     }
 
     /// Each Align To target has its own glyph, none the placeholder.
