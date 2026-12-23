@@ -6057,8 +6057,7 @@ fn swatch_menu_with(
 }
 
 /// Built-in stroke types of the paragraph border's Type menu (serialized `StrokeType`s).
-const BORDER_TYPES: [&str; 11] =
-    ["solid", "dashed", "dotted", "thickThin", "thinThick", "thinThin", "thickThick", "thinThickThin", "thickThinThick", "wavy", "hashed"];
+const BORDER_TYPES: [&str; 18] = pliego_doc::StrokeType::BUILT_IN;
 
 /// The border's stroke type: a built-in type or one of the document's stroke styles.
 fn border_type_menu(lang: &str, ui: &mut egui::Ui, d: &mut Dialog, pv: &Value, doc: &pliego_doc::Document) {
@@ -8125,7 +8124,14 @@ fn rule_types() -> Vec<pliego_doc::StrokeType> {
         T::ThinThin,
         T::Dashed { pattern: vec![12.0, 4.0] },
         T::Dotted,
+        T::Dashed3And2,
+        T::Dashed4And4,
+        T::JapaneseDots,
+        T::Triple,
         T::Hashed,
+        T::LeftSlantHash,
+        T::RightSlantHash,
+        T::WhiteDiamond,
         T::Wavy,
     ]
 }

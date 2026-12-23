@@ -2478,6 +2478,13 @@ Story Options	אפשרויות סיפור
 Story {story} ← story {parent}	סיפור {story} ← סיפור {parent}
 Straight Double Quotation Marks	מירכאות כפולות ישרות
 Straight Hash	קו מקווקו ישר
+Left Slant Hash	קווקוו נטוי שמאלה
+Right Slant Hash	קווקוו נטוי ימינה
+Triple	משולש
+White Diamond	מעוינים לבנים
+Japanese Dots	נקודות יפניות
+Dashed (3 and 2)	מקווקו (3 ו-2)
+Dashed (4 and 4)	מקווקו (4 ו-4)
 Straight Single Quotation Mark (Apostrophe)	גרש בודד ישר (אפוסטרוף)
 Strikethrough	קו חוצה
 Strikethrough On	קו חוצה מופעל

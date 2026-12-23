@@ -347,6 +347,13 @@ pub fn stroke_type_out(t: &StrokeType) -> String {
         StrokeType::ThickThinThick => "StrokeStyle/$ID/ThickThinThick",
         StrokeType::Wavy => "StrokeStyle/$ID/Wavy",
         StrokeType::Hashed => "StrokeStyle/$ID/Straight Hash",
+        StrokeType::LeftSlantHash => "StrokeStyle/$ID/Left Slant Hash",
+        StrokeType::RightSlantHash => "StrokeStyle/$ID/Right Slant Hash",
+        StrokeType::Triple => "StrokeStyle/$ID/Triple_Stroke",
+        StrokeType::WhiteDiamond => "StrokeStyle/$ID/White Diamond",
+        StrokeType::JapaneseDots => "StrokeStyle/$ID/Japanese Dots",
+        StrokeType::Dashed3And2 => "StrokeStyle/$ID/Canned Dashed 3x2",
+        StrokeType::Dashed4And4 => "StrokeStyle/$ID/Canned Dashed 4x4",
     };
     s.to_string()
 }
@@ -358,8 +365,11 @@ pub fn stroke_type_in(s: &str) -> StrokeType {
     }
     let n = s.rsplit('/').next().unwrap_or(s).replace([' ', '-'], "").to_ascii_lowercase();
     match n.as_str() {
-        "dashed" | "dashed(3and2)" | "dashed(4and4)" | "canneddashed3x2" | "canneddashed4x4" => StrokeType::Dashed { pattern: vec![] },
-        "dotted" | "japanesedots" | "canneddotted" => StrokeType::Dotted,
+        "dashed" => StrokeType::Dashed { pattern: vec![] },
+        "dashed(3and2)" | "canneddashed3x2" => StrokeType::Dashed3And2,
+        "dashed(4and4)" | "canneddashed4x4" => StrokeType::Dashed4And4,
+        "japanesedots" => StrokeType::JapaneseDots,
+        "dotted" | "canneddotted" => StrokeType::Dotted,
         "thickthin" => StrokeType::ThickThin,
         "thinthick" => StrokeType::ThinThick,
         "thinthin" => StrokeType::ThinThin,
@@ -367,7 +377,11 @@ pub fn stroke_type_in(s: &str) -> StrokeType {
         "thinthickthin" => StrokeType::ThinThickThin,
         "thickthinthick" => StrokeType::ThickThinThick,
         "wavy" => StrokeType::Wavy,
-        "straighthash" | "leftslanthash" | "rightslanthash" => StrokeType::Hashed,
+        "straighthash" => StrokeType::Hashed,
+        "leftslanthash" => StrokeType::LeftSlantHash,
+        "rightslanthash" => StrokeType::RightSlantHash,
+        "triple" | "triple_stroke" => StrokeType::Triple,
+        "whitediamond" => StrokeType::WhiteDiamond,
         _ => StrokeType::Solid,
     }
 }
