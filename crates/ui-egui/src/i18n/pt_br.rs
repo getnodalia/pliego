@@ -1584,6 +1584,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Print Layer", "Imprimir camada"),
     ("Suppress Text Wrap When Layer is Hidden", "Suprimir disposição do texto quando a camada estiver oculta"),
     ("Can't Open the File", "Não foi possível abrir o arquivo"),
+    ("Opening {name}…", "Abrindo {name}…"),
     ("Can't Place the File", "Não foi possível inserir o arquivo"),
     ("Story Direction", "Direção do texto"),
     ("Tate-Chu-Yoko", "Tate-chu-yoko"),

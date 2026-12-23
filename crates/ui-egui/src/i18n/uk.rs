@@ -1838,6 +1838,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Baseline Shift:", "Зсув базової лінії:"),
     ("Bottom Inset", "Нижній відступ"),
     ("Can't Open the File", "Не вдалося відкрити файл"),
+    ("Opening {name}…", "Відкривається {name}…"),
     ("Can't Place the File", "Не вдалося розмістити файл"),
     ("Case:", "Регістр:"),
     ("Character Style Options", "Параметри стилю символів"),

@@ -424,6 +424,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("OK", "موافق"),
     ("Cancel", "إلغاء"),
     ("Can't Open the File", "تعذّر فتح الملف"),
+    ("Opening {name}…", "جارٍ فتح {name}…"),
     ("Can't Place the File", "تعذّر إدراج الملف"),
     ("Apply", "تطبيق"),
     ("Done", "تم"),

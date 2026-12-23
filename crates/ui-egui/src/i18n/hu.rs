@@ -195,6 +195,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("CMYK", "CMYK"),
     ("CMYK:", "CMYK:"),
     ("Can't Open the File", "A fájl nem nyitható meg"),
+    ("Opening {name}…", "Megnyitás: {name}…"),
     ("Can't Place the File", "A fájl nem helyezhető el"),
     ("Cancel", "Mégse"),
     ("Cap Height", "Nagybetűmagasság"),

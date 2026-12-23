@@ -60,6 +60,7 @@ mod app;
 mod brand;
 mod clock;
 mod key_names;
+mod opening;
 mod services;
 mod state;
 
@@ -218,6 +219,10 @@ pub struct DesignApp {
     /// Files the operating system asked to open (macOS Finder, Dock, Open With), opened once the
     /// window is ready; see [`DesignApp::open_documents_later`].
     os_documents: Vec<String>,
+    /// A document being read on another thread, with its progress window ([`opening`]).
+    pub(crate) opening: Option<opening::Opening>,
+    /// How long opening a file may hold the window before it goes on behind the progress window.
+    pub(crate) open_patience: std::time::Duration,
     pub integrated_titlebar: bool,
     /// The desktop host uses our caption controls and window drag/resize regions (Windows).
     pub custom_titlebar: bool,

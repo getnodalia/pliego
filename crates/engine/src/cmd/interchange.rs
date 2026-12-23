@@ -385,6 +385,13 @@ fn read_packaged_link(link: &str, package: Option<&std::path::Path>) -> Option<(
 }
 
 pub(crate) fn open_idml(s: &mut Session, p: &Value) -> Result<Value> {
+    let (state, reply) = read_idml(p)?;
+    Ok(super::file::add_opened(s, state, reply))
+}
+
+/// The document of an IDML package or InDesign file and what opening it answers, without the
+/// index it gets in the session. Needs no session, so it can run on another thread.
+pub(crate) fn read_idml(p: &Value) -> Result<(DocState, Value)> {
     let (bytes, package, file, title) = if let Some(b) = str_param(p, "base64") {
         let name = str_param(p, "name").unwrap_or_default();
         (base64_decode(b), None, name.to_string(), without_document_extension(name).to_string())
@@ -437,8 +444,7 @@ pub(crate) fn open_idml(s: &mut Session, p: &Value) -> Result<Value> {
     // Never save over the .idml or .indd with the native format: the document starts unsaved.
     let mut st = DocState::new(d, None);
     st.fonts = fonts;
-    let i = s.add_document(st);
-    Ok(json!({"index": i, "documentFonts": faces, "warnings": warnings, "warningItems": warning_items}))
+    Ok((st, json!({"documentFonts": faces, "warnings": warnings, "warningItems": warning_items})))
 }
 
 /// The frame an import warning is about, so it can be shown: the first frame of the story a

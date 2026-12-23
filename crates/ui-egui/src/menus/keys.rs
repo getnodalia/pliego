@@ -69,6 +69,7 @@ pub fn forwarded_shortcuts(app: &mut DesignApp, ctx: &egui::Context, events: Vec
 fn keys_taken(app: &DesignApp, ctx: &egui::Context) -> bool {
     app.ui.dialog.is_some()
         || app.ui.palette.is_some()
+        || app.opening.is_some()
         || app.session.tool_composing()
         || crate::canvas::context_menu_open(ctx)
         || crate::chrome::search_had_focus(ctx)

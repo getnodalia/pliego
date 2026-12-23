@@ -99,6 +99,8 @@ impl DesignApp {
             restyle: false,
             fonts_ready: false,
             os_documents: Vec::new(),
+            opening: None,
+            open_patience: crate::opening::PATIENCE,
             integrated_titlebar: false,
             custom_titlebar: false,
             window_maximized: false,
@@ -321,6 +323,7 @@ impl DesignApp {
         about::show(self, &ctx);
         updates_ui::show(self, &ctx);
         menus::palette(self, &ctx);
+        self.opening_ui(&ctx);
         // The IME is observed once, here: after the canvas, the floating panels, the story editor,
         // dialogs and Quick Apply have all applied this pass's commands and focus changes.
         canvas::ime_observe(self, &ctx);

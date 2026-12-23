@@ -8,6 +8,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("File", "Файл"),
     ("Edit", "Редактирование"),
     ("Can't Open the File", "Не удалось открыть файл"),
+    ("Opening {name}…", "Открывается {name}…"),
     ("Can't Place the File", "Не удалось поместить файл"),
     ("Layout", "Макет"),
     ("Type", "Текст"),

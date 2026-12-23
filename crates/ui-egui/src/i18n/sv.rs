@@ -227,6 +227,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("OK", "OK"),
     ("Cancel", "Avbryt"),
     ("Can't Open the File", "Det går inte att öppna filen"),
+    ("Opening {name}…", "Öppnar {name}…"),
     ("Can't Place the File", "Det går inte att placera filen"),
     ("Apply", "Använd"),
     ("Done", "Klart"),

@@ -310,6 +310,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("CMYK", "CMYK"),
     ("Cancel", "გაუქმება"),
     ("Can't Open the File", "ფაილის გახსნა ვერ მოხერხდა"),
+    ("Opening {name}…", "იხსნება {name}…"),
     ("Can't Place the File", "ფაილის განთავსება ვერ მოხერხდა"),
     ("Center Content", "შიგთავსის ცენტრირება"),
     ("Change All", "ყველას ჩანაცვლება"),
