@@ -472,6 +472,7 @@ fn relinked_asset(a: &pliego_doc::Asset, read: &Path, link: &str) -> Result<Arc<
     a.page = page;
     a.name = Path::new(link).file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_else(|| link.to_string());
     a.link = Some(link.to_string());
+    a.qr = None;
     // A placed PDF keeps its crop choice; its box is found on the new file.
     super::file::crop_pdf(&mut a);
     Ok(Arc::new(a))

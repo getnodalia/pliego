@@ -243,7 +243,19 @@ fn run_ui_part1(app: &mut DesignApp, id: &str, p: &Value) -> Option<Result<Value
             Ok(Value::Null)
         }
         "app.qrCode" => {
-            app.ui.dialog = Some(crate::dialogs::Dialog::new("qrCode", json!({})));
+            // Edit QR Code: the dialog starts from what the selected code says.
+            let selected = app.session.active().and_then(|st| {
+                let id = st.selection.items.first()?;
+                pliego_engine::cmd::qr::code_of(&st.doc, st.doc.item(*id)?)
+            });
+            let fields = selected.map_or_else(
+                || json!({}),
+                |c| {
+                    let web = c.text.starts_with("http://") || c.text.starts_with("https://");
+                    json!({"type": if web { "url" } else { "text" }, "content": c.text, "color": c.swatch})
+                },
+            );
+            app.ui.dialog = Some(crate::dialogs::Dialog::new("qrCode", fields));
             Ok(Value::Null)
         }
         "app.exportText" => export_bytes(app, p, "rtf", "file.exportText"),

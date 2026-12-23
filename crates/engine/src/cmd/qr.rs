@@ -1,7 +1,7 @@
 //! Object › Generate QR Code: a vector QR code (a compound path) as a new object, inside the
 //! selected frame, or replacing a selected code (Edit QR Code).
 
-use pliego_doc::{Content, Fill, Item, ItemId, Selection, Shape};
+use pliego_doc::{Content, Document, Fill, Item, ItemId, QrCode, Selection, Shape};
 use pliego_geom::Rect;
 use serde_json::{Value, json};
 
@@ -45,6 +45,21 @@ fn encode(p: &Value) -> std::result::Result<String, String> {
     if out.is_empty() { Err("nothing to encode".into()) } else { Ok(out) }
 }
 
+/// The code `it` is or holds: one generated here, or one placed by InDesign.
+pub fn code_of(d: &Document, it: &Item) -> Option<QrCode> {
+    if let Some(text) = it.alt_text.strip_prefix(MARK) {
+        return Some(QrCode { text: text.into(), swatch: it.fill.swatch.clone() });
+    }
+    match &it.content {
+        Content::Graphic(g) => d.assets.get(&g.asset)?.qr.clone(),
+        Content::Group { items } if it.shape != Shape::Group => match items.as_slice() {
+            [code] => code_of(d, code),
+            _ => None,
+        },
+        _ => None,
+    }
+}
+
 fn qr_item(id: ItemId, layer: pliego_doc::LayerId, text: &str, r: Rect, color: &str) -> std::result::Result<Item, String> {
     let path = pliego_geom::qr::qr_path(text, r).ok_or("too much content for a QR code")?;
     let mut it = Item::new(id, layer, Shape::Path, path);
@@ -79,7 +94,7 @@ fn qr_code(s: &mut Session, p: &Value) -> Result<Value> {
                     // Edit QR Code: same place and size.
                     let b = it.path.bounds().unwrap_or(Rect::ZERO);
                     let side = b.width().max(b.height());
-                    let n = pliego_geom::qr::qr_size(it.alt_text.trim_start_matches(MARK)).unwrap_or(21);
+                    let n = pliego_geom::qr::qr_size(it.alt_text.strip_prefix(MARK).unwrap_or_default()).unwrap_or(21);
                     let quiet = side / (n + 4) as f64 * 2.0;
                     let r = Rect::from_center_size(b.center(), (side + 2.0 * quiet, side + 2.0 * quiet));
                     let fresh = qr_item(t, it.layer, &text, r, &color).map_err(|e| bad(ID, e))?;
@@ -90,7 +105,9 @@ fn qr_code(s: &mut Session, p: &Value) -> Result<Value> {
                     t
                 } else {
                     // Into the frame: the code fills it, as content.
-                    if !matches!(it.content, Content::Unassigned | Content::Group { .. }) || it.shape == Shape::Group {
+                    // A code InDesign placed there is replaced.
+                    let code = matches!(it.content, Content::Graphic(_)) && code_of(d, &it).is_some();
+                    if !(code || matches!(it.content, Content::Unassigned | Content::Group { .. })) || it.shape == Shape::Group {
                         return Err(bad(ID, "select an empty frame, a QR code, or give `rect`"));
                     }
                     let id = ItemId(d.alloc());
@@ -109,9 +126,42 @@ fn qr_code(s: &mut Session, p: &Value) -> Result<Value> {
 
 #[cfg(test)]
 mod tests {
+    use pliego_doc::{Asset, AssetId, Content, Document, ItemId, QrCode};
     use serde_json::json;
 
     use crate::Session;
+
+    /// A code placed by InDesign is artwork with its content beside it: Edit QR Code replaces it
+    /// in its frame, and an ordinary picture is still refused.
+    #[test]
+    fn a_code_placed_by_indesign_is_edited_in_its_frame() {
+        let mut s = Session::new();
+        s.execute("file.new", &json!({})).unwrap();
+        let f = s.execute("frame.create", &json!({"rect": [100, 100, 200, 200], "content": "unassigned"})).unwrap()["id"].as_u64().unwrap();
+        let place = |s: &mut Session, qr: Option<QrCode>| {
+            s.edit(|d: &mut Document, _| {
+                let id = AssetId(d.alloc());
+                d.assets.insert(id, std::sync::Arc::new(Asset { id, qr, ..Default::default() }));
+                let it = d.item_mut(ItemId(f)).unwrap();
+                it.content = Content::Graphic(
+                    serde_json::from_value(json!({"asset": id, "size": [10.0, 10.0], "xf": [1.0, 0.0, 0.0, 1.0, 0.0, 0.0]})).unwrap(),
+                );
+                Ok(())
+            })
+            .unwrap();
+        };
+        place(&mut s, None);
+        assert!(s.execute("object.qrCode", &json!({"content": "new"})).is_err());
+        place(&mut s, Some(QrCode { text: "https://old.example".into(), swatch: "[Black]".into() }));
+        let code = |s: &Session| {
+            let d = &s.doc().unwrap().doc;
+            super::code_of(d, d.item(ItemId(f)).unwrap()).map(|c| c.text)
+        };
+        assert_eq!(code(&s).as_deref(), Some("https://old.example"));
+        s.execute("object.qrCode", &json!({"content": "https://new.example"})).unwrap();
+        assert_eq!(code(&s).as_deref(), Some("https://new.example"));
+        assert!(s.doc().unwrap().doc.item(ItemId(f)).unwrap().has_nested_items());
+    }
 
     #[test]
     fn generate_and_edit_qr_codes() {
@@ -135,6 +185,8 @@ mod tests {
         s.execute("object.qrCode", &json!({"type": "vcard", "name": "Ada", "phone": "+44 1"})).unwrap();
         let fr = s.doc().unwrap().doc.item(pliego_doc::ItemId(f)).unwrap().clone();
         assert!(fr.has_nested_items());
+        let doc = &s.doc().unwrap().doc;
+        assert_eq!(super::code_of(doc, &fr).unwrap().text, "MECARD:N:Ada;TEL:+44 1;;");
         assert!(s.execute("object.qrCode", &json!({"type": "fax", "content": "x", "rect": [0, 0, 9, 9]})).is_err());
     }
 }

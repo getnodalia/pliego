@@ -2957,6 +2957,26 @@ fn epub_export_options_store_split_document() {
     assert_eq!(app.session.active().unwrap().doc.settings.epub_split, EpubSplit::ExportTags, "Cancel stores nothing");
 }
 
+/// Generate QR Code on a selected code starts from its content and colour, and confirming edits it.
+#[test]
+fn the_qr_code_dialog_starts_from_the_selected_code() {
+    let mut app = test_app();
+    app.run("app.qrCode", json!({})).unwrap();
+    assert_eq!(app.ui.dialog.as_ref().map(|d| (d.s("type"), d.s("content"))), Some(("url".into(), "https://".into())));
+    cancel(&mut app);
+    app.run("object.qrCode", json!({"type": "text", "content": "table 4", "color": "[Registration]", "rect": [36, 36, 180, 180]})).unwrap();
+    app.run("app.qrCode", json!({})).unwrap();
+    let d = app.ui.dialog.as_mut().unwrap();
+    assert_eq!((d.s("type"), d.s("content"), d.s("color")), ("text".into(), "table 4".into(), "[Registration]".into()));
+    d.fields.insert("content".into(), json!("table 5"));
+    let count = |app: &crate::DesignApp| app.session.active().unwrap().doc.spreads[0].items.len();
+    let before = count(&app);
+    confirm(&mut app).unwrap();
+    assert_eq!(count(&app), before, "edited in place");
+    app.run("app.qrCode", json!({})).unwrap();
+    assert_eq!(app.ui.dialog.as_ref().unwrap().s("content"), "table 5");
+}
+
 /// EPUB Export Options › Cover Image: a PNG or JPEG file named there (typed, or picked with
 /// Choose…) is the cover; left empty, the first page is, as before (#1934).
 #[test]

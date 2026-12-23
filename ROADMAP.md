@@ -387,7 +387,8 @@ list) · [roadmap.md](docs/roadmap.md) (milestones, plan) · [parity-checklist.m
 
 ## Progress log
 
-- **2026-12-23** · Documents are read on another thread: a big book no longer stops the window while it opens, and opening it can be cancelled (0.6.0).
+- **2026-12-23** · Documents are read on another thread: a big book no longer stops the window while it opens, and opening it can be cancelled (0.7.0).
+- **2026-12-23** · IDML keeps the alternative text and Object Export Options of objects, script labels (and the values plug-ins store under their own keys) and what a QR code placed by InDesign encodes; every export dropped them. Object › Generate QR Code opens with the selected code's content and replaces a code InDesign placed. Checked on 64 public InDesign files. No readiness percentage change.
 - **2026-12-21** · Smart Text Reflow no longer adds pages for text no page can hold (it added up to 500, again after every edit, so deleting them never lasted) and removes the empty ones; one large character could hold the app for many seconds. Autoflow on Place stops the same way. No readiness percentage change.
 - **2026-11-18** · Pliego 0.1.0, the first release: Nodalia Design with the creator suite's app bar and Home, the desktop's global menu on Linux, Gutenberg's portrait as the icon and a designed DMG window. No readiness percentage change.
 - **2026-11-04** · Striped strokes retain out-and-back cubic segments whose second control point is away from the coincident endpoints and first control point. A geometry regression checks the offset extent and both stripe bands. No readiness percentage change.
