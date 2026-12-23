@@ -24,6 +24,7 @@ mod story;
 mod styles;
 mod table;
 mod text_attrs;
+mod xml_structure;
 
 use common::pkg_root;
 pub(crate) use common::uid;
@@ -106,6 +107,10 @@ struct Ex<'a> {
     /// Index topic path → first serialized sort key; See / See also cross-references.
     index_topics: BTreeMap<Vec<String>, String>,
     index_xrefs: Vec<(Vec<String>, &'static str, String)>,
+    /// The XML structure being written.
+    xml: xml_structure::Structure,
+    /// Leave the text's tags out (a footnote's text).
+    xml_off: bool,
 }
 
 impl<'a> Ex<'a> {
@@ -121,6 +126,8 @@ impl<'a> Ex<'a> {
             link_text_sources: Vec::new(),
             index_topics: BTreeMap::new(),
             index_xrefs: Vec::new(),
+            xml: Default::default(),
+            xml_off: false,
         };
         ex.assign_swatch_ids();
         for s in d.stories.values() {
@@ -173,6 +180,7 @@ impl<'a> Ex<'a> {
     fn build(&mut self) -> Vec<(String, Vec<u8>)> {
         let d = self.d;
         let mut parts = Vec::new();
+        self.xml_prepare();
         // Stories first (they register fonts).
         let mut story_parts = Vec::new();
         for s in d.stories.values() {
@@ -207,6 +215,7 @@ impl<'a> Ex<'a> {
         parts.push(("Resources/Preferences.xml".to_string(), prefs));
         parts.extend(masters);
         parts.extend(spreads);
+        parts.extend(self.xml_parts());
         parts.extend(story_parts);
         parts
     }

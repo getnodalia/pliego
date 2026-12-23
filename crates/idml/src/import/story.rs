@@ -13,6 +13,8 @@ impl<'r> Importer<'r> {
 
     pub(super) fn story_with_para(&mut self, id: StoryId, e: &El, default_para: ParaFormat) -> Story {
         let mut b = StoryBuilder {
+            id,
+            xml_starts: Vec::new(),
             text: String::new(),
             paras: vec![default_para.clone()],
             runs: Vec::new(),
@@ -127,10 +129,11 @@ impl<'r> Importer<'r> {
         let mut over = pchars.clone();
         over.merge(&self.char_attrs(c));
         over.change = over.change.or(outer.over.change);
+        keep_xml_element(&mut over, outer);
         CharFormat { style, over }
     }
 
-    fn walk_story(&mut self, e: &El, b: &mut StoryBuilder, pf: &ParaFormat, pchars: &CharAttrs, cf: &CharFormat, brk: Option<&str>) {
+    pub(super) fn walk_story(&mut self, e: &El, b: &mut StoryBuilder, pf: &ParaFormat, pchars: &CharAttrs, cf: &CharFormat, brk: Option<&str>) {
         for n in &e.children {
             match n {
                 Node::El(c) => match c.local() {
@@ -140,6 +143,7 @@ impl<'r> Importer<'r> {
                         let mut chars = self.char_attrs(c);
                         // A paragraph range inside a tracked change is part of that change.
                         chars.change = chars.change.or(cf.over.change);
+                        keep_xml_element(&mut chars, cf);
                         let npf = ParaFormat { style, para, chars: CharAttrs::default(), table: None };
                         if b.fresh
                             && let Some(last) = b.paras.last_mut()
@@ -328,6 +332,11 @@ impl<'r> Importer<'r> {
                         }
                         self.walk_story(c, b, pf, pchars, &ncf, brk);
                     }
+                    "XMLElement" => {
+                        let ncf = self.xml_element_start(c, b, cf);
+                        self.walk_story(c, b, pf, pchars, &ncf, brk);
+                        self.xml_element_end(c, b);
+                    }
                     "Properties" | "Note" | "StoryPreference" | "InCopyExportOption" => {}
                     _ => self.walk_story(c, b, pf, pchars, cf, brk),
                 },
@@ -425,13 +434,16 @@ impl<'r> Importer<'r> {
     }
 }
 
-struct StoryBuilder {
-    text: String,
+pub(super) struct StoryBuilder {
+    pub(super) id: StoryId,
+    /// Where the text of each XML element being read starts.
+    pub(super) xml_starts: Vec<usize>,
+    pub(super) text: String,
     paras: Vec<ParaFormat>,
     runs: Vec<CharRun>,
     /// The current paragraph has no content yet (its format can still be set by a range).
     fresh: bool,
-    last: CharFormat,
+    pub(super) last: CharFormat,
     /// Tables by anchor paragraph index.
     tables: Vec<(usize, Table)>,
     /// Content after a table anchor starts a new paragraph (with this format).
@@ -445,6 +457,13 @@ struct StoryBuilder {
     /// `HyperlinkTextSource` Self and the byte range of the text it wrapped (#1446).
     link_srcs: Vec<(String, usize, usize)>,
     objects: Vec<pliego_doc::AnchoredObject>,
+}
+
+/// A range is part of the innermost XML element around it, which the format around it names; the
+/// attributes it takes from its paragraph range can name one further out.
+fn keep_xml_element(attrs: &mut CharAttrs, outer: &CharFormat) {
+    attrs.xml_tag = outer.over.xml_tag.clone().or(attrs.xml_tag.take());
+    attrs.xml_element = outer.over.xml_element.or(attrs.xml_element);
 }
 
 /// A cross-reference source as saved: its id, its format's id, and its text with each page number

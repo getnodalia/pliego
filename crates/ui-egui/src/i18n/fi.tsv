@@ -1,0 +1,3041 @@
+# Pliego interface strings (fi): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Sulje
+  New file \s	  Uusi tiedosto
+  OK \s	  OK
+  Open \s	  Avaa
+  Open sample magazine \s	  Avaa esimerkkilehti
+  Save \s	  Tallenna
+  Update \s	  Päivitä
+ (auto)	 (auto)
+% of all commits	% kaikista commiteista
+(Paragraph Font)	(kappalefontti)
+(Text Color)	(tekstin väri)
+(Top Level)	(ylätaso)
+(any)	(mikä tahansa)
+(cycles)	(kierrokset)
+(import)	(tuonti)
+(modified)	(muokattu)
+(no effects)	(ei tehosteita)
+(unchanged)	(ennallaan)
++ Add Version	+ Lisää versio
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 ylätason merkki
+1 Ruby Character	1 ruby-merkki
+1 Ruby Character Aki	1 ruby-merkki aki
+1-2-1 (JIS) Rule	1-2-1 (JIS) -sääntö
+1-2-1 Aki	1-2-1 aki
+1/2 Parent Character	1/2 ylätason merkki
+1/2 Ruby Character	1/2 ruby-merkki
+180°	180°
+90° CCW	90° vastapäivään
+90° CW	90° myötäpäivään
+A PNG or JPEG file; left empty, the first page is the cover.	PNG- tai JPEG-tiedosto; jos kenttä on tyhjä, ensimmäinen sivu on kansi.
+A command can have at most {n} shortcuts	Komennolla voi olla enintään {n} pikanäppäintä
+A file per layout	Yksi tiedosto asettelua kohti
+A set with this name exists	Tämän nimistä joukkoa on jo olemassa
+A, B, C, D...	A, B, C, D...
+About	Tietoja
+About Pliego	Tietoja Pliegosta
+Above/Right	Ylhäällä/oikealla
+Absolute Colorimetric	Absoluuttinen kolorimetrinen
+Absolute Numbering (instead of Section Numbering)	Absoluuttinen numerointi (osionumeroinnin sijaan)
+Absorb Ideographic Space at Line End	Imaise ideografinen väli rivin lopussa
+Accept	Hyväksy
+Accept All	Hyväksy kaikki
+Accept All Changes	Hyväksy kaikki muutokset
+Accept Change	Hyväksy muutos
+Across the Line:	Rivin yli:
+Action	Toiminto
+Activate Document	Aktivoi asiakirja
+Activate Panel	Aktivoi paneeli
+Actual Size	Todellinen koko
+Add	Lisää
+Add Anchor	Lisää ankkuri
+Add Anchor Point	Lisää ankkuripiste
+Add Anchor Point Tool	Lisää ankkuripiste -työkalu
+Add CMYK Swatch	Lisää CMYK-väriruutu
+Add Document	Lisää asiakirja
+Add Document…	Lisää asiakirja…
+Add Hyphenation Exception	Lisää tavutuspoikkeus
+Add Item	Lisää kohde
+Add Page to Spread	Lisää sivu aukeamaan
+Add Selection	Lisää valinta
+Add Selection to Article	Lisää valinta artikkeliin
+Add Tab	Lisää sarkain
+Add Unnamed Colors	Lisää nimeämättömät värit
+Add a shortcut to {label}	Lisää pikanäppäin: {label}
+Add an object effect to the selected target	Lisää objektitehoste valittuun kohteeseen
+Add and remove pages as the primary text frame's story grows and shrinks	Lisää ja poista sivuja, kun ensisijaisen tekstikehyksen juttu kasvaa tai pienenee
+Add at least one version.	Lisää vähintään yksi versio.
+Add the selection	Lisää valinta
+Add to Dictionary	Lisää sanakirjaan
+Add to Flex Layout	Lisää joustavaan asetteluun
+Add to Previous Spread	Lisää edelliseen aukeamaan
+Add to Swatches	Lisää värimalleihin
+Add to the name	Lisää nimeen
+Added	Lisätty
+Added Text (highlighted)	Lisätty teksti (korostettu)
+Added swatch	Väriruutu lisätty
+Address:	Osoite:
+Adjust Layout	Säädä asettelua
+Adjust Layout (objects follow the new page size)	Säädä asettelua (objektit seuraavat uutta sivukokoa)
+Adjust Rotation	Säädä kiertoa
+Adjust Tsume	Säädä tsume
+Adjust layout	Säädä asettelua
+Adjust page elements to document changes	Säädä sivun elementtejä asiakirjan muutosten mukaan
+Adjustment When Ruby Is Longer Than Parent	Säätö, kun ruby on pidempi kuin ylätaso
+Advance seconds	Etenemissekunnit
+Advanced	Lisäasetukset
+Advanced Character Formats	Merkkien lisämuotoilut
+Advanced Type	Laajennettu kirjoitus
+Affix in	Liitä kohteeseen
+After	Jälkeen
+After First:	Ensimmäisten jälkeen:
+After Page	Sivun jälkeen
+Agates	Agaatti
+Align	Tasaa
+Align Center	Tasaa keskelle
+Align From:	Tasaa lähteestä:
+Align Left	Tasaa vasemmalle
+Align Left Edge	Tasaa vasen reuna
+Align On:	Tasaa kohteeseen:
+Align Only First Line to Grid	Tasaa vain ensimmäinen rivi ruudukkoon
+Align Right	Tasaa oikealle
+Align Stroke:	Tasaa viiva:
+Align To	Tasaa kohteeseen
+Align away from spine	Tasaa selästä poispäin
+Align bottom edges	Tasaa alareunat
+Align center	Tasaa keskelle
+Align horizontal centers	Tasaa vaakasuuntaiset keskikohdat
+Align left	Tasaa vasemmalle
+Align left edges	Tasaa vasemmat reunat
+Align right	Tasaa oikealle
+Align right edges	Tasaa oikeat reunat
+Align to Baseline Grid	Tasaa perusviivaruudukkoon
+Align to Grid:	Tasaa ruudukkoon:
+Align to Key Object	Tasaa avainobjektiin
+Align to Margins	Tasaa reunuksiin
+Align to Object Centers	Tasaa objektien keskikohtiin
+Align to Object Edges	Tasaa objektien reunoihin
+Align to Page	Tasaa sivuun
+Align to Selection	Tasaa valintaan
+Align to Spread	Tasaa aukeamaan
+Align to baseline grid	Tasaa perusviivaruudukkoon
+Align top edges	Tasaa yläreunat
+Align towards spine	Tasaa selkää kohti
+Align vertical centers	Tasaa pystysuuntaiset keskikohdat
+Align:	Tasaa:
+Alignment	Tasaus
+Alignment:	Tasaus:
+All	Kaikki
+All Caps	Kaikki isoilla
+All Classes	Kaikki luokat
+All Commands	Kaikki komennot
+All Documents	Kaikki asiakirjat
+All Inks	Kaikki musteet
+All Lines in Paragraph	Kaikki kappaleen rivit
+All Spots to Process	Kaikki spot-värit prosessiin
+All layouts in one PDF	Kaikki asettelut yhteen PDF:ään
+All pages	Kaikki sivut
+All records	Kaikki tietueet
+Allow	Salli
+Allow Selected Spread to Shuffle	Salli valitun aukeaman sekoittaminen
+Allow Spread to Shuffle	Salli aukeaman sekoittaminen
+Along the Line:	Rivin mukaan:
+Alpha Channel	Alfakanava
+Also used by {label}	Käytössä myös: {label}
+Alt	Alt
+Alt-click clears overrides	Alt-napsautus tyhjentää ohitukset
+Alternate Layout Options…	Vaihtoehtoisen asettelun asetukset…
+Alternate layout	Vaihtoehtoinen asettelu
+Alternating Row Fills	Vuorottelevat rivitäytöt
+Anchor	Ankkuri
+Anchor Point(s)	Ankkuripiste(et)
+Anchored Object	Ankkuroitu objekti
+Anchored Object Options	Ankkuroidun objektin asetukset
+Anchored Object Options…	Ankkuroidun objektin asetukset…
+Anchored Objects	Ankkuroidut objektit
+Angle	Kulma
+Angle:	Kulma:
+Any Previous Level	Mikä tahansa edellinen taso
+Anywhere	Missä tahansa
+Appearance	Ulkoasu
+Appearance of Black	Mustan ulkoasu
+Application	Sovellus
+Applies to fill	Koskee täyttöä
+Applies to text	Koskee tekstiä
+Apply	Käytä
+Apply "{name}", Clear Overrides	Käytä "{name}", tyhjennä ohitukset
+Apply Attributes (Eyedropper	Käytä ominaisuuksia (värinpoimija
+Apply Attributes (Eyedropper)	Käytä ominaisuuksia (värinpoimija)
+Apply Bullets	Käytä luettelomerkkejä
+Apply Cell Style	Käytä solutyyliä
+Apply Character Style	Käytä merkkityyliä
+Apply Color	Käytä väriä
+Apply Color (,)	Käytä väriä (,)
+Apply Condition	Käytä ehtoa
+Apply Gradient	Käytä liukuväriä
+Apply Gradient (.)	Käytä liukuväriä (.)
+Apply None	Käytä ei mitään
+Apply None (/)	Käytä ei mitään (/)
+Apply Normal	Käytä normaalia
+Apply Numbering & Section Options	Käytä numerointia ja osion asetuksia
+Apply Numbers	Käytä numerointia
+Apply Object Style	Käytä objektityyliä
+Apply Paragraph Style	Käytä kappaletyyliä
+Apply Parent	Käytä ylätasoa
+Apply Parent to Pages	Käytä ylätasoa sivuille
+Apply Parent to Pages…	Käytä ylätasoa sivuille…
+Apply Style to Selection	Käytä tyyliä valintaan
+Apply Style:	Käytä tyyliä:
+Apply Subscript	Käytä alaindeksiä
+Apply Superscript	Käytä yläindeksiä
+Apply Table Style	Käytä taulukkotyyliä
+Apply Text Attributes (Eyedropper)	Käytä tekstiominaisuuksia (värinpoimija)
+Apply To:	Käytä kohteeseen:
+Apply the changes; objects follow the new page size and margins	Käytä muutokset; objektit seuraavat uutta sivukokoa ja reunuksia
+Apply to All Spreads	Käytä kaikkiin aukeamiin
+Apply to Stroke	Käytä viivaan
+Apply to:	Käytä kohteeseen:
+Approximated	Likimääräinen
+Arabic	Arabia
+Arrange	Järjestä
+Arrangement	Järjestely
+Art	Kuvitus
+Article Options	Artikkelin asetukset
+Articles	Artikkelit
+Artifact	Artefakti
+Ascent	Nousu
+Asset	Resurssi
+Assets	Resurssit
+Assign	Määritä
+Assign to Selected	Määritä valittuihin
+Assign {chord} to {label}	Määritä {chord} kohteelle {label}
+At End of Document	Asiakirjan lopussa
+At Least	Vähintään
+At Start of Document	Asiakirjan alussa
+At Start/End of Paragraph	Kappaleen alussa/lopussa
+At end	Lopussa
+At least 1 s	Vähintään 1 s
+At least 2 s	Vähintään 2 s
+At least 3 s	Vähintään 3 s
+At least 5 s	Vähintään 5 s
+Attributes	Määritteet
+Attrs	Attribuutit
+Author	Tekijä
+Auto	Auto
+Auto Align at Line Start/End	Automaattinen tasaus rivin alussa/lopussa
+Auto Rename	Nimeä automaattisesti uudelleen
+Auto Size	Automaattinen koko
+Auto Tate-Chu-Yoko	Automaattinen tate-chu-yoko
+Auto Tate-chu-yoko Settings	Automaattisen tate-chu-yokon asetukset
+Auto fit	Automaattinen sovitus
+Auto size	Automaattinen koko
+Auto size reference	Automaattisen koon viite
+Auto-Collapse Iconic Panels	Tiivistä kuvakepaneelit automaattisesti
+Auto-Fit	Automaattinen sovitus
+Auto-Size	Automaattikoko
+Auto-Sizing	Automaattinen koon muutos
+Autocorrect	Automaattinen korjaus
+Automatic Chapter Numbering	Automaattinen lukunumerointi
+Automatic Page Numbering	Automaattinen sivunumerointi
+Axis	Akseli
+Back	Takaisin
+Balance Columns	Tasapainota sarakkeet
+Balance Ragged Lines	Tasapainota epätasaiset rivit
+Bands	Nauhat
+Bar	Palkki
+Barbed	Väkänen
+Base Color:	Perusväri:
+Based On	Perustuu
+Based On:	Perustuu:
+Based on Paragraph Style Export Tags	Kappaletyylin vientitunnisteiden pohjalta
+Based on Parent:	Perustuu ylätasoon:
+Based on:	Perustuu:
+Baseline	Perusviiva
+Baseline Grid	Perusviivaruudukko
+Baseline Options	Perusviivan asetukset
+Baseline Shift	Perusviivan siirto
+Baseline Shift:	Perusviivan siirto:
+Basic Blending	Perussekoitus
+Basic Character Formats	Merkkien perusmuotoilut
+Basic Feather	Perustason pehmennys
+Before	Ennen
+Before Last:	Ennen viimeisiä:
+Before Page	Ennen sivua
+Below/Left	Alhaalla/vasemmalla
+Better Spacing	Parempi väli
+Between Entry and Number:	Merkinnän ja numeron välillä:
+Between syllables (not only at spaces)	Tavujen välissä (ei vain välilyönneissä)
+Bevel	Viiste
+Bevel and Emboss	Viiste ja kohokuvio
+Beveled Rectangle	Viistetty suorakulmio
+Binary assets added	Lisätyt binääriresurssit
+Binary assets removed	Poistetut binääriresurssit
+Bind to frame	Sido kehykseen
+Binding	Sidonta
+Binding:	Sidonta:
+Black	Musta
+Black Circle	Musta ympyrä
+Black Triangle	Musta kolmio
+Blank Document Presets	Tyhjän asiakirjan esiasetukset
+Bleed	Leikkuuvara
+Bleed Marks	Vuomerkit
+Bleed and Slug	Vuoto ja merkintäalue
+Bleed, no marks	Vuoto, ei merkkejä
+Bleed:	Leikkuuvara:
+Blending	Sekoitus
+Blinds	Sälekaihtimet
+Blue	Sininen
+Body Rows	Leipärivit
+Bold	Lihavoitu
+Book	Kirja
+Book Name:	Kirjan nimi:
+Bookmarks	Kirjanmerkit
+Bookmarks panel	Kirjanmerkkipaneeli
+Border	Reunus
+Both	Molemmat
+Both Sides	Molemmat puolet
+Both pages of the parent spread	Ylätason aukeaman molemmat sivut
+Both pages of the spread	Aukeaman molemmat sivut
+Bottom	Alareuna
+Bottom Edge:	Alareuna:
+Bottom Inset	Alasisennys
+Bottom Left Corner	Vasen alakulma
+Bottom Left:	Alavasen:
+Bottom Right Corner	Oikea alakulma
+Bottom Right:	Alaoikea:
+Bottom:	Alhaalla:
+Bounding Box (All Layers)	Rajauslaatikko (kaikki tasot)
+Bounding Box (Visible Layers Only)	Rajauslaatikko (vain näkyvät tasot)
+Box	Laatikko
+Break Link to Style	Katkaise tyylin linkki
+Break Thread	Katkaise ketju
+Bring Forward	Tuo eteen
+Bring to Front	Tuo päällimmäiseksi
+Brown	Ruskea
+Built-in sets cannot be changed	Sisäänrakennettuja joukkoja ei voi muuttaa
+Bullet Character	Luettelomerkki
+Bullet Character:	Luettelomerkki:
+Bulleted & Numbered Lists	Luettelomerkki- ja numerointiluettelot
+Bulleted List	Luettelomerkkilista
+Bulleted and Numbered Lists	Luettelo- ja numerointiluettelot
+Bullets	Luettelomerkit
+Bullets and Numbering	Luettelomerkit ja numerointi
+Bullets and Numbering…	Luettelomerkit ja numerointi…
+Bullseye	Maalitaulu
+Bundled	Mukana toimitettu
+Bunri-Kinshi	Bunri-kinshi
+Business Card	Käyntikortti
+Butt	Tylppä
+Buttons	Painikkeet
+Buttons act in interactive PDF export.	Painikkeet toimivat interaktiivisessa PDF-viennissä.
+Buttons and Forms	Painikkeet ja lomakkeet
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Tiedostoa ei voi avata
+Can't Place the File	Tiedostoa ei voi sijoittaa
+Cancel	Peruuta
+Cancel Import	Peruuta tuonti
+Cancel Preview	Peruuta esikatselu
+Cancel the new shortcut	Peruuta uusi pikanäppäin
+Cancelled: the document the dialog was for has closed	Peruttu: valintaikkunan asiakirja on suljettu
+Cannot be edited	Ei voi muokata
+Cap Height	Versaalikorkeus
+Cap:	Pää:
+Caps Lock	Caps Lock
+Captions	Kuvatekstit
+Capture	Tallenna kuva
+Case	Kirjainkoko
+Case sensitive	Kirjainkokoherkkä
+Case:	Kirjainkoko:
+Cell Fill	Solun täyttö
+Cell Number:	Solun numero:
+Cell Options	Solun asetukset
+Cell Stroke	Solun viiva
+Cell Style	Solutyyli
+Cell Style Options…	Solutyylin asetukset…
+Cell Text	Solun teksti
+Cell Type	Solutyyppi
+Cell edges	Solun reunat
+Center	Keskellä
+Center Content	Keskitä sisältö
+Center in frame	Keskitä kehykseen
+Centered	Keskitetty
+Centered tab	Keskitetty sarkain
+Centimeters	Senttimetrit
+Change	Muuta
+Change All	Muuta kaikki
+Change All (Object	Muuta kaikki (objekti
+Change All (Object)	Muuta kaikki (objekti)
+Change Case	Vaihda kirjainkoko
+Change Format Settings	Muuta muotoilun asetukset
+Change Format:	Muuta muotoilu:
+Change Panel Layout	Muuta paneelien asettelua
+Change Tab	Muuta sarkainta
+Change To	Muuta muotoon
+Change fill to:	Muuta täyttö muotoon:
+Change to:	Muuta muotoon:
+Change/Find	Muuta/Etsi
+Changed	Muutettu
+Changes	Muutokset
+Character	Merkki
+Character Color	Merkin väri
+Character Formatting	Merkkimuotoilu
+Character Formatting Controls	Merkkimuotoilun säätimet
+Character Settings	Merkkiasetukset
+Character Style	Merkkityyli
+Character Style Options	Merkkityylin asetukset
+Character Style Options…	Merkkityylin asetukset…
+Character Style:	Merkkityyli:
+Character Styles	Merkkityylit
+Character Styles panel	Merkkityylien paneeli
+Character:	Merkki:
+Characters	Merkit
+Characters After Break:	Merkkejä katkaisun jälkeen:
+Characters Before Break:	Merkkejä ennen katkaisua:
+Characters:	Merkit:
+Check Box	Valintaruutu
+Check Spelling	Tarkista oikeinkirjoitus
+Check Spelling…	Tarkista oikeinkirjoitus…
+Check for Updates…	Tarkista päivitykset…
+Checked by default	Oletuksena valittu
+Chinese	Kiina
+Chinese: Simplified	Kiina: yksinkertaistettu
+Chinese: Traditional	Kiina: perinteinen
+Choices	Valinnat
+Choke:	Kuristus:
+Choose Image…	Valitse kuva…
+Choose a command…	Valitse komento…
+Choose a link.	Valitse linkki.
+Choose at least one layout.	Valitse vähintään yksi asettelu.
+Choose…	Valitse…
+Ciceros	Cicero
+Circle	Ympyrä
+Circle - Solid	Ympyrä - täytetty
+Class:	Luokka:
+Clear	Tyhjennä
+Clear All	Tyhjennä kaikki
+Clear All Tabs	Tyhjennä kaikki sarkaimet
+Clear Conveyor	Tyhjennä kuljetin
+Clear Frame Fitting Options	Tyhjennä kehyksen sovitusasetukset
+Clear Object Style Overrides	Tyhjennä objektityylin ohitukset
+Clear Recent Files	Tyhjennä viimeisimmät tiedostot
+Clear Rotation	Tyhjennä kierto
+Clear Transformations	Tyhjennä muunnokset
+Clear overrides	Tyhjennä ohitukset
+Clear specified attributes	Tyhjennä määritetyt ominaisuudet
+Click a key to see its shortcuts	Napsauta näppäintä nähdäksesi sen pikanäppäimet
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Napsauta riviä sisällyttääksesi tai jättääksesi sen pois. Kaksoisnapsautus valitsee kaikki ulko- tai sisäviivat; kolmoisnapsautus valitsee tai tyhjentää kaikki.
+Click to pin the object relative to the page edge.	Napsauta kiinnittääksesi objektin suhteessa sivun reunaan.
+Clip to Frame	Leikkaa kehykseen
+Clipping Path	Leikkauspolku
+Clipping Path Options…	Leikkausmaskin asetukset…
+Clipping Path…	Leikkauspolku…
+Close	Sulje
+Close Book	Sulje kirja
+Close Library	Sulje kirjasto
+Close Other Panels in Group	Sulje muut paneelit ryhmästä
+Close Panel	Sulje paneeli
+Close Path	Sulje polku
+Close Tab Group	Sulje välilehtiryhmä
+Close Window	Sulje ikkuna
+Close panel window	Sulje paneeli-ikkuna
+Closed Path	Suljettu polku
+Col ←	Sar. ←
+Col →	Sar. →
+Collapse to Icons	Tiivistä kuvakkeiksi
+Collect	Kokoa
+Collect objects with the Content Collector (B); place them with the Content Placer.	Kokoa objektit Sisällönkerääjällä (B); sijoita ne Sisällönsijoittajalla.
+Color	Väri
+Color Blindness – Deuteranopia	Värisokeus – deuteranopia
+Color Blindness – Protanopia	Värisokeus – protanopia
+Color Group Options	Väriryhmän asetukset
+Color Group Options…	Väriryhmän asetukset…
+Color Mode	Väritila
+Color Mode:	Väritila:
+Color Picker	Värinvalitsin
+Color Settings	Väriasetukset
+Color Settings…	Väriasetukset…
+Color Theme	Väriteema
+Color Theme Tool	Väriteematyökalu
+Color Theme:	Väriteema:
+Color Theme…	Väriteema…
+Color Type	Värityyppi
+Color Type:	Värityyppi:
+Color font	Värifontti
+Color spectrum	Värispektri
+Color:	Väri:
+Colors and Inks	Värit ja musteet
+Colors and Inks: {process} process, {spot} spot	Värit ja musteet: {process} prosessi, {spot} spot
+Colour	Väri
+Colour Picker	Värinvalitsin
+Column	Sarake
+Column Break	Sarakkeen vaihto
+Column Gutter	Sarakerende
+Column Rules	Sarakeviivat
+Column Separator	Sarakeerotin
+Column Width	Sarakeleveys
+Column gutter	Sarakerende
+Column spacing	Sarakeväli
+Column width	Sarakkeen leveys
+Columns	Sarakkeet
+Columns first	Sarakkeet ensin
+Columns kind	Sarakelaji
+Columns:	Sarakkeet:
+Comb	Kampa
+Combo Box	Pudotusvalikko
+Comma	Pilkku
+Command	Komento
+Command for {item}	Komento kohteelle {item}
+Commands	Komennot
+Commercial Printing	Kaupallinen painatus
+Commit Preview	Vahvista esikatselu
+Commits	Commitit
+Community	Yhteisö
+Community & Project Links	Yhteisö- ja projektilinkit
+Company	Yritys
+Company:	Yritys:
+Composer	Sommittelija
+Composer:	Sommittelija:
+Composition	Sommittelu
+Compress Images	Pakkaa kuvat
+Compress images	Pakkaa kuvat
+Compression	Pakkaus
+Condition Options…	Ehdon asetukset…
+Conditional Text	Ehdollinen teksti
+Conditions	Ehdot
+Conflicts	Ristiriidat
+Constrain proportions	Säilytä mittasuhteet
+Constrain proportions for width and height	Säilytä suhteet leveyden ja korkeuden välillä
+Contact:	Yhteystieto:
+Container	Säiliö
+Content	Sisältö
+Content Collector Tool	Sisällönkerääjätyökalu
+Content Fitting	Sisällön sovitus
+Content Placer Tool	Sisällönsijoittajatyökalu
+Content:	Sisältö:
+Context:	Konteksti:
+Contextual Alternates	Kontekstuaaliset vaihtoehdot
+Contextual Task Bar	Kontekstuaalinen tehtäväpalkki
+Continue	Jatka
+Continue Numbering	Jatka numerointia
+Continue across stories	Jatka jutuissa
+Continue from Previous Number	Jatka edellisestä numerosta
+Contributors	Tekijät
+Control	Ohjaus
+Controlled by Parent	Ylätaso ohjaa
+Convert Bullets and Numbering to Text	Muunna luettelomerkit ja numerointi tekstiksi
+Convert Cell Type	Muunna solutyyppi
+Convert Cell to Graphic Cell	Muunna solu kuvasoluksi
+Convert Cell to Graphic Cell…	Muunna solu kuvasoluksi…
+Convert Cell to Text Cell	Muunna solu tekstisoluksi
+Convert Color	Muunna väri
+Convert Direction Point	Muunna suuntapiste
+Convert Direction Point Tool	Suuntapisteen muunnostyökalu
+Convert Note to Text	Muunna muistio tekstiksi
+Convert Point	Muunna piste
+Convert Point:	Muunna piste:
+Convert Points	Muunna pisteet
+Convert Rows	Muunna rivit
+Convert Selection to Multi-State Object	Muunna valinta monitilaiseksi objektiksi
+Convert Shape	Muunna muoto
+Convert Shape:	Muunna muoto:
+Convert Table to Text	Muunna taulukko tekstiksi
+Convert Table to Text…	Muunna taulukko tekstiksi…
+Convert Text to Table	Muunna teksti taulukoksi
+Convert Text to Table…	Muunna teksti taulukoksi…
+Convert Variable to Text	Muunna muuttuja tekstiksi
+Convert to Button	Muunna painikkeeksi
+Convert to Flex Layout	Muunna joustavaksi asetteluksi
+Convert to Form Field	Muunna lomakekentäksi
+Convert to Liquid Guide	Muunna joustavaksi apuviivaksi
+Convert to Note	Muunna muistioksi
+Convert to Object	Muunna objektiksi
+Convert to Text	Muunna tekstiksi
+Conveyor	Kuljetin
+Copies	Kopiot
+Copies:	Kopiot:
+Copy	Kopioi
+Copy Link(s	Kopioi linkki(t
+Copy Link(s) To…	Kopioi linkit kohteeseen…
+Copy Report	Kopioi raportti
+Copyright Symbol	Tekijänoikeusmerkki
+Corner	Kulma
+Corner Options	Kulmien asetukset
+Corner Options…	Kulmien asetukset…
+Corner Shape	Kulman muoto
+Corner Size	Kulman koko
+Corner Size and Shape	Kulman koko ja muoto
+Corner Size and Shape:	Kulman koko ja muoto:
+Corners	Kulmat
+Corners:	Kulmat:
+Couldn't write recovery data: {error}	Palautustietoja ei voitu kirjoittaa: {error}
+Count	Määrä
+Count:	Määrä:
+Cover	Peitto
+Cover Image:	Kansikuva:
+Cover image	Kansikuva
+Create	Luo
+Create Alternate Layout	Luo vaihtoehtoinen asettelu
+Create Alternate Layout…	Luo vaihtoehtoinen asettelu…
+Create Flex Layout	Luo joustava asettelu
+Create Frame	Luo kehys
+Create Guides	Luo apuviivat
+Create Guides…	Luo apuviivat…
+Create Line	Luo viiva
+Create Links When Placing Text Files	Luo linkit tekstitiedostoja sijoitettaessa
+Create Merged Document…	Luo yhdistetty asiakirja…
+Create New Layer	Luo uusi taso
+Create New Style from Selection	Luo uusi tyyli valinnasta
+Create Outlines	Muunna ääriviivoiksi
+Create PDF Bookmarks	Luo PDF-kirjanmerkit
+Create Path	Luo polku
+Create Printing Instructions	Luo tulostusohjeet
+Create Table	Luo taulukko
+Create Table…	Luo taulukko…
+Create as a grid	Luo ruudukkona
+Create new page	Luo uusi sivu
+Create new style	Luo uusi tyyli
+Crop	Rajaa
+Crop Amount	Rajauksen määrä
+Crop Marks	Rajausmerkit
+Crop to:	Rajaa:
+Cross-Reference Format	Ristiviittausmuoto
+Cross-Reference Formats	Ristiviittausmuodot
+Cross-References	Ristiviittaukset
+Ctrl	Ctrl
+Current Page Number	Nykyisen sivun numero
+Current shortcuts	Nykyiset pikanäppäimet
+Current shortcuts:	Nykyiset pikanäppäimet:
+Currently Rendered With	Tällä hetkellä renderöity
+Currently assigned to:	Tällä hetkellä määritetty kohteelle:
+Cursor Key:	Kursorinäppäin:
+Curved	Kaareva
+Custom	Mukautettu
+Custom Page Size…	Mukautettu sivukoko…
+Custom Tracking/Kerning	Mukautettu kirjainväli/crenaus
+Cut	Leikkaa
+Cyan	Syaani
+Czech	Tšekki
+Danish	Tanska
+Dark	Tumma
+Dark Green	Tummanvihreä
+Dashed	Katkoviiva
+Data Fields	Tietokentät
+Data Merge	Tietojen yhdistäminen
+Data Merge Fields	Tietoyhdistämisen kentät
+Data Merge Options	Tietojen yhdistämisen asetukset
+Decorative	Koristeellinen
+Decrease Point Size	Pienennä pistekokoa
+Default	Oletus
+Default Figure Style	Oletusnumerotyyli
+Default Fill and Stroke	Oletustäyttö ja -viiva
+Default Fill and Stroke (D)	Oletustäyttö ja -viiva (D)
+Default Rules	Oletussäännöt
+Default View:	Oletusnäkymä:
+Default: {chord}	Oletus: {chord}
+Define Cross-Reference Format	Määritä ristiviittausmuoto
+Define Cross-Reference Format…	Määritä ristiviittausmuoto…
+Define Lists	Määritä luettelot
+Define Lists…	Määritä luettelot…
+Define Text Variable	Määritä tekstimuuttuja
+Define Text Variable…	Määritä tekstimuuttuja…
+Definition	Määritelmä
+Delete	Poista
+Delete All Guides on Spread	Poista kaikki apuviivat aukeamalta
+Delete Alternate Layout	Poista vaihtoehtoinen asettelu
+Delete Anchor Point	Poista ankkuripiste
+Delete Anchor Point Tool	Poista ankkuripiste -työkalu
+Delete Article	Poista artikkeli
+Delete Bookmark	Poista kirjanmerkki
+Delete Character Style	Poista merkkityyli
+Delete Character Style…	Poista merkkityyli…
+Delete Column	Poista sarake
+Delete Condition	Poista ehto
+Delete DTD	Poista DTD
+Delete Document Preset	Poista asiakirjan esiasetus
+Delete Endnote	Poista loppuviite
+Delete Export Preset	Poista vientiesiasetus
+Delete Footnote	Poista alaviite
+Delete Guide	Poista apuviiva
+Delete Hyperlink	Poista hyperlinkki
+Delete Item	Poista kohde
+Delete Layer	Poista taso
+Delete List	Poista luettelo
+Delete Note	Poista muistio
+Delete Page	Poista sivu
+Delete Pages	Poista sivut
+Delete Paragraph Style	Poista kappaletyyli
+Delete Paragraph Style…	Poista kappaletyyli…
+Delete Parent	Poista ylätaso
+Delete Point(s)	Poista piste(et)
+Delete Points	Poista pisteet
+Delete Preset	Poista esiasetus
+Delete Row	Poista rivi
+Delete Spread	Poista aukeama
+Delete Stroke Style	Poista viivatyyli
+Delete Surrounding Text	Poista ympäröivä teksti
+Delete Swatch	Poista värimalli
+Delete Tab	Poista sarkain
+Delete Table	Poista taulukko
+Delete Tag	Poista tunniste
+Delete Text	Poista teksti
+Delete Text Variable	Poista tekstimuuttuja
+Delete Type from Path	Poista teksti polulta
+Delete Unused Layers	Poista käyttämättömät tasot
+Delete Workspace	Poista työtila
+Delete Workspace…	Poista työtila…
+Delete selected pages	Poista valitut sivut
+Delete the character style "{name}"?	Poistetaanko merkkityyli "{name}"?
+Delete the paragraph style "{name}"?	Poistetaanko kappaletyyli "{name}"?
+Delete the set “{set}”?	Poistetaanko joukko “{set}”?
+Deleted	Poistettu
+Depth:	Syvyys:
+Descent	Laskeutuma
+Deselect All	Poista kaikki valinnat
+Deselect Guides	Poista apuviivojen valinta
+Desired	Haluttu
+Desktop Printing	Työpöytätulostus
+Detach All Objects from Parent	Irrota kaikki objektit ylätasosta
+Detail pane size	Yksityiskohtaruudun koko
+Detect Edges	Tunnista reunat
+Dialog	Valintaikkuna
+Dictionary	Sanakirja
+Differs from this document	Eroaa tästä asiakirjasta
+Diffused	Hajautettu
+Digital Publishing	Digitaalinen julkaisu
+Digits	Numerot
+Digits:	Numerot:
+Dimensions Include Stroke Weight	Mitoissa on mukana viivan paksuus
+Dir	Suunta
+Direct Selection Tool	Suoravalintatyökalu
+Direction	Suunta
+Directional Feather	Suuntautuva pehmennys
+Discretionary Hyphen	Ehdollinen tavuviiva
+Discretionary Ligatures	Valinnaiset ligatuurit
+Dismiss	Hylkää
+Display All Blacks Accurately	Näytä kaikki mustat tarkasti
+Display All Blacks as Rich Black	Näytä kaikki mustat syvämustina
+Display Border if Paragraph Splits Across Frames/Columns	Näytä reuna, jos kappale jakautuu kehysten/sarakkeiden yli
+Display Performance	Näyttösuorituskyky
+Display name	Näyttönimi
+Dissolve	Liukeneminen
+Distance	Etäisyys
+Distance from Parent:	Etäisyys ylätasosta:
+Distance:	Etäisyys:
+Distribute	Jaa tasaisesti
+Distribute Columns Evenly	Jaa sarakkeet tasaisesti
+Distribute Rows Evenly	Jaa rivit tasaisesti
+Distribute ↔	Jaa ↔
+Distribute ↕	Jaa ↕
+Do Not Align to Baseline Grid	Älä tasaa perusviivaruudukkoon
+Do not Print or Export	Älä tulosta tai vie
+Dock Panel	Telakoi paneeli
+Dock panel	Telakoi paneeli
+Document	Asiakirja
+Document CMYK	Asiakirjan CMYK
+Document Chapter Numbering	Asiakirjan lukunumerointi
+Document Endnote Options	Asiakirjan loppuviitteiden asetukset
+Document Endnote Options…	Asiakirjan loppuviitteiden asetukset…
+Document Footnote Options	Asiakirjan alaviitteiden asetukset
+Document Footnote Options...	Asiakirjan alaviitteiden asetukset...
+Document Footnote Options…	Asiakirjan alaviitteiden asetukset…
+Document Grid	Asiakirjan ruudukko
+Document Name	Asiakirjan nimi
+Document Preferences	Asiakirjan asetukset
+Document Presets	Asiakirjan esiasetukset
+Document RGB	Asiakirjan RGB
+Document Recovery Data	Asiakirjan palautustiedot
+Document Setup	Asiakirjan asetukset
+Document Setup…	Asiakirjan asetukset…
+Document…	Asiakirja…
+Don't Save	Älä tallenna
+Don't show again	Älä näytä uudelleen
+Done	Valmis
+Dotted	Pisteviiva
+Double Circle	Kaksoisympyrä
+Double Column	Kaksi saraketta
+Double Left Quotation Marks	Vasen kaksinkertainen lainausmerkki
+Double Right Quotation Marks	Oikea kaksinkertainen lainausmerkki
+Drag Rows or Columns	Vedä rivejä tai sarakkeita
+Draw Missing Glyphs from Fallback Fonts	Piirrä puuttuvat glyfit varafonteista
+Drop Cap Number of Lines	Lihavoidun alkukirjaimen rivimäärä
+Drop Cap One or More Characters	Lihavoitu alkukirjain, yksi tai useampi merkki
+Drop Caps	Lihavoidut alkukirjaimet
+Drop Caps and Nested Styles	Lihavoidut alkukirjaimet ja sisäkkäiset tyylit
+Drop Caps and Nested Styles…	Lihavoidut alkukirjaimet ja sisäkkäiset tyylit…
+Drop Chars	Pudota merkit
+Drop Lines	Pudota rivit
+Drop Shadow	Varjo
+Drop a Pliego, IDML or PDF file anywhere to open it.	Pudota Pliego-, IDML- tai PDF-tiedosto mihin tahansa avataksesi sen.
+Dry run	Kuivaharjoitus
+Duplicate	Monista
+Duplicate Alternate Layout	Kahdenna vaihtoehtoinen asettelu
+Duplicate Parent Spread	Kahdenna ylätason aukeama
+Duplicate Spread	Kahdenna aukeama
+Duplicate Spread at End of Document	Kahdenna aukeama asiakirjan loppuun
+Duplicate version	Kahdenna versio
+Dutch: 2005 Reform	Hollanti: 2005-uudistus
+Dynamic Spelling	Dynaaminen oikeinkirjoitus
+EPUB Export Options	EPUB-vientiasetukset
+EPUB Split Document	EPUB-jaettu asiakirja
+EPUB and HTML	EPUB ja HTML
+Edge	Reuna
+Edit	Muokkaa
+Edit "{name}"…	Muokkaa "{name}"…
+Edit Endnote	Muokkaa loppuviitettä
+Edit Note	Muokkaa muistiota
+Edit Page	Muokkaa sivua
+Edit Parents	Muokkaa ylätasoja
+Edit Story	Muokkaa juttua
+Edit in Story Editor	Muokkaa juttueditorissa
+Edit page size	Muokkaa sivukokoa
+Edit the gradient's stops in the Gradient panel.	Muokkaa liukuvärin pysäytyspisteitä Liukuväri-paneelissa.
+Edit/Interface Language	Muokkaa/Käyttöliittymän kieli
+Edit/Spelling	Muokkaa/Oikeinkirjoitus
+Edit/Transparency Blend Space	Muokkaa/Läpinäkyvyyden sekoitusavaruus
+Edit/Transparency Flattener Presets	Muokkaa/Läpinäkyvyyden tasoittimen esiasetukset
+Editorial	Toimituksellinen
+Effects	Tehosteet
+Effects: Drop Shadow	Tehosteet: Varjo
+Effects…	Tehosteet…
+Ellipse	Ellipsi
+Ellipse Frame Tool	Ellipsikehystyökalu
+Ellipse Tool	Ellipsityökalu
+Ellipsis	Kolme pistettä
+Em Box Bottom	Em-laatikon alareuna
+Em Box Bottom/Left	Em-laatikko ala/vasen
+Em Box Center	Em-laatikko keskellä
+Em Box Center (Down)	Em-laatikon keskikohta (alas)
+Em Box Height	Em-laatikon korkeus
+Em Box Top	Em-laatikon yläreuna
+Em Box Top/Right	Em-laatikko ylä/oikea
+Em Dash	Pitkä ajatusviiva
+Em Space	Em-välilyönti
+Email	Sähköposti
+Email Address:	Sähköpostiosoite:
+Email:	Sähköposti:
+Embed	Upota
+Embed Link	Upota linkki
+Embed fonts	Upota fontit
+Embedded	Upotettu
+Embedded images: {embedded}	Upotetut kuvat: {embedded}
+En Dash	Lyhyt ajatusviiva
+En Space	En-välilyönti
+Enable Autocorrect	Ota automaattinen korjaus käyttöön
+Enable Dynamic Spelling (underline misspelled words)	Ota dynaaminen oikeinkirjoitus käyttöön (alleviivaa väärin kirjoitetut sanat)
+End	Loppu
+End Opacity:	Lopun peittävyys:
+End:	Loppu:
+Endnotes	Loppuviitteet
+English: Canadian	Englanti: kanadalainen
+English: UK	Englanti: UK
+English: USA	Englanti: USA
+Entire Pasteboard	Koko työalue
+Entire Publication	Koko julkaisu
+Entry Style:	Merkintätyyli:
+Equal Aki	Yhtä suuri aki
+Equal fixed heights for the selected rows; cell text may become overset.	Valittujen rivien kiinteät korkeudet ovat yhtä suuret; solun teksti voi ylittää korkeuden.
+Erase	Pyyhi
+Erase Tool	Pyyhekumityökalu
+Esperanto	Esperanto
+Essentials	Perusteet
+Essentials Classic	Essentials Classic
+Even Page Break	Parillinen sivunvaihto
+Exactly	Tarkalleen
+Exclude Overlap	Poista päällekkäisyys
+Expand	Laajenna
+Expand Panels	Laajenna paneelit
+Export	Vie
+Export Book to PDF…	Vie kirja PDF:ksi…
+Export EPUB	Vie EPUB
+Export EPUB (Fixed Layout	Vie EPUB (kiinteä asettelu
+Export EPUB (Fixed Layout)	Vie EPUB (kiinteä asettelu)
+Export EPUB (Fixed Layout)…	Vie EPUB (kiinteä asettelu)…
+Export EPUB (Reflowable	Vie EPUB (joustava
+Export EPUB (Reflowable)	Vie EPUB (joustava)
+Export EPUB (Reflowable)…	Vie EPUB (joustava)…
+Export EPUB…	Vie EPUB…
+Export HTML	Vie HTML
+Export HTML…	Vie HTML…
+Export IDML	Vie IDML
+Export IDML…	Vie IDML…
+Export Layouts and Versions	Vie asettelut ja versiot
+Export Layouts and Versions…	Vie asettelut ja versiot…
+Export Layout…	Vie asettelu…
+Export PDF	Vie PDF
+Export PDF (Interactive)	Vie PDF (interaktiivinen)
+Export PDF (Interactive)…	Vie PDF (interaktiivinen)…
+Export PDF…	Vie PDF…
+Export Page as PNG	Vie sivu PNG:nä
+Export Page as PNG…	Vie sivu PNG:nä…
+Export PowerPoint…	Vie PowerPoint…
+Export Presets	Vientiesiasetukset
+Export Selection as Snippet	Vie valinta katkelmana
+Export Tagging	Vie tunnisteet
+Export Text	Vie teksti
+Export Text…	Vie teksti…
+Export XML	Vie XML
+Export XML…	Vie XML…
+Export a PDF, IDML or package to share — no cloud account needed.	Vie PDF, IDML tai paketti jaettavaksi — pilvitiliä ei tarvita.
+Export to Folder	Vie kansioon
+Exported {n} files	Vietiin {n} tiedostoa
+Export…	Vie…
+Extend Text Selection	Laajenna tekstivalintaa
+Extension	Tiedostopääte
+Extra Large	Erittäin suuri
+Extra Small	Erittäin pieni
+Extract Color Theme	Poimi väriteema
+Extras	Apuvälineet
+Eyedropper Tool	Pipettityökalu
+Eyedropper: drag it onto the page	Värinpoimija: vedä se sivulle
+Facing Pages	Vastakkaiset sivut
+Facing pages	Vastakkaiset sivut
+Fade	Häivytys
+Family	Perhe
+Fancy	Koristeellinen
+Farsi	Farsi
+Fast	Nopea
+Fast Display	Nopea näyttö
+Favorites	Suosikit
+Fax:	Faksi:
+Feather Width:	Pehmennysleveys:
+Feather Widths	Pehmennysleveydet
+Fewer Hyphens	Vähemmän tavuviivoja
+Fewer Options	Vähemmän vaihtoehtoja
+Figure Space	Numeroväli
+Figure Style:	Numerotyyli:
+File	Tiedosto
+File Handling	Tiedostojen käsittely
+File Info	Tiedoston tiedot
+File Info…	Tiedoston tiedot…
+File/Export	Tiedosto/Vie
+Files to export: {n}	Vietäviä tiedostoja: {n}
+Fill	Täyttö
+Fill (X)	Täyttö (X)
+Fill Frame Proportionally	Täytä kehys suhteellisesti
+Fill proportionally	Täytä suhteellisesti
+Fill with Placeholder Text	Täytä paikkamerkkitekstillä
+Filter:	Suodatin:
+Filters:	Suodattimet:
+Find	Etsi
+Find All	Etsi kaikki
+Find Format Settings	Etsi muotoilun asetukset
+Find Format:	Etsi muotoilu:
+Find Next	Etsi seuraava
+Find Object	Etsi objekti
+Find What	Etsi
+Find by Script Label	Etsi skriptitunnisteella
+Find fill:	Etsi täyttö:
+Find what:	Etsi:
+Find/Change	Etsi/muuta
+Find/Change…	Etsi/muuta…
+Find/Replace Font	Etsi/korvaa fontti
+Find/Replace Font…	Etsi/korvaa fontti…
+Finnish	Suomi
+First	Ensimmäinen
+First Baseline	Ensimmäinen perusviiva
+First Line Indent:	Ensimmäisen rivin sisennys:
+First Line Left Indent	Ensimmäisen rivin vasen sisennys
+First Object Above	Ensimmäinen objekti yllä
+First Page	Ensimmäinen sivu
+First Spread	Ensimmäinen aukeama
+First baseline	Ensimmäinen perusviiva
+First baseline min	Ensimmäisen perusviivan vähimmäisarvo
+First commit	Ensimmäinen commit
+Fisheye	Kalansilmä
+Fit Content Proportionally	Sovita sisältö suhteellisesti
+Fit Content to Frame	Sovita sisältö kehykseen
+Fit Frame to Content	Sovita kehys sisältöön
+Fit Guides to:	Sovita apuviivat:
+Fit Page in Window	Sovita sivu ikkunaan
+Fit Selection in Window	Sovita valinta ikkunaan
+Fit Spread in Window	Sovita aukeama ikkunaan
+Fit Text	Sovita teksti
+Fit content to frame	Sovita sisältö kehykseen
+Fit frame height to text	Sovita kehyksen korkeus tekstiin
+Fit proportionally	Sovita suhteellisesti
+Fit to	Sovita
+Fit to Width	Sovita leveyteen
+Fitting	Sovitus
+Fitting:	Sovitus:
+Fixed	Kiinteä
+Fixed Keys	Kiinteät näppäimet
+Fixed Number	Kiinteä numero
+Fixed Width	Kiinteä leveys
+Fixed layout	Kiinteä asettelu
+Flatten	Litistä
+Flattener Preview	Litistyksen esikatselu
+Flattener preset	Tasoittimen esiasetus
+Flex End	Joustava loppu
+Flex Layout	Joustava asettelu
+Flex Layout Options	Joustavan asettelun asetukset
+Flex Start	Joustava alku
+Flip	Käännä
+Flip Horizontal	Käännä vaakasuoraan
+Flip Vertical	Käännä pystysuoraan
+Float Panel	Irrota paneeli
+Float Tab Group	Irrota välilehtiryhmä
+Float panel	Irrota paneeli
+Flush Space	Tasavälilyönti
+Folder name	Kansion nimi
+Font	Fontti
+Font Family	Fonttiperhe
+Font Family:	Fonttiperhe:
+Font Size	Fonttikoko
+Font Size:	Fonttikoko:
+Font Style	Fonttityyli
+Font Style:	Fonttityyli:
+Font size	Fonttikoko
+Fonts	Fontit
+Fonts in Document	Asiakirjan fontit
+Fonts in Document: {count}    Missing: {missing}	Fontit asiakirjassa: {count}    Puuttuvat: {missing}
+Fonts: {used} in use, {missing} unavailable	Fontit: {used} käytössä, {missing} ei saatavilla
+Footer Rows	Alatunnisterivit
+Footnote Formatting	Alaviitteen muotoilu
+Footnote Options	Alaviitteiden asetukset
+Footnote Reference	Alaviitteen viittaus
+Footnote Reference Number in Text	Alaviitteen viittausnumero tekstissä
+Footnote Text	Alaviitteen teksti
+Footnotes	Alaviitteet
+Force	Pakota
+Forced Line Break	Pakotettu rivinvaihto
+Form Field	Lomakekenttä
+Form Field Type	Lomakekentän tyyppi
+Form Fields	Lomakekentät
+Format	Muoto
+Format:	Muoto:
+Formatting Affects Text	Muotoilu vaikuttaa tekstiin
+Formatting affects container (J)	Muotoilu vaikuttaa säiliöön (J)
+Formatting affects text (J)	Muotoilu vaikuttaa tekstiin (J)
+Found	Löytyi
+Fractions	Murtoluvut
+Frame	Kehys
+Frame Break	Kehyksen vaihto
+Frame Edges	Kehysten reunat
+Frame Fitting	Kehyksen sovitus
+Frame Fitting Options	Kehyksen sovitusasetukset
+Frame Fitting Options…	Kehyksen sovitusasetukset…
+Free Transform Tool	Vapaan muunnoksen työkalu
+French	Ranska
+French: Canadian	Ranska: kanadalainen
+From	Lähde
+Full Justify	Täysi tasaus
+Full screen	Koko näyttö
+GREP	GREP
+GREP Style	GREP-tyyli
+GREP Styles	GREP-tyylit
+GREP Styles…	GREP-tyylit…
+Gap Color:	Välin väri:
+Gap Tint:	Välin sävy:
+Gap Tool	Välityökalu
+General	Yleiset
+Generate Index	Luo hakemisto
+Generate Index…	Luo hakemisto…
+Generate Live Caption	Luo live-tekstitys
+Generate QR Code	Luo QR-koodi
+Generate QR Code…	Luo QR-koodi…
+Generate Static Caption	Luo staattinen kuvateksti
+Georgian	Georgia
+German: 2006 Reform	Saksa: 2006-uudistus
+German: Swiss 2006 Reform	Saksa: sveitsiläinen 2006-uudistus
+Get Cell Stroke	Hae solun viiva
+Get Help and Give Feedback…	Hae apua ja anna palautetta…
+Get Story	Hae juttu
+Get Table	Hae taulukko
+Get Tabs	Hae sarkaimet
+Get help, share your layouts and shape what we build next.	Hanki apua, jaa asettelusi ja vaikuta siihen, mitä rakennamme seuraavaksi.
+Global Light	Yleinen valo
+Global Light…	Yleinen valo…
+Glyph Scaling:	Merkkien skaalaus:
+Glyphs	Glyfit
+Glyphs…	Glyfit…
+Go Back	Siirry takaisin
+Go Forward	Siirry eteenpäin
+Go To	Siirry
+Go To First Page	Siirry ensimmäiselle sivulle
+Go To Last Page	Siirry viimeiselle sivulle
+Go To Link	Siirry linkkiin
+Go To Next Page	Siirry seuraavaan sivuun
+Go To Page	Siirry sivulle
+Go To Previous Page	Siirry edelliseen sivuun
+Go To Source	Siirry lähteeseen
+Go To URL	Siirry URL-osoitteeseen
+Go to Conflict	Siirry ristiriitaan
+Go to Footnote Reference	Siirry alaviitteen viittaukseen
+Go to Page	Siirry sivulle
+Go to Page…	Siirry sivulle…
+Gold	Kulta
+Grab bag	Sekalaisten kokoelma
+Gradient	Liukuväri
+Gradient Feather	Liukuvärin pehmennys
+Gradient Feather Tool	Liukuvärin pehmennystyökalu
+Gradient Stops	Liukuvärin pysäytyspisteet
+Gradient Swatch Tool	Liukuväriruudun työkalu
+Graphic	Grafiikka
+Graphic…	Grafiikka…
+Gray	Harmaa
+Greek	Kreikka
+Green	Vihreä
+Grep	GREP
+Grid Alignment:	Ruudukkotasaus:
+Grid Settings	Ruudukon asetukset
+Grid view	Ruudukkonäkymä
+Gridify	Muunna ruudukoksi
+Grids	Ruudukot
+Grids & Guides	Ruudukot ja apuviivat
+Grids in Back	Ruudukot taustalla
+Group	Ryhmä
+Group Ruby	Ryhmitä ruby
+Group Tab Group with	Ryhmitä välilehtiryhmä kohteeseen
+Group Transparency	Ryhmän läpinäkyvyys
+Group with	Ryhmitä
+Group:	Ryhmä:
+Guide-Based	Apuviivapohjainen
+Guide-based	Apuviivapohjainen
+Guides	Apuviivat
+Guides & Pasteboard	Apuviivat ja työalue
+Gutter	Sisämarginaali
+Gutter:	Väli:
+Gyoudori:	Gyoudori:
+H&J Violations	H&J-rikkomukset
+H:	K:
+Hair Space	Hiusväli
+Hand Tool	Käsityökalu
+Hanging Type:	Riippuva kirjoitus:
+Hard Kinsoku	Kova kinsoku
+Header Rows	Ylätunnisterivit
+Heading	Otsikko
+Heading style	Otsikkotyyli
+Hebrew	Heprea
+Height	Korkeus
+Height Only	Vain korkeus
+Height and Width	Korkeus ja leveys
+Height and width	Korkeus ja leveys
+Height only	Vain korkeus
+Height:	Korkeus:
+Help	Ohje
+Hidden	Piilotettu
+Hidden Characters	Piilomerkit
+Hide	Piilota
+Hide Bar	Piilota palkki
+Hide Guides	Piilota apuviivat
+Hide Menu Item	Piilota valikkokohta
+Hide Others	Piilota muut
+Hide Rulers	Piilota viivaimet
+Hide Styles	Piilota tyylit
+Hide/Lock Others	Piilota/lukitse muut
+High Contrast	Suuri kontrasti
+High Quality	Korkea laatu
+High Quality Display	Korkealaatuinen näyttö
+High Resolution	Korkea tarkkuus
+Highlight	Korostus
+Highlight:	Korostus:
+Hindi	Hindi
+Historical Forms	Historialliset muodot
+History	Historia
+Home	Koti
+Horizontal	Vaakasuora
+Horizontal Gridline Every:	Vaakasuora ruudukkoviiva joka:
+Horizontal Kana	Vaakasuuntainen kana
+Horizontal Margins:	Vaakasuorat reunukset:
+Horizontal Offset	Vaakasuuntainen siirtymä
+Horizontal Scale	Vaakaskaalaus
+Horizontal Scale:	Vaakamittakaava:
+Horizontal Spacing	Vaakasuuntainen väli
+Horizontal:	Vaaka:
+Hungarian	Unkari
+Hyperlink Options…	Hyperlinkin asetukset…
+Hyperlink from the selected text or frames	Hyperlinkki valitusta tekstistä tai kehyksistä
+Hyperlinks	Hyperlinkit
+Hyperlinks & Cross-References	Hyperlinkit ja ristiviittaukset
+Hyperlinks Cross-References	Hyperlinkit ja ristiviittaukset
+Hyphen Limit:	Tavuviivaraja:
+Hyphenate	Tavuta
+Hyphenate Across Column	Tavuta sarakkeen yli
+Hyphenate Capitalized Words	Tavuta isolla alkukirjaimella alkavat sanat
+Hyphenate Last Word	Tavuta viimeinen sana
+Hyphenation	Tavutus
+Hyphenation Exceptions	Tavutuspoikkeukset
+Hyphenation Settings	Tavutuksen asetukset
+Hyphenation Zone:	Tavutusalue:
+Hyphenation…	Tavutus…
+Hyphens and Dashes	Tavuviivat ja ajatusviivat
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF-alareuna
+ICF Top	ICF-yläreuna
+IT	IT
+Identifier	Tunniste
+Idml	IDML
+Ids	Tunnisteet
+Ignore	Ohita
+Ignore Optical Margin	Ohita optinen reunus
+Ignore Text Wrap	Ohita tekstin kierto
+Image	Kuva
+Import	Tuo
+Import File	Tuo tiedosto
+Import InDesign Shortcut Set	Tuo InDesign-pikanäppäinjoukko
+Import Options	Tuontiasetukset
+Import Options: Styles	Tuontiasetukset: tyylit
+Import Warnings	Tuontivaroitukset
+Import XML	Tuo XML
+Import XML…	Tuo XML…
+Import as New Set	Tuo uutena joukkona
+Import cancelled: the originating document has closed	Tuonti peruttu: lähdeasiakirja on suljettu
+Import “{set}”	Tuo “{set}”
+Imported	Tuotu
+Imported as “{set}”	Tuotu nimellä “{set}”
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	Tuotiin {count} pikanäppäintä joukosta “{set}”; {unmatched} kohdetta ei täsmännyt, {unreadable} ei luettavissa.
+Import…	Tuo…
+In Next Column	Seuraavaan sarakkeeseen
+In Next Frame	Seuraavaan kehykseen
+In justified Arabic text	Tasatussa arabialaisessa tekstissä
+Inches	Tuumat
+Inches Decimal	Tuumat desimaalina
+Include Bleed	Sisällytä leikkuuvara
+Include IDML	Sisällytä IDML
+Include PDF (Print)	Sisällytä PDF (tulostus)
+Include Paragraph Styles:	Sisällytä kappaletyylit:
+Include Prefix when Numbering Pages	Sisällytä etuliite sivunumeroinnissa
+Include Roman Characters	Sisällytä roomalaiset merkit
+Include Stroke Weight	Sisällytä viivan paksuus
+Include document bleed	Sisällytä asiakirjan vuoto
+Include inside edges	Sisällytä sisäreunat
+Include prefix	Sisällytä etuliite
+Include when exporting	Sisällytä vietäessä
+Includes work by other open-source authors (see NOTICE).	Sisältää muiden avoimen lähdekoodin tekijöiden työtä (katso NOTICE).
+Increase Point Size	Suurenna pistekokoa
+Increment Every:	Kasvata joka:
+Indent	Sisennys
+Indent to Here	Sisennys tähän
+Indents and Spacing	Sisennykset ja välit
+Index	Hakemisto
+Index Page References	Hakemiston sivuviittaukset
+Info	Tiedot
+Ink Limit	Mustemäärän raja
+Ink Limit 300%	Mustemäärän raja 300 %
+Ink Manager	Mustehallinta
+Inner Glow	Sisähehku
+Inner Shadow	Sisävarjo
+Insert	Lisää
+Insert Anchored Object	Lisää ankkuroitu objekti
+Insert Anchored Object…	Lisää ankkuroitu objekti…
+Insert Break Character	Lisää katkomerkki
+Insert Column	Lisää sarake
+Insert Column Left	Lisää sarake vasemmalle
+Insert Column Right	Lisää sarake oikealle
+Insert Column Rule	Lisää sarakeviiva
+Insert Cross-Reference	Lisää ristiviittaus
+Insert Cross-Reference…	Lisää ristiviittaus…
+Insert Endnote	Lisää loppuviite
+Insert Field	Lisää kenttä
+Insert Footnote	Lisää alaviite
+Insert Kashidas:	Lisää kashidat:
+Insert Math Expression	Lisää matemaattinen lauseke
+Insert Math Expression…	Lisää matemaattinen lauseke…
+Insert Page	Lisää sivu
+Insert Page After	Lisää sivu jälkeen
+Insert Pages	Lisää sivuja
+Insert Pages…	Lisää sivuja…
+Insert Row	Lisää rivi
+Insert Row Above	Lisää rivi ylle
+Insert Row Below	Lisää rivi alle
+Insert Special Character	Lisää erikoismerkki
+Insert Table…	Lisää taulukko…
+Insert Variable	Lisää muuttuja
+Insert White Space	Lisää tyhjä väli
+Insert field	Lisää kenttä
+Insert:	Lisää:
+Inset	Sisennys
+Inset Spacing	Sisäinen väli
+Inset spacing	Sisäinen väli
+Inside	Sisäpuoli
+Inside Gutter:	Sisärende:
+Inside:	Sisäpuoli:
+Inspect Document	Tarkastele asiakirjaa
+Installed	Asennettu
+Instructions	Ohjeet
+Instructions:	Ohjeet:
+Intent	Tarkoitus
+Intent:	Tarkoitus:
+Interactive	Interaktiivinen
+Interactive for PDF	Interaktiivinen PDF:lle
+Interface	Käyttöliittymä
+Interface Color Theme	Käyttöliittymän väriteema
+Interface Language	Käyttöliittymän kieli
+Internet Standard RGB (sRGB)	Internetin standardi-RGB (sRGB)
+Intersect	Leikkaus
+Invalid panel layout; restored the default dock	Virheellinen paneelien asettelu; oletusteline palautettu
+Invalid value	Virheellinen arvo
+Inverse Rounded	Käänteinen pyöristetty
+Inverse Rounded Rectangle	Käännetty pyöristetty suorakulmio
+Invert	Käänteinen
+Inward	Sisäänpäin
+Isolate Blending	Eristä sekoitus
+Italian	Italia
+Italic	Kursivoitu
+Japanese	Japani
+Japanese Composition Settings	Japanilaisen sommittelun asetukset
+Join	Liitos
+Join Path	Yhdistä polku
+Join our Discord	Liity Discordiimme
+Join the Nodalia Discord	Liity Nodaliain Discordiin
+Join the Nodalia Discord…	Liity Nodaliain Discordiin…
+Join the Nodalia community	Liity Nodalia-yhteisöön
+Join the community	Liity yhteisöön
+Join:	Liitos:
+Jumbo	Jumbo
+Jump Object	Ohita objekti
+Jump to Next Column	Siirry seuraavaan sarakkeeseen
+Justification	Tasaus
+Justification Alternates	Tasauksen vaihtoehdot
+Justification…	Tasaus…
+Justify	Tasaa molemmat reunat
+Justify Left	Vasen tasaus
+Justify all lines	Tasaa kaikki rivit
+Justify with last line aligned center	Tasaa molemmat reunat, viimeinen rivi keskelle
+Justify with last line aligned left	Tasaa, viimeinen rivi vasemmalle
+Justify with last line aligned right	Tasaa molemmat reunat, viimeinen rivi oikealle
+Kanji	Kanji
+Keep Both	Säilytä molemmat
+Keep In Frame	Pidä kehyksessä
+Keep Lines Together	Pidä rivit yhdessä
+Keep Options	Pitämisen asetukset
+Keep Options…	Pitämisen asetukset…
+Keep Violations	Säilytä rikkomukset
+Keep the banner on screen	Pidä kiinnike näytöllä
+Keep with Next:	Pidä seuraavan kanssa:
+Keep within column	Pidä sarakkeen sisällä
+Kenten	Kenten
+Kenten Color	Kenten-väri
+Kenten Settings	Kenten-asetukset
+Kenten Type:	Kenten-tyyppi:
+Kerning	Parivälistys
+Kerning/Tracking Step	Crenaus-/kirjainväliaskel
+Kerning/Tracking:	Crenaus/kirjainväli:
+Kerning:	Crenaus:
+Key Object	Avainobjekti
+Key: {key}	Näppäin: {key}
+Keyboard	Näppäimistö
+Keyboard Increments	Näppäimistön askeleet
+Keyboard Shortcuts	Pikanäppäimet
+Keyboard Shortcuts (JSON)	Pikanäppäimet (JSON)
+Keyboard Shortcuts…	Pikanäppäimet…
+Keyboard: US	Näppäimistö: US
+Keyboard: US (macOS)	Näppäimistö: US (macOS)
+Kind	Laji
+Kind:	Laji:
+Kinsoku Set:	Kinsoku-joukko:
+Kinsoku Type:	Kinsoku-tyyppi:
+Knockout Group	Poistoryhmä
+Korean	Korea
+Korean Kinsoku	Korealainen kinsoku
+Korean Line Breaks:	Korealaiset rivinvaihdot:
+Lab	Lab
+Lab Color Space View	Lab-väriavaruuden näkymä
+Label	Nimike
+Landscape	Vaaka
+Language	Kieli
+Language:	Kieli:
+Large	Suuri
+Large Sample Text Size	Suuri näytetekstin koko
+Last	Viimeisin
+Last Line Right Indent	Viimeisen rivin oikea sisennys
+Last Object Below	Viimeinen objekti alla
+Last Page	Viimeinen sivu
+Last Spread	Viimeinen aukeama
+Last commit	Viimeisin commit
+Latex	Latex
+Layer Options	Tason asetukset
+Layer Options for "{name}"…	Tason asetukset: "{name}"…
+Layer Options…	Tason asetukset…
+Layers	Tasot
+Layout	Asettelu
+Layout Options	Asettelun asetukset
+Layout page	Asettelusivu
+Layout/Index	Asettelu/Hakemisto
+Layout/Pages	Asettelu/Sivut
+Layouts:	Asettelut:
+Layout…	Asettelu…
+Leader:	Täyte:
+Leading	Riviväli
+Leading Model:	Riviväli-malli:
+Leading:	Rivivälit:
+Learn	Opi
+Left	Vasen
+Left Indent	Vasen sisennys
+Left Indent:	Vasen sisennys:
+Left to Right	Vasemmalta oikealle
+Left-aligned tab	Vasemmalle tasattu sarkain
+Left/Right Position:	Vasen/oikea sijainti:
+Left/Top	Vasen/yläreuna
+Left:	Vasen:
+Legacy Macintosh RGB	Vanha Macintosh RGB
+Legal	Legal
+Letter	Letter
+Letter - Half	Letter - puoli
+Letter Spacing:	Kirjainväli:
+Level:	Taso:
+Library	Kirjasto
+Library Contents	Kirjaston sisältö
+Library Items	Kirjaston kohteet
+Ligatures	Ligatuurit
+Light	Vaalea
+Light Blue	Vaaleansininen
+Limit	Raja
+Line	Viiva
+Line Break Options	Rivinvaihtoasetukset
+Line Spacing:	Riviväli:
+Line Tool	Viivatyökalu
+Line breaks	Rivinvaihdot
+Line delta	Rivien muutos
+Linear	Lineaarinen
+Lines +/−	Rivit +/−
+Lines added	Lisätyt rivit
+Lines deleted	Poistetut rivit
+Lines:	Rivit:
+Link To:	Linkitä kohteeseen:
+Link images	Linkitä kuvat
+Linked Stories	Linkitetyt jutut
+Links	Linkit
+Links and Images	Linkit ja kuvat
+Links and Images: {found} linked, {modified} changed, {missing} not found	Linkit ja kuvat: {found} linkitetty, {modified} muutettu, {missing} ei löytynyt
+Liquid Layout	Joustava asettelu
+Liquid Page Rule	Joustava sivusääntö
+Liquid Page Rule:	Joustava sivusääntö:
+Liquid guides	Joustavat apuviivat
+List Box	Luetteloruutu
+List Composite Fonts	Luettele yhdistelmäfontit
+List Documents	Luettele asiakirjat
+List Styles	Luettele tyylit
+List Styles in File	Luettelotyylit tiedostossa
+List Tools	Luettele työkalut
+List Type:	Luettelon tyyppi:
+List view	Luettelonäkymä
+List:	Luettelo:
+Load All Text Styles…	Lataa kaikki tekstityylit…
+Load Character Styles…	Lataa merkkityylit…
+Load DTD	Lataa DTD
+Load DTD…	Lataa DTD…
+Load Paragraph Styles…	Lataa kappaletyylit…
+Load Place Cursor	Lataa sijoituskohdistin
+Load Profile…	Lataa profiili…
+Load Styles	Lataa tyylit
+Load Styles…	Lataa tyylit…
+Load Swatches	Lataa väriruudut
+Load Swatches…	Lataa väriruudut…
+Load cursor	Lataa kohdistin
+Loading fonts…	Ladataan fontteja…
+Load…	Lataa…
+Localized Forms	Paikalliset lomakkeet
+Location:	Sijainti:
+Lock	Lukitse
+Lock Column Guides	Lukitse sarakeapuviivat
+Lock Guides	Lukitse apuviivat
+Lock Layer	Lukitse taso
+Lock Others	Lukitse muut
+Lock Workspace	Lukitse työtila
+Lock Zero Point	Lukitse nollapiste
+Loop	Silmukka
+Low Resolution	Matala tarkkuus
+Magenta	Magenta
+Magnification:	Suurennus:
+Main Menu	Päävalikko
+Make Compound	Tee yhdistelmäpolku
+Make Compound Path	Luo yhdistelmäpolku
+Make all settings the same	Tee kaikista asetuksista samat
+Map Styles to Tags	Yhdistä tyylit tunnisteisiin
+Margins	Reunukset
+Margins and Columns	Reunukset ja sarakkeet
+Margins and Columns…	Reunukset ja sarakkeet…
+Margins:	Reunukset:
+Mark Positioning	Merkin sijoittelu
+Marker	Merkki
+Markers	Merkit
+Marks	Merkit
+Marks and Bleeds	Merkit ja leikkuuvarat
+Matched without change	Täsmäsi ilman muutosta
+Math Expression SVG	Matemaattinen lauseke SVG
+Maximize	Suurenna
+Maximize Frame	Suurenna kehys
+Maximize/Restore Window	Suurenna/palauta ikkuna
+Maximum	Enimmäisarvo
+Maximum:	Enimmäisarvo:
+Measure Tool	Mittaustyökalu
+Media	Media
+Media Options	Median asetukset
+Medium	Keskikokoinen
+Medium Dark	Keskitumma
+Medium Light	Keskivaalea
+Medium Resolution	Keskitarkkuus
+Medium Sample Text Size	Keskikokoinen näytetekstin koko
+Menu Customization	Valikon mukauttaminen
+Menus	Valikot
+Menus…	Valikot…
+Merge Cells	Yhdistä solut
+Merge Consecutive Borders and Shading	Yhdistä peräkkäiset reunukset ja varjostus
+Merge Layers	Yhdistä tasot
+Merge into Active Layer	Yhdistä aktiiviseen tasoon
+Merge options	Yhdistämisen asetukset
+Merged PRs	Yhdistetyt PR:t
+Message	Viesti
+Message:	Viesti:
+Metrics	Metriikka
+Millimeters	Millimetrit
+Min:	Vähimmäisarvo:
+Minimize	Pienennä
+Minimize Window	Pienennä ikkuna
+Minimum	Vähimmäisarvo
+Minimum Height	Vähimmäiskorkeus
+Minimum Scale:	Vähimmäismittakaava:
+Minimum Space Before First Footnote:	Vähimmäisväli ennen ensimmäistä alaviitettä:
+Minimum Width	Vähimmäisleveys
+Minimum height	Vähimmäiskorkeus
+Minimum width	Vähimmäisleveys
+Minus Back	Vähennä takana oleva
+Missing	Puuttuu
+Missing Glyphs	Puuttuvat glyfit
+Missing only	Vain puuttuvat
+Misspelled word → Correction (one per line):	Väärin kirjoitettu sana → korjaus (yksi riviä kohti):
+Miter	Terävä
+Miter Limit:	Kulmaraja:
+Mobile	Mobiili
+Mobile 1080 × 1920	Mobiili 1080 × 1920
+Mobile 390 × 844	Mobiili 390 × 844
+Mode	Tila
+Mode:	Tila:
+Models	Mallit
+Modified	Muokattu
+Modifier on	Muokkausnäppäin päällä
+Mojikumi Set:	Mojikumi-joukko:
+Monitor RGB	Näytön RGB
+Monospaced	Tasalevyiset
+More	Lisää
+More Nodalia apps	Lisää Nodalia-sovelluksia
+More Options	Lisää asetuksia
+Move	Siirrä
+Move Anchors	Siirrä ankkureita
+Move Caret	Siirrä kursori
+Move Column	Siirrä sarake
+Move Column Guide	Siirrä sarakeapuviiva
+Move Gap	Siirrä väli
+Move Guide	Siirrä apuviivaa
+Move Guides	Siirrä apuviivoja
+Move Layer	Siirrä tasoa
+Move Pages	Siirrä sivuja
+Move Pages…	Siirrä sivuja…
+Move Panel	Siirrä paneelia
+Move Panel to New Window	Siirrä paneeli uuteen ikkunaan
+Move Row	Siirrä rivi
+Move Selection Here	Siirrä valinta tähän
+Move Tab	Siirrä sarkainta
+Move Window	Siirrä ikkunaa
+Move panel column	Siirrä paneelisarake
+Move panel window	Siirrä paneeli-ikkuna
+Move tab group	Siirrä välilehtiryhmä
+Move to Color Group	Siirrä väriryhmään
+Move to Group	Siirrä ryhmään
+Move to Layer	Siirrä tasolle
+Multiline	Monirivinen
+Multiple Objects	Useita objekteja
+Multiple records	Useita tietueita
+N/A	Ei käytössä
+Name	Nimi
+Name (A–Z)	Nimi (A–Ö)
+Name with Color Value	Nimi väriarvolla
+Name:	Nimi:
+Native	Alkuperäinen
+Nested Line Styles	Sisäkkäiset viivatyylit
+Nested Styles	Sisäkkäiset tyylit
+Never (continuous)	Ei koskaan (jatkuva)
+New	Uusi
+New Article	Uusi artikkeli
+New Article from Selection	Uusi artikkeli valinnasta
+New Book	Uusi kirja
+New Bookmark	Uusi kirjanmerkki
+New Bookmark for This Page	Uusi kirjanmerkki tälle sivulle
+New Book…	Uusi kirja…
+New Cell Style	Uusi solutyyli
+New Cell Style…	Uusi solutyyli…
+New Character Style	Uusi merkkityyli
+New Character Style…	Uusi merkkityyli…
+New Color Group	Uusi väriryhmä
+New Color Group with Swatch	Uusi väriryhmä väriruudulla
+New Color Swatch…	Uusi väriruutu…
+New Condition	Uusi ehto
+New Condition…	Uusi ehto…
+New Cross-Reference	Uusi ristiviittaus
+New Document	Uusi asiakirja
+New Document…	Uusi asiakirja…
+New GREP Style	Uusi GREP-tyyli
+New Guide	Uusi apuviiva
+New Hyperlink	Uusi hyperlinkki
+New Hyperlink Destination	Uusi hyperlinkin kohde
+New Hyperlink Destination…	Uusi hyperlinkin kohde…
+New Hyperlink…	Uusi hyperlinkki…
+New Layer	Uusi taso
+New Layer…	Uusi taso…
+New Library	Uusi kirjasto
+New Library…	Uusi kirjasto…
+New Line Style	Uusi viivatyyli
+New Nested Style	Uusi sisäkkäinen tyyli
+New Note	Uusi muistio
+New Note at Cursor	Uusi muistio kohdistimeen
+New Object Style…	Uusi objektityyli…
+New Page Reference	Uusi sivuviittaus
+New Page Reference…	Uusi sivuviittaus…
+New Paragraph Style	Uusi kappaletyyli
+New Paragraph Style…	Uusi kappaletyyli…
+New Parent	Uusi ylätaso
+New Parent…	Uusi ylätaso…
+New Section	Uusi osio
+New Set…	Uusi sarja…
+New Stroke Style	Uusi viivatyyli
+New Stroke Style…	Uusi viivatyyli…
+New Swatch	Uusi värimalli
+New Table Style	Uusi taulukkotyyli
+New Table Style…	Uusi taulukkotyyli…
+New Tag	Uusi tunniste
+New Window	Uusi ikkuna
+New Workspace	Uusi työtila
+New Workspace…	Uusi työtila…
+New condition name	Uuden ehdon nimi
+New file	Uusi tiedosto
+New group…	Uusi ryhmä…
+New shortcut:	Uusi pikanäppäin:
+New shortcut: {chord}	Uusi pikanäppäin: {chord}
+New tag	Uusi tunniste
+Next	Seuraava
+Next Cell	Seuraava solu
+Next Document	Seuraava asiakirja
+Next Note	Seuraava muistio
+Next Object Above	Seuraava objekti yläpuolella
+Next Object Below	Seuraava objekti alapuolella
+Next Object in Group	Seuraava objekti ryhmässä
+Next Page	Seuraava sivu
+Next Page Number	Seuraava sivunumero
+Next Spread	Seuraava aukeama
+Next Style:	Seuraava tyyli:
+No Adjustment	Ei säätöä
+No Break	Ei katkoa
+No Line Breaks	Ei rivinvaihtoja
+No Selection	Ei valintaa
+No Text Wrap	Ei tekstin kiertoa
+No articles: exports follow page order.	Ei artikkeleita: vienti noudattaa sivujärjestystä.
+No book open.	Ei avoinna olevaa kirjaa.
+No bookmarks. They become the PDF outline.	Ei kirjanmerkkejä. Ne muodostavat PDF:n sisällysluettelon.
+No changes.	Ei muutoksia.
+No conditions. Create one, then select text and click it to apply.	Ei ehtoja. Luo ehto, valitse sitten teksti ja napsauta sitä käyttääksesi sitä.
+No conflicts	Ei ristiriitoja
+No contributor data was built into this copy.	Tähän kopioon ei ole sisällytetty avustajatietoja.
+No data source	Ei tietolähdettä
+No document open	Ei avointa asiakirjaa
+No document.	Ei asiakirjaa.
+No errors	Ei virheitä
+No fonts match	Vastaavia fontteja ei löydy
+No hyperlinks. Select text or a frame, type a URL and click New.	Ei hyperlinkkejä. Valitse teksti tai kehys, kirjoita URL-osoite ja napsauta Uusi.
+No library open.	Ei avoinna olevaa kirjastoa.
+No matches	Ei osumia
+No matching commands	Ei vastaavia komentoja
+No model credits were built into this copy.	Tähän kopioon ei ole sisällytetty mallien tekijätietoja.
+No notes in this document.	Ei muistioita tässä asiakirjassa.
+No placed graphics.	Ei sijoitettuja grafiikoita.
+No scripts. Add one below.	Ei skriptejä. Lisää skripti alla.
+No spot inks	Ei spot-musteita
+No style named {name}	Ei tyyliä nimeltä {name}
+No text anchors in this document.	Tässä asiakirjassa ei ole tekstiankkureita.
+No text selected	Ei valittua tekstiä
+Nodalia App Page	Nodalia-sovelluksen sivu
+Nodalia App Page…	Nodalia-sovelluksen sivu…
+Nodalia Website	Nodaliain verkkosivusto
+Nodalia Website…	Nodalia-verkkosivusto…
+Nonbreaking Hyphen	Sitova tavuviiva
+Nonbreaking Space	Sitova välilyönti
+None	Ei mitään
+None (keep transparency)	Ei mitään (säilytä läpinäkyvyys)
+Nonprinting	Ei tulostu
+Normal	Normaali
+Normal (W)	Normaali (W)
+Norwegian: Bokmål	Norja: bokmål
+Not a button	Ei painike
+Not a form field	Ei lomakekenttä
+Not assigned	Ei määritetty
+Not changed	Ei muutettu
+Not matched	Ei täsmää
+Note Tool	Muistiinpanotyökalu
+Note text	Muistion teksti
+Notes	Muistiinpanot
+Nothing uses this key	Mikään ei käytä tätä näppäintä
+Now used by {label}	Nyt käyttää: {label}
+Number	Numero
+Number of Columns	Sarakkeiden määrä
+Number of Pages	Sivujen määrä
+Number of Pages:	Sivujen määrä:
+Number of Recent Items to Display:	Näytettävien viimeisimpien kohteiden määrä:
+Number of Sides:	Sivujen määrä:
+Number of columns	Sarakkeiden määrä
+Number:	Määrä:
+Numbered List	Numeroitu luettelo
+Numbering	Numerointi
+Numbering & Section Options	Numerointi ja osion asetukset
+Numbering & Section Options…	Numerointi ja osion asetukset…
+Numbering and Formatting	Numerointi ja muotoilu
+Numbers	Numerot
+OBJECT	OBJEKTI
+OK	OK
+OK changes all: text and paragraph/character styles.	OK muuttaa kaiken: tekstin sekä kappale- ja merkkityylit.
+OVERSET	YLIVUOTO
+Object	Objekti
+Object & Layout	Objekti ja asettelu
+Object Constraints:	Objektin rajoitteet:
+Object Export Options	Objektin vientiasetukset
+Object Export Options…	Objektin vientiasetukset…
+Object Layer Options	Objektitason asetukset
+Object Layer Options…	Objektitason asetukset…
+Object Layers	Objektitasot
+Object Liquid Settings	Objektin joustavat asetukset
+Object States	Objektin tilat
+Object Style	Objektityyli
+Object Style Options…	Objektityylin asetukset…
+Object Styles	Objektityylit
+Object is pinned relative to the page edge. Click to release.	Objekti on kiinnitetty suhteessa sivun reunaan. Napsauta vapauttaaksesi.
+Object point	Objektin piste
+Object-Based	Objektipohjainen
+Object-based	Objektipohjainen
+Object/Anchored Object	Objekti/Ankkuroitu objekti
+Object/Arrange	Objekti/Järjestä
+Object/Captions	Objekti/Kuvatekstit
+Object/Clipping Path	Objekti/Leikkausmaski
+Object/Content	Objekti/Sisältö
+Object/Convert Point	Objekti/Muunna piste
+Object/Convert Shape	Objekti/Muunna muoto
+Object/Effects	Objekti/Tehosteet
+Object/Fitting	Objekti/Sovitus
+Object/Pathfinder	Objekti/Polunmuokkaaja
+Object/Paths	Objekti/Polut
+Object/Select	Objekti/Valitse
+Object/Transform	Objekti/Muunna
+Object/Transform Again	Objekti/Muunna uudelleen
+Object:	Objekti:
+Odd Page Break	Pariton sivunvaihto
+Off	Pois
+Offset	Siirtymä
+Offset from Parent	Siirtymä ylätasosta
+Offset:	Siirtymä:
+Offsets	Siirtymät
+On	Päällä
+On Next Even Page	Seuraavalle parilliselle sivulle
+On Next Odd Page	Seuraavalle parittomalle sivulle
+On Next Page	Seuraavalle sivulle
+On Release	Vapautuksessa
+On Release Action	Vapautustoiminto
+On Screen:	Näytöllä:
+On your computer	Tietokoneellasi
+One record	Yksi tietue
+Only Align First Line to Grid	Tasaa vain ensimmäinen rivi ruudukkoon
+Opacity	Peittävyys
+Opacity:	Peittävyys:
+Open	Avaa
+Open Book	Avaa kirja
+Open Bytes	Avaa tavut
+Open IDML	Avaa IDML
+Open Library	Avaa kirjasto
+Open Path	Avoin polku
+Open Recent	Avaa viimeisin
+Open Recent File	Avaa viimeisin tiedosto
+Open source. No telemetry.	Avoin lähdekoodi. Ei telemetriaa.
+OpenType	OpenType
+OpenType All Small Caps	OpenType kaikki kapiteelit
+OpenType Denominator	OpenType-nimittäjä
+OpenType Features	OpenType-ominaisuudet
+OpenType Numerator	OpenType-osoittaja
+OpenType Subscript	OpenType-alaindeksi
+OpenType Superscript	OpenType-yläindeksi
+OpenType font	OpenType-fontti
+Open…	Avaa…
+Optical	Optinen
+Optical Margin Alignment	Optinen reunustasaus
+Optical Margin Size	Optisen reunan koko
+Option	Vaihtoehto
+Options	Asetukset
+Options for Black on RGB and Grayscale Devices	Asetukset mustalle RGB- ja harmaasävylaitteilla
+Orange	Oranssi
+Ordinal	Järjestysluku
+Org	Organisaatio
+Organization:	Organisaatio:
+Orientation	Suunta
+Orientation:	Suunta:
+Origin:	Lähtökohta:
+Orthogonal Line	Suorakulmainen viiva
+Other	Muu
+Other Styles:	Muut tyylit:
+Outer Glow	Ulkohehku
+Output	Tuloste
+Output All Blacks Accurately	Tulosta kaikki mustat tarkasti
+Output All Blacks as Rich Black	Tulosta kaikki mustat syvämustina
+Outside	Ulkopuoli
+Outside Gutter:	Ulkoreuna:
+Outside:	Ulkopuoli:
+Overprint	Päällepainatus
+Overprint Fill	Täytön päällepainatus
+Overprint Gap	Overprint-väli
+Overprint Preview	Päällepainatuksen esikatselu
+Overprint Stroke	Viivan päällepainatus
+Overprint [Black] Swatch at 100%	Overprint [Musta] väriruutu 100 %:lla
+Override All Parent Page Items	Ohita kaikki ylätason sivun kohteet
+PDF Preset:	PDF-esiasetus:
+PDF import cancelled: the originating document has closed	PDF-tuonti peruttu: lähdeasiakirja on suljettu
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR:t
+Package	Paketti
+Packaged {count} files into {dir}	Paketoitiin {count} tiedostoa kansioon {dir}
+Package…	Paketoi…
+Page	Sivu
+Page (1–{count}):	Sivu (1–{count}):
+Page Break	Sivunvaihto
+Page Information	Sivutiedot
+Page Number:	Sivunumero:
+Page Numbering	Sivunumerointi
+Page Options	Sivun asetukset
+Page Range	Sivualue
+Page Range:	Sivualue:
+Page Size	Sivukoko
+Page Size:	Sivukoko:
+Page Tool	Sivutyökalu
+Page Transition	Sivusiirtymä
+Page Transitions	Sivusiirtymät
+Page break before	Sivunvaihto ennen
+Page layout	Sivun asettelu
+Page layout for print and screen — fast, open and scriptable.	Sivuasettelu painatukseen ja näytölle — nopea, avoin ja skriptattava.
+Page · PPI	Sivu · PPI
+Page:	Sivu:
+Pages	Sivut
+Pages Fixed	Sivut kiinteinä
+Pages on Top	Sivut päällimmäisinä
+Pages:	Sivut:
+Panel Layout	Paneelin asettelu
+Panel Locations	Paneelien sijainnit
+Panel Options	Paneelin asetukset
+Panel Options…	Paneelin asetukset…
+Panel or context	Paneeli tai konteksti
+Panels	Paneelit
+Para style	Kappaletyyli
+Paragraph	Kappale
+Paragraph Border	Kappaleen reunus
+Paragraph Borders and Shading	Kappaleen reunukset ja varjostus
+Paragraph Borders and Shading…	Kappaleen reunukset ja varjostus…
+Paragraph Composer	Kappaleen sommittelija
+Paragraph Formatting	Kappalemuotoilu
+Paragraph Formatting Controls	Kappalemuotoilun säätimet
+Paragraph Layout:	Kappaleen asettelu:
+Paragraph Return	Kappalepaluu
+Paragraph Rules	Kappaleviivat
+Paragraph Rules…	Kappaleviivat…
+Paragraph Shading	Kappaleen varjostus
+Paragraph Spacing Limit:	Kappaleväliraja:
+Paragraph Style	Kappaletyyli
+Paragraph Style Options	Kappaletyylin asetukset
+Paragraph Style Options…	Kappaletyylin asetukset…
+Paragraph Style:	Kappaletyyli:
+Paragraph Styles	Kappaletyylit
+Paragraph Styles panel	Kappaletyylien paneeli
+Paragraph Symbol	Kappalemerkki
+Paragraph alignment	Kappaleen tasaus
+Paragraphs	Kappaleet
+Parent	Ylätaso
+Parent Character Spacing:	Ylätason merkkiväli:
+Parent Options	Ylätason asetukset
+Parent Options…	Ylätason asetukset…
+Parent Page Size	Ylätason sivukoko
+Parent Pages	Ylätason sivut
+Parent's Font	Ylätason fontti
+Parent:	Ylätaso:
+Parents	Ylätasot
+Parents Fixed	Ylätasot kiinteinä
+Parents on Top	Ylätasot päällimmäisinä
+Part of the Nodalia suite of open creative tools.	Osa Nodalian avointen luovien työkalujen kokonaisuutta.
+Pass csv, rows, or bytes from the control channel.	Lähetä csv, rivit tai tavut ohjauskanavasta.
+Paste	Liitä
+Paste Into	Liitä valinnan sisään
+Paste Vector Art	Liitä vektorikuvitus
+Paste in Place	Liitä paikalleen
+Paste without Formatting	Liitä ilman muotoilua
+Pasteboard Options	Työalueen asetukset
+Path	Polku
+Pathfinder	Polunetsin
+Pathfinder:	Polunhallinta:
+Paths	Polut
+Paths:	Polut:
+Pattern	Kuvio
+Pdf	PDF
+Pdf crop	PDF-rajaus
+Pdf page	PDF-sivu
+Pen Tool	Kynätyökalu
+Pencil Tool	Lyijykynätyökalu
+Per-Character Ruby	Merkkikohtainen ruby
+Perceptual	Havainnollinen
+Phone	Puhelin
+Phone:	Puhelin:
+Picas	Picat
+Pick a file in the folder holding the moved graphics	Valitse tiedosto kansiosta, jossa siirretyt grafiikat ovat
+Pin Bar Position	Kiinnitä palkin sijainti
+Pin bottom	Kiinnitä alareuna
+Pin left	Kiinnitä vasen
+Pin right	Kiinnitä oikea
+Pin top	Kiinnitä yläreuna
+Pin:	Kiinnitys:
+Pixels	Pikselit
+Place	Sijoita
+Place Caret	Sijoita kursori
+Place Item	Sijoita kohde
+Place Loaded Graphic	Sijoita ladattu grafiikka
+Place PDF	Sijoita PDF
+Place Snippet	Sijoita katkelma
+Place and Link	Sijoita ja linkitä
+Place the insertion point in a table, or create one.	Sijoita lisäyskohta taulukkoon tai luo uusi taulukko.
+Place with Import Options	Sijoita tuontiasetuksilla
+Place with Import Options…	Sijoita tuontiasetuksilla…
+Place…	Sijoita…
+Plain	Tavallinen
+Plain Text	Pelkkä teksti
+Play on Page Load	Toista sivun latautuessa
+Plays in EPUB export; print and PDF show the poster.	Toistuu EPUB-viennissä; tulostuksessa ja PDF:ssä näkyy juliste.
+Pliego	Pliego
+Pliego Updates	Pliegon päivitykset
+Pliego Website	Pliegon verkkosivusto
+Pliego Website…	Pliegon verkkosivusto…
+Pliego on GitHub	Pliego GitHubissa
+Pliego on GitHub…	Pliego GitHubissa…
+Pliego page	Pliego-sivu
+Points	Pisteet
+Polish	Puola
+Polygon	Monikulmio
+Polygon Frame Tool	Monikulmiokehystyökalu
+Polygon Settings	Monikulmion asetukset
+Polygon Settings…	Monikulmion asetukset…
+Polygon Tool	Monikulmiotyökalu
+Portrait	Pysty
+Portuguese	Portugali
+Portuguese: Brazilian	Portugali: brasilian
+Pos	Sij.
+Position	Sijainti
+Position panel above text frame	Sijoita paneeli tekstikehyksen yläpuolelle
+Position:	Sijainti:
+Postcard	Postikortti
+Poster	Juliste
+Precise	Täsmällinen
+Preferences	Asetukset
+Preferences…	Asetukset…
+Prefix	Etuliite
+Prefix:	Etuliite:
+Preflight	Esitarkistus
+Preflight Document	Esitarkista asiakirja
+Preflight Panel…	Esitarkistuspaneeli…
+Presentation	Esitys
+Preset	Esiasetus
+Preset Details	Esiasetuksen tiedot
+Preset Name	Esiasetuksen nimi
+Preset name	Esiasetuksen nimi
+Preset saved.	Esiasetus tallennettu.
+Preset:	Esiasetus:
+Press keys…	Paina näppäimiä…
+Preview	Esikatselu
+Preview (W)	Esikatselu (W)
+Preview Change	Esikatsele muutos
+Preview Record	Esikatselutietue
+Previous	Edellinen
+Previous Cell	Edellinen solu
+Previous Document	Edellinen asiakirja
+Previous Note	Edellinen muistio
+Previous Object in Group	Edellinen objekti ryhmässä
+Previous Page	Edellinen sivu
+Previous Page Number	Edellinen sivunumero
+Previous Spread	Edellinen aukeama
+Primary Text Frame	Ensisijainen tekstikehys
+Primary text frame	Ensisijainen tekstikehys
+Print	Tulosta
+Print Booklet	Tulosta vihko
+Print Booklet…	Tulosta vihko…
+Print Layer	Tulostustaso
+Print each layout separately	Tulosta kukin asettelu erikseen
+Print: marks + bleed	Tulostus: merkit + vuoto
+Printer	Tulostin
+Printer's Marks	Painomerkit
+Printer:	Tulostin:
+Printers	Tulostimet
+Printing / Exporting:	Tulostus / vienti:
+Printing Instructions	Tulostusohjeet
+Printing and Proofing	Tulostus ja koevedos
+Print…	Tulosta…
+Prioritize Adjustment Amount	Priorisoi säädön määrä
+Process	Prosessi
+Process Black	Prosessimusta
+Process Cyan	Prosessisyaani
+Process Magenta	Prosessimagenta
+Process Yellow	Prosessikeltainen
+Projecting	Ulkonema
+Proof Colors	Koevärit
+Proof Setup	Koeasetukset
+Properties	Ominaisuudet
+Properties Panel	Ominaisuuspaneeli
+Proportional	Suhteellinen
+Proportional Lining	Suhteelliset versaalinumerot
+Proportional Metrics	Suhteelliset metriikat
+Proportional Oldstyle	Suhteelliset vanhat numerot
+Punctuation Space	Välimerkkiväli
+Push	Työntö
+Push In First	Työnnä ensin sisään
+Push Out First	Ensin ulos
+Push Out Only	Työnnä vain ulos
+Put each version in its own folder	Sijoita kukin versio omaan kansioonsa
+Quality\s	Laatu
+Quarter Space	Neljäsosaväli
+Quick Actions	Pikatoiminnot
+Quick Apply	Pikasovellus
+Quick Apply…	Pikasovellus…
+Quit Pliego	Lopeta Pliego
+Quotation Marks	Lainausmerkit
+RGB	RGB
+RGB Color Space View	RGB-väriavaruuden näkymä
+RGB:	RGB:
+Radial	Säteittäinen
+Radio Button	Valintapainike
+Range	Alue
+Range:	Alue:
+Rasterize	Rasteroi
+Re-center	Keskitä uudelleen
+Real name	Oikea nimi
+Recent	Viimeisimmät
+Recent Files	Viimeisimmät tiedostot
+Recent files	Viimeisimmät tiedostot
+Recently Used	Viimeksi käytetyt
+Record	Tietue
+Records per page	Tietueita sivulla
+Recover Documents	Palauta asiakirjat
+Recovery Data	Palautustiedot
+Rect	Suorakulmio
+Rectangle	Suorakulmio
+Rectangle Frame Tool	Suorakulmiokehystyökalu
+Rectangle Tool	Suorakulmiotyökalu
+Red	Punainen
+Redefine Character Style	Määritä merkkityyli uudelleen
+Redefine Document Style	Määritä asiakirjatyyli uudelleen
+Redefine Paragraph Style	Määritä kappaletyyli uudelleen
+Redefine Style	Määritä tyyli uudelleen
+Redefine styles	Määritä tyylit uudelleen
+Redo	Tee uudelleen
+Ref	Viite
+Ref char style	Viittauksen merkkityyli
+Ref position	Viitteen sijainti
+Reference Point	Viitepiste
+Registered Trademark Symbol	Rekisteröidyn tavaramerkin symboli
+Reject	Hylkää
+Reject All	Hylkää kaikki
+Reject All Changes	Hylkää kaikki muutokset
+Reject Change	Hylkää muutos
+Relative Colorimetric	Suhteellinen kolorimetrinen
+Relative To:	Suhteessa:
+Release	Vapauta
+Release Compound Path	Vapauta yhdistelmäpolku
+Release State to Objects	Vapauta tila objekteille
+Release to Objects	Vapauta objekteille
+Relink	Linkitä uudelleen
+Relink to Folder	Linkitä uudelleen kansioon
+Relink to Folder…	Linkitä uudelleen kansioon…
+Relinked {count}	Linkitetty uudelleen: {count}
+Relink…	Linkitä uudelleen…
+Reload Fonts	Lataa fontit uudelleen
+Remove	Poista
+Remove All Local Overrides	Poista kaikki paikalliset ohitukset
+Remove Conditions from Selection	Poista ehdot valinnasta
+Remove Data Source	Poista tietolähde
+Remove Document	Poista asiakirja
+Remove Existing Ruler Guides	Poista olemassa olevat viivaimen apuviivat
+Remove Field	Poista kenttä
+Remove Flex Layout	Poista joustava asettelu
+Remove Frame from Thread	Poista kehys ketjusta
+Remove Hyphenation Exception	Poista tavutuspoikkeus
+Remove Styles and Formatting from Text and Tables	Poista tyylit ja muotoilu tekstistä ja taulukoista
+Remove existing	Poista olemassa olevat
+Remove from Article	Poista artikkelista
+Remove from Recent	Poista viimeisimmistä
+Remove version	Poista versio
+Remove {chord} from {label}	Poista {chord} kohteesta {label}
+Remove »	Poista »
+Rename	Nimeä uudelleen
+Rename Bookmark	Nimeä kirjanmerkki uudelleen
+Rename…	Nimeä uudelleen…
+Render	Renderöi
+Rensuuji	Rensuuji
+Reorder Objects	Järjestä objektit uudelleen
+Reorder in Flex Layout	Järjestä uudelleen joustavassa asettelussa
+Repeat	Toista
+Repeat Header Rows	Toista ylätunnisterivit
+Repeat Tab	Toista sarkain
+Replace All	Korvaa kaikki
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Korvaa kaikki päivittää tämän fontin koko tekstissä ja tyyleissä. Valmis säilyttää jäljellä olevat varafontit.
+Replace Existing Table of Contents	Korvaa olemassa oleva sisällysluettelo
+Replace File?	Korvataanko tiedosto?
+Replace With	Korvaa
+Replace with:	Korvaa tekstillä:
+Report an Issue	Ilmoita ongelmasta
+Report an Issue…	Ilmoita ongelmasta…
+Report an issue	Ilmoita ongelmasta
+Required	Pakollinen
+Reset	Palauta
+Reset All	Palauta kaikki
+Reset All to Defaults	Palauta kaikki oletuksiin
+Reset All…	Palauta kaikki…
+Reset Bar Position	Palauta palkin sijainti
+Reset Indents	Palauta sisennykset
+Reset Shortcuts	Palauta pikanäppäimet
+Reset To Base	Palauta perustyyli
+Reset Workspace	Nollaa työtila
+Resize	Muuta kokoa
+Resize Page	Muuta sivun kokoa
+Resize Row or Column	Muuta rivin tai sarakkeen kokoa
+Resize Window	Muuta ikkunan kokoa
+Resize height	Muuta korkeutta
+Resize panel window	Muuta paneeli-ikkunan kokoa
+Resize panels	Muuta paneelien kokoa
+Resize width	Muuta leveyttä
+Resize with Page:	Muuta sivun mukana:
+Resize:	Koko:
+Restart	Käynnistä uudelleen
+Restart Numbering	Aloita numerointi uudelleen
+Restart Numbering Every:	Aloita numerointi uudelleen joka:
+Restart Numbers at This Level After:	Aloita numerointi tällä tasolla uudelleen kohteen jälkeen:
+Restart/Continue Numbering	Aloita/jatka numerointia
+Restore	Palauta
+Restore Frame Size	Palauta kehyksen koko
+Restore every default shortcut in this set?	Palautetaanko kaikki tämän joukon oletuspikanäppäimet?
+Restore the default for {label}	Palauta kohteen {label} oletus
+Reverse	Käänteinen
+Reverse Column	Käännä sarake
+Reverse Path	Käännä polku
+Reverse Row	Käännä rivi
+Reverse the gradient	Käännä liukuväri
+Reverse the order	Käännä järjestys
+Revert	Palauta
+Revert Set	Palauta joukko
+Right	Oikea
+Right Indent	Oikea sisennys
+Right Indent Tab	Oikea sisennyssarkain
+Right Indent:	Oikea sisennys:
+Right to Left	Oikealta vasemmalle
+Right-aligned tab	Oikealle tasattu sarkain
+Right-click: stroke, groups	Hiiren oikea painike: viiva, ryhmät
+Right/Bottom	Oikea/alareuna
+Right:	Oikea:
+Roman Baseline	Latinalainen perusviiva
+Roman Italics	Roomalainen kursiivi
+Roman Word Break	Latinalainen sanankatkaisu
+Rotate	Kierrä
+Rotate 180°	Kierrä 180°
+Rotate 90° Clockwise	Kierrä 90° myötäpäivään
+Rotate 90° Counterclockwise	Kierrä 90° vastapäivään
+Rotate Roman Characters in Vertical Text	Kierrä latinalaiset merkit pystytekstissä
+Rotate Spread	Kierrä aukeamaa
+Rotate Tool	Kiertotyökalu
+Rotation	Kierto
+Rotation Angle	Kiertokulma
+Round	Pyöreä
+Rounded	Pyöristetty
+Rounded Rectangle	Pyöristetty suorakulmio
+Row	Rivi
+Row Height	Rivin korkeus
+Row Separator	Rivierotin
+Row gutter	Rivien välitila
+Row spacing	Rivivälit
+Row ↑	Rivi ↑
+Row ↓	Rivi ↓
+Rows	Rivit
+Rows first	Rivit ensin
+Rows:	Rivit:
+Ruby	Ruby
+Ruby Color	Ruby-väri
+Ruby Font and Size	Ruby-fontti ja -koko
+Ruby Overhang:	Ruby-ulokkeet:
+Ruby Placement and Spacing	Ruby-sijoittelu ja -väli
+Ruby Type:	Ruby-tyyppi:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Viiva
+Rule Above	Viiva yllä
+Rule Below	Viiva alla
+Rule On	Viiva päällä
+Ruler Guide	Viivainapuviiva
+Ruler Units	Viivaimen yksiköt
+Ruler Zero Point	Viivaimen nollapiste
+Rulers	Viivaimet
+Rulers & Grids	Viivaimet ja ruudukot
+Run	Suorita
+Run Script	Suorita skripti
+Run in	Upotettu
+Russian	Venäjä
+Same as Previous Document in the Book	Sama kuin kirjan edellinen asiakirja
+Sample	Näyte
+Sample Color (Eyedropper)	Poimi väri (värinpoimija)
+Sample Document	Esimerkkiasiakirja
+Sample Magazine	Näytelehti
+Sans Serif	Pääteviivaton
+Satin	Satiini
+Saturation	Kyllästys
+Save	Tallenna
+Save As	Tallenna nimellä
+Save As…	Tallenna nimellä…
+Save Document Preset	Tallenna asiakirjan esiasetus
+Save Document Preset As:	Tallenna asiakirjan esiasetus nimellä:
+Save Export Preset	Tallenna vientiesiasetus
+Save Preset	Tallenna esiasetus
+Save Recovery Data	Tallenna palautustiedot
+Save Swatches for Exchange	Tallenna väriruudut vaihtoa varten
+Save Swatches for Exchange…	Tallenna väriruudut vaihtoa varten…
+Save a Copy	Tallenna kopio
+Save a Copy…	Tallenna kopio…
+Save changes to “{set}”?	Tallennetaanko muutokset joukkoon “{set}”?
+Save recovery data every:	Tallenna palautustiedot joka:
+Saved	Tallennettu
+Saved Presets	Tallennetut esiasetukset
+Saved to {path}	Tallennettu kohteeseen {path}
+Saves which bars show and where the panels are.	Tallentaa, mitkä palkit näkyvät ja missä paneelit ovat.
+Scale	Skaalaa
+Scale Tool	Skaalaustyökalu
+Scale X Percentage	X-skaalaus prosentteina
+Scale Y Percentage	Y-skaalaus prosentteina
+Scale for Descenders	Mittakaava laskevalle osalle
+Scissors Tool	Saksityökalu
+Scope	Laajuus
+Scope:	Laajuus:
+Screen	Rasteri
+Screen Mode	Näyttötila
+Screen and Email	Näyttö ja sähköposti
+Script	Skripti
+Script Label	Skriptitunniste
+Scripts	Komentosarjat
+Search	Haku
+Search by key	Hae näppäimen mukaan
+Search commands	Hae komentoja
+Search fonts	Etsi fontteja
+Search styles and commands…	Hae tyylejä ja komentoja…
+Search:	Haku:
+Search: character or U+code	Haku: merkki tai U+-koodi
+Section	Osio
+Section Marker	Osiomerkki
+Section Marker:	Osion merkki:
+Section Prefix:	Osion etuliite:
+Section Symbol	Pykälämerkki
+Section headings	Osion otsikot
+Select	Valitse
+Select All	Valitse kaikki
+Select All Guides	Valitse kaikki apuviivat
+Select All on Layer	Valitse kaikki tasolta
+Select Cells	Valitse solut
+Select Column	Valitse sarake
+Select Data Source…	Valitse tietolähde…
+Select Frame	Valitse kehys
+Select Guide	Valitse apuviiva
+Select Page	Valitse sivu
+Select Paragraph	Valitse kappale
+Select Parent Page	Valitse ylätason sivu
+Select Row	Valitse rivi
+Select Sentence	Valitse lause
+Select Story	Valitse juttu
+Select Table	Valitse taulukko
+Select Text	Valitse teksti
+Select Text Unit	Valitse tekstiyksikkö
+Select Tool	Valintatyökalu
+Select Word	Valitse sana
+Select a command first	Valitse ensin komento
+Select a command to see and change its shortcuts	Valitse komento nähdäksesi ja muuttaaksesi sen pikanäppäimet
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Valitse sijoitettu video tai ääni (Tiedosto › Sijoita .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Valitse objekti tai teksti, jolle haluat värin täytölle tai viivalle.
+Select an object to color its fill or stroke.	Valitse objekti värittääksesi sen täytön tai viivan.
+Select an object to give its fill a gradient.	Valitse objekti, jonka täyttöön haluat liukuvärin.
+Select an object to make it a button.	Valitse objekti, josta tehdään painike.
+Select an object.	Valitse objekti.
+Select text or a text frame.	Valitse teksti tai tekstikehys.
+Select text to apply a condition	Valitse teksti ehdon käyttämiseksi
+Select two or more objects (or a group) to make a multi-state object.	Valitse kaksi tai useampi objekti (tai ryhmä), josta tehdään monitilainen objekti.
+Select; drag to move the selection to another layer	Valitse; vedä siirtääksesi valinnan toiselle tasolle
+Selected Text	Valittu teksti
+Selection	Valinta
+Selection Attributes	Valinnan ominaisuudet
+Selection Tool	Valintatyökalu
+Send Backward	Lähetä taakse
+Send to Back	Lähetä taustalle
+Sent {count} page(s) to {printer}	Lähetettiin {count} sivu(a) tulostimelle {printer}
+Sentence case	Virkkeen kirjainkoko
+Separated by commas	Pilkuilla erotettu
+Separating…	Erotellaan…
+Separations Preview	Erottelujen esikatselu
+Separator	Erotin
+Separator:	Erotin:
+Serialize	Sarjallista
+Serif	Pääteviivallinen
+Sesame Dot	Sesamipiste
+Set	Aseta
+Set Active Layer	Aseta aktiivinen taso
+Set Anchor	Aseta ankkuri
+Set Composite Font	Aseta yhdistelmäfontti
+Set Cross-Reference Format	Aseta ristiviittausmuoto
+Set Footnote Text	Aseta alaviitteen teksti
+Set OpenType Features	Aseta OpenType-ominaisuudet
+Set Shortcut	Aseta pikanäppäin
+Set Story Text	Aseta jutun teksti
+Set Visibility / Lock	Aseta näkyvyys / lukitus
+Set name:	Joukon nimi:
+Set over the selected text; empty removes it.	Asetetaan valitun tekstin päälle; tyhjä poistaa sen.
+Set:	Sarja:
+Settings for:	Asetukset kohteelle:
+Settings…	Asetukset…
+Shading	Varjostus
+Shadow:	Varjo:
+Shape	Muoto
+Share	Jaa
+Sharp	Terävä
+Shatai	Shatai
+Shear	Vinouta
+Shear Tool	Vinoutustyökalu
+Shear X Angle	X-vinouskulma
+Shift	Shift
+Shortcut	Pikanäppäin
+Shortcut Sets	Pikanäppäinjoukot
+Show	Näytä
+Show / hide text with this condition	Näytä / piilota teksti tämän ehdon mukaan
+Show All Layers	Näytä kaikki tasot
+Show All Menu Items	Näytä kaikki valikkokohdat
+Show All on Spread	Näytä kaikki aukeamalla
+Show Baseline Grid	Näytä perusviivaruudukko
+Show CJK Features	Näytä CJK-ominaisuudet
+Show Controls	Näytä ohjaimet
+Show Document Grid	Näytä asiakirjan ruudukko
+Show Favorites Only	Näytä vain suosikit
+Show Flex Controls	Näytä joustavat säätimet
+Show Font Names in English	Näytä fonttien nimet englanniksi
+Show Guides	Näytä apuviivat
+Show Hidden Characters	Näytä piilotetut merkit
+Show Layer	Näytä taso
+Show Note Anchors in Layout View	Näytä muistioiden ankkurit asettelunäkymässä
+Show Panel	Näytä paneeli
+Show Parent Page Overlay	Näytä ylätason sivun peittokuva
+Show Prefix/Suffix in:	Näytä etuliite/pääte kohdassa:
+Show Problems Only	Näytä vain ongelmat
+Show Recently Added	Näytä viimeksi lisätyt
+Show Rulers	Näytä viivaimet
+Show Similar Fonts	Näytä samankaltaiset fontit
+Show State	Näytä tila
+Show Styles	Näytä tyylit
+Show Tag Markers	Näytä tunnistemerkit
+Show Thumbnails	Näytä pikkukuvat
+Show Vertically	Näytä pystysuunnassa
+Show in the text	Näytä tekstissä
+Show the Loading Banner	Näytä latauskiinnike
+Show the Typography panel	Näytä typografiapaneeli
+Show/Hide Baseline Grid	Näytä/piilota perusviivaruudukko
+Show/Hide Depth Ruler	Näytä/piilota syvyysviivain
+Show/Hide Document Grid	Näytä/piilota asiakirjan ruudukko
+Show/Hide Frame Edges	Näytä/piilota kehysten reunat
+Show/Hide Guides	Näytä/piilota apuviivat
+Show/Hide Hidden Characters	Näytä/piilota piilomerkit
+Show/Hide Panels	Näytä/piilota paneelit
+Show/Hide Panels Except Tools	Näytä/piilota paneelit paitsi työkalut
+Show/Hide Rulers	Näytä/piilota viivaimet
+Show/Hide Tagged Frames	Näytä/piilota tunnistetut kehykset
+Show/Hide Text Threads	Näytä/piilota tekstiketjut
+Show:	Näytä:
+Shows the plates the exported PDF prints.	Näyttää ne värilevyt, joille viety PDF tulostuu.
+Shrink Ruby Width Automatically	Kutista ruby-leveys automaattisesti
+Signature	Allekirjoitus
+Signature Field	Allekirjoituskenttä
+Similar to {family}	Samankaltainen kuin {family}
+Simple	Yksinkertainen
+Simple - Wide	Yksinkertainen - leveä
+Simplified Chinese Kinsoku	Yksinkertaistetun kiinan kinsoku
+Simulate Paper Color	Simuloi paperin väri
+Single Column	Yksi sarake
+Single Left Quotation Mark	Vasen yksinkertainen lainausmerkki
+Single Paragraph Style	Yksittäinen kappaletyyli
+Single Right Quotation Mark	Oikea yksinkertainen lainausmerkki
+Single record	Yksittäinen tietue
+Single-line	Yksirivinen
+Single-line Composer	Yhden rivin asettelu
+Sixth Space	Kuudesosaväli
+Size	Koko
+Size:	Koko:
+Skew (False Italic)	Vinous (väärä kursiivi)
+Skew:	Vinous:
+Skipped	Ohitettu
+Slab Serif	Laattapäätteinen
+Slashed Zero	Viistoviivallinen nolla
+Slug	Slug
+Slug:	Slug:
+Small	Pieni
+Small Black Circle	Pieni musta ympyrä
+Small Caps	Kapiteelit
+Small Sample Text Size	Pieni näytetekstin koko
+Small White Circle	Pieni valkoinen ympyrä
+Smart Dimensions	Älykkäät mitat
+Smart Guide Options	Älykkäiden apuviivojen asetukset
+Smart Guides	Älykkäät apuviivat
+Smart Spacing	Älykäs väli
+Smart Text Reflow	Älykäs tekstin uudelleenvirtaus
+Smooth	Tasoita
+Smooth Tool	Tasoitustyökalu
+Snap to Document Grid	Tartu asiakirjan ruudukkoon
+Snap to Guides	Tartu apuviivoihin
+Snap to Zone	Tartu alueeseen
+Soft Kinsoku	Pehmeä kinsoku
+Softer	Pehmeämpi
+Solid	Yhtenäinen
+Sort	Lajittele
+Sort Entries in Alphabetical Order	Lajittele merkinnät aakkosjärjestykseen
+Source	Lähde
+Source:	Lähde:
+Space	Välilyönti
+Space After	Väli jälkeen
+Space After Span:	Väli sarakkeiden jälkeen:
+Space After Split:	Väli jaon jälkeen:
+Space After:	Väli jälkeen:
+Space Around	Väli ympärillä
+Space Before	Väli ennen
+Space Before Span:	Väli sarakkeiden ennen:
+Space Before Split:	Väli jaon ennen:
+Space Before:	Väli ennen:
+Space Between	Väli välillä
+Space Between Footnotes:	Väli alaviitteiden välillä:
+Space Between Paragraphs Using Same Style	Väli kappaleiden välillä samalla tyylillä
+Space Evenly	Tasainen väli
+Space after	Väli jälkeen
+Space before	Väli ennen
+Space between	Väli välillä
+Spacing	Välistys
+Spacing Options	Välivaihtoehdot
+Span Columns	Yhdistä sarakkeet
+Span Columns…	Yhdistä sarakkeet…
+Span Footnotes Across Columns	Alaviitteet sarakkeiden yli
+Span columns	Yhdistä sarakkeet
+Spanish	Espanja
+Specify attributes to change	Määritä muutettavat ominaisuudet
+Specify attributes to find	Määritä etsittävät ominaisuudet
+Speed	Nopeus
+Spelling	Oikeinkirjoitus
+Spine	Selkä
+Split	Jaa
+Split Cell Horizontally	Jaa solu vaakasuunnassa
+Split Cell Vertically	Jaa solu pystysuunnassa
+Split Column	Jaa sarake
+Split Document	Jaa asiakirja
+Split Document (EPUB only)	Jaa asiakirja (vain EPUB)
+Split Note	Jaa muistio
+Split Path	Jaa polku
+Split Window	Jaa ikkuna
+Spot	Spot
+Spread	Levitys
+Spread:	Levitys:
+Spreads	Aukeamat
+Spreads of up to 10 pages	Aukeamat enintään 10 sivua
+Square	Neliö
+Square - Solid	Neliö - täytetty
+Standard	Vakio
+Standard:	Standardi:
+Star Inset:	Tähden sisennys:
+Start	Alku
+Start #	Aloitus #
+Start At	Aloita
+Start Chapter Numbering at:	Aloita luvun numerointi:
+Start Opacity:	Alkuperäinen läpinäkyvyys:
+Start Page #	Aloitussivun nro
+Start Page #:	Aloitussivun nro:
+Start Page Numbering at:	Aloita sivunumerointi:
+Start Paragraph:	Aloituskappale:
+Start Section	Aloita osio
+Start a new document	Aloita uusi asiakirja
+Start at	Aloita
+Start at:	Aloita luvusta:
+Start number	Aloitusnumero
+Start page	Aloitussivu
+Start/End:	Alku/loppu:
+Start:	Alku:
+Starting…	Käynnistyy…
+State Options	Tilan asetukset
+Status	Tila
+Step and Repeat	Askel ja toisto
+Step and Repeat…	Askel ja toisto…
+Stop Color:	Pysäytysväri:
+Stop Preview	Pysäytä esikatselu
+Story	Juttu
+Story Column Direction	Jutun sarakesuunta
+Story Direction	Jutun suunta
+Story Editor	Juttueditori
+Story Editor Display	Juttueditorin näyttö
+Story Editor — {count} words	Juttueditori — {count} sanaa
+Story Options	Jutun asetukset
+Story {story} ← story {parent}	Juttu {story} ← juttu {parent}
+Straight Double Quotation Marks	Suorat kaksoislainausmerkit
+Straight Hash	Suora raidoitus
+Straight Single Quotation Mark (Apostrophe)	Suora yksinkertainen lainausmerkki (heittomerkki)
+Strikethrough	Yliviivaus
+Strikethrough On	Yliviivaus päällä
+Strikethrough Options	Yliviivauksen asetukset
+Stripes	Raidat
+Stroke	Viiva
+Stroke (X)	Viiva (X)
+Stroke Behind Fill	Viiva täytön takana
+Stroke Styles	Viivatyylit
+Stroke Type	Viivatyyppi
+Stroke Weight	Viivan paksuus
+Strokes and Fills…	Viivat ja täytöt…
+Structure	Rakenne
+Style	Tyyli
+Style Mapping	Tyylien yhdistäminen
+Style Name	Tyylin nimi
+Style Name Conflicts	Tyylinimien ristiriidat
+Style Name:	Tyylin nimi:
+Style Options	Tyyliasetukset
+Style Settings:	Tyyliasetukset:
+Style Source	Tyylin lähde
+Style source	Tyylin lähde
+Style:	Tyyli:
+Styles	Tyylit
+Styles in Table of Contents	Tyylit sisällysluettelossa
+Styles panel	Tyylipaneeli
+Stylistic Alternates	Tyylivaihtoehdot
+Stylistic Set	Tyylijoukko
+Stylistic Sets	Tyylijoukot
+Subdivisions:	Jaotukset:
+Subject	Kohde
+Subject:	Aihe:
+Subpath	Alipolku
+Subscript	Alaindeksi
+Subscript:	Alaindeksi:
+Substituted	Korvattu
+Substituted Fonts	Korvatut fontit
+Subtract	Vähennä
+Suffix	Pääte
+Suffix:	Pääte:
+Suggestions	Ehdotukset
+Suggestions ({n})	Ehdotukset ({n})
+Summarize…	Yhteenveto…
+Summary	Yhteenveto
+Super	Yläindeksi
+Superscript	Yläindeksi
+Superscript:	Yläindeksi:
+Suppress Text Wrap When Layer is Hidden	Estä tekstin kiertäminen kun taso on piilotettu
+Swap Fill and Stroke	Vaihda täyttö ja viiva
+Swap Fill and Stroke (Shift+X)	Vaihda täyttö ja viiva (Shift+X)
+Swap Text Fill and Stroke	Vaihda tekstin täyttö ja viiva
+Swash	Koristeellinen
+Swatch Name	Väriruudun nimi
+Swatch Name:	Värimallin nimi:
+Swatch Options	Värimallin asetukset
+Swatch Options…	Värimallin asetukset…
+Swatches	Värimallit
+Swedish	Ruotsi
+Symbol	Symboli
+Symbols	Symbolit
+Symmetrical	Symmetrinen
+Synchronize	Synkronoi
+Synchronize Book	Synkronoi kirja
+System default	Järjestelmän oletus
+Tab	Sarkain
+Tab Character	Sarkainmerkki
+Tab Position:	Sarkaimen sijainti:
+Tab aligned on a character	Sarkain tasattu merkille
+Table	Taulukko
+Table Dimensions	Taulukon mitat
+Table Options	Taulukon asetukset
+Table Panel	Taulukkopaneeli
+Table Style	Taulukkotyyli
+Table Style Options…	Taulukkotyylin asetukset…
+Table of Contents	Sisällysluettelo
+Table of Contents Entries	Sisällysluettelon merkinnät
+Table of Contents…	Sisällysluettelo…
+Table/Convert Cell Type	Taulukko/Muunna solutyyppi
+Table/Delete	Taulukko/Poista
+Table/Insert	Taulukko/Lisää
+Table/Select	Taulukko/Valitse
+Tablet 1024 × 1366	Tabletti 1024 × 1366
+Tabloid	Tabloid
+Tabs	Sarkaimet
+Tabular Lining	Taulukkomaiset versaalinumerot
+Tabular Oldstyle	Taulukkomaiset vanhat numerot
+Tag Frame	Merkitse kehys
+Tag Text	Merkitse teksti
+Tag the selection	Merkitse valinta tunnisteella
+Tag:	Tunniste:
+Tagged	Merkitty
+Tagged PDF	Tunnistettu PDF
+Tags	Tunnisteet
+Take It	Ota käyttöön
+Take It and Go to Conflict	Ota käyttöön ja siirry ristiriitaan
+Taken from other commands	Otettu muista komennoista
+Takes effect the next time Pliego starts.	Tulee voimaan, kun Pliego käynnistetään seuraavan kerran.
+Tan	Kellanruskea
+Target	Kohde
+Tate-Chu-Yoko	Tate-chu-yoko
+Tate-chu-yoko Digits:	Tate-chu-yoko-numerot:
+Tate-chu-yoko Settings	Tate-chu-yoko-asetukset
+Teal	Sinivihreä
+Technique:	Tekniikka:
+Text	Teksti
+Text After:	Teksti jälkeen:
+Text Anchor	Tekstiankkuri
+Text Anchors	Tekstin ankkurit
+Text Color	Tekstin väri
+Text Display Options	Tekstin näyttöasetukset
+Text Field	Tekstikenttä
+Text Frame	Tekstikehys
+Text Frame Options	Tekstikehyksen asetukset
+Text Frame Options…	Tekstikehyksen asetukset…
+Text Message	Tekstiviesti
+Text Style	Tekstityyli
+Text Variables	Tekstimuuttujat
+Text Wrap	Tekstin rivitys
+Text:	Teksti:
+The affected page contains objects. Delete the page anyway?	Kohdesivulla on objekteja. Poistetaanko sivu silti?
+The affected pages contain objects. Delete the pages anyway?	Kohdesivuilla on objekteja. Poistetaanko sivut silti?
+The document has one layout: all its pages are exported.	Asiakirjassa on yksi asettelu: kaikki sivut viedään.
+The file is too large	Tiedosto on liian suuri
+The fill isn't a gradient.	Täyttö ei ole liukuväri.
+The library is empty. Select objects and Add Selection.	Kirjasto on tyhjä. Valitse objekteja ja napsauta Lisää valinta.
+The name is empty, too long or has control characters	Nimi on tyhjä, liian pitkä tai sisältää ohjausmerkkejä
+The object changes height as the page changes height. Click to lock the object height.	Objekti muuttaa korkeutta sivun korkeuden mukana. Napsauta lukitaksesi objektin korkeuden.
+The object changes width as the page changes width. Click to lock the object width.	Objekti muuttaa leveyttä sivun leveyden mukana. Napsauta lukitaksesi objektin leveyden.
+The object's height is locked. Click to let the object change height as the page changes height.	Objektin korkeus on lukittu. Napsauta, jotta objekti muuttaa korkeutta sivun korkeuden mukana.
+The object's width is locked. Click to let the object change width as the page changes width.	Objektin leveys on lukittu. Napsauta, jotta objekti muuttaa leveyttä sivun leveyden mukana.
+The scope {scope} is unknown	Tuntematon laajuus {scope}
+The selected fonts have no OpenType features.	Valituilla fonteilla ei ole OpenType-ominaisuuksia.
+The set was not found	Joukkoa ei löytynyt
+The stroke isn't a gradient.	Viiva ei ole liukuväri.
+The structure is valid.	Rakenne on kelvollinen.
+There are too many sets	Joukkoja on liian monta
+Thick - Thick	Paksu - paksu
+Thick - Thin	Paksu - ohut
+Thick - Thin - Thick	Paksu - ohut - paksu
+Thin - Thick	Ohut - paksu
+Thin - Thick - Thin	Ohut - paksu - ohut
+Thin - Thin	Ohut - ohut
+Thin Space	Kapea väli
+Third Space	Kolmasosaväli
+This PDF has no layers.	Tässä PDF:ssä ei ole tasoja.
+This command is unknown	Tuntematon komento
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Tämä asiakirja käyttää saatavilla olemattomia fontteja. Valitse korvaavat fontit tai valitse Valmis jatkaaksesi varafonteilla.
+This file is from a newer version (format {n})	Tämä tiedosto on uudemmasta versiosta (muoto {n})
+This is not a nodalia-keymap file	Tämä ei ole nodalia-keymap-tiedosto
+This is not a shortcut set file	Tämä ei ole pikanäppäinjoukkotiedosto
+This page	Tämä sivu
+This page is	Tämä sivu on
+This story was edited in the layout: you'll be asked before those edits are replaced	Tätä juttua on muokattu asettelussa: sinulta kysytään ennen kuin nämä muutokset korvataan
+This style is in use. Text using it will be reassigned to:	Tyyli on käytössä. Sitä käyttävä teksti siirretään tyyliin:
+This swatch can't be edited.	Tätä väriruutua ei voi muokata.
+Thread Text Frames	Ketjuta tekstikehykset
+Threshold	Kynnysarvo
+Tint	Sävy
+Tint %	Sävy %
+Tint:	Sävy:
+Title	Otsikko
+Title Case	Otsikon kirjainkoko
+Title:	Otsikko:
+Titling Alternates	Otsikkovaihtoehdot
+To Body	Runkoon
+To Footer	Alatunnisteeseen
+To Header	Yläotsikkoon
+To Text:	Tekstiksi:
+To family	Perheeseen
+To spread	Aukeamalle
+To style	Tyyliin
+Toc title	Sisällysluettelon otsikko
+Toggle Fill and Stroke	Vaihda täyttö ja viiva
+Toggle Normal/Preview	Vaihda normaali/esikatselu
+Toggle Presentation	Vaihda esitystilaan
+Toggle Selection	Vaihda valinta
+Toggle Text and Cell Selection	Vaihda teksti- ja solun valinta
+Toggle double column	Vaihda kaksoissarake
+Tolerance	Toleranssi
+Too many shortcuts are assigned	Liian monta pikanäppäintä on määritetty
+Tools	Työkalut
+Tools Panel:	Työkalupaneeli:
+Tools: Double Column	Työkalut: kaksoissarake
+Top	Yläreuna
+Top Edge:	Yläreuna:
+Top Inset	Yläsisennys
+Top Left Corner	Vasen yläkulma
+Top Left:	Ylävasen:
+Top Margin	Yläreunus
+Top Right Corner	Oikea yläkulma
+Top Right:	Yläoikea:
+Top of Page	Sivun yläreuna
+Top:	Ylhäällä:
+Topics	Aiheet
+Track Changes	Seuraa muutoksia
+Track Changes in All Stories	Seuraa muutoksia kaikissa jutuissa
+Tracking	Kirjainväli
+Tracking:	Kirjainväli:
+Trademark Symbol	Tavaramerkin symboli
+Traditional Chinese Kinsoku	Perinteisen kiinan kinsoku
+Transform	Muunna
+Transform Again	Muunna uudelleen
+Transform Again Individually	Muunna uudelleen yksitellen
+Transform Panel	Muunnospaneeli
+Transform Sequence Again	Toista muunnossarja
+Transform Sequence Again Individually	Toista muunnossarja yksitellen
+Transform Values	Muunnosarvot
+Transformations are Totals	Muunnokset ovat kokonaissummia
+Transition	Siirtymä
+Transitions play in interactive PDF (full-screen mode).	Siirtymät toistuvat interaktiivisessa PDF:ssä (koko näytön tila).
+Transparency	Läpinäkyvyys
+Transparency Blend Space	Läpinäkyvyyden sekoitusavaruus
+Transparency Flattener	Läpinäkyvyyden tasoitin
+Transparency Flattener Presets	Läpinäkyvyyden litistyksen esiasetukset
+Transparency…	Läpinäkyvyys…
+Triangle	Kolmio
+Triangle - Wide	Kolmio - leveä
+Trim	Leikkaus
+TrueType font	TrueType-fontti
+Turkish	Turkki
+Type	Teksti
+Type & Tables	Teksti ja taulukot
+Type Options	Tekstiasetukset
+Type Tool	Tekstityökalu
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Kirjoita sana, jossa ~ on jokaisen sallitun katkaisukohdan kohdalla (ex~am~ple); ilman ~:ta sanaa ei koskaan tavuteta.
+Type on a Path	Teksti polulla
+Type on a Path Options	Polulla olevan tekstin asetukset
+Type on a Path Options…	Teksti polulla -asetukset…
+Type on a Path Tool	Teksti polulla -työkalu
+Type/Bulleted and Numbered Lists	Teksti/Luettelo- ja numerointiluettelot
+Type/Change Case	Teksti/Muuta kirjainkokoa
+Type/Hyperlinks & Cross-References	Teksti/Hyperlinkit ja ristiviittaukset
+Type/Insert Break Character	Teksti/Lisää katkaisumerkki
+Type/Insert Special Character/Hyphens and Dashes	Teksti/Lisää erikoismerkki/Tavuviivat ja ajatusviivat
+Type/Insert Special Character/Markers	Teksti/Lisää erikoismerkki/Merkit
+Type/Insert Special Character/Other	Teksti/Lisää erikoismerkki/Muu
+Type/Insert Special Character/Quotation Marks	Teksti/Lisää erikoismerkki/Lainausmerkit
+Type/Insert Special Character/Symbols	Teksti/Lisää erikoismerkki/Symbolit
+Type/Insert White Space	Teksti/Lisää tyhjä väli
+Type/Proof Setup	Typografia/Koevedos-asetukset
+Type/Rotate Spread	Typografia/Kierrä aukeama
+Type/Separations Preview	Typografia/Värierotteen esikatselu
+Type/Story Direction	Teksti/Jutun suunta
+Type/Text Variables	Teksti/Tekstimuuttujat
+Type/Track Changes	Teksti/Seuraa muutoksia
+Type/Type on a Path	Teksti/Teksti polulla
+Type:	Tyyppi:
+Type…	Teksti…
+Typical	Tavallinen
+Typical Display	Tavallinen näyttö
+Typography	Typografia
+UI Scaling	Käyttöliittymän skaalaus
+UI Size:	Käyttöliittymän koko:
+UPPERCASE	ISOT KIRJAIMET
+URL:	URL:
+US Business Card	Yhdysvaltalainen käyntikortti
+Ukrainian	Ukraina
+Unassigned	Määrittämätön
+Uncover	Paljastus
+Underline	Alleviivaus
+Underline On	Alleviivaus päällä
+Underline Options	Alleviivauksen asetukset
+Undo	Kumoa
+Ungroup	Pura ryhmitys
+Ungroup Color Group	Pura väriryhmä
+Units	Yksiköt
+Units & Increments	Yksiköt ja askeleet
+Unlimited	Rajoittamaton
+Unlink	Irrota linkitys
+Unlock	Avaa lukitus
+Unlock All Layers	Avaa kaikkien tasojen lukitus
+Unlock All on Spread	Avaa kaikkien lukitus aukeamalla
+Unlock Zero Point	Vapauta nollapiste
+Unmerge	Pura yhdistys
+Unmerge Cells	Pura solujen yhdistys
+Unreadable	Lukukelvoton
+Unsaved Changes	Tallentamattomat muutokset
+Untag Selection	Poista valinnan tunniste
+Until the app is ready	Kunnes sovellus on valmis
+Up/Down Position:	Ylös/alas-sijainti:
+Update	Päivitä
+Update Data Source	Päivitä tietolähde
+Update Index	Päivitä hakemisto
+Update Link	Päivitä linkki
+Update Numbering	Päivitä numerointi
+Update Table of Contents	Päivitä sisällysluettelo
+Update check is not supported in the web browser.	Päivitysten tarkistusta ei tueta selaimessa.
+Url	URL
+Use	Käytä
+Use Black Point Compensation	Käytä mustan pisteen kompensointia
+Use Custom Baseline Grid	Käytä mukautettua peruslinjaruudukkoa
+Use Default	Käytä oletusta
+Use Document Style Definition	Käytä asiakirjatyylin määritystä
+Use File Defaults	Käytä tiedoston oletuksia
+Use Global Light	Käytä yleistä valoa
+Use OpenType Pro Ruby Glyphs	Käytä OpenType Pro -ruby-glyfejä
+Use Paragraph Gyoudori	Käytä kappaleen gyoudoria
+Use Typographer's Quotes	Käytä typografisia lainausmerkkejä
+Use minimum height	Käytä vähimmäiskorkeutta
+Use minimum width	Käytä vähimmäisleveyttä
+Use the Desktop's Title Bar	Käytä työpöydän otsikkopalkkia
+User Dictionary	Käyttäjän sanakirja
+User Dictionary (this document)	Käyttäjän sanakirja (tämä asiakirja)
+User Dictionary Words	Käyttäjän sanakirjan sanat
+User Dictionary…	Käyttäjän sanakirja…
+Username	Käyttäjätunnus
+Utilities	Apuohjelmat
+VA	VA
+Validate	Vahvista
+Validate from Root Element	Vahvista juurielementistä
+Value	Arvo
+Variable Font	Muuttuva fontti
+Variable font	Muuttuva fontti
+Version	Versio
+Versions	Versiot
+Vertical	Pystysuora
+Vertical Gridline Every:	Pystysuora ruudukkoviiva joka:
+Vertical Justification	Pystysuuntainen tasaus
+Vertical Margins:	Pystysuorat reunukset:
+Vertical Scale	Pystyskaalaus
+Vertical Scale:	Pystymittakaava:
+Vertical Spacing	Pystysuuntainen väli
+Vertical Type Tool	Pystykirjoitustyökalu
+Vertical Type on a Path Tool	Pystysuuntainen teksti polulla -työkalu
+Vertical justification	Pystysuora tasaus
+Vertical:	Pysty:
+View	Näytä
+View Options	Näkymän asetukset
+View Threshold:	Näkyvyyskynnys:
+View/Display Performance	Näytä/Näyttösuorituskyky
+View/Extras	Näytä/Apuvälineet
+View/Grids & Guides	Näytä/Ruudukot ja apuviivat
+View/Proof Setup	Näytä/Koeasetukset
+View/Rotate Spread	Näytä/Kierrä aukeamaa
+View/Screen Mode	Näytä/Näyttötila
+View/Separations Preview	Näytä/Värierottelun esikatselu
+View/Structure	Näytä/Rakenne
+Violet	Violetti
+Visible	Näkyvä
+W:	L:
+Warichu	Warichu
+Warichu Settings	Warichu-asetukset
+Warichu Size:	Warichu-koko:
+Warning	Varoitus
+Wavy	Aaltoileva
+Web	Verkko
+Web 1024 × 768	Verkko 1024 × 768
+Web 1366 × 768	Verkko 1366 × 768
+Web 1920 × 1080	Verkko 1920 × 1080
+Web Hyperlink	Verkkohyperlinkki
+Website	Verkkosivusto
+Weight	Paksuus
+Weight:	Paksuus:
+Welcome to Pliego	Tervetuloa Pliegoon
+When Scaling	Skaalattaessa
+White Circle	Valkoinen ympyrä
+White Sesame Dot	Valkoinen sesamipiste
+White Triangle	Valkoinen kolmio
+Whole word	Kokonaiset sanat
+Width	Leveys
+Width Only	Vain leveys
+Width only	Vain leveys
+Width:	Leveys:
+Will change	Muuttuu
+Win	Win
+Window	Ikkuna
+Window/Arrange	Ikkuna/Järjestä
+Window/Interactive	Ikkuna/Interaktiivinen
+Window/Interface Color Theme	Ikkuna/Käyttöliittymän väriteema
+Window/Output	Ikkuna/Tuloste
+Window/Panels	Ikkuna/Paneelit
+Window/Type & Tables	Ikkuna/Teksti ja taulukot
+Window/Utilities	Ikkuna/Apuohjelmat
+Wipe	Pyyhkäisy
+With Shortcut	Pikanäppäimellä
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Muuta muotoilu -asetuksella ja tyhjällä Muuta kohteeseen -kentällä löydetty teksti säilyy ja sitä vain muotoillaan
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Etsintämuotoilulla löytyy vain siinä oleva teksti; kun Etsi-kenttä on tyhjä, löytyy kaikki muotoillut teksti
+Word	Sana
+Word Spacing:	Sanaväli:
+Words with at Least:	Sanat, joissa vähintään:
+Words, one per line:	Sanat, yksi riviä kohti:
+Working CMYK	Työ-CMYK
+Workspace	Työtila
+Wrap Around Bounding Box	Kierrä rajauslaatikon ympäri
+Wrap Around Object Shape	Kierrä objektin muodon ympäri
+Wrap Content	Kiedo sisältö
+X Offset:	X-siirtymä:
+X offset	X-siirtymä
+X relative	X suhteellinen
+X:	X:
+Y Offset:	Y-siirtymä:
+Y offset	Y-siirtymä
+Y:	Y:
+Yellow	Keltainen
+Your Recent Items	Viimeisimmät kohteesi
+Zoom In	Lähennä
+Zoom Out	Loitonna
+Zoom To	Zoomaa kohteeseen
+Zoom Tool	Zoomaustyökalu
+[Any Style]	[Mikä tahansa tyyli]
+[Automatic]	[Automaattinen]
+[Basic Paragraph]	[Perusteksti]
+[Basic] (working) ▾	[Perus] (työversio) ▾
+[Black] Overprint	[Musta] Overprint
+[Custom]	[Mukautettu]
+[Default]	[Oletus]
+[No Group]	[Ei ryhmää]
+[No Language]	[Ei kieltä]
+[No Paragraph Style]	[Ei kappaletyyliä]
+[None]	[Ei mitään]
+[None] — choose a colour on the ramp.	[Ei mitään] — valitse väri liukuasteikolta.
+[Same style]	[Sama tyyli]
+a, b, c, d...	a, b, c, d...
+bottom	alhaalla
+center	keskellä
+characters	merkkiä
+chars	merkkiä
+digits	numeroa
+document	asiakirja
+dropcap	pudotusalku
+emSpace	em-väli
+empty shortcut	tyhjä pikanäppäin
+enSpace	en-väli
+error	virhe
+errors	virhettä
+for	varten
+forcedLineBreak	pakotettu rivinvaihto
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — apua, palautetta ja esittelyä
+graphic	grafiikka
+hyphens	tavuviivaa
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	kuvankäsittely
+in a context that is not imported	kontekstissa, jota ei ole tuotu
+interface design and prototyping	käyttöliittymäsuunnittelu ja prototyyppien tekeminen
+items	kohteet
+justify	tasaus
+key sequences are not supported	näppäinsarjoja ei tueta
+layer	taso
+layers	tasoa
+letters	kirjainta
+line	rivi
+line {n}	rivi {n}
+lines	riviä
+lowercase	pienet kirjaimet
+modifier {key} given twice	muokkausnäppäin {key} annettu kahdesti
+more than one command fits	useampi kuin yksi komento sopii
+motion graphics and visual effects	liikegrafiikka ja visuaaliset tehosteet
+no command has this name	mikään komento ei ole tällä nimellä
+not separated	ei erotettu
+numeric keypad key read as main key	numeronäppäimistön näppäin luettiin päänäppäimeksi
+objects	objektit
+only a command of the other kind fits (tool or menu command)	sopii vain toisen tyyppinen komento (työkalu tai valikkokomento)
+page {n}	sivu {n}
+pages	sivut
+photo library and raw development	valokuvakirjasto ja raakakehitys
+press keys	paina näppäimiä
+reading, organizing and protecting PDFs	PDF-tiedostojen lukeminen, järjestäminen ja suojaus
+reserved by the system	järjestelmä on varannut
+selection	valinta
+sentences	lausetta
+stories	jutut
+story	juttu
+tab	sarkain
+taken by a later entry	käytössä myöhemmässä merkinnässä
+taken by {label}	käytössä kohteessa {label}
+text	teksti
+the default printer	oletustulostin
+the scope is unknown	laajuus on tuntematon
+the scope name is not valid	laajuuden nimi ei ole kelvollinen
+the set's shortcuts could not be added	joukon pikanäppäimiä ei voitu lisätä
+the shortcut has no key	pikanäppäimessä ei ole näppäintä
+the shortcut is too long	pikanäppäin on liian pitkä
+the shortcuts could not be removed	pikanäppäimiä ei voitu poistaa
+through	läpi
+top	ylhäällä
+unassigned	määrittämätön
+unknown key {key}	tuntematon näppäin {key}
+unknown modifier {key}	tuntematon muokkausnäppäin {key}
+unsupported modifier {key}	ei tuettu muokkausnäppäin {key}
+unused	käyttämättömät
+up to	enintään
+vector illustration	vektorikuvitus
+video editing, color and sound	videoleikkaus, väri ja ääni
+warnings	varoitukset
+words	sanaa
+x Height	x-korkeus
+{chord} (Default)	{chord} (oletus)
+{chord} (press again for a double press)	{chord} (paina uudelleen kaksoispainallusta varten)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} on järjestelmän varaama
+{chord} was removed from {label}	{chord} poistettiin kohteesta {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	{contributors} avustajaa · {commits} commitia
+{count} characters don't fit	{count} merkkiä ei mahdu
+{count} conflict(s): {names}	{count} ristiriita(a): {names}
+{count} glyphs — click to insert at the text cursor	{count} glyfiä — napsauta lisätäksesi tekstikohdistimen kohtaan
+{count} match(es)	{count} osuma(a)
+{count} replacement(s) made	{count} korvaus(ta) tehty
+{count} shortcuts are reserved by the system and were left out.	{count} pikanäppäintä on järjestelmän varaamia, ja ne jätettiin pois.
+{key}: listed more than once	{key}: mainittu useammin kuin kerran
+{key}: no command has this name	{key}: mikään komento ei ole tällä nimellä
+{key}: part of the entry was dropped	{key}: osa merkinnästä jätettiin pois
+{key}: the scope in “{text}” is unknown	{key}: laajuus kohdassa “{text}” on tuntematon
+{key}: {text} is reserved by the system	{key}: {text} on järjestelmän varaama
+{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” ei ole pikanäppäin ({error})
+{label} (Changed)	{label} (muutettu)
+{label} (cycles)	{label} (kiertää)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, molemmat toimivat)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} säilyttää pikanäppäimensä (täsmää paneelivalikon nimeen)
+{label}: press keys	{label}: paina näppäimiä
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (nyt käyttää: {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (kaksoisnapsauta: värinvalitsin)
+{menu} Menu	{menu}-valikko
+{name} → process	{name} → prosessi
+{name}: import cancelled while a dialog is open; choose the file again	{name}: tuonti peruttu, kun valintaikkuna oli auki; valitse tiedosto uudelleen
+{name}: {count} step(s) done	{name}: {count} vaihetta tehty
+{n} command changed	{n} komento muutettu
+{n} command will change	{n} komento muuttuu
+{n} commands changed	{n} komentoa muutettu
+{n} commands will change	{n} komentoa muuttuu
+{n} entries cut at a limit	{n} merkintää katkaistu rajalla
+{n} entries were ignored: too many commands	{n} merkintää jätettiin huomiotta: liian monta komentoa
+{n} entry cut at a limit	{n} merkintä katkaistu rajalla
+{n} entry was ignored: too many commands	{n} merkintä jätettiin huomiotta: liian monta komentoa
+{n} item could not be read	{n} kohdetta ei voitu lukea
+{n} item not matched	{n} kohde ei täsmännyt
+{n} item without a shortcut	{n} kohde ilman pikanäppäintä
+{n} items could not be read	{n} kohdetta ei voitu lukea
+{n} items not matched	{n} kohdetta ei täsmännyt
+{n} items without a shortcut	{n} kohdetta ilman pikanäppäintä
+{n} key read approximately	{n} näppäin luettiin likimääräisesti
+{n} keys read approximately	{n} näppäintä luettiin likimääräisesti
+{n} saved shortcut could not be used	{n} tallennettua pikanäppäintä ei voitu käyttää
+{n} saved shortcuts could not be used	{n} tallennettua pikanäppäintä ei voitu käyttää
+{n} shortcut also works in another scope	{n} pikanäppäin toimii myös toisessa laajuudessa
+{n} shortcut is assigned more than once	{n} pikanäppäin on määritetty useammin kuin kerran
+{n} shortcuts also work in another scope	{n} pikanäppäintä toimii myös toisessa laajuudessa
+{n} shortcuts are assigned more than once	{n} pikanäppäintä on määritetty useammin kuin kerran
+{pages} Pages in {spreads} Spreads	{pages} sivua {spreads} aukeamassa
+{panel} Panel	{panel}-paneeli
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Lisää
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	“{file}” on jo olemassa. Haluatko korvata sen?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}” on muokattu tässä asettelussa. Päivitys korvaa nämä muokkaukset tiedoston tekstillä.
+“{}” has changes that are not saved. Save them before closing?	“{}” sisältää tallentamattomia muutoksia. Tallennetaanko ne ennen sulkemista?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-napsautus tyhjentää ohitukset
+▲ Modified	▲ Muokattu
+⚠ Missing	⚠ Puuttuu
+⚠ out of date	⚠ vanhentunut
+⚠ {chord} is used by {label}	⚠ {chord} on kohteen {label} käytössä
+Opening {name}…	Avataan {name}…

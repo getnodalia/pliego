@@ -1,0 +1,3041 @@
+# Pliego interface strings (vi): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Đóng \s
+  New file \s	  Tệp mới \s
+  OK \s	  OK \s
+  Open \s	  Mở \s
+  Open sample magazine \s	  Mở tạp chí mẫu \s
+  Save \s	  Lưu \s
+  Update \s	  Cập nhật \s
+ (auto)	 (tự động)
+% of all commits	% của tất cả lần lưu
+(Paragraph Font)	(Phông đoạn)
+(Text Color)	(Màu văn bản)
+(Top Level)	(Cấp cao nhất)
+(any)	(bất kỳ)
+(cycles)	(lặp lại)
+(import)	(nhập)
+(modified)	(đã sửa đổi)
+(no effects)	(không có hiệu ứng)
+(unchanged)	(không đổi)
++ Add Version	+ Thêm phiên bản
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 ký tự gốc
+1 Ruby Character	1 ký tự chú âm
+1 Ruby Character Aki	1 ký tự chú âm + Aki
+1-2-1 (JIS) Rule	Quy tắc 1-2-1 (JIS)
+1-2-1 Aki	1-2-1 Aki
+1/2 Parent Character	1/2 ký tự gốc
+1/2 Ruby Character	1/2 ký tự chú âm
+180°	180°
+90° CCW	90° ngược chiều kim đồng hồ
+90° CW	90° thuận chiều kim đồng hồ
+A PNG or JPEG file; left empty, the first page is the cover.	Tệp PNG hoặc JPEG; để trống thì trang đầu tiên làm bìa.
+A command can have at most {n} shortcuts	Một lệnh có tối đa {n} phím tắt
+A file per layout	Một tệp cho mỗi bố cục
+A set with this name exists	Đã có bộ với tên này
+A, B, C, D...	A, B, C, D...
+About	Giới thiệu
+About Pliego	Giới thiệu Pliego
+Above/Right	Phía trên/Phải
+Absolute Colorimetric	Đo màu tuyệt đối
+Absolute Numbering (instead of Section Numbering)	Đánh số tuyệt đối (thay vì đánh số theo phần)
+Absorb Ideographic Space at Line End	Hấp thụ khoảng trắng ideograph ở cuối dòng
+Accept	Chấp nhận
+Accept All	Chấp nhận tất cả
+Accept All Changes	Chấp nhận tất cả thay đổi
+Accept Change	Chấp nhận thay đổi
+Across the Line:	Qua dòng:
+Action	Hành động
+Activate Document	Kích hoạt tài liệu
+Activate Panel	Kích hoạt bảng
+Actual Size	Kích thước thực
+Add	Thêm
+Add Anchor	Thêm điểm neo
+Add Anchor Point	Thêm điểm neo
+Add Anchor Point Tool	Công cụ thêm điểm neo
+Add CMYK Swatch	Thêm mẫu màu CMYK
+Add Document	Thêm tài liệu
+Add Document…	Thêm tài liệu…
+Add Hyphenation Exception	Thêm ngoại lệ ngắt từ
+Add Item	Thêm mục
+Add Page to Spread	Thêm trang vào khổ trang đôi
+Add Selection	Thêm vùng chọn
+Add Selection to Article	Thêm vùng chọn vào bài viết
+Add Tab	Thêm tab
+Add Unnamed Colors	Thêm màu chưa đặt tên
+Add a shortcut to {label}	Thêm phím tắt cho {label}
+Add an object effect to the selected target	Thêm hiệu ứng đối tượng vào mục tiêu đã chọn
+Add and remove pages as the primary text frame's story grows and shrinks	Thêm và xóa trang khi nội dung khung văn bản chính tăng hoặc giảm
+Add at least one version.	Thêm ít nhất một phiên bản.
+Add the selection	Thêm vùng chọn
+Add to Dictionary	Thêm vào từ điển
+Add to Flex Layout	Thêm vào bố cục linh hoạt
+Add to Previous Spread	Thêm vào khổ trang đôi trước
+Add to Swatches	Thêm vào mẫu màu
+Add to the name	Thêm vào tên
+Added	Đã thêm
+Added Text (highlighted)	Văn bản đã thêm (được tô sáng)
+Added swatch	Đã thêm mẫu màu
+Address:	Địa chỉ:
+Adjust Layout	Điều chỉnh bố cục
+Adjust Layout (objects follow the new page size)	Điều chỉnh bố cục (đối tượng theo kích thước trang mới)
+Adjust Rotation	Điều chỉnh xoay
+Adjust Tsume	Điều chỉnh tsume
+Adjust layout	Điều chỉnh bố cục
+Adjust page elements to document changes	Điều chỉnh phần tử trang theo thay đổi của tài liệu
+Adjustment When Ruby Is Longer Than Parent	Điều chỉnh khi chú âm dài hơn ký tự gốc
+Advance seconds	Thời gian chuyển (giây)
+Advanced	Nâng cao
+Advanced Character Formats	Định dạng ký tự nâng cao
+Advanced Type	Văn bản nâng cao
+Affix in	Gắn vào
+After	Sau
+After First:	Sau số chữ đầu:
+After Page	Sau trang
+Agates	Agate
+Align	Căn chỉnh
+Align Center	Căn giữa
+Align From:	Căn từ:
+Align Left	Căn trái
+Align Left Edge	Căn theo cạnh trái
+Align On:	Căn theo:
+Align Only First Line to Grid	Chỉ căn dòng đầu theo lưới
+Align Right	Căn phải
+Align Stroke:	Căn nét:
+Align To	Căn theo
+Align away from spine	Căn ra xa gáy
+Align bottom edges	Căn các cạnh dưới
+Align center	Căn giữa
+Align horizontal centers	Căn tâm ngang
+Align left	Căn trái
+Align left edges	Căn cạnh trái
+Align right	Căn phải
+Align right edges	Căn cạnh phải
+Align to Baseline Grid	Căn theo lưới đường cơ sở
+Align to Grid:	Căn theo lưới:
+Align to Key Object	Căn theo đối tượng chính
+Align to Margins	Căn theo lề
+Align to Object Centers	Căn theo tâm đối tượng
+Align to Object Edges	Căn theo cạnh đối tượng
+Align to Page	Căn theo trang
+Align to Selection	Căn theo vùng chọn
+Align to Spread	Căn theo khổ trang đôi
+Align to baseline grid	Căn theo lưới đường cơ sở
+Align top edges	Căn các cạnh trên
+Align towards spine	Căn về phía gáy
+Align vertical centers	Căn theo tâm dọc
+Align:	Căn chỉnh:
+Alignment	Căn chỉnh
+Alignment:	Căn chỉnh:
+All	Tất cả
+All Caps	Tất cả chữ hoa
+All Classes	Tất cả các lớp
+All Commands	Mọi lệnh
+All Documents	Tất cả tài liệu
+All Inks	Tất cả mực in
+All Lines in Paragraph	Tất cả các dòng trong đoạn
+All Spots to Process	Tất cả màu đốm sang quy trình
+All layouts in one PDF	Tất cả bố cục trong một PDF
+All pages	Tất cả các trang
+All records	Tất cả bản ghi
+Allow	Cho phép
+Allow Selected Spread to Shuffle	Cho phép xáo trộn khổ trang đôi đã chọn
+Allow Spread to Shuffle	Cho phép xáo trộn khổ trang đôi
+Along the Line:	Dọc theo dòng:
+Alpha Channel	Kênh alpha
+Also used by {label}	Cũng được dùng bởi {label}
+Alt	Alt
+Alt-click clears overrides	Alt-nhấp để xóa ghi đè
+Alternate Layout Options…	Tùy chọn bố cục thay thế…
+Alternate layout	Bố cục thay thế
+Alternating Row Fills	Tô màu hàng xen kẽ
+Anchor	Neo
+Anchor Point(s)	Điểm neo
+Anchored Object	Đối tượng neo
+Anchored Object Options	Tùy chọn đối tượng neo
+Anchored Object Options…	Tùy chọn đối tượng neo…
+Anchored Objects	Đối tượng neo
+Angle	Góc
+Angle:	Góc:
+Any Previous Level	Mọi cấp trước
+Anywhere	Bất kỳ đâu
+Appearance	Diện mạo
+Appearance of Black	Diện mạo màu đen
+Application	Ứng dụng
+Applies to fill	Áp dụng cho phần tô
+Applies to text	Áp dụng cho văn bản
+Apply	Áp dụng
+Apply "{name}", Clear Overrides	Áp dụng "{name}", xóa ghi đè
+Apply Attributes (Eyedropper	Áp dụng thuộc tính (ống hút
+Apply Attributes (Eyedropper)	Áp dụng thuộc tính (ống hút)
+Apply Bullets	Áp dụng ký hiệu đầu dòng
+Apply Cell Style	Áp dụng kiểu ô
+Apply Character Style	Áp dụng kiểu ký tự
+Apply Color	Áp dụng màu
+Apply Color (,)	Áp dụng màu (,)
+Apply Condition	Áp dụng điều kiện
+Apply Gradient	Áp dụng chuyển màu
+Apply Gradient (.)	Áp dụng chuyển màu (.)
+Apply None	Áp dụng không có
+Apply None (/)	Áp dụng không có (/)
+Apply Normal	Áp dụng bình thường
+Apply Numbering & Section Options	Áp dụng tùy chọn đánh số và phần
+Apply Numbers	Áp dụng đánh số
+Apply Object Style	Áp dụng kiểu đối tượng
+Apply Paragraph Style	Áp dụng kiểu đoạn văn
+Apply Parent	Áp dụng gốc
+Apply Parent to Pages	Áp dụng gốc cho các trang
+Apply Parent to Pages…	Áp dụng gốc cho các trang…
+Apply Style to Selection	Áp dụng kiểu cho vùng chọn
+Apply Style:	Áp dụng kiểu:
+Apply Subscript	Áp dụng chỉ số dưới
+Apply Superscript	Áp dụng chỉ số trên
+Apply Table Style	Áp dụng kiểu bảng
+Apply Text Attributes (Eyedropper)	Áp dụng thuộc tính văn bản (ống hút)
+Apply To:	Áp dụng cho:
+Apply the changes; objects follow the new page size and margins	Áp dụng thay đổi; đối tượng sẽ theo kích thước trang và lề mới
+Apply to All Spreads	Áp dụng cho tất cả khổ trang đôi
+Apply to Stroke	Áp dụng cho nét
+Apply to:	Áp dụng cho:
+Approximated	Gần đúng
+Arabic	Tiếng Ả Rập
+Arrange	Sắp xếp
+Arrangement	Sắp xếp
+Art	Tác phẩm
+Article Options	Tùy chọn bài viết
+Articles	Bài viết
+Artifact	Artifact
+Ascent	Chiều cao trên
+Asset	Tài nguyên
+Assets	Tài nguyên
+Assign	Gán
+Assign to Selected	Gán cho mục đã chọn
+Assign {chord} to {label}	Gán {chord} cho {label}
+At End of Document	Ở cuối tài liệu
+At Least	Ít nhất
+At Start of Document	Ở đầu tài liệu
+At Start/End of Paragraph	Ở đầu/cuối đoạn
+At end	Ở cuối
+At least 1 s	Ít nhất 1 giây
+At least 2 s	Ít nhất 2 giây
+At least 3 s	Ít nhất 3 giây
+At least 5 s	Ít nhất 5 giây
+Attributes	Thuộc tính
+Attrs	Thuộc tính
+Author	Tác giả
+Auto	Tự động
+Auto Align at Line Start/End	Tự căn ở đầu/cuối dòng
+Auto Rename	Tự động đổi tên
+Auto Size	Tự động đổi kích thước
+Auto Tate-Chu-Yoko	Tate-chu-yoko tự động
+Auto Tate-chu-yoko Settings	Cài đặt tate-chu-yoko tự động
+Auto fit	Tự vừa
+Auto size	Tự động kích thước
+Auto size reference	Tham chiếu kích thước tự động
+Auto-Collapse Iconic Panels	Tự động thu gọn bảng dạng biểu tượng
+Auto-Fit	Tự động vừa
+Auto-Size	Tự động đổi kích thước
+Auto-Sizing	Tự động đổi kích thước
+Autocorrect	Tự động sửa
+Automatic Chapter Numbering	Đánh số chương tự động
+Automatic Page Numbering	Đánh số trang tự động
+Axis	Trục
+Back	Quay lại
+Balance Columns	Cân bằng cột
+Balance Ragged Lines	Cân bằng các dòng so le
+Bands	Dải
+Bar	Thanh
+Barbed	Có gai
+Base Color:	Màu nền:
+Based On	Dựa trên
+Based On:	Dựa trên:
+Based on Paragraph Style Export Tags	Dựa trên thẻ xuất kiểu đoạn
+Based on Parent:	Dựa trên gốc:
+Based on:	Dựa trên:
+Baseline	Đường cơ sở
+Baseline Grid	Lưới đường cơ sở
+Baseline Options	Tùy chọn đường cơ sở
+Baseline Shift	Dịch chuyển đường cơ sở
+Baseline Shift:	Dịch chuyển đường cơ sở:
+Basic Blending	Pha trộn cơ bản
+Basic Character Formats	Định dạng ký tự cơ bản
+Basic Feather	Làm mờ cơ bản
+Before	Trước
+Before Last:	Trước số chữ cuối:
+Before Page	Trước trang
+Below/Left	Phía dưới/Trái
+Better Spacing	Khoảng cách tốt hơn
+Between Entry and Number:	Giữa mục và số:
+Between syllables (not only at spaces)	Giữa các âm tiết (không chỉ tại khoảng trắng)
+Bevel	Vát
+Bevel and Emboss	Vát cạnh và nổi
+Beveled Rectangle	Hình chữ nhật vát cạnh
+Binary assets added	Đã thêm tài nguyên nhị phân
+Binary assets removed	Đã xóa tài nguyên nhị phân
+Bind to frame	Gắn vào khung
+Binding	Gáy
+Binding:	Gáy:
+Black	Đen
+Black Circle	Vòng tròn đen
+Black Triangle	Tam giác đen
+Blank Document Presets	Cài sẵn tài liệu trống
+Bleed	Vùng tràn in
+Bleed Marks	Dấu vùng tràn in
+Bleed and Slug	Vùng tràn in và lề đáy
+Bleed, no marks	Vùng tràn in, không có dấu
+Bleed:	Vùng chảy màu:
+Blending	Pha trộn
+Blinds	Rèm
+Blue	Xanh dương
+Body Rows	Hàng nội dung
+Bold	Đậm
+Book	Sách
+Book Name:	Tên sách:
+Bookmarks	Dấu trang
+Bookmarks panel	Bảng dấu trang
+Border	Viền
+Both	Cả hai
+Both Sides	Cả hai bên
+Both pages of the parent spread	Cả hai trang của khổ trang đôi gốc
+Both pages of the spread	Cả hai trang của khổ trang đôi
+Bottom	Dưới
+Bottom Edge:	Cạnh dưới:
+Bottom Inset	Lề trong dưới
+Bottom Left Corner	Góc dưới bên trái
+Bottom Left:	Dưới cùng bên trái:
+Bottom Right Corner	Góc dưới bên phải
+Bottom Right:	Dưới cùng bên phải:
+Bottom:	Dưới:
+Bounding Box (All Layers)	Hộp bao (tất cả layer)
+Bounding Box (Visible Layers Only)	Hộp bao (chỉ layer hiển thị)
+Box	Hộp
+Break Link to Style	Ngắt liên kết với kiểu
+Break Thread	Ngắt luồng
+Bring Forward	Đưa lên trước
+Bring to Front	Đưa lên trước
+Brown	Nâu
+Built-in sets cannot be changed	Không thể thay đổi bộ có sẵn
+Bullet Character	Ký tự ký hiệu đầu dòng
+Bullet Character:	Ký tự đầu dòng:
+Bulleted & Numbered Lists	Danh sách ký hiệu và đánh số
+Bulleted List	Danh sách ký hiệu
+Bulleted and Numbered Lists	Danh sách ký hiệu và đánh số
+Bullets	Dấu đầu dòng
+Bullets and Numbering	Dấu đầu dòng và đánh số
+Bullets and Numbering…	Dấu đầu dòng và đánh số…
+Bullseye	Hình bia
+Bundled	Đi kèm
+Bunri-Kinshi	Bunri-Kinshi
+Business Card	Danh thiếp
+Butt	Đầu vuông
+Buttons	Nút
+Buttons act in interactive PDF export.	Nút hoạt động khi xuất PDF tương tác.
+Buttons and Forms	Nút và biểu mẫu
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Không mở được tệp
+Can't Place the File	Không đặt được tệp
+Cancel	Hủy
+Cancel Import	Hủy nhập
+Cancel Preview	Hủy xem trước
+Cancel the new shortcut	Hủy phím tắt mới
+Cancelled: the document the dialog was for has closed	Đã hủy: tài liệu của hộp thoại này đã đóng
+Cannot be edited	Không thể chỉnh sửa
+Cap Height	Chiều cao chữ hoa
+Cap:	Đầu nét:
+Caps Lock	Caps Lock
+Captions	Chú thích hình
+Capture	Chụp
+Case	Kiểu chữ
+Case sensitive	Phân biệt chữ hoa/thường
+Case:	Kiểu chữ:
+Cell Fill	Tô ô
+Cell Number:	Số ô:
+Cell Options	Tùy chọn ô
+Cell Stroke	Nét ô
+Cell Style	Kiểu ô
+Cell Style Options…	Tùy chọn kiểu ô…
+Cell Text	Văn bản ô
+Cell Type	Loại ô
+Cell edges	Cạnh ô
+Center	Giữa
+Center Content	Căn giữa nội dung
+Center in frame	Căn giữa trong khung
+Centered	Căn giữa
+Centered tab	Tab căn giữa
+Centimeters	Xentimét
+Change	Thay đổi
+Change All	Thay đổi tất cả
+Change All (Object	Thay đổi tất cả (đối tượng
+Change All (Object)	Thay đổi tất cả (đối tượng)
+Change Case	Đổi kiểu chữ hoa/thường
+Change Format Settings	Cài đặt định dạng thay đổi
+Change Format:	Định dạng thay đổi:
+Change Panel Layout	Đổi bố cục bảng
+Change Tab	Đổi tab
+Change To	Thay bằng
+Change fill to:	Đổi phần tô thành:
+Change to:	Thay bằng:
+Change/Find	Thay đổi/Tìm
+Changed	Đã đổi
+Changes	Các thay đổi
+Character	Ký tự
+Character Color	Màu ký tự
+Character Formatting	Định dạng ký tự
+Character Formatting Controls	Điều khiển định dạng ký tự
+Character Settings	Cài đặt ký tự
+Character Style	Kiểu ký tự
+Character Style Options	Tùy chọn kiểu ký tự
+Character Style Options…	Tùy chọn kiểu ký tự…
+Character Style:	Kiểu ký tự:
+Character Styles	Kiểu ký tự
+Character Styles panel	Bảng kiểu ký tự
+Character:	Ký tự:
+Characters	Ký tự
+Characters After Break:	Ký tự sau ngắt:
+Characters Before Break:	Ký tự trước ngắt:
+Characters:	Ký tự:
+Check Box	Hộp kiểm
+Check Spelling	Kiểm tra chính tả
+Check Spelling…	Kiểm tra chính tả…
+Check for Updates…	Kiểm tra cập nhật…
+Checked by default	Được chọn mặc định
+Chinese	Tiếng Trung
+Chinese: Simplified	Tiếng Trung: Giản thể
+Chinese: Traditional	Tiếng Trung: Phồn thể
+Choices	Lựa chọn
+Choke:	Thu hẹp:
+Choose Image…	Chọn hình ảnh…
+Choose a command…	Chọn một lệnh…
+Choose a link.	Chọn một liên kết.
+Choose at least one layout.	Chọn ít nhất một bố cục.
+Choose…	Chọn…
+Ciceros	Cicero
+Circle	Tròn
+Circle - Solid	Tròn - Đặc
+Class:	Lớp:
+Clear	Xóa
+Clear All	Xóa tất cả
+Clear All Tabs	Xóa tất cả tab
+Clear Conveyor	Xóa băng chuyền
+Clear Frame Fitting Options	Xóa tùy chọn vừa khung
+Clear Object Style Overrides	Xóa ghi đè kiểu đối tượng
+Clear Recent Files	Xóa tệp gần đây
+Clear Rotation	Xóa xoay
+Clear Transformations	Xóa biến đổi
+Clear overrides	Xóa ghi đè
+Clear specified attributes	Xóa thuộc tính đã chỉ định
+Click a key to see its shortcuts	Nhấp một phím để xem các phím tắt của nó
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Nhấp một đường để bao gồm hoặc loại trừ. Nhấp đúp chọn tất cả đường ngoài hoặc đường trong; nhấp ba lần để chọn hoặc bỏ chọn tất cả.
+Click to pin the object relative to the page edge.	Nhấp để ghim đối tượng theo mép trang.
+Clip to Frame	Cắt theo khung
+Clipping Path	Đường dẫn cắt
+Clipping Path Options…	Tùy chọn đường dẫn cắt…
+Clipping Path…	Đường dẫn cắt…
+Close	Đóng
+Close Book	Đóng sách
+Close Library	Đóng thư viện
+Close Other Panels in Group	Đóng các bảng khác trong nhóm
+Close Panel	Đóng bảng
+Close Path	Đóng đường dẫn
+Close Tab Group	Đóng nhóm tab
+Close Window	Đóng cửa sổ
+Close panel window	Đóng cửa sổ bảng
+Closed Path	Đường dẫn đóng
+Col ←	Cột ←
+Col →	Cột →
+Collapse to Icons	Thu gọn thành biểu tượng
+Collect	Gom
+Collect objects with the Content Collector (B); place them with the Content Placer.	Thu thập đối tượng bằng Bộ thu nội dung (B); đặt chúng bằng Bộ đặt nội dung.
+Color	Màu
+Color Blindness – Deuteranopia	Mù màu – Deuteranopia
+Color Blindness – Protanopia	Mù màu – Protanopia
+Color Group Options	Tùy chọn nhóm màu
+Color Group Options…	Tùy chọn nhóm màu…
+Color Mode	Chế độ màu
+Color Mode:	Chế độ màu:
+Color Picker	Bộ chọn màu
+Color Settings	Cài đặt màu
+Color Settings…	Cài đặt màu…
+Color Theme	Chủ đề màu
+Color Theme Tool	Công cụ chủ đề màu
+Color Theme:	Chủ đề màu:
+Color Theme…	Chủ đề màu…
+Color Type	Loại màu
+Color Type:	Loại màu:
+Color font	Phông màu
+Color spectrum	Dải màu
+Color:	Màu:
+Colors and Inks	Màu và mực in
+Colors and Inks: {process} process, {spot} spot	Màu và mực in: {process} quy trình, {spot} màu đốm
+Colour	Màu
+Colour Picker	Bộ chọn màu
+Column	Cột
+Column Break	Ngắt cột
+Column Gutter	Khe giữa cột
+Column Rules	Đường kẻ cột
+Column Separator	Ký tự phân cột
+Column Width	Độ rộng cột
+Column gutter	Khe giữa cột
+Column spacing	Khoảng cách cột
+Column width	Độ rộng cột
+Columns	Cột
+Columns first	Cột trước
+Columns kind	Loại cột
+Columns:	Cột:
+Comb	Lược
+Combo Box	Hộp tổ hợp
+Comma	Dấu phẩy
+Command	Lệnh
+Command for {item}	Lệnh cho {item}
+Commands	Lệnh
+Commercial Printing	In thương mại
+Commit Preview	Áp dụng xem trước
+Commits	Commit
+Community	Cộng đồng
+Community & Project Links	Liên kết cộng đồng và dự án
+Company	Công ty
+Company:	Công ty:
+Composer	Bộ dàn trang
+Composer:	Bộ dàn trang:
+Composition	Dàn trang
+Compress Images	Nén hình ảnh
+Compress images	Nén hình ảnh
+Compression	Nén
+Condition Options…	Tùy chọn điều kiện…
+Conditional Text	Văn bản có điều kiện
+Conditions	Điều kiện
+Conflicts	Xung đột
+Constrain proportions	Giữ tỷ lệ
+Constrain proportions for width and height	Giữ tỷ lệ chiều rộng và chiều cao
+Contact:	Liên hệ:
+Container	Vùng chứa
+Content	Nội dung
+Content Collector Tool	Công cụ thu nội dung
+Content Fitting	Vừa nội dung
+Content Placer Tool	Công cụ đặt nội dung
+Content:	Nội dung:
+Context:	Ngữ cảnh:
+Contextual Alternates	Dạng thay thế theo ngữ cảnh
+Contextual Task Bar	Thanh tác vụ theo ngữ cảnh
+Continue	Tiếp tục
+Continue Numbering	Tiếp tục đánh số
+Continue across stories	Tiếp tục qua các nội dung
+Continue from Previous Number	Tiếp tục từ số trước
+Contributors	Người đóng góp
+Control	Điều khiển
+Controlled by Parent	Được kiểm soát bởi gốc
+Convert Bullets and Numbering to Text	Chuyển ký hiệu và đánh số thành văn bản
+Convert Cell Type	Chuyển loại ô
+Convert Cell to Graphic Cell	Chuyển ô thành ô hình ảnh
+Convert Cell to Graphic Cell…	Chuyển ô thành ô hình ảnh…
+Convert Cell to Text Cell	Chuyển ô thành ô văn bản
+Convert Color	Chuyển đổi màu
+Convert Direction Point	Chuyển đổi điểm hướng
+Convert Direction Point Tool	Công cụ chuyển đổi điểm hướng
+Convert Note to Text	Chuyển ghi chú thành văn bản
+Convert Point	Chuyển đổi điểm
+Convert Point:	Chuyển đổi điểm:
+Convert Points	Chuyển đổi điểm
+Convert Rows	Chuyển đổi hàng
+Convert Selection to Multi-State Object	Chuyển vùng chọn thành đối tượng nhiều trạng thái
+Convert Shape	Chuyển đổi hình
+Convert Shape:	Chuyển đổi hình:
+Convert Table to Text	Chuyển bảng thành văn bản
+Convert Table to Text…	Chuyển bảng thành văn bản…
+Convert Text to Table	Chuyển văn bản thành bảng
+Convert Text to Table…	Chuyển văn bản thành bảng…
+Convert Variable to Text	Chuyển biến thành văn bản
+Convert to Button	Chuyển thành nút
+Convert to Flex Layout	Chuyển thành bố cục linh hoạt
+Convert to Form Field	Chuyển thành trường biểu mẫu
+Convert to Liquid Guide	Chuyển thành đường hướng dẫn linh hoạt
+Convert to Note	Chuyển thành ghi chú
+Convert to Object	Chuyển thành đối tượng
+Convert to Text	Chuyển thành văn bản
+Conveyor	Băng chuyền
+Copies	Bản sao
+Copies:	Bản sao:
+Copy	Sao chép
+Copy Link(s	Sao chép liên kết(s
+Copy Link(s) To…	Sao chép liên kết đến…
+Copy Report	Sao chép báo cáo
+Copyright Symbol	Ký hiệu bản quyền
+Corner	Góc
+Corner Options	Tùy chọn góc
+Corner Options…	Tùy chọn góc…
+Corner Shape	Hình dạng góc
+Corner Size	Kích thước góc
+Corner Size and Shape	Kích thước và hình dạng góc
+Corner Size and Shape:	Kích thước và hình dạng góc:
+Corners	Góc
+Corners:	Góc:
+Couldn't write recovery data: {error}	Không thể ghi dữ liệu khôi phục: {error}
+Count	Đếm
+Count:	Số lượng:
+Cover	Phủ
+Cover Image:	Ảnh bìa:
+Cover image	Ảnh bìa
+Create	Tạo
+Create Alternate Layout	Tạo bố cục thay thế
+Create Alternate Layout…	Tạo bố cục thay thế…
+Create Flex Layout	Tạo bố cục linh hoạt
+Create Frame	Tạo khung
+Create Guides	Tạo đường hướng dẫn
+Create Guides…	Tạo đường hướng dẫn…
+Create Line	Tạo đường thẳng
+Create Links When Placing Text Files	Tạo liên kết khi đặt tệp văn bản
+Create Merged Document…	Tạo tài liệu gộp…
+Create New Layer	Tạo lớp mới
+Create New Style from Selection	Tạo kiểu mới từ vùng chọn
+Create Outlines	Tạo đường bao
+Create PDF Bookmarks	Tạo dấu trang PDF
+Create Path	Tạo đường dẫn
+Create Printing Instructions	Tạo hướng dẫn in
+Create Table	Tạo bảng
+Create Table…	Tạo bảng…
+Create as a grid	Tạo dạng lưới
+Create new page	Tạo trang mới
+Create new style	Tạo kiểu mới
+Crop	Cắt xén
+Crop Amount	Lượng cắt xén
+Crop Marks	Dấu cắt xén
+Crop to:	Cắt xén thành:
+Cross-Reference Format	Định dạng tham chiếu chéo
+Cross-Reference Formats	Định dạng tham chiếu chéo
+Cross-References	Tham chiếu chéo
+Ctrl	Ctrl
+Current Page Number	Số trang hiện tại
+Current shortcuts	Phím tắt hiện tại
+Current shortcuts:	Phím tắt hiện tại:
+Currently Rendered With	Hiện đang hiển thị với
+Currently assigned to:	Hiện đang gán cho:
+Cursor Key:	Phím con trỏ:
+Curved	Cong
+Custom	Tùy chỉnh
+Custom Page Size…	Kích thước trang tùy chỉnh…
+Custom Tracking/Kerning	Giãn chữ/kerning tùy chỉnh
+Cut	Cắt
+Cyan	Cyan
+Czech	Tiếng Séc
+Danish	Tiếng Đan Mạch
+Dark	Tối
+Dark Green	Xanh lá đậm
+Dashed	Nét đứt
+Data Fields	Trường dữ liệu
+Data Merge	Gộp dữ liệu
+Data Merge Fields	Trường gộp dữ liệu
+Data Merge Options	Tùy chọn gộp dữ liệu
+Decorative	Trang trí
+Decrease Point Size	Giảm cỡ chữ
+Default	Mặc định
+Default Figure Style	Kiểu chữ số mặc định
+Default Fill and Stroke	Tô và nét mặc định
+Default Fill and Stroke (D)	Tô và nét mặc định (D)
+Default Rules	Quy tắc mặc định
+Default View:	Chế độ xem mặc định:
+Default: {chord}	Mặc định: {chord}
+Define Cross-Reference Format	Định nghĩa định dạng tham chiếu chéo
+Define Cross-Reference Format…	Định nghĩa định dạng tham chiếu chéo…
+Define Lists	Định nghĩa danh sách
+Define Lists…	Định nghĩa danh sách…
+Define Text Variable	Định nghĩa biến văn bản
+Define Text Variable…	Định nghĩa biến văn bản…
+Definition	Định nghĩa
+Delete	Xóa
+Delete All Guides on Spread	Xóa tất cả đường hướng dẫn trên khổ trang đôi
+Delete Alternate Layout	Xóa bố cục thay thế
+Delete Anchor Point	Xóa điểm neo
+Delete Anchor Point Tool	Công cụ xóa điểm neo
+Delete Article	Xóa bài viết
+Delete Bookmark	Xóa dấu trang
+Delete Character Style	Xóa kiểu ký tự
+Delete Character Style…	Xóa kiểu ký tự…
+Delete Column	Xóa cột
+Delete Condition	Xóa điều kiện
+Delete DTD	Xóa DTD
+Delete Document Preset	Xóa cài sẵn tài liệu
+Delete Endnote	Xóa chú thích cuối tài liệu
+Delete Export Preset	Xóa cài sẵn xuất
+Delete Footnote	Xóa chú thích cuối trang
+Delete Guide	Xóa đường căn
+Delete Hyperlink	Xóa siêu liên kết
+Delete Item	Xóa mục
+Delete Layer	Xóa layer
+Delete List	Xóa danh sách
+Delete Note	Xóa ghi chú
+Delete Page	Xóa trang
+Delete Pages	Xóa trang
+Delete Paragraph Style	Xóa kiểu đoạn văn
+Delete Paragraph Style…	Xóa kiểu đoạn…
+Delete Parent	Xóa gốc
+Delete Point(s)	Xóa điểm
+Delete Points	Xóa điểm
+Delete Preset	Xóa thiết lập sẵn
+Delete Row	Xóa hàng
+Delete Spread	Xóa khổ trang đôi
+Delete Stroke Style	Xóa kiểu nét
+Delete Surrounding Text	Xóa văn bản xung quanh
+Delete Swatch	Xóa mẫu màu
+Delete Tab	Xóa tab
+Delete Table	Xóa bảng
+Delete Tag	Xóa thẻ
+Delete Text	Xóa văn bản
+Delete Text Variable	Xóa biến văn bản
+Delete Type from Path	Xóa văn bản khỏi đường dẫn
+Delete Unused Layers	Xóa các layer không dùng
+Delete Workspace	Xóa không gian làm việc
+Delete Workspace…	Xóa không gian làm việc…
+Delete selected pages	Xóa các trang đã chọn
+Delete the character style "{name}"?	Xóa kiểu ký tự "{name}"?
+Delete the paragraph style "{name}"?	Xóa kiểu đoạn "{name}"?
+Delete the set “{set}”?	Xóa bộ “{set}”?
+Deleted	Đã xóa
+Depth:	Độ sâu:
+Descent	Chiều sâu dưới
+Deselect All	Bỏ chọn tất cả
+Deselect Guides	Bỏ chọn đường hướng dẫn
+Desired	Mong muốn
+Desktop Printing	In để bàn
+Detach All Objects from Parent	Tách tất cả đối tượng khỏi gốc
+Detail pane size	Kích thước khung chi tiết
+Detect Edges	Phát hiện cạnh
+Dialog	Hộp thoại
+Dictionary	Từ điển
+Differs from this document	Khác với tài liệu này
+Diffused	Khuếch tán
+Digital Publishing	Xuất bản số
+Digits	Chữ số
+Digits:	Chữ số:
+Dimensions Include Stroke Weight	Kích thước bao gồm độ dày nét
+Dir	Hướng
+Direct Selection Tool	Công cụ Chọn trực tiếp
+Direction	Hướng
+Directional Feather	Làm mờ theo hướng
+Discretionary Hyphen	Gạch nối tùy chọn
+Discretionary Ligatures	Ligature tùy chọn
+Dismiss	Bỏ qua
+Display All Blacks Accurately	Hiển thị tất cả màu đen chính xác
+Display All Blacks as Rich Black	Hiển thị tất cả màu đen là đen phong phú
+Display Border if Paragraph Splits Across Frames/Columns	Hiện viền nếu đoạn tách qua các khung/cột
+Display Performance	Hiệu năng hiển thị
+Display name	Tên hiển thị
+Dissolve	Hòa tan
+Distance	Khoảng cách
+Distance from Parent:	Khoảng cách từ gốc:
+Distance:	Khoảng cách:
+Distribute	Phân bố
+Distribute Columns Evenly	Chia đều các cột
+Distribute Rows Evenly	Chia đều các hàng
+Distribute ↔	Phân bố ↔
+Distribute ↕	Phân bố ↕
+Do Not Align to Baseline Grid	Không căn theo lưới đường cơ sở
+Do not Print or Export	Không in hoặc xuất
+Dock Panel	Gắn bảng
+Dock panel	Gắn bảng
+Document	Tài liệu
+Document CMYK	CMYK tài liệu
+Document Chapter Numbering	Đánh số chương tài liệu
+Document Endnote Options	Tùy chọn chú thích cuối tài liệu
+Document Endnote Options…	Tùy chọn chú thích cuối tài liệu…
+Document Footnote Options	Tùy chọn chú thích cuối trang của tài liệu
+Document Footnote Options...	Tùy chọn chú thích cuối trang của tài liệu...
+Document Footnote Options…	Tùy chọn chú thích cuối trang của tài liệu…
+Document Grid	Lưới tài liệu
+Document Name	Tên tài liệu
+Document Preferences	Tùy chọn tài liệu
+Document Presets	Cài sẵn tài liệu
+Document RGB	RGB tài liệu
+Document Recovery Data	Dữ liệu khôi phục tài liệu
+Document Setup	Thiết lập tài liệu
+Document Setup…	Thiết lập tài liệu…
+Document…	Tài liệu…
+Don't Save	Không lưu
+Don't show again	Không hiện lại
+Done	Xong
+Dotted	Nét chấm
+Double Circle	Hai vòng tròn
+Double Column	Hai cột
+Double Left Quotation Marks	Dấu ngoặc kép trái đôi
+Double Right Quotation Marks	Dấu ngoặc kép phải đôi
+Drag Rows or Columns	Kéo hàng hoặc cột
+Draw Missing Glyphs from Fallback Fonts	Vẽ ký tự thiếu từ phông dự phòng
+Drop Cap Number of Lines	Số dòng của chữ lớn đầu đoạn
+Drop Cap One or More Characters	Chữ lớn đầu đoạn gồm một hoặc nhiều ký tự
+Drop Caps	Chữ lớn đầu đoạn
+Drop Caps and Nested Styles	Chữ lớn đầu đoạn và kiểu lồng
+Drop Caps and Nested Styles…	Chữ lớn đầu đoạn và kiểu lồng…
+Drop Chars	Ký tự chữ lớn
+Drop Lines	Dòng chữ lớn
+Drop Shadow	Đổ bóng
+Drop a Pliego, IDML or PDF file anywhere to open it.	Thả tệp Pliego, IDML hoặc PDF vào bất kỳ đâu để mở.
+Dry run	Chạy thử
+Duplicate	Nhân bản
+Duplicate Alternate Layout	Nhân đôi bố cục thay thế
+Duplicate Parent Spread	Nhân đôi khổ trang đôi gốc
+Duplicate Spread	Nhân đôi khổ trang đôi
+Duplicate Spread at End of Document	Nhân đôi khổ trang đôi ở cuối tài liệu
+Duplicate version	Nhân đôi phiên bản
+Dutch: 2005 Reform	Tiếng Hà Lan: Cải cách 2005
+Dynamic Spelling	Kiểm tra chính tả động
+EPUB Export Options	Tùy chọn xuất EPUB
+EPUB Split Document	Tách tài liệu EPUB
+EPUB and HTML	EPUB và HTML
+Edge	Cạnh
+Edit	Chỉnh sửa
+Edit "{name}"…	Chỉnh sửa "{name}"…
+Edit Endnote	Chỉnh sửa chú thích cuối tài liệu
+Edit Note	Chỉnh sửa ghi chú
+Edit Page	Chỉnh sửa trang
+Edit Parents	Chỉnh sửa gốc
+Edit Story	Chỉnh sửa nội dung
+Edit in Story Editor	Chỉnh sửa trong trình soạn nội dung
+Edit page size	Chỉnh sửa kích thước trang
+Edit the gradient's stops in the Gradient panel.	Chỉnh sửa điểm dừng của chuyển màu trong bảng Chuyển màu.
+Edit/Interface Language	Chỉnh sửa/Ngôn ngữ giao diện
+Edit/Spelling	Chỉnh sửa/Chính tả
+Edit/Transparency Blend Space	Chỉnh sửa/Không gian pha trộn trong suốt
+Edit/Transparency Flattener Presets	Chỉnh sửa/Cài sẵn bộ làm phẳng trong suốt
+Editorial	Biên tập
+Effects	Hiệu ứng
+Effects: Drop Shadow	Hiệu ứng: Bóng đổ
+Effects…	Hiệu ứng…
+Ellipse	Hình elip
+Ellipse Frame Tool	Công cụ khung elip
+Ellipse Tool	Công cụ Hình elip
+Ellipsis	Dấu ba chấm
+Em Box Bottom	Đáy hộp em
+Em Box Bottom/Left	Dưới/trái ô em
+Em Box Center	Tâm ô em
+Em Box Center (Down)	Tâm hộp em (xuống)
+Em Box Height	Chiều cao hộp em
+Em Box Top	Đỉnh hộp em
+Em Box Top/Right	Trên/phải ô em
+Em Dash	Gạch ngang dài
+Em Space	Khoảng trắng em
+Email	Email
+Email Address:	Địa chỉ email:
+Email:	Email:
+Embed	Nhúng
+Embed Link	Nhúng liên kết
+Embed fonts	Nhúng phông
+Embedded	Đã nhúng
+Embedded images: {embedded}	Hình ảnh nhúng: {embedded}
+En Dash	Gạch ngang ngắn
+En Space	Khoảng trắng en
+Enable Autocorrect	Bật tự động sửa
+Enable Dynamic Spelling (underline misspelled words)	Bật kiểm tra chính tả động (gạch chân từ sai chính tả)
+End	Kết thúc
+End Opacity:	Độ mờ cuối:
+End:	Kết thúc:
+Endnotes	Chú thích cuối tài liệu
+English: Canadian	Tiếng Anh: Canada
+English: UK	Tiếng Anh: Anh
+English: USA	Tiếng Anh: Mỹ
+Entire Pasteboard	Toàn bộ bàn làm việc
+Entire Publication	Toàn bộ ấn phẩm
+Entry Style:	Kiểu mục:
+Equal Aki	Aki bằng nhau
+Equal fixed heights for the selected rows; cell text may become overset.	Chiều cao cố định bằng nhau cho các hàng đã chọn; văn bản ô có thể bị tràn.
+Erase	Tẩy
+Erase Tool	Công cụ tẩy
+Esperanto	Tiếng Quốc tế ngữ
+Essentials	Cơ bản
+Essentials Classic	Essentials Classic
+Even Page Break	Ngắt trang chẵn
+Exactly	Chính xác
+Exclude Overlap	Loại bỏ phần chồng lấn
+Expand	Mở rộng
+Expand Panels	Mở rộng bảng
+Export	Xuất
+Export Book to PDF…	Xuất sách sang PDF…
+Export EPUB	Xuất EPUB
+Export EPUB (Fixed Layout	Xuất EPUB (bố cục cố định
+Export EPUB (Fixed Layout)	Xuất EPUB (bố cục cố định)
+Export EPUB (Fixed Layout)…	Xuất EPUB (bố cục cố định)…
+Export EPUB (Reflowable	Xuất EPUB (bố cục linh hoạt
+Export EPUB (Reflowable)	Xuất EPUB (bố cục linh hoạt)
+Export EPUB (Reflowable)…	Xuất EPUB (bố cục linh hoạt)…
+Export EPUB…	Xuất EPUB…
+Export HTML	Xuất HTML
+Export HTML…	Xuất HTML…
+Export IDML	Xuất IDML
+Export IDML…	Xuất IDML…
+Export Layouts and Versions	Xuất bố cục và phiên bản
+Export Layouts and Versions…	Xuất bố cục và phiên bản…
+Export Layout…	Xuất bố cục…
+Export PDF	Xuất PDF
+Export PDF (Interactive)	Xuất PDF (tương tác)
+Export PDF (Interactive)…	Xuất PDF (tương tác)…
+Export PDF…	Xuất PDF…
+Export Page as PNG	Xuất trang dưới dạng PNG
+Export Page as PNG…	Xuất trang thành PNG…
+Export PowerPoint…	Xuất PowerPoint…
+Export Presets	Cài sẵn xuất
+Export Selection as Snippet	Xuất vùng chọn thành đoạn trích
+Export Tagging	Xuất thẻ
+Export Text	Xuất văn bản
+Export Text…	Xuất văn bản…
+Export XML	Xuất XML
+Export XML…	Xuất XML…
+Export a PDF, IDML or package to share — no cloud account needed.	Xuất PDF, IDML hoặc gói để chia sẻ — không cần tài khoản đám mây.
+Export to Folder	Xuất ra thư mục
+Exported {n} files	Đã xuất {n} tệp
+Export…	Xuất…
+Extend Text Selection	Mở rộng vùng chọn văn bản
+Extension	Phần kéo dài
+Extra Large	Rất lớn
+Extra Small	Rất nhỏ
+Extract Color Theme	Trích xuất chủ đề màu
+Extras	Thành phần phụ
+Eyedropper Tool	Công cụ Ống hút màu
+Eyedropper: drag it onto the page	Ống hút màu: kéo lên trang
+Facing Pages	Trang đối diện
+Facing pages	Trang đối diện
+Fade	Mờ dần
+Family	Họ phông
+Fancy	Trang trí
+Farsi	Farsi
+Fast	Nhanh
+Fast Display	Hiển thị nhanh
+Favorites	Yêu thích
+Fax:	Fax:
+Feather Width:	Độ rộng làm mờ:
+Feather Widths	Độ rộng làm mờ
+Fewer Hyphens	Ít ngắt từ hơn
+Fewer Options	Ít tùy chọn hơn
+Figure Space	Khoảng trắng chữ số
+Figure Style:	Kiểu chữ số:
+File	Tệp
+File Handling	Xử lý tệp
+File Info	Thông tin tệp
+File Info…	Thông tin tệp…
+File/Export	Tệp/Xuất
+Files to export: {n}	Số tệp để xuất: {n}
+Fill	Tô
+Fill (X)	Tô (X)
+Fill Frame Proportionally	Lấp đầy khung theo tỷ lệ
+Fill proportionally	Lấp đầy theo tỷ lệ
+Fill with Placeholder Text	Tô bằng văn bản giữ chỗ
+Filter:	Bộ lọc:
+Filters:	Bộ lọc:
+Find	Tìm
+Find All	Tìm tất cả
+Find Format Settings	Cài đặt định dạng tìm
+Find Format:	Định dạng tìm:
+Find Next	Tìm tiếp
+Find Object	Tìm đối tượng
+Find What	Tìm gì
+Find by Script Label	Tìm theo nhãn script
+Find fill:	Tìm phần tô:
+Find what:	Tìm gì:
+Find/Change	Tìm/Thay đổi
+Find/Change…	Tìm/Thay đổi…
+Find/Replace Font	Tìm/Thay thế phông
+Find/Replace Font…	Tìm/Thay thế phông…
+Finnish	Tiếng Phần Lan
+First	Đầu tiên
+First Baseline	Đường cơ sở đầu tiên
+First Line Indent:	Thụt lề dòng đầu:
+First Line Left Indent	Thụt lề trái dòng đầu
+First Object Above	Đối tượng đầu tiên phía trên
+First Page	Trang đầu
+First Spread	Khổ trang đôi đầu
+First baseline	Đường cơ sở đầu tiên
+First baseline min	Đường cơ sở đầu tiên tối thiểu
+First commit	Lần lưu đầu tiên
+Fisheye	Mắt cá
+Fit Content Proportionally	Vừa nội dung theo tỷ lệ
+Fit Content to Frame	Khớp nội dung với khung
+Fit Frame to Content	Khớp khung với nội dung
+Fit Guides to:	Vừa đường hướng dẫn với:
+Fit Page in Window	Vừa trang trong cửa sổ
+Fit Selection in Window	Vừa vùng chọn trong cửa sổ
+Fit Spread in Window	Vừa khổ trang đôi trong cửa sổ
+Fit Text	Vừa văn bản
+Fit content to frame	Vừa nội dung với khung
+Fit frame height to text	Vừa chiều cao khung với văn bản
+Fit proportionally	Vừa theo tỷ lệ
+Fit to	Vừa với
+Fit to Width	Vừa chiều rộng
+Fitting	Vừa khung
+Fitting:	Vừa khung:
+Fixed	Cố định
+Fixed Keys	Phím cố định
+Fixed Number	Số cố định
+Fixed Width	Chiều rộng cố định
+Fixed layout	Bố cục cố định
+Flatten	Làm phẳng
+Flattener Preview	Xem trước làm phẳng
+Flattener preset	Cài sẵn bộ làm phẳng
+Flex End	Cuối linh hoạt
+Flex Layout	Bố cục linh hoạt
+Flex Layout Options	Tùy chọn bố cục linh hoạt
+Flex Start	Đầu linh hoạt
+Flip	Lật
+Flip Horizontal	Lật ngang
+Flip Vertical	Lật dọc
+Float Panel	Thả nổi bảng
+Float Tab Group	Nhóm tab thả nổi
+Float panel	Thả nổi bảng
+Flush Space	Khoảng trắng căn đều
+Folder name	Tên thư mục
+Font	Phông chữ
+Font Family	Họ phông
+Font Family:	Họ phông chữ:
+Font Size	Cỡ chữ
+Font Size:	Cỡ chữ:
+Font Style	Kiểu phông
+Font Style:	Kiểu phông chữ:
+Font size	Cỡ chữ
+Fonts	Phông chữ
+Fonts in Document	Phông trong tài liệu
+Fonts in Document: {count}    Missing: {missing}	Phông trong tài liệu: {count}    Thiếu: {missing}
+Fonts: {used} in use, {missing} unavailable	Phông: {used} đang dùng, {missing} không khả dụng
+Footer Rows	Hàng chân trang
+Footnote Formatting	Định dạng chú thích cuối trang
+Footnote Options	Tùy chọn chú thích cuối trang
+Footnote Reference	Dấu chú thích chân trang
+Footnote Reference Number in Text	Số tham chiếu chú thích trong văn bản
+Footnote Text	Văn bản chú thích chân trang
+Footnotes	Chú thích chân trang
+Force	Buộc
+Forced Line Break	Xuống dòng bắt buộc
+Form Field	Trường biểu mẫu
+Form Field Type	Loại trường biểu mẫu
+Form Fields	Trường biểu mẫu
+Format	Định dạng
+Format:	Định dạng:
+Formatting Affects Text	Định dạng ảnh hưởng đến văn bản
+Formatting affects container (J)	Định dạng ảnh hưởng đến vùng chứa (J)
+Formatting affects text (J)	Định dạng ảnh hưởng đến văn bản (J)
+Found	Đã tìm thấy
+Fractions	Phân số
+Frame	Khung
+Frame Break	Ngắt khung
+Frame Edges	Cạnh khung
+Frame Fitting	Vừa khung
+Frame Fitting Options	Tùy chọn vừa khung
+Frame Fitting Options…	Tùy chọn vừa khung…
+Free Transform Tool	Công cụ Biến đổi tự do
+French	Tiếng Pháp
+French: Canadian	Tiếng Pháp: Canada
+From	Từ
+Full Justify	Căn đều hoàn toàn
+Full screen	Toàn màn hình
+GREP	GREP
+GREP Style	Kiểu GREP
+GREP Styles	Kiểu GREP
+GREP Styles…	Kiểu GREP…
+Gap Color:	Màu khoảng trống:
+Gap Tint:	Độ đậm khoảng trống:
+Gap Tool	Công cụ khoảng trống
+General	Chung
+Generate Index	Tạo chỉ mục
+Generate Index…	Tạo chỉ mục…
+Generate Live Caption	Tạo chú thích động
+Generate QR Code	Tạo mã QR
+Generate QR Code…	Tạo mã QR…
+Generate Static Caption	Tạo chú thích tĩnh
+Georgian	Tiếng Gruzia
+German: 2006 Reform	Tiếng Đức: Cải cách 2006
+German: Swiss 2006 Reform	Tiếng Đức: Thụy Sĩ, cải cách 2006
+Get Cell Stroke	Lấy nét ô
+Get Help and Give Feedback…	Nhận trợ giúp và góp ý…
+Get Story	Lấy nội dung
+Get Table	Lấy bảng
+Get Tabs	Lấy tab
+Get help, share your layouts and shape what we build next.	Nhận trợ giúp, chia sẻ bố cục của bạn và góp phần định hình những gì chúng tôi xây dựng tiếp theo.
+Global Light	Ánh sáng toàn cục
+Global Light…	Ánh sáng toàn cục…
+Glyph Scaling:	Tỷ lệ glyph:
+Glyphs	Glyph
+Glyphs…	Ký tự…
+Go Back	Quay lại
+Go Forward	Tiến tới
+Go To	Đi tới
+Go To First Page	Chuyển đến trang đầu
+Go To Last Page	Chuyển đến trang cuối
+Go To Link	Đến liên kết
+Go To Next Page	Chuyển đến trang kế tiếp
+Go To Page	Chuyển đến trang
+Go To Previous Page	Chuyển đến trang trước
+Go To Source	Đi tới nguồn
+Go To URL	Chuyển đến URL
+Go to Conflict	Đi đến xung đột
+Go to Footnote Reference	Đi tới tham chiếu chú thích
+Go to Page	Chuyển đến trang
+Go to Page…	Chuyển đến trang…
+Gold	Vàng
+Grab bag	Túi lưu tạm
+Gradient	Chuyển màu
+Gradient Feather	Làm mờ chuyển màu
+Gradient Feather Tool	Công cụ làm mờ chuyển màu
+Gradient Stops	Điểm dừng chuyển màu
+Gradient Swatch Tool	Công cụ mẫu chuyển màu
+Graphic	Đồ họa
+Graphic…	Hình ảnh…
+Gray	Xám
+Greek	Tiếng Hy Lạp
+Green	Xanh lá
+Grep	GREP
+Grid Alignment:	Căn theo lưới:
+Grid Settings	Cài đặt lưới
+Grid view	Chế độ lưới
+Gridify	Chuyển thành lưới
+Grids	Lưới
+Grids & Guides	Lưới và đường hướng dẫn
+Grids in Back	Lưới ở phía sau
+Group	Nhóm
+Group Ruby	Nhóm chú âm
+Group Tab Group with	Nhóm tab với
+Group Transparency	Độ trong suốt nhóm
+Group with	Nhóm với
+Group:	Nhóm:
+Guide-Based	Dựa trên đường hướng dẫn
+Guide-based	Dựa trên đường hướng dẫn
+Guides	Đường căn
+Guides & Pasteboard	Đường hướng dẫn và bàn làm việc
+Gutter	Khe giữa
+Gutter:	Khe giữa:
+Gyoudori:	Gyoudori:
+H&J Violations	Vi phạm ngắt/căn (H&J)
+H:	C:
+Hair Space	Khoảng cách tóc
+Hand Tool	Công cụ Bàn tay
+Hanging Type:	Loại treo:
+Hard Kinsoku	Kinsoku cứng
+Header Rows	Hàng tiêu đề
+Heading	Tiêu đề
+Heading style	Kiểu tiêu đề
+Hebrew	Tiếng Do Thái
+Height	Chiều cao
+Height Only	Chỉ chiều cao
+Height and Width	Chiều cao và chiều rộng
+Height and width	Chiều cao và chiều rộng
+Height only	Chỉ chiều cao
+Height:	Chiều cao:
+Help	Trợ giúp
+Hidden	Ẩn
+Hidden Characters	Ký tự ẩn
+Hide	Ẩn
+Hide Bar	Ẩn thanh
+Hide Guides	Ẩn đường căn
+Hide Menu Item	Ẩn mục menu
+Hide Others	Ẩn các mục khác
+Hide Rulers	Ẩn thước
+Hide Styles	Ẩn kiểu
+Hide/Lock Others	Ẩn/Khóa các mục khác
+High Contrast	Tương phản cao
+High Quality	Chất lượng cao
+High Quality Display	Hiển thị chất lượng cao
+High Resolution	Độ phân giải cao
+Highlight	Tô sáng
+Highlight:	Tô sáng:
+Hindi	Tiếng Hindi
+Historical Forms	Dạng lịch sử
+History	Lịch sử
+Home	Trang chủ
+Horizontal	Ngang
+Horizontal Gridline Every:	Đường lưới ngang mỗi:
+Horizontal Kana	Kana ngang
+Horizontal Margins:	Lề ngang:
+Horizontal Offset	Độ lệch ngang
+Horizontal Scale	Tỷ lệ ngang
+Horizontal Scale:	Tỷ lệ ngang:
+Horizontal Spacing	Khoảng cách ngang
+Horizontal:	Ngang:
+Hungarian	Tiếng Hungary
+Hyperlink Options…	Tùy chọn siêu liên kết…
+Hyperlink from the selected text or frames	Siêu liên kết từ văn bản hoặc khung đã chọn
+Hyperlinks	Siêu liên kết
+Hyperlinks & Cross-References	Siêu liên kết và tham chiếu chéo
+Hyperlinks Cross-References	Siêu liên kết và tham chiếu chéo
+Hyphen Limit:	Giới hạn gạch nối:
+Hyphenate	Ngắt từ
+Hyphenate Across Column	Ngắt từ qua cột
+Hyphenate Capitalized Words	Gạch nối từ viết hoa chữ đầu
+Hyphenate Last Word	Ngắt từ cuối
+Hyphenation	Ngắt từ
+Hyphenation Exceptions	Ngoại lệ ngắt từ
+Hyphenation Settings	Cài đặt ngắt từ
+Hyphenation Zone:	Vùng gạch nối:
+Hyphenation…	Gạch nối từ…
+Hyphens and Dashes	Dấu nối và gạch ngang
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	Đáy ICF
+ICF Top	Đỉnh ICF
+IT	IT
+Identifier	Mã định danh
+Idml	IDML
+Ids	Mã
+Ignore	Bỏ qua
+Ignore Optical Margin	Bỏ qua lề quang học
+Ignore Text Wrap	Bỏ qua bao văn bản
+Image	Hình ảnh
+Import	Nhập
+Import File	Nhập tệp
+Import InDesign Shortcut Set	Nhập bộ phím tắt InDesign
+Import Options	Tùy chọn nhập
+Import Options: Styles	Tùy chọn nhập: Kiểu
+Import Warnings	Cảnh báo khi nhập
+Import XML	Nhập XML
+Import XML…	Nhập XML…
+Import as New Set	Nhập thành bộ mới
+Import cancelled: the originating document has closed	Đã hủy nhập: tài liệu gốc đã đóng
+Import “{set}”	Nhập “{set}”
+Imported	Đã nhập
+Imported as “{set}”	Đã nhập thành “{set}”
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	Đã nhập {count} phím tắt từ “{set}”; {unmatched} mục không khớp, {unreadable} mục không đọc được.
+Import…	Nhập…
+In Next Column	Ở cột kế tiếp
+In Next Frame	Ở khung kế tiếp
+In justified Arabic text	Trong văn bản tiếng Ả Rập căn đều
+Inches	Inch
+Inches Decimal	Inch thập phân
+Include Bleed	Bao gồm vùng chảy tràn
+Include IDML	Bao gồm IDML
+Include PDF (Print)	Bao gồm PDF (để in)
+Include Paragraph Styles:	Bao gồm kiểu đoạn:
+Include Prefix when Numbering Pages	Bao gồm tiền tố khi đánh số trang
+Include Roman Characters	Bao gồm ký tự La-tinh
+Include Stroke Weight	Bao gồm độ dày nét
+Include document bleed	Bao gồm vùng tràn in của tài liệu
+Include inside edges	Bao gồm cạnh trong
+Include prefix	Bao gồm tiền tố
+Include when exporting	Bao gồm khi xuất
+Includes work by other open-source authors (see NOTICE).	Bao gồm công trình của các tác giả mã nguồn mở khác (xem NOTICE).
+Increase Point Size	Tăng cỡ chữ
+Increment Every:	Tăng mỗi:
+Indent	Thụt lề
+Indent to Here	Thụt lề đến đây
+Indents and Spacing	Thụt lề và giãn cách
+Index	Chỉ mục
+Index Page References	Tham chiếu trang chỉ mục
+Info	Thông tin
+Ink Limit	Giới hạn mực
+Ink Limit 300%	Giới hạn mực 300%
+Ink Manager	Quản lý mực in
+Inner Glow	Phát sáng trong
+Inner Shadow	Bóng trong
+Insert	Chèn
+Insert Anchored Object	Chèn đối tượng neo
+Insert Anchored Object…	Chèn đối tượng neo…
+Insert Break Character	Chèn ký tự ngắt
+Insert Column	Chèn cột
+Insert Column Left	Chèn cột bên trái
+Insert Column Right	Chèn cột bên phải
+Insert Column Rule	Chèn đường kẻ cột
+Insert Cross-Reference	Chèn tham chiếu chéo
+Insert Cross-Reference…	Chèn tham chiếu chéo…
+Insert Endnote	Chèn chú thích cuối tài liệu
+Insert Field	Chèn trường
+Insert Footnote	Chèn chú thích chân trang
+Insert Kashidas:	Chèn kashida:
+Insert Math Expression	Chèn biểu thức toán
+Insert Math Expression…	Chèn biểu thức toán…
+Insert Page	Chèn trang
+Insert Page After	Chèn trang sau
+Insert Pages	Chèn trang
+Insert Pages…	Chèn trang…
+Insert Row	Chèn hàng
+Insert Row Above	Chèn hàng phía trên
+Insert Row Below	Chèn hàng phía dưới
+Insert Special Character	Chèn ký tự đặc biệt
+Insert Table…	Chèn bảng…
+Insert Variable	Chèn biến
+Insert White Space	Chèn khoảng trắng
+Insert field	Chèn trường
+Insert:	Chèn:
+Inset	Lề trong
+Inset Spacing	Khoảng cách lề trong
+Inset spacing	Khoảng cách lề trong
+Inside	Bên trong
+Inside Gutter:	Khe giữa trong:
+Inside:	Bên trong:
+Inspect Document	Kiểm tra tài liệu
+Installed	Đã cài đặt
+Instructions	Hướng dẫn
+Instructions:	Hướng dẫn:
+Intent	Ý định
+Intent:	Ý định:
+Interactive	Tương tác
+Interactive for PDF	Tương tác cho PDF
+Interface	Giao diện
+Interface Color Theme	Chủ đề màu giao diện
+Interface Language	Ngôn ngữ giao diện
+Internet Standard RGB (sRGB)	RGB chuẩn Internet (sRGB)
+Intersect	Giao
+Invalid panel layout; restored the default dock	Bố cục bảng điều khiển không hợp lệ; đã khôi phục dock mặc định
+Invalid value	Giá trị không hợp lệ
+Inverse Rounded	Bo góc ngược
+Inverse Rounded Rectangle	Hình chữ nhật bo góc ngược
+Invert	Đảo màu
+Inward	Vào trong
+Isolate Blending	Tách biệt hòa trộn
+Italian	Tiếng Ý
+Italic	Nghiêng
+Japanese	Tiếng Nhật
+Japanese Composition Settings	Cài đặt dàn trang tiếng Nhật
+Join	Nối
+Join Path	Nối đường dẫn
+Join our Discord	Tham gia Discord của chúng tôi
+Join the Nodalia Discord	Tham gia Discord Nodalia
+Join the Nodalia Discord…	Tham gia Discord Nodalia…
+Join the Nodalia community	Tham gia cộng đồng Nodalia
+Join the community	Tham gia cộng đồng
+Join:	Nối:
+Jumbo	Rất lớn
+Jump Object	Đối tượng nhảy trang
+Jump to Next Column	Nhảy sang cột kế tiếp
+Justification	Căn đều
+Justification Alternates	Dạng thay thế căn đều
+Justification…	Căn đều…
+Justify	Căn đều
+Justify Left	Căn đều, căn trái dòng cuối
+Justify all lines	Căn đều tất cả dòng
+Justify with last line aligned center	Căn đều, dòng cuối giữa
+Justify with last line aligned left	Căn đều, dòng cuối trái
+Justify with last line aligned right	Căn đều, dòng cuối phải
+Kanji	Kanji
+Keep Both	Giữ cả hai
+Keep In Frame	Giữ trong khung
+Keep Lines Together	Giữ các dòng cùng nhau
+Keep Options	Tùy chọn giữ
+Keep Options…	Tùy chọn giữ…
+Keep Violations	Vi phạm quy tắc giữ
+Keep the banner on screen	Giữ biểu ngữ trên màn hình
+Keep with Next:	Giữ với đoạn sau:
+Keep within column	Giữ trong cột
+Kenten	Kenten
+Kenten Color	Màu kenten
+Kenten Settings	Cài đặt kenten
+Kenten Type:	Loại kenten:
+Kerning	Kerning
+Kerning/Tracking Step	Bước kerning/giãn chữ
+Kerning/Tracking:	Kerning/Giãn chữ:
+Kerning:	Kerning:
+Key Object	Đối tượng chính
+Key: {key}	Phím: {key}
+Keyboard	Bàn phím
+Keyboard Increments	Bước tăng bàn phím
+Keyboard Shortcuts	Phím tắt
+Keyboard Shortcuts (JSON)	Phím tắt (JSON)
+Keyboard Shortcuts…	Phím tắt…
+Keyboard: US	Bàn phím: US
+Keyboard: US (macOS)	Bàn phím: US (macOS)
+Kind	Loại
+Kind:	Loại:
+Kinsoku Set:	Bộ kinsoku:
+Kinsoku Type:	Loại kinsoku:
+Knockout Group	Nhóm Knockout
+Korean	Tiếng Hàn
+Korean Kinsoku	Kinsoku tiếng Hàn
+Korean Line Breaks:	Ngắt dòng tiếng Hàn:
+Lab	Lab
+Lab Color Space View	Xem không gian màu Lab
+Label	Nhãn
+Landscape	Ngang
+Language	Ngôn ngữ
+Language:	Ngôn ngữ:
+Large	Lớn
+Large Sample Text Size	Cỡ văn bản mẫu lớn
+Last	Cuối cùng
+Last Line Right Indent	Thụt lề phải dòng cuối
+Last Object Below	Đối tượng cuối cùng bên dưới
+Last Page	Trang cuối
+Last Spread	Khổ trang đôi cuối
+Last commit	Lần lưu cuối
+Latex	Latex
+Layer Options	Tùy chọn lớp
+Layer Options for "{name}"…	Tùy chọn layer cho "{name}"…
+Layer Options…	Tùy chọn lớp…
+Layers	Layer
+Layout	Bố cục
+Layout Options	Tùy chọn bố cục
+Layout page	Trang bố cục
+Layout/Index	Bố cục/Chỉ mục
+Layout/Pages	Bố cục/Trang
+Layouts:	Bố cục:
+Layout…	Bố cục…
+Leader:	Dấu dẫn:
+Leading	Giãn dòng
+Leading Model:	Mô hình khoảng dòng:
+Leading:	Khoảng dòng:
+Learn	Tìm hiểu
+Left	Trái
+Left Indent	Lề trái
+Left Indent:	Thụt lề trái:
+Left to Right	Trái sang phải
+Left-aligned tab	Tab căn trái
+Left/Right Position:	Vị trí trái/phải:
+Left/Top	Trái/Trên
+Left:	Trái:
+Legacy Macintosh RGB	RGB Macintosh cũ
+Legal	Khổ pháp lý
+Letter	Chữ
+Letter - Half	Chữ - nửa
+Letter Spacing:	Khoảng cách chữ:
+Level:	Cấp:
+Library	Thư viện
+Library Contents	Nội dung thư viện
+Library Items	Mục thư viện
+Ligatures	Chữ ghép
+Light	Sáng
+Light Blue	Xanh lam nhạt
+Limit	Giới hạn
+Line	Đường thẳng
+Line Break Options	Tùy chọn ngắt dòng
+Line Spacing:	Khoảng cách dòng:
+Line Tool	Công cụ Đường thẳng
+Line breaks	Ngắt dòng
+Line delta	Chênh lệch dòng
+Linear	Tuyến tính
+Lines +/−	Dòng +/−
+Lines added	Dòng đã thêm
+Lines deleted	Dòng đã xóa
+Lines:	Dòng:
+Link To:	Liên kết tới:
+Link images	Liên kết hình ảnh
+Linked Stories	Nội dung liên kết
+Links	Liên kết
+Links and Images	Liên kết và hình ảnh
+Links and Images: {found} linked, {modified} changed, {missing} not found	Liên kết và hình ảnh: {found} đã liên kết, {modified} đã đổi, {missing} không tìm thấy
+Liquid Layout	Bố cục linh hoạt
+Liquid Page Rule	Quy tắc trang linh hoạt
+Liquid Page Rule:	Quy tắc trang linh hoạt:
+Liquid guides	Đường hướng dẫn linh hoạt
+List Box	Hộp danh sách
+List Composite Fonts	Liệt kê phông hỗn hợp
+List Documents	Liệt kê tài liệu
+List Styles	Liệt kê kiểu
+List Styles in File	Liệt kê kiểu trong tệp
+List Tools	Liệt kê công cụ
+List Type:	Loại danh sách:
+List view	Chế độ danh sách
+List:	Danh sách:
+Load All Text Styles…	Tải tất cả kiểu văn bản…
+Load Character Styles…	Tải kiểu ký tự…
+Load DTD	Tải DTD
+Load DTD…	Tải DTD…
+Load Paragraph Styles…	Tải kiểu đoạn văn…
+Load Place Cursor	Tải con trỏ đặt
+Load Profile…	Tải hồ sơ…
+Load Styles	Tải kiểu
+Load Styles…	Tải kiểu…
+Load Swatches	Tải mẫu màu
+Load Swatches…	Tải mẫu màu…
+Load cursor	Con trỏ tải
+Loading fonts…	Đang tải phông chữ…
+Load…	Tải…
+Localized Forms	Dạng bản địa hóa
+Location:	Vị trí:
+Lock	Khóa
+Lock Column Guides	Khóa đường hướng dẫn cột
+Lock Guides	Khóa đường căn
+Lock Layer	Khóa layer
+Lock Others	Khóa các mục khác
+Lock Workspace	Khóa không gian làm việc
+Lock Zero Point	Khóa điểm gốc
+Loop	Lặp
+Low Resolution	Độ phân giải thấp
+Magenta	Magenta
+Magnification:	Độ phóng đại:
+Main Menu	Menu chính
+Make Compound	Tạo đường dẫn phức
+Make Compound Path	Tạo đường dẫn phức
+Make all settings the same	Đặt tất cả cài đặt giống nhau
+Map Styles to Tags	Ánh xạ kiểu sang thẻ
+Margins	Lề
+Margins and Columns	Lề và cột
+Margins and Columns…	Lề và cột…
+Margins:	Lề:
+Mark Positioning	Định vị dấu
+Marker	Dấu đánh dấu
+Markers	Dấu đánh dấu
+Marks	Dấu
+Marks and Bleeds	Dấu in và chảy tràn
+Matched without change	Khớp, không thay đổi
+Math Expression SVG	SVG biểu thức toán
+Maximize	Phóng to
+Maximize Frame	Phóng to khung
+Maximize/Restore Window	Phóng to/Khôi phục cửa sổ
+Maximum	Tối đa
+Maximum:	Tối đa:
+Measure Tool	Công cụ Đo
+Media	Phương tiện
+Media Options	Tùy chọn phương tiện
+Medium	Vừa
+Medium Dark	Vừa tối
+Medium Light	Vừa sáng
+Medium Resolution	Độ phân giải vừa
+Medium Sample Text Size	Cỡ văn bản mẫu vừa
+Menu Customization	Tùy chỉnh menu
+Menus	Menu
+Menus…	Menu…
+Merge Cells	Gộp ô
+Merge Consecutive Borders and Shading	Gộp viền và tô bóng liên tiếp
+Merge Layers	Gộp layer
+Merge into Active Layer	Gộp vào layer đang hoạt động
+Merge options	Tùy chọn gộp
+Merged PRs	PR đã gộp
+Message	Thông điệp
+Message:	Thông điệp:
+Metrics	Số đo
+Millimeters	Milimét
+Min:	Tối thiểu:
+Minimize	Thu nhỏ
+Minimize Window	Thu nhỏ cửa sổ
+Minimum	Tối thiểu
+Minimum Height	Chiều cao tối thiểu
+Minimum Scale:	Tỷ lệ tối thiểu:
+Minimum Space Before First Footnote:	Khoảng cách tối thiểu trước chú thích đầu tiên:
+Minimum Width	Chiều rộng tối thiểu
+Minimum height	Chiều cao tối thiểu
+Minimum width	Chiều rộng tối thiểu
+Minus Back	Trừ phía sau
+Missing	Thiếu
+Missing Glyphs	Ký tự thiếu
+Missing only	Chỉ thiếu
+Misspelled word → Correction (one per line):	Từ sai → Cách sửa (mỗi dòng một cặp):
+Miter	Góc cạnh
+Miter Limit:	Giới hạn góc nhọn:
+Mobile	Di động
+Mobile 1080 × 1920	Di động 1080 × 1920
+Mobile 390 × 844	Di động 390 × 844
+Mode	Chế độ
+Mode:	Chế độ:
+Models	Mô hình
+Modified	Đã sửa đổi
+Modifier on	Bật phím bổ trợ
+Mojikumi Set:	Bộ mojikumi:
+Monitor RGB	RGB màn hình
+Monospaced	Đơn cách
+More	Thêm
+More Nodalia apps	Thêm ứng dụng Nodalia
+More Options	Thêm tùy chọn
+Move	Di chuyển
+Move Anchors	Di chuyển điểm neo
+Move Caret	Di chuyển con trỏ
+Move Column	Di chuyển cột
+Move Column Guide	Di chuyển đường hướng dẫn cột
+Move Gap	Di chuyển khoảng trống
+Move Guide	Di chuyển đường căn
+Move Guides	Di chuyển đường hướng dẫn
+Move Layer	Di chuyển lớp
+Move Pages	Di chuyển trang
+Move Pages…	Di chuyển trang…
+Move Panel	Di chuyển bảng
+Move Panel to New Window	Chuyển bảng sang cửa sổ mới
+Move Row	Di chuyển hàng
+Move Selection Here	Di chuyển vùng chọn đến đây
+Move Tab	Di chuyển tab
+Move Window	Di chuyển cửa sổ
+Move panel column	Di chuyển cột bảng
+Move panel window	Di chuyển cửa sổ bảng
+Move tab group	Di chuyển nhóm thẻ
+Move to Color Group	Chuyển vào nhóm màu
+Move to Group	Chuyển vào nhóm
+Move to Layer	Chuyển sang layer
+Multiline	Multiline
+Multiple Objects	Nhiều đối tượng
+Multiple records	Nhiều bản ghi
+N/A	N/A
+Name	Tên
+Name (A–Z)	Tên (A–Z)
+Name with Color Value	Tên kèm giá trị màu
+Name:	Tên:
+Native	Gốc
+Nested Line Styles	Kiểu nét lồng
+Nested Styles	Kiểu lồng
+Never (continuous)	Không bao giờ (liên tục)
+New	Mới
+New Article	Bài viết mới
+New Article from Selection	Bài viết mới từ vùng chọn
+New Book	Sách mới
+New Bookmark	Dấu trang mới
+New Bookmark for This Page	Dấu trang mới cho trang này
+New Book…	Sách mới…
+New Cell Style	Kiểu ô mới
+New Cell Style…	Kiểu ô mới…
+New Character Style	Kiểu ký tự mới
+New Character Style…	Kiểu ký tự mới…
+New Color Group	Nhóm màu mới
+New Color Group with Swatch	Nhóm màu mới với mẫu màu
+New Color Swatch…	Mẫu màu mới…
+New Condition	Điều kiện mới
+New Condition…	Điều kiện mới…
+New Cross-Reference	Tham chiếu chéo mới
+New Document	Tài liệu mới
+New Document…	Tài liệu mới…
+New GREP Style	Kiểu GREP mới
+New Guide	Đường hướng dẫn mới
+New Hyperlink	Siêu liên kết mới
+New Hyperlink Destination	Đích siêu liên kết mới
+New Hyperlink Destination…	Đích siêu liên kết mới…
+New Hyperlink…	Siêu liên kết mới…
+New Layer	Layer mới
+New Layer…	Lớp mới…
+New Library	Thư viện mới
+New Library…	Thư viện mới…
+New Line Style	Kiểu nét mới
+New Nested Style	Kiểu lồng mới
+New Note	Ghi chú mới
+New Note at Cursor	Ghi chú mới tại con trỏ
+New Object Style…	Kiểu đối tượng mới…
+New Page Reference	Tham chiếu trang mới
+New Page Reference…	Tham chiếu trang mới…
+New Paragraph Style	Kiểu đoạn văn mới
+New Paragraph Style…	Kiểu đoạn văn mới…
+New Parent	Gốc mới
+New Parent…	Gốc mới…
+New Section	Phần mới
+New Set…	Bộ mới…
+New Stroke Style	Kiểu nét mới
+New Stroke Style…	Kiểu nét mới…
+New Swatch	Mẫu màu mới
+New Table Style	Kiểu bảng mới
+New Table Style…	Kiểu bảng mới…
+New Tag	Thẻ mới
+New Window	Cửa sổ mới
+New Workspace	Không gian làm việc mới
+New Workspace…	Không gian làm việc mới…
+New condition name	Tên điều kiện mới
+New file	Tệp mới
+New group…	Nhóm mới…
+New shortcut:	Phím tắt mới:
+New shortcut: {chord}	Phím tắt mới: {chord}
+New tag	Thẻ mới
+Next	Tiếp theo
+Next Cell	Ô kế tiếp
+Next Document	Tài liệu tiếp theo
+Next Note	Ghi chú kế tiếp
+Next Object Above	Đối tượng tiếp theo phía trên
+Next Object Below	Đối tượng tiếp theo phía dưới
+Next Object in Group	Đối tượng kế tiếp trong nhóm
+Next Page	Trang tiếp theo
+Next Page Number	Số trang kế tiếp
+Next Spread	Khổ trang đôi kế tiếp
+Next Style:	Kiểu tiếp theo:
+No Adjustment	Không điều chỉnh
+No Break	Không ngắt
+No Line Breaks	Không ngắt dòng
+No Selection	Không có vùng chọn
+No Text Wrap	Không bao văn bản
+No articles: exports follow page order.	Không có bài viết: xuất theo thứ tự trang.
+No book open.	Chưa mở sách nào.
+No bookmarks. They become the PDF outline.	Chưa có dấu trang. Chúng sẽ trở thành mục lục PDF.
+No changes.	Không có thay đổi.
+No conditions. Create one, then select text and click it to apply.	Chưa có điều kiện nào. Hãy tạo một điều kiện, rồi chọn văn bản và nhấp vào đó để áp dụng.
+No conflicts	Không có xung đột
+No contributor data was built into this copy.	Bản sao này không có dữ liệu người đóng góp.
+No data source	Không có nguồn dữ liệu
+No document open	Không có tài liệu nào đang mở
+No document.	Chưa có tài liệu.
+No errors	Không có lỗi
+No fonts match	Không có phông chữ nào khớp
+No hyperlinks. Select text or a frame, type a URL and click New.	Chưa có siêu liên kết. Chọn văn bản hoặc khung, nhập URL rồi nhấp Mới.
+No library open.	Chưa mở thư viện nào.
+No matches	Không khớp
+No matching commands	Không có lệnh phù hợp
+No model credits were built into this copy.	Bản sao này không có ghi nhận mô hình.
+No notes in this document.	Không có ghi chú nào trong tài liệu này.
+No placed graphics.	Chưa có hình ảnh nào được đặt.
+No scripts. Add one below.	Chưa có script nào. Thêm một script bên dưới.
+No spot inks	Không có mực màu đốm
+No style named {name}	Không có kiểu tên {name}
+No text anchors in this document.	Không có neo văn bản nào trong tài liệu này.
+No text selected	Không có văn bản được chọn
+Nodalia App Page	Trang ứng dụng Nodalia
+Nodalia App Page…	Trang ứng dụng Nodalia…
+Nodalia Website	Trang web Nodalia
+Nodalia Website…	Trang web Nodalia…
+Nonbreaking Hyphen	Dấu nối không ngắt
+Nonbreaking Space	Khoảng trắng không ngắt
+None	Không có
+None (keep transparency)	Không có (giữ trong suốt)
+Nonprinting	Không in
+Normal	Bình thường
+Normal (W)	Bình thường (W)
+Norwegian: Bokmål	Tiếng Na Uy: Bokmål
+Not a button	Không phải nút
+Not a form field	Không phải trường biểu mẫu
+Not assigned	Chưa gán
+Not changed	Không đổi
+Not matched	Không khớp
+Note Tool	Công cụ Ghi chú
+Note text	Nội dung ghi chú
+Notes	Ghi chú
+Nothing uses this key	Không có gì dùng phím này
+Now used by {label}	Hiện được dùng bởi {label}
+Number	Số
+Number of Columns	Số cột
+Number of Pages	Tổng số trang
+Number of Pages:	Số trang:
+Number of Recent Items to Display:	Số mục gần đây hiển thị:
+Number of Sides:	Số mặt:
+Number of columns	Số cột
+Number:	Số lượng:
+Numbered List	Danh sách đánh số
+Numbering	Đánh số
+Numbering & Section Options	Tùy chọn đánh số và phần
+Numbering & Section Options…	Tùy chọn đánh số và phần…
+Numbering and Formatting	Đánh số và định dạng
+Numbers	Số
+OBJECT	ĐỐI TƯỢNG
+OK	OK
+OK changes all: text and paragraph/character styles.	OK sẽ thay đổi tất cả: văn bản và kiểu đoạn/ký tự.
+OVERSET	TRÀN NỘI DUNG
+Object	Đối tượng
+Object & Layout	Đối tượng và bố cục
+Object Constraints:	Ràng buộc đối tượng:
+Object Export Options	Tùy chọn xuất đối tượng
+Object Export Options…	Tùy chọn xuất đối tượng…
+Object Layer Options	Tùy chọn layer đối tượng
+Object Layer Options…	Tùy chọn layer đối tượng…
+Object Layers	Layer đối tượng
+Object Liquid Settings	Cài đặt linh hoạt đối tượng
+Object States	Trạng thái đối tượng
+Object Style	Kiểu đối tượng
+Object Style Options…	Tùy chọn kiểu đối tượng…
+Object Styles	Kiểu đối tượng
+Object is pinned relative to the page edge. Click to release.	Đối tượng được ghim theo mép trang. Nhấp để bỏ ghim.
+Object point	Điểm đối tượng
+Object-Based	Dựa trên đối tượng
+Object-based	Dựa trên đối tượng
+Object/Anchored Object	Đối tượng/Đối tượng neo
+Object/Arrange	Đối tượng/Sắp xếp
+Object/Captions	Đối tượng/Chú thích hình
+Object/Clipping Path	Đối tượng/Đường dẫn cắt
+Object/Content	Đối tượng/Nội dung
+Object/Convert Point	Đối tượng/Chuyển đổi điểm
+Object/Convert Shape	Đối tượng/Chuyển đổi hình
+Object/Effects	Đối tượng/Hiệu ứng
+Object/Fitting	Đối tượng/Vừa khung
+Object/Pathfinder	Đối tượng/Pathfinder
+Object/Paths	Đối tượng/Đường dẫn
+Object/Select	Đối tượng/Chọn
+Object/Transform	Đối tượng/Biến đổi
+Object/Transform Again	Đối tượng/Biến đổi lại
+Object:	Đối tượng:
+Odd Page Break	Ngắt trang lẻ
+Off	Tắt
+Offset	Độ lệch
+Offset from Parent	Độ lệch từ gốc
+Offset:	Độ lệch:
+Offsets	Độ lệch
+On	Bật
+On Next Even Page	Ở trang chẵn kế tiếp
+On Next Odd Page	Ở trang lẻ kế tiếp
+On Next Page	Ở trang kế tiếp
+On Release	Khi thả chuột
+On Release Action	Hành động khi thả
+On Screen:	Trên màn hình:
+On your computer	Trên máy tính của bạn
+One record	Một bản ghi
+Only Align First Line to Grid	Chỉ căn dòng đầu theo lưới
+Opacity	Độ mờ
+Opacity:	Độ mờ:
+Open	Mở
+Open Book	Mở sách
+Open Bytes	Mở Bytes
+Open IDML	Mở IDML
+Open Library	Mở thư viện
+Open Path	Đường dẫn mở
+Open Recent	Mở gần đây
+Open Recent File	Mở tệp gần đây
+Open source. No telemetry.	Mã nguồn mở. Không thu thập dữ liệu đo lường.
+OpenType	OpenType
+OpenType All Small Caps	Chữ hoa nhỏ OpenType
+OpenType Denominator	Mẫu số OpenType
+OpenType Features	Tính năng OpenType
+OpenType Numerator	Tử số OpenType
+OpenType Subscript	Chỉ số dưới OpenType
+OpenType Superscript	Chỉ số trên OpenType
+OpenType font	Phông chữ OpenType
+Open…	Mở…
+Optical	Quang học
+Optical Margin Alignment	Căn lề quang học
+Optical Margin Size	Kích thước lề quang học
+Option	Tùy chọn
+Options	Tùy chọn
+Options for Black on RGB and Grayscale Devices	Tùy chọn màu đen trên thiết bị RGB và thang xám
+Orange	Cam
+Ordinal	Số thứ tự
+Org	Tổ chức
+Organization:	Tổ chức:
+Orientation	Hướng
+Orientation:	Hướng:
+Origin:	Gốc tọa độ:
+Orthogonal Line	Đường thẳng vuông góc
+Other	Khác
+Other Styles:	Kiểu khác:
+Outer Glow	Phát sáng ngoài
+Output	Đầu ra
+Output All Blacks Accurately	Xuất tất cả màu đen chính xác
+Output All Blacks as Rich Black	Xuất tất cả màu đen là đen phong phú
+Outside	Bên ngoài
+Outside Gutter:	Khe giữa ngoài:
+Outside:	Bên ngoài:
+Overprint	In chồng
+Overprint Fill	Tô in chồng
+Overprint Gap	In chồng khoảng trống
+Overprint Preview	Xem trước in chồng
+Overprint Stroke	Nét in chồng
+Overprint [Black] Swatch at 100%	In chồng mẫu [Đen] ở 100%
+Override All Parent Page Items	Ghi đè tất cả mục trang gốc
+PDF Preset:	Thiết lập sẵn PDF:
+PDF import cancelled: the originating document has closed	Đã hủy nhập PDF: tài liệu gốc đã đóng
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR
+Package	Đóng gói
+Packaged {count} files into {dir}	Đã đóng gói {count} tệp vào {dir}
+Package…	Đóng gói…
+Page	Trang
+Page (1–{count}):	Trang (1–{count}):
+Page Break	Ngắt trang
+Page Information	Thông tin trang
+Page Number:	Số trang:
+Page Numbering	Đánh số trang
+Page Options	Tùy chọn trang
+Page Range	Phạm vi trang
+Page Range:	Phạm vi trang:
+Page Size	Kích thước trang
+Page Size:	Kích thước trang:
+Page Tool	Công cụ trang
+Page Transition	Chuyển cảnh trang
+Page Transitions	Chuyển cảnh trang
+Page break before	Ngắt trang trước đoạn
+Page layout	Bố cục trang
+Page layout for print and screen — fast, open and scriptable.	Bố cục trang cho in ấn và màn hình — nhanh, mở và có thể viết script.
+Page · PPI	Trang · PPI
+Page:	Trang:
+Pages	Trang
+Pages Fixed	Trang cố định
+Pages on Top	Trang ở trên cùng
+Pages:	Trang:
+Panel Layout	Bố cục bảng
+Panel Locations	Vị trí bảng
+Panel Options	Tùy chọn bảng
+Panel Options…	Tùy chọn bảng…
+Panel or context	Bảng hoặc ngữ cảnh
+Panels	Bảng
+Para style	Kiểu đoạn
+Paragraph	Đoạn văn
+Paragraph Border	Viền đoạn
+Paragraph Borders and Shading	Viền và tô bóng đoạn
+Paragraph Borders and Shading…	Viền và tô bóng đoạn…
+Paragraph Composer	Bộ dàn trang đoạn
+Paragraph Formatting	Định dạng đoạn
+Paragraph Formatting Controls	Điều khiển định dạng đoạn
+Paragraph Layout:	Bố cục đoạn:
+Paragraph Return	Ký tự xuống đoạn
+Paragraph Rules	Đường kẻ đoạn
+Paragraph Rules…	Đường kẻ đoạn…
+Paragraph Shading	Tô bóng đoạn
+Paragraph Spacing Limit:	Giới hạn khoảng cách đoạn:
+Paragraph Style	Kiểu đoạn văn
+Paragraph Style Options	Tùy chọn kiểu đoạn văn
+Paragraph Style Options…	Tùy chọn kiểu đoạn…
+Paragraph Style:	Kiểu đoạn:
+Paragraph Styles	Kiểu đoạn văn
+Paragraph Styles panel	Bảng kiểu đoạn
+Paragraph Symbol	Ký hiệu đoạn văn
+Paragraph alignment	Căn chỉnh đoạn
+Paragraphs	Các đoạn
+Parent	Gốc
+Parent Character Spacing:	Khoảng cách ký tự gốc:
+Parent Options	Tùy chọn gốc
+Parent Options…	Tùy chọn gốc…
+Parent Page Size	Kích thước trang gốc
+Parent Pages	Trang gốc
+Parent's Font	Phông của gốc
+Parent:	Gốc:
+Parents	Gốc
+Parents Fixed	Gốc cố định
+Parents on Top	Gốc ở trên cùng
+Part of the Nodalia suite of open creative tools.	Thuộc bộ công cụ sáng tạo mở Nodalia.
+Pass csv, rows, or bytes from the control channel.	Truyền csv, hàng hoặc byte từ kênh điều khiển.
+Paste	Dán
+Paste Into	Dán vào trong
+Paste Vector Art	Dán minh họa vector
+Paste in Place	Dán tại chỗ
+Paste without Formatting	Dán không định dạng
+Pasteboard Options	Tùy chọn bàn làm việc
+Path	Đường dẫn
+Pathfinder	Pathfinder
+Pathfinder:	Pathfinder:
+Paths	Đường dẫn
+Paths:	Đường dẫn:
+Pattern	Mẫu
+Pdf	PDF
+Pdf crop	Cắt PDF
+Pdf page	Trang PDF
+Pen Tool	Công cụ Bút
+Pencil Tool	Công cụ Bút chì
+Per-Character Ruby	Chú âm theo từng ký tự
+Perceptual	Cảm nhận
+Phone	Điện thoại
+Phone:	Điện thoại:
+Picas	Pica
+Pick a file in the folder holding the moved graphics	Chọn một tệp trong thư mục chứa các hình ảnh đã di chuyển
+Pin Bar Position	Ghim vị trí thanh
+Pin bottom	Ghim dưới
+Pin left	Ghim trái
+Pin right	Ghim phải
+Pin top	Ghim trên
+Pin:	Ghim:
+Pixels	Pixel
+Place	Đặt
+Place Caret	Đặt con trỏ
+Place Item	Đặt mục
+Place Loaded Graphic	Đặt hình ảnh đã nạp
+Place PDF	Đặt PDF
+Place Snippet	Đặt đoạn trích
+Place and Link	Đặt và liên kết
+Place the insertion point in a table, or create one.	Đặt con trỏ trong bảng, hoặc tạo một bảng.
+Place with Import Options	Đặt với tùy chọn nhập
+Place with Import Options…	Đặt với tùy chọn nhập…
+Place…	Đặt…
+Plain	Trơn
+Plain Text	Văn bản thuần
+Play on Page Load	Phát khi tải trang
+Plays in EPUB export; print and PDF show the poster.	Phát khi xuất EPUB; khi in và xuất PDF sẽ hiện ảnh bìa.
+Pliego	Pliego
+Pliego Updates	Cập nhật Pliego
+Pliego Website	Trang web Pliego
+Pliego Website…	Trang web Pliego…
+Pliego on GitHub	Pliego trên GitHub
+Pliego on GitHub…	Pliego trên GitHub…
+Pliego page	Trang Pliego
+Points	Điểm
+Polish	Tiếng Ba Lan
+Polygon	Đa giác
+Polygon Frame Tool	Công cụ khung đa giác
+Polygon Settings	Cài đặt đa giác
+Polygon Settings…	Cài đặt đa giác…
+Polygon Tool	Công cụ Đa giác
+Portrait	Dọc
+Portuguese	Tiếng Bồ Đào Nha
+Portuguese: Brazilian	Tiếng Bồ Đào Nha: Brazil
+Pos	Vị trí
+Position	Vị trí
+Position panel above text frame	Đặt bảng phía trên khung văn bản
+Position:	Vị trí:
+Postcard	Bưu thiếp
+Poster	Áp phích
+Precise	Chính xác
+Preferences	Tùy chọn
+Preferences…	Tùy chọn…
+Prefix	Tiền tố
+Prefix:	Tiền tố:
+Preflight	Kiểm tra trước
+Preflight Document	Kiểm tra trước tài liệu
+Preflight Panel…	Bảng kiểm tra trước…
+Presentation	Trình chiếu
+Preset	Thiết lập sẵn
+Preset Details	Chi tiết cài sẵn
+Preset Name	Tên thiết lập sẵn
+Preset name	Tên cài sẵn
+Preset saved.	Đã lưu cài sẵn.
+Preset:	Thiết lập sẵn:
+Press keys…	Nhấn phím…
+Preview	Xem trước
+Preview (W)	Xem trước (W)
+Preview Change	Xem trước thay đổi
+Preview Record	Bản ghi xem trước
+Previous	Trước
+Previous Cell	Ô trước
+Previous Document	Tài liệu trước
+Previous Note	Ghi chú trước
+Previous Object in Group	Đối tượng trước trong nhóm
+Previous Page	Trang trước
+Previous Page Number	Số trang trước
+Previous Spread	Khổ trang đôi trước
+Primary Text Frame	Khung văn bản chính
+Primary text frame	Khung văn bản chính
+Print	In
+Print Booklet	In tập sách
+Print Booklet…	In tập sách…
+Print Layer	Layer in
+Print each layout separately	In từng bố cục riêng
+Print: marks + bleed	In: dấu + vùng tràn in
+Printer	Máy in
+Printer's Marks	Dấu in ấn
+Printer:	Máy in:
+Printers	Máy in
+Printing / Exporting:	In / Xuất:
+Printing Instructions	Hướng dẫn in
+Printing and Proofing	In ấn và kiểm duyệt
+Print…	In…
+Prioritize Adjustment Amount	Ưu tiên lượng điều chỉnh
+Process	Quy trình
+Process Black	Đen (quy trình)
+Process Cyan	Cyan (quy trình)
+Process Magenta	Magenta (quy trình)
+Process Yellow	Vàng (quy trình)
+Projecting	Nhô ra
+Proof Colors	Màu kiểm duyệt
+Proof Setup	Cài đặt kiểm duyệt
+Properties	Thuộc tính
+Properties Panel	Bảng thuộc tính
+Proportional	Tỷ lệ
+Proportional Lining	Chữ số tỷ lệ
+Proportional Metrics	Số liệu theo tỷ lệ
+Proportional Oldstyle	Chữ số cũ tỷ lệ
+Punctuation Space	Khoảng cách dấu câu
+Push	Đẩy
+Push In First	Đẩy vào trước
+Push Out First	Đẩy ra trước
+Push Out Only	Chỉ đẩy ra
+Put each version in its own folder	Đặt mỗi phiên bản vào thư mục riêng
+Quality\s	Chất lượng\s
+Quarter Space	Khoảng cách một phần tư
+Quick Actions	Hành động nhanh
+Quick Apply	Áp dụng nhanh
+Quick Apply…	Áp dụng nhanh…
+Quit Pliego	Thoát Pliego
+Quotation Marks	Dấu ngoặc kép
+RGB	RGB
+RGB Color Space View	Xem không gian màu RGB
+RGB:	RGB:
+Radial	Hướng tâm
+Radio Button	Nút chọn
+Range	Phạm vi
+Range:	Phạm vi:
+Rasterize	Raster hóa
+Re-center	Căn lại giữa
+Real name	Tên thật
+Recent	Gần đây
+Recent Files	Các tệp gần đây
+Recent files	Tệp gần đây
+Recently Used	Dùng gần đây
+Record	Ghi
+Records per page	Bản ghi mỗi trang
+Recover Documents	Khôi phục tài liệu
+Recovery Data	Dữ liệu khôi phục
+Rect	Hình chữ nhật
+Rectangle	Hình chữ nhật
+Rectangle Frame Tool	Công cụ khung chữ nhật
+Rectangle Tool	Công cụ Hình chữ nhật
+Red	Đỏ
+Redefine Character Style	Xác định lại kiểu ký tự
+Redefine Document Style	Định nghĩa lại kiểu tài liệu
+Redefine Paragraph Style	Xác định lại kiểu đoạn văn
+Redefine Style	Định nghĩa lại kiểu
+Redefine styles	Định nghĩa lại kiểu
+Redo	Làm lại
+Ref	Tham chiếu
+Ref char style	Kiểu ký tự tham chiếu
+Ref position	Vị trí tham chiếu
+Reference Point	Điểm tham chiếu
+Registered Trademark Symbol	Ký hiệu nhãn hiệu đã đăng ký
+Reject	Từ chối
+Reject All	Từ chối tất cả
+Reject All Changes	Từ chối mọi thay đổi
+Reject Change	Từ chối thay đổi
+Relative Colorimetric	Đo màu tương đối
+Relative To:	Tương đối với:
+Release	Thả
+Release Compound Path	Giải phóng đường dẫn phức
+Release State to Objects	Thả trạng thái vào đối tượng
+Release to Objects	Thả vào đối tượng
+Relink	Liên kết lại
+Relink to Folder	Liên kết lại với thư mục
+Relink to Folder…	Liên kết lại vào thư mục…
+Relinked {count}	Đã liên kết lại {count}
+Relink…	Liên kết lại…
+Reload Fonts	Tải lại phông
+Remove	Gỡ bỏ
+Remove All Local Overrides	Gỡ tất cả ghi đè cục bộ
+Remove Conditions from Selection	Gỡ điều kiện khỏi vùng chọn
+Remove Data Source	Gỡ nguồn dữ liệu
+Remove Document	Gỡ tài liệu
+Remove Existing Ruler Guides	Gỡ đường hướng dẫn thước hiện có
+Remove Field	Gỡ trường
+Remove Flex Layout	Gỡ bố cục linh hoạt
+Remove Frame from Thread	Gỡ khung khỏi luồng
+Remove Hyphenation Exception	Gỡ ngoại lệ ngắt từ
+Remove Styles and Formatting from Text and Tables	Gỡ kiểu và định dạng khỏi văn bản và bảng
+Remove existing	Gỡ bỏ hiện có
+Remove from Article	Gỡ khỏi bài viết
+Remove from Recent	Xóa khỏi Gần đây
+Remove version	Gỡ phiên bản
+Remove {chord} from {label}	Gỡ {chord} khỏi {label}
+Remove »	Gỡ »
+Rename	Đổi tên
+Rename Bookmark	Đổi tên dấu trang
+Rename…	Đổi tên…
+Render	Kết xuất
+Rensuuji	Rensuuji
+Reorder Objects	Sắp xếp lại đối tượng
+Reorder in Flex Layout	Sắp xếp lại trong bố cục linh hoạt
+Repeat	Lặp lại
+Repeat Header Rows	Lặp lại hàng tiêu đề
+Repeat Tab	Tab lặp lại
+Replace All	Thay thế tất cả
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Thay thế tất cả sẽ cập nhật phông này trong toàn bộ văn bản và kiểu. Xong sẽ giữ các phông dự phòng còn lại.
+Replace Existing Table of Contents	Thay thế mục lục hiện có
+Replace File?	Thay thế tệp?
+Replace With	Thay bằng
+Replace with:	Thay bằng:
+Report an Issue	Báo cáo sự cố
+Report an Issue…	Báo cáo vấn đề…
+Report an issue	Báo cáo sự cố
+Required	Bắt buộc
+Reset	Đặt lại
+Reset All	Đặt lại tất cả
+Reset All to Defaults	Đặt lại tất cả về mặc định
+Reset All…	Đặt lại tất cả…
+Reset Bar Position	Đặt lại vị trí thanh
+Reset Indents	Đặt lại thụt lề
+Reset Shortcuts	Đặt lại phím tắt
+Reset To Base	Đặt lại về gốc
+Reset Workspace	Đặt lại không gian làm việc
+Resize	Đổi kích thước
+Resize Page	Đổi kích thước trang
+Resize Row or Column	Đổi kích thước hàng hoặc cột
+Resize Window	Đổi kích thước cửa sổ
+Resize height	Đổi kích thước chiều cao
+Resize panel window	Đổi kích thước cửa sổ bảng
+Resize panels	Đổi kích thước bảng
+Resize width	Đổi kích thước chiều rộng
+Resize with Page:	Đổi kích thước theo trang:
+Resize:	Đổi kích thước:
+Restart	Khởi động lại
+Restart Numbering	Bắt đầu lại đánh số
+Restart Numbering Every:	Bắt đầu lại đánh số mỗi:
+Restart Numbers at This Level After:	Bắt đầu lại số ở cấp này sau:
+Restart/Continue Numbering	Bắt đầu lại/Tiếp tục đánh số
+Restore	Khôi phục
+Restore Frame Size	Khôi phục kích thước khung
+Restore every default shortcut in this set?	Khôi phục mọi phím tắt mặc định trong bộ này?
+Restore the default for {label}	Khôi phục mặc định cho {label}
+Reverse	Đảo ngược
+Reverse Column	Đảo ngược cột
+Reverse Path	Đảo ngược đường dẫn
+Reverse Row	Đảo ngược hàng
+Reverse the gradient	Đảo ngược chuyển màu
+Reverse the order	Đảo ngược thứ tự
+Revert	Hoàn nguyên
+Revert Set	Hoàn nguyên bộ
+Right	Phải
+Right Indent	Thụt lề phải
+Right Indent Tab	Tab thụt lề phải
+Right Indent:	Thụt lề phải:
+Right to Left	Phải sang trái
+Right-aligned tab	Tab căn phải
+Right-click: stroke, groups	Nhấp chuột phải: nét, nhóm
+Right/Bottom	Phải/Dưới
+Right:	Phải:
+Roman Baseline	Đường cơ sở Roman
+Roman Italics	Nghiêng La-tinh
+Roman Word Break	Ngắt từ La-tinh
+Rotate	Xoay
+Rotate 180°	Xoay 180°
+Rotate 90° Clockwise	Xoay 90° theo chiều kim đồng hồ
+Rotate 90° Counterclockwise	Xoay 90° ngược chiều kim đồng hồ
+Rotate Roman Characters in Vertical Text	Xoay ký tự La-tinh trong văn bản dọc
+Rotate Spread	Xoay khổ trang đôi
+Rotate Tool	Công cụ Xoay
+Rotation	Xoay
+Rotation Angle	Góc xoay
+Round	Tròn
+Rounded	Bo tròn
+Rounded Rectangle	Hình chữ nhật bo góc
+Row	Hàng
+Row Height	Chiều cao hàng
+Row Separator	Ký tự phân hàng
+Row gutter	Khe giữa hàng
+Row spacing	Khoảng cách hàng
+Row ↑	Hàng ↑
+Row ↓	Hàng ↓
+Rows	Hàng
+Rows first	Hàng trước
+Rows:	Hàng:
+Ruby	Chú âm
+Ruby Color	Màu chú âm
+Ruby Font and Size	Phông và cỡ chú âm
+Ruby Overhang:	Phần nhô chú âm:
+Ruby Placement and Spacing	Vị trí và khoảng cách chú âm
+Ruby Type:	Loại chú âm:
+Ruby:	Chú âm:
+Ruby…	Chú âm…
+Rule	Đường kẻ
+Rule Above	Đường kẻ phía trên
+Rule Below	Đường kẻ phía dưới
+Rule On	Bật đường kẻ
+Ruler Guide	Đường hướng dẫn
+Ruler Units	Đơn vị thước
+Ruler Zero Point	Điểm gốc thước
+Rulers	Thước
+Rulers & Grids	Thước & Lưới
+Run	Chạy
+Run Script	Chạy script
+Run in	Chạy vào
+Russian	Tiếng Nga
+Same as Previous Document in the Book	Giống tài liệu trước trong sách
+Sample	Mẫu
+Sample Color (Eyedropper)	Lấy màu mẫu (ống hút)
+Sample Document	Tài liệu mẫu
+Sample Magazine	Tạp chí mẫu
+Sans Serif	Không chân
+Satin	Satin
+Saturation	Độ bão hòa
+Save	Lưu
+Save As	Lưu thành
+Save As…	Lưu thành…
+Save Document Preset	Lưu thiết lập sẵn tài liệu
+Save Document Preset As:	Lưu cài sẵn tài liệu thành:
+Save Export Preset	Lưu cài sẵn xuất
+Save Preset	Lưu cài sẵn
+Save Recovery Data	Lưu dữ liệu khôi phục
+Save Swatches for Exchange	Lưu mẫu màu để trao đổi
+Save Swatches for Exchange…	Lưu mẫu màu để trao đổi…
+Save a Copy	Lưu bản sao
+Save a Copy…	Lưu bản sao…
+Save changes to “{set}”?	Lưu thay đổi vào “{set}”?
+Save recovery data every:	Lưu dữ liệu khôi phục mỗi:
+Saved	Đã lưu
+Saved Presets	Cài sẵn đã lưu
+Saved to {path}	Đã lưu vào {path}
+Saves which bars show and where the panels are.	Lưu những thanh nào hiện và vị trí các bảng.
+Scale	Tỷ lệ
+Scale Tool	Công cụ Tỷ lệ
+Scale X Percentage	Phần trăm tỷ lệ X
+Scale Y Percentage	Phần trăm tỷ lệ Y
+Scale for Descenders	Tỷ lệ cho chữ có phần đuôi
+Scissors Tool	Công cụ Kéo
+Scope	Phạm vi
+Scope:	Phạm vi:
+Screen	Màn hình
+Screen Mode	Chế độ màn hình
+Screen and Email	Màn hình và email
+Script	Script
+Script Label	Nhãn script
+Scripts	Script
+Search	Tìm kiếm
+Search by key	Tìm theo phím
+Search commands	Tìm kiếm lệnh
+Search fonts	Tìm phông chữ
+Search styles and commands…	Tìm kiểu và lệnh…
+Search:	Tìm kiếm:
+Search: character or U+code	Tìm: ký tự hoặc mã U+
+Section	Phần
+Section Marker	Dấu phần
+Section Marker:	Dấu phần:
+Section Prefix:	Tiền tố phần:
+Section Symbol	Ký hiệu mục
+Section headings	Tiêu đề phần
+Select	Chọn
+Select All	Chọn tất cả
+Select All Guides	Chọn tất cả đường hướng dẫn
+Select All on Layer	Chọn tất cả trên layer
+Select Cells	Chọn ô
+Select Column	Chọn cột
+Select Data Source…	Chọn nguồn dữ liệu…
+Select Frame	Chọn khung
+Select Guide	Chọn đường hướng dẫn
+Select Page	Chọn trang
+Select Paragraph	Chọn đoạn
+Select Parent Page	Chọn trang gốc
+Select Row	Chọn hàng
+Select Sentence	Chọn câu
+Select Story	Chọn nội dung
+Select Table	Chọn bảng
+Select Text	Chọn văn bản
+Select Text Unit	Chọn đơn vị văn bản
+Select Tool	Chọn công cụ
+Select Word	Chọn từ
+Select a command first	Hãy chọn một lệnh trước
+Select a command to see and change its shortcuts	Chọn một lệnh để xem và thay đổi phím tắt của nó
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Chọn một video hoặc âm thanh đã đặt (Tệp › Đặt một tệp .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Chọn một đối tượng hoặc văn bản để tô màu nền hoặc nét.
+Select an object to color its fill or stroke.	Chọn một đối tượng để tô màu phần tô hoặc nét.
+Select an object to give its fill a gradient.	Chọn một đối tượng để áp dụng chuyển màu cho phần tô.
+Select an object to make it a button.	Chọn một đối tượng để biến thành nút.
+Select an object.	Chọn một đối tượng.
+Select text or a text frame.	Chọn văn bản hoặc khung văn bản.
+Select text to apply a condition	Chọn văn bản để áp dụng điều kiện
+Select two or more objects (or a group) to make a multi-state object.	Chọn hai đối tượng trở lên (hoặc một nhóm) để tạo đối tượng nhiều trạng thái.
+Select; drag to move the selection to another layer	Chọn; kéo để chuyển vùng chọn sang layer khác
+Selected Text	Văn bản đã chọn
+Selection	Vùng chọn
+Selection Attributes	Thuộc tính vùng chọn
+Selection Tool	Công cụ Chọn
+Send Backward	Đưa ra sau
+Send to Back	Đưa xuống dưới cùng
+Sent {count} page(s) to {printer}	Đã gửi {count} trang tới {printer}
+Sentence case	Chữ hoa đầu câu
+Separated by commas	Phân tách bằng dấu phẩy
+Separating…	Đang tách…
+Separations Preview	Xem trước phân tách
+Separator	Ký tự phân cách
+Separator:	Dấu phân cách:
+Serialize	Đánh số sê-ri
+Serif	Có chân
+Sesame Dot	Chấm mè
+Set	Đặt
+Set Active Layer	Đặt layer đang hoạt động
+Set Anchor	Đặt điểm neo
+Set Composite Font	Đặt phông hỗn hợp
+Set Cross-Reference Format	Đặt định dạng tham chiếu chéo
+Set Footnote Text	Đặt văn bản chú thích cuối trang
+Set OpenType Features	Đặt tính năng OpenType
+Set Shortcut	Đặt phím tắt
+Set Story Text	Đặt văn bản nội dung
+Set Visibility / Lock	Đặt hiển thị / khóa
+Set name:	Tên bộ:
+Set over the selected text; empty removes it.	Đặt phía trên văn bản đã chọn; để trống sẽ gỡ bỏ.
+Set:	Bộ:
+Settings for:	Cài đặt cho:
+Settings…	Cài đặt…
+Shading	Tô bóng
+Shadow:	Bóng:
+Shape	Hình dạng
+Share	Chia sẻ
+Sharp	Sắc nét
+Shatai	Shatai
+Shear	Nghiêng
+Shear Tool	Công cụ Nghiêng
+Shear X Angle	Góc nghiêng X
+Shift	Shift
+Shortcut	Phím tắt
+Shortcut Sets	Bộ phím tắt
+Show	Hiện
+Show / hide text with this condition	Hiện / ẩn văn bản với điều kiện này
+Show All Layers	Hiện tất cả lớp
+Show All Menu Items	Hiện tất cả mục menu
+Show All on Spread	Hiện tất cả trên khổ trang đôi
+Show Baseline Grid	Hiện lưới đường cơ sở
+Show CJK Features	Hiện tính năng CJK
+Show Controls	Hiện điều khiển
+Show Document Grid	Hiện lưới tài liệu
+Show Favorites Only	Chỉ hiện mục yêu thích
+Show Flex Controls	Hiện điều khiển linh hoạt
+Show Font Names in English	Hiện tên phông chữ bằng tiếng Anh
+Show Guides	Hiện đường hướng dẫn
+Show Hidden Characters	Hiện ký tự ẩn
+Show Layer	Hiện layer
+Show Note Anchors in Layout View	Hiện neo ghi chú trong chế độ bố cục
+Show Panel	Hiện bảng
+Show Parent Page Overlay	Hiện lớp phủ trang gốc
+Show Prefix/Suffix in:	Hiện tiền tố/hậu tố trong:
+Show Problems Only	Chỉ hiện các vấn đề
+Show Recently Added	Hiện mục mới thêm gần đây
+Show Rulers	Hiện thước
+Show Similar Fonts	Hiện phông tương tự
+Show State	Hiện trạng thái
+Show Styles	Hiện kiểu
+Show Tag Markers	Hiện dấu thẻ
+Show Thumbnails	Hiện hình thu nhỏ
+Show Vertically	Hiện theo chiều dọc
+Show in the text	Hiện trong văn bản
+Show the Loading Banner	Hiện biểu ngữ tải
+Show the Typography panel	Hiện bảng kiểu chữ
+Show/Hide Baseline Grid	Hiện/Ẩn lưới đường cơ sở
+Show/Hide Depth Ruler	Hiện/Ẩn thước chiều sâu
+Show/Hide Document Grid	Hiện/Ẩn lưới tài liệu
+Show/Hide Frame Edges	Hiện/Ẩn cạnh khung
+Show/Hide Guides	Hiện/Ẩn đường hướng dẫn
+Show/Hide Hidden Characters	Hiện/Ẩn ký tự ẩn
+Show/Hide Panels	Hiện/Ẩn bảng
+Show/Hide Panels Except Tools	Hiện/Ẩn bảng, trừ công cụ
+Show/Hide Rulers	Hiện/Ẩn thước
+Show/Hide Tagged Frames	Hiện/Ẩn khung đã gắn thẻ
+Show/Hide Text Threads	Hiện/Ẩn luồng văn bản
+Show:	Hiện:
+Shows the plates the exported PDF prints.	Hiển thị các bản in mà PDF xuất ra sẽ in.
+Shrink Ruby Width Automatically	Tự thu hẹp chiều rộng chú âm
+Signature	Chữ ký
+Signature Field	Trường chữ ký
+Similar to {family}	Tương tự {family}
+Simple	Đơn giản
+Simple - Wide	Đơn giản - Rộng
+Simplified Chinese Kinsoku	Kinsoku tiếng Trung giản thể
+Simulate Paper Color	Mô phỏng màu giấy
+Single Column	Một cột
+Single Left Quotation Mark	Dấu nháy đơn mở
+Single Paragraph Style	Kiểu đoạn đơn
+Single Right Quotation Mark	Dấu nháy đơn đóng
+Single record	Một bản ghi
+Single-line	Một dòng
+Single-line Composer	Soạn thảo một dòng
+Sixth Space	Dấu cách 1/6
+Size	Kích thước
+Size:	Kích thước:
+Skew (False Italic)	Nghiêng (chữ nghiêng giả)
+Skew:	Nghiêng:
+Skipped	Đã bỏ qua
+Slab Serif	Chân vuông
+Slashed Zero	Số 0 có gạch chéo
+Slug	Vùng lề đáy
+Slug:	Vùng lề đáy:
+Small	Nhỏ
+Small Black Circle	Vòng tròn đen nhỏ
+Small Caps	Chữ hoa nhỏ
+Small Sample Text Size	Cỡ văn bản mẫu nhỏ
+Small White Circle	Vòng tròn trắng nhỏ
+Smart Dimensions	Kích thước thông minh
+Smart Guide Options	Tùy chọn đường hướng dẫn thông minh
+Smart Guides	Đường căn thông minh
+Smart Spacing	Khoảng cách thông minh
+Smart Text Reflow	Sắp xếp lại văn bản thông minh
+Smooth	Làm mượt
+Smooth Tool	Công cụ Làm mượt
+Snap to Document Grid	Bắt dính vào lưới tài liệu
+Snap to Guides	Bắt dính vào đường hướng dẫn
+Snap to Zone	Bắt dính vào vùng
+Soft Kinsoku	Kinsoku mềm
+Softer	Mềm hơn
+Solid	Liền nét
+Sort	Sắp xếp
+Sort Entries in Alphabetical Order	Sắp xếp mục theo thứ tự bảng chữ cái
+Source	Nguồn
+Source:	Nguồn:
+Space	Khoảng trắng
+Space After	Sau đoạn
+Space After Span:	Khoảng cách sau dải:
+Space After Split:	Khoảng cách sau khi tách:
+Space After:	Khoảng cách sau:
+Space Around	Khoảng cách xung quanh
+Space Before	Trước đoạn
+Space Before Span:	Khoảng cách trước dải:
+Space Before Split:	Khoảng cách trước khi tách:
+Space Before:	Khoảng cách trước:
+Space Between	Khoảng cách giữa
+Space Between Footnotes:	Khoảng cách giữa các chú thích:
+Space Between Paragraphs Using Same Style	Khoảng cách giữa các đoạn cùng kiểu
+Space Evenly	Cách đều
+Space after	Khoảng cách sau
+Space before	Khoảng cách trước
+Space between	Khoảng cách giữa
+Spacing	Khoảng cách
+Spacing Options	Tùy chọn khoảng cách
+Span Columns	Trải qua các cột
+Span Columns…	Trải qua các cột…
+Span Footnotes Across Columns	Chú thích trải qua các cột
+Span columns	Trải qua các cột
+Spanish	Tiếng Tây Ban Nha
+Specify attributes to change	Chỉ định thuộc tính cần thay đổi
+Specify attributes to find	Chỉ định thuộc tính cần tìm
+Speed	Tốc độ
+Spelling	Chính tả
+Spine	Gáy
+Split	Chia đôi
+Split Cell Horizontally	Tách ô theo chiều ngang
+Split Cell Vertically	Tách ô theo chiều dọc
+Split Column	Tách cột
+Split Document	Tách tài liệu
+Split Document (EPUB only)	Tách tài liệu (chỉ EPUB)
+Split Note	Tách ghi chú
+Split Path	Tách đường dẫn
+Split Window	Chia cửa sổ
+Spot	Màu đốm
+Spread	Khổ trang đôi
+Spread:	Lan rộng:
+Spreads	Khổ trang đôi
+Spreads of up to 10 pages	Khổ trang đôi tối đa 10 trang
+Square	Vuông
+Square - Solid	Vuông - Đặc
+Standard	Tiêu chuẩn
+Standard:	Chuẩn:
+Star Inset:	Độ lõm sao:
+Start	Bắt đầu
+Start #	Số bắt đầu
+Start At	Bắt đầu từ
+Start Chapter Numbering at:	Bắt đầu đánh số chương từ:
+Start Opacity:	Độ mờ đầu:
+Start Page #	Số trang bắt đầu
+Start Page #:	Số trang bắt đầu:
+Start Page Numbering at:	Bắt đầu đánh số trang từ:
+Start Paragraph:	Đoạn bắt đầu:
+Start Section	Bắt đầu phần
+Start a new document	Bắt đầu tài liệu mới
+Start at	Bắt đầu từ
+Start at:	Bắt đầu từ:
+Start number	Số bắt đầu
+Start page	Trang bắt đầu
+Start/End:	Đầu/Cuối:
+Start:	Bắt đầu:
+Starting…	Đang khởi động…
+State Options	Tùy chọn trạng thái
+Status	Trạng thái
+Step and Repeat	Bước và lặp
+Step and Repeat…	Bước và lặp…
+Stop Color:	Màu điểm dừng:
+Stop Preview	Dừng xem trước
+Story	Nội dung
+Story Column Direction	Hướng cột nội dung
+Story Direction	Hướng văn bản
+Story Editor	Trình soạn nội dung
+Story Editor Display	Hiển thị trình soạn nội dung
+Story Editor — {count} words	Trình soạn nội dung — {count} từ
+Story Options	Tùy chọn nội dung
+Story {story} ← story {parent}	Nội dung {story} ← nội dung {parent}
+Straight Double Quotation Marks	Dấu ngoặc kép thẳng
+Straight Hash	Sọc chéo thẳng
+Straight Single Quotation Mark (Apostrophe)	Dấu nháy đơn thẳng (dấu lược)
+Strikethrough	Gạch ngang
+Strikethrough On	Bật gạch ngang
+Strikethrough Options	Tùy chọn gạch ngang
+Stripes	Sọc
+Stroke	Nét
+Stroke (X)	Nét (X)
+Stroke Behind Fill	Nét nằm sau phần tô
+Stroke Styles	Kiểu nét
+Stroke Type	Kiểu nét
+Stroke Weight	Độ dày nét
+Strokes and Fills…	Nét và phần tô…
+Structure	Cấu trúc
+Style	Kiểu
+Style Mapping	Ánh xạ kiểu
+Style Name	Tên kiểu
+Style Name Conflicts	Xung đột tên kiểu
+Style Name:	Tên kiểu:
+Style Options	Tùy chọn kiểu
+Style Settings:	Cài đặt kiểu:
+Style Source	Nguồn kiểu
+Style source	Nguồn kiểu
+Style:	Kiểu:
+Styles	Kiểu
+Styles in Table of Contents	Kiểu trong mục lục
+Styles panel	Bảng kiểu
+Stylistic Alternates	Dạng thay thế kiểu chữ
+Stylistic Set	Bộ kiểu chữ
+Stylistic Sets	Bộ kiểu chữ
+Subdivisions:	Phân đoạn:
+Subject	Chủ đề
+Subject:	Chủ đề:
+Subpath	Đường con
+Subscript	Chỉ số dưới
+Subscript:	Chỉ số dưới:
+Substituted	Đã thay thế
+Substituted Fonts	Phông thay thế
+Subtract	Trừ
+Suffix	Hậu tố
+Suffix:	Hậu tố:
+Suggestions	Gợi ý
+Suggestions ({n})	Gợi ý ({n})
+Summarize…	Tóm tắt…
+Summary	Tóm tắt
+Super	Trên
+Superscript	Chỉ số trên
+Superscript:	Chỉ số trên:
+Suppress Text Wrap When Layer is Hidden	Bỏ bao văn bản khi layer bị ẩn
+Swap Fill and Stroke	Đổi màu tô và nét
+Swap Fill and Stroke (Shift+X)	Đổi màu tô và nét (Shift+X)
+Swap Text Fill and Stroke	Hoán đổi phần tô và nét văn bản
+Swash	Swash
+Swatch Name	Tên mẫu màu
+Swatch Name:	Tên mẫu màu:
+Swatch Options	Tùy chọn mẫu màu
+Swatch Options…	Tùy chọn mẫu màu…
+Swatches	Mẫu màu
+Swedish	Tiếng Thụy Điển
+Symbol	Ký hiệu
+Symbols	Ký hiệu
+Symmetrical	Đối xứng
+Synchronize	Đồng bộ
+Synchronize Book	Đồng bộ sách
+System default	Mặc định hệ thống
+Tab	Tab
+Tab Character	Ký tự tab
+Tab Position:	Vị trí tab:
+Tab aligned on a character	Tab căn theo một ký tự
+Table	Bảng
+Table Dimensions	Kích thước bảng
+Table Options	Tùy chọn bảng
+Table Panel	Bảng điều khiển bảng
+Table Style	Kiểu bảng
+Table Style Options…	Tùy chọn kiểu bảng…
+Table of Contents	Mục lục
+Table of Contents Entries	Mục nhập mục lục
+Table of Contents…	Mục lục…
+Table/Convert Cell Type	Bảng/Chuyển loại ô
+Table/Delete	Bảng/Xóa
+Table/Insert	Bảng/Chèn
+Table/Select	Bảng/Chọn
+Tablet 1024 × 1366	Máy tính bảng 1024 × 1366
+Tabloid	Khổ báo
+Tabs	Tab
+Tabular Lining	Chữ số đều hàng
+Tabular Oldstyle	Chữ số cũ đều hàng
+Tag Frame	Gắn thẻ khung
+Tag Text	Gắn thẻ văn bản
+Tag the selection	Gắn thẻ vùng chọn
+Tag:	Thẻ:
+Tagged	Đã gắn thẻ
+Tagged PDF	PDF có thẻ
+Tags	Thẻ
+Take It	Nhận
+Take It and Go to Conflict	Nhận và chuyển đến xung đột
+Taken from other commands	Lấy từ các lệnh khác
+Takes effect the next time Pliego starts.	Có hiệu lực lần khởi động Pliego tiếp theo.
+Tan	Nâu nhạt
+Target	Mục tiêu
+Tate-Chu-Yoko	Tate-chu-yoko
+Tate-chu-yoko Digits:	Chữ số tate-chu-yoko:
+Tate-chu-yoko Settings	Cài đặt Tate-chu-yoko
+Teal	Xanh mòng két
+Technique:	Kỹ thuật:
+Text	Văn bản
+Text After:	Văn bản sau:
+Text Anchor	Neo văn bản
+Text Anchors	Neo văn bản
+Text Color	Màu văn bản
+Text Display Options	Tùy chọn hiển thị văn bản
+Text Field	Trường văn bản
+Text Frame	Khung văn bản
+Text Frame Options	Tùy chọn khung văn bản
+Text Frame Options…	Tùy chọn khung văn bản…
+Text Message	Thông điệp văn bản
+Text Style	Kiểu văn bản
+Text Variables	Biến văn bản
+Text Wrap	Bao văn bản
+Text:	Văn bản:
+The affected page contains objects. Delete the page anyway?	Trang bị ảnh hưởng có chứa đối tượng. Vẫn xóa trang này?
+The affected pages contain objects. Delete the pages anyway?	Các trang bị ảnh hưởng có chứa đối tượng. Vẫn xóa các trang này?
+The document has one layout: all its pages are exported.	Tài liệu có một bố cục: tất cả trang của nó sẽ được xuất.
+The file is too large	Tệp quá lớn
+The fill isn't a gradient.	Phần tô không phải chuyển màu.
+The library is empty. Select objects and Add Selection.	Thư viện trống. Chọn đối tượng rồi nhấn Thêm vùng chọn.
+The name is empty, too long or has control characters	Tên trống, quá dài hoặc có ký tự điều khiển
+The object changes height as the page changes height. Click to lock the object height.	Đối tượng đổi chiều cao theo trang. Nhấp để khóa chiều cao đối tượng.
+The object changes width as the page changes width. Click to lock the object width.	Đối tượng đổi chiều rộng theo trang. Nhấp để khóa chiều rộng đối tượng.
+The object's height is locked. Click to let the object change height as the page changes height.	Chiều cao đối tượng đã khóa. Nhấp để đối tượng đổi chiều cao theo trang.
+The object's width is locked. Click to let the object change width as the page changes width.	Chiều rộng đối tượng đã khóa. Nhấp để đối tượng đổi chiều rộng theo trang.
+The scope {scope} is unknown	Phạm vi {scope} không xác định
+The selected fonts have no OpenType features.	Các phông đã chọn không có tính năng OpenType.
+The set was not found	Không tìm thấy bộ
+The stroke isn't a gradient.	Nét không phải chuyển màu.
+The structure is valid.	Cấu trúc hợp lệ.
+There are too many sets	Có quá nhiều bộ
+Thick - Thick	Dày - Dày
+Thick - Thin	Dày - Mảnh
+Thick - Thin - Thick	Dày - Mảnh - Dày
+Thin - Thick	Mảnh - Dày
+Thin - Thick - Thin	Mảnh - Dày - Mảnh
+Thin - Thin	Mảnh - Mảnh
+Thin Space	Dấu cách mỏng
+Third Space	Dấu cách 1/3
+This PDF has no layers.	PDF này không có layer nào.
+This command is unknown	Lệnh này không xác định
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Tài liệu này dùng phông không khả dụng. Chọn phông thay thế, hoặc chọn Xong để tiếp tục với phông dự phòng.
+This file is from a newer version (format {n})	Tệp này từ phiên bản mới hơn (định dạng {n})
+This is not a nodalia-keymap file	Đây không phải tệp nodalia-keymap
+This is not a shortcut set file	Đây không phải tệp bộ phím tắt
+This page	Trang này
+This page is	Trang này là
+This story was edited in the layout: you'll be asked before those edits are replaced	Nội dung này đã được sửa trong bố cục: bạn sẽ được hỏi trước khi các chỉnh sửa đó bị thay thế
+This style is in use. Text using it will be reassigned to:	Kiểu này đang được dùng. Văn bản dùng kiểu này sẽ được gán lại cho:
+This swatch can't be edited.	Không thể chỉnh sửa mẫu màu này.
+Thread Text Frames	Liên kết khung văn bản
+Threshold	Ngưỡng
+Tint	Độ đậm
+Tint %	Độ đậm %
+Tint:	Độ đậm:
+Title	Tiêu đề
+Title Case	Viết hoa đầu từ
+Title:	Tiêu đề:
+Titling Alternates	Dạng thay thế cho tiêu đề
+To Body	Đến phần thân
+To Footer	Đến chân trang
+To Header	Đến tiêu đề
+To Text:	Thành văn bản:
+To family	Tới họ phông
+To spread	Tới khổ trang đôi
+To style	Tới kiểu
+Toc title	Tiêu đề mục lục
+Toggle Fill and Stroke	Chuyển đổi tô và nét
+Toggle Normal/Preview	Chuyển Thường/Xem trước
+Toggle Presentation	Chuyển chế độ trình chiếu
+Toggle Selection	Chuyển đổi vùng chọn
+Toggle Text and Cell Selection	Chuyển chọn văn bản và ô
+Toggle double column	Chuyển đổi hai cột
+Tolerance	Dung sai
+Too many shortcuts are assigned	Đã gán quá nhiều phím tắt
+Tools	Công cụ
+Tools Panel:	Bảng công cụ:
+Tools: Double Column	Công cụ: hai cột
+Top	Trên
+Top Edge:	Cạnh trên:
+Top Inset	Lề trong trên
+Top Left Corner	Góc trên bên trái
+Top Left:	Trên cùng bên trái:
+Top Margin	Lề trên
+Top Right Corner	Góc trên bên phải
+Top Right:	Trên cùng bên phải:
+Top of Page	Đầu trang
+Top:	Trên:
+Topics	Chủ đề
+Track Changes	Theo dõi thay đổi
+Track Changes in All Stories	Theo dõi thay đổi trong tất cả nội dung
+Tracking	Giãn chữ
+Tracking:	Giãn chữ:
+Trademark Symbol	Ký hiệu nhãn hiệu
+Traditional Chinese Kinsoku	Kinsoku tiếng Trung phồn thể
+Transform	Biến đổi
+Transform Again	Biến đổi lại
+Transform Again Individually	Biến đổi lại riêng từng mục
+Transform Panel	Bảng Biến đổi
+Transform Sequence Again	Lặp lại chuỗi biến đổi
+Transform Sequence Again Individually	Lặp lại chuỗi biến đổi riêng từng mục
+Transform Values	Giá trị biến đổi
+Transformations are Totals	Biến đổi là tổng cộng
+Transition	Chuyển tiếp
+Transitions play in interactive PDF (full-screen mode).	Chuyển cảnh chạy trong PDF tương tác (chế độ toàn màn hình).
+Transparency	Độ trong suốt
+Transparency Blend Space	Không gian pha trộn trong suốt
+Transparency Flattener	Bộ làm phẳng trong suốt
+Transparency Flattener Presets	Thiết lập sẵn làm phẳng độ trong suốt
+Transparency…	Trong suốt…
+Triangle	Tam giác
+Triangle - Wide	Tam giác - Rộng
+Trim	Cắt xén
+TrueType font	Phông chữ TrueType
+Turkish	Tiếng Thổ Nhĩ Kỳ
+Type	Văn bản
+Type & Tables	Văn bản và bảng
+Type Options	Tùy chọn chữ
+Type Tool	Công cụ Chữ
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Nhập từ có dấu ~ tại mỗi vị trí được phép ngắt (ex~am~ple); không có ~ thì từ sẽ không bao giờ bị ngắt.
+Type on a Path	Chữ trên đường dẫn
+Type on a Path Options	Tùy chọn chữ trên đường dẫn
+Type on a Path Options…	Tùy chọn chữ trên đường dẫn…
+Type on a Path Tool	Công cụ Chữ trên đường dẫn
+Type/Bulleted and Numbered Lists	Văn bản/Danh sách ký hiệu và đánh số
+Type/Change Case	Văn bản/Đổi kiểu chữ hoa/thường
+Type/Hyperlinks & Cross-References	Văn bản/Siêu liên kết và tham chiếu chéo
+Type/Insert Break Character	Văn bản/Chèn ký tự ngắt
+Type/Insert Special Character/Hyphens and Dashes	Văn bản/Chèn ký tự đặc biệt/Dấu nối và gạch ngang
+Type/Insert Special Character/Markers	Văn bản/Chèn ký tự đặc biệt/Dấu đánh dấu
+Type/Insert Special Character/Other	Văn bản/Chèn ký tự đặc biệt/Khác
+Type/Insert Special Character/Quotation Marks	Văn bản/Chèn ký tự đặc biệt/Dấu ngoặc kép
+Type/Insert Special Character/Symbols	Văn bản/Chèn ký tự đặc biệt/Ký hiệu
+Type/Insert White Space	Văn bản/Chèn khoảng trắng
+Type/Proof Setup	Văn bản/Cài đặt kiểm duyệt
+Type/Rotate Spread	Văn bản/Xoay khổ trang đôi
+Type/Separations Preview	Văn bản/Xem trước phân màu
+Type/Story Direction	Văn bản/Hướng văn bản
+Type/Text Variables	Văn bản/Biến văn bản
+Type/Track Changes	Văn bản/Theo dõi thay đổi
+Type/Type on a Path	Văn bản/Văn bản trên đường dẫn
+Type:	Loại:
+Type…	Chữ…
+Typical	Thông thường
+Typical Display	Hiển thị thông thường
+Typography	Kiểu chữ
+UI Scaling	Tỷ lệ giao diện
+UI Size:	Kích thước giao diện:
+UPPERCASE	CHỮ HOA
+URL:	URL:
+US Business Card	Danh thiếp Hoa Kỳ
+Ukrainian	Tiếng Ukraina
+Unassigned	Chưa gán
+Uncover	Hé lộ
+Underline	Gạch chân
+Underline On	Bật gạch chân
+Underline Options	Tùy chọn gạch chân
+Undo	Hoàn tác
+Ungroup	Bỏ nhóm
+Ungroup Color Group	Bỏ nhóm màu
+Units	Đơn vị
+Units & Increments	Đơn vị và bước tăng
+Unlimited	Không giới hạn
+Unlink	Hủy liên kết
+Unlock	Mở khóa
+Unlock All Layers	Mở khóa tất cả lớp
+Unlock All on Spread	Mở khóa tất cả trên khổ trang đôi
+Unlock Zero Point	Mở khóa điểm gốc
+Unmerge	Hủy gộp
+Unmerge Cells	Hủy gộp ô
+Unreadable	Không đọc được
+Unsaved Changes	Thay đổi chưa lưu
+Untag Selection	Bỏ thẻ vùng chọn
+Until the app is ready	Cho đến khi ứng dụng sẵn sàng
+Up/Down Position:	Vị trí trên/dưới:
+Update	Cập nhật
+Update Data Source	Cập nhật nguồn dữ liệu
+Update Index	Cập nhật chỉ mục
+Update Link	Cập nhật liên kết
+Update Numbering	Cập nhật đánh số
+Update Table of Contents	Cập nhật mục lục
+Update check is not supported in the web browser.	Trình duyệt web không hỗ trợ kiểm tra bản cập nhật.
+Url	URL
+Use	Dùng
+Use Black Point Compensation	Dùng bù điểm đen
+Use Custom Baseline Grid	Dùng lưới đường cơ sở tùy chỉnh
+Use Default	Dùng mặc định
+Use Document Style Definition	Dùng định nghĩa kiểu tài liệu
+Use File Defaults	Dùng mặc định của tệp
+Use Global Light	Dùng ánh sáng chung
+Use OpenType Pro Ruby Glyphs	Dùng ký tự chú âm OpenType Pro
+Use Paragraph Gyoudori	Dùng gyoudori đoạn
+Use Typographer's Quotes	Dùng dấu nháy kiểu nhà in
+Use minimum height	Dùng chiều cao tối thiểu
+Use minimum width	Dùng chiều rộng tối thiểu
+Use the Desktop's Title Bar	Dùng thanh tiêu đề của máy tính
+User Dictionary	Từ điển người dùng
+User Dictionary (this document)	Từ điển người dùng (tài liệu này)
+User Dictionary Words	Từ trong từ điển người dùng
+User Dictionary…	Từ điển người dùng…
+Username	Tên người dùng
+Utilities	Tiện ích
+VA	VA
+Validate	Kiểm tra hợp lệ
+Validate from Root Element	Kiểm tra từ phần tử gốc
+Value	Giá trị
+Variable Font	Phông chữ biến thiên
+Variable font	Phông chữ biến thiên
+Version	Phiên bản
+Versions	Phiên bản
+Vertical	Dọc
+Vertical Gridline Every:	Đường lưới dọc mỗi:
+Vertical Justification	Căn đều theo chiều dọc
+Vertical Margins:	Lề dọc:
+Vertical Scale	Tỷ lệ dọc
+Vertical Scale:	Tỷ lệ dọc:
+Vertical Spacing	Khoảng cách dọc
+Vertical Type Tool	Công cụ Chữ dọc
+Vertical Type on a Path Tool	Công cụ Chữ dọc trên đường dẫn
+Vertical justification	Căn đều theo chiều dọc
+Vertical:	Dọc:
+View	Xem
+View Options	Tùy chọn xem
+View Threshold:	Ngưỡng xem:
+View/Display Performance	Xem/Hiệu năng hiển thị
+View/Extras	Xem/Bổ sung
+View/Grids & Guides	Xem/Lưới và đường hướng dẫn
+View/Proof Setup	Xem/Cài đặt kiểm duyệt
+View/Rotate Spread	Xem/Xoay khổ trang đôi
+View/Screen Mode	Xem/Chế độ màn hình
+View/Separations Preview	Xem/Xem trước phân màu
+View/Structure	Xem/Cấu trúc
+Violet	Tím
+Visible	Hiển thị
+W:	R:
+Warichu	Warichu
+Warichu Settings	Cài đặt Warichu
+Warichu Size:	Cỡ warichu:
+Warning	Cảnh báo
+Wavy	Lượn sóng
+Web	Web
+Web 1024 × 768	Web 1024 × 768
+Web 1366 × 768	Web 1366 × 768
+Web 1920 × 1080	Web 1920 × 1080
+Web Hyperlink	Siêu liên kết web
+Website	Trang web
+Weight	Độ dày
+Weight:	Độ dày:
+Welcome to Pliego	Chào mừng đến với Pliego
+When Scaling	Khi thay đổi tỷ lệ
+White Circle	Vòng tròn trắng
+White Sesame Dot	Chấm mè trắng
+White Triangle	Tam giác trắng
+Whole word	Toàn bộ từ
+Width	Chiều rộng
+Width Only	Chỉ chiều rộng
+Width only	Chỉ chiều rộng
+Width:	Chiều rộng:
+Will change	Sẽ thay đổi
+Win	Win
+Window	Cửa sổ
+Window/Arrange	Cửa sổ/Sắp xếp
+Window/Interactive	Cửa sổ/Tương tác
+Window/Interface Color Theme	Cửa sổ/Chủ đề màu giao diện
+Window/Output	Cửa sổ/Đầu ra
+Window/Panels	Cửa sổ/Bảng
+Window/Type & Tables	Cửa sổ/Văn bản và bảng
+Window/Utilities	Cửa sổ/Tiện ích
+Wipe	Quét
+With Shortcut	Có phím tắt
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Khi có định dạng thay đổi và ô Thay bằng để trống, văn bản tìm được được giữ nguyên và chỉ định dạng lại
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Khi có định dạng tìm, chỉ tìm văn bản có định dạng đó; khi ô Tìm gì để trống, sẽ tìm mọi văn bản có định dạng đó
+Word	Từ
+Word Spacing:	Khoảng cách từ:
+Words with at Least:	Từ có ít nhất:
+Words, one per line:	Các từ, mỗi dòng một từ:
+Working CMYK	CMYK làm việc
+Workspace	Không gian làm việc
+Wrap Around Bounding Box	Bao quanh hộp bao
+Wrap Around Object Shape	Bao quanh hình dạng đối tượng
+Wrap Content	Bao nội dung
+X Offset:	Độ lệch X:
+X offset	Độ lệch X
+X relative	X tương đối
+X:	X:
+Y Offset:	Độ lệch Y:
+Y offset	Độ lệch Y
+Y:	Y:
+Yellow	Vàng
+Your Recent Items	Mục gần đây của bạn
+Zoom In	Phóng to
+Zoom Out	Thu nhỏ
+Zoom To	Phóng to đến
+Zoom Tool	Công cụ thu phóng
+[Any Style]	[Mọi kiểu]
+[Automatic]	[Tự động]
+[Basic Paragraph]	[Đoạn cơ bản]
+[Basic] (working) ▾	[Cơ bản] (đang làm việc) ▾
+[Black] Overprint	[Đen] In chồng
+[Custom]	[Tùy chỉnh]
+[Default]	[Mặc định]
+[No Group]	[Không có nhóm]
+[No Language]	[Không có ngôn ngữ]
+[No Paragraph Style]	[Không có kiểu đoạn]
+[None]	[Không có]
+[None] — choose a colour on the ramp.	[Không có] — chọn một màu trên dải màu.
+[Same style]	[Cùng kiểu]
+a, b, c, d...	a, b, c, d...
+bottom	dưới
+center	giữa
+characters	ký tự
+chars	ký tự
+digits	chữ số
+document	tài liệu
+dropcap	chữ lớn đầu đoạn
+emSpace	Khoảng trắng em
+empty shortcut	phím tắt trống
+enSpace	Khoảng trắng en
+error	lỗi
+errors	lỗi
+for	cho
+forcedLineBreak	Ngắt dòng bắt buộc
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — trợ giúp, góp ý và chia sẻ
+graphic	hình ảnh
+hyphens	gạch nối
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	chỉnh sửa hình ảnh
+in a context that is not imported	trong ngữ cảnh không được nhập
+interface design and prototyping	thiết kế giao diện và tạo mẫu
+items	mục
+justify	căn đều
+key sequences are not supported	không hỗ trợ chuỗi phím
+layer	layer
+layers	layer
+letters	chữ cái
+line	dòng
+line {n}	dòng {n}
+lines	dòng
+lowercase	chữ thường
+modifier {key} given twice	phím bổ trợ {key} được nhập hai lần
+more than one command fits	có nhiều hơn một lệnh phù hợp
+motion graphics and visual effects	đồ họa chuyển động và hiệu ứng hình ảnh
+no command has this name	không có lệnh nào có tên này
+not separated	chưa tách
+numeric keypad key read as main key	phím bàn phím số được đọc như phím chính
+objects	đối tượng
+only a command of the other kind fits (tool or menu command)	chỉ một lệnh loại khác phù hợp (công cụ hoặc lệnh menu)
+page {n}	trang {n}
+pages	trang
+photo library and raw development	thư viện ảnh và xử lý ảnh raw
+press keys	nhấn phím
+reading, organizing and protecting PDFs	đọc, sắp xếp và bảo vệ PDF
+reserved by the system	do hệ thống giữ
+selection	vùng chọn
+sentences	câu
+stories	nội dung
+story	nội dung
+tab	tab
+taken by a later entry	đã được một mục sau dùng
+taken by {label}	đã được {label} dùng
+text	văn bản
+the default printer	máy in mặc định
+the scope is unknown	phạm vi không xác định
+the scope name is not valid	tên phạm vi không hợp lệ
+the set's shortcuts could not be added	không thể thêm phím tắt của bộ
+the shortcut has no key	phím tắt không có phím
+the shortcut is too long	phím tắt quá dài
+the shortcuts could not be removed	không thể gỡ các phím tắt
+through	đến
+top	trên
+unassigned	chưa gán
+unknown key {key}	phím không xác định {key}
+unknown modifier {key}	phím bổ trợ không xác định {key}
+unsupported modifier {key}	phím bổ trợ không được hỗ trợ {key}
+unused	không dùng
+up to	tối đa
+vector illustration	minh họa vector
+video editing, color and sound	chỉnh sửa video, màu sắc và âm thanh
+warnings	cảnh báo
+words	từ
+x Height	Chiều cao chữ thường (x-height)
+{chord} (Default)	{chord} (Mặc định)
+{chord} (press again for a double press)	{chord} (nhấn lại để nhấn đúp)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} do hệ thống giữ
+{chord} was removed from {label}	{chord} đã được gỡ khỏi {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	{contributors} người đóng góp · {commits} commit
+{count} characters don't fit	{count} ký tự không vừa
+{count} conflict(s): {names}	{count} xung đột: {names}
+{count} glyphs — click to insert at the text cursor	{count} ký tự — nhấp để chèn tại con trỏ văn bản
+{count} match(es)	{count} kết quả
+{count} replacement(s) made	Đã thực hiện {count} thay thế
+{count} shortcuts are reserved by the system and were left out.	{count} phím tắt do hệ thống giữ và đã bị bỏ qua.
+{key}: listed more than once	{key}: được liệt kê nhiều hơn một lần
+{key}: no command has this name	{key}: không có lệnh nào có tên này
+{key}: part of the entry was dropped	{key}: một phần của mục đã bị bỏ
+{key}: the scope in “{text}” is unknown	{key}: phạm vi trong “{text}” không xác định
+{key}: {text} is reserved by the system	{key}: {text} do hệ thống giữ
+{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” không phải phím tắt ({error})
+{label} (Changed)	{label} (Đã đổi)
+{label} (cycles)	{label} (lặp lại)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, cả hai đều hoạt động)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} giữ các phím tắt (khớp theo tên menu bảng)
+{label}: press keys	{label}: nhấn phím
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (hiện được dùng bởi {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (nhấp đúp: Bộ chọn màu)
+{menu} Menu	Menu {menu}
+{name} → process	{name} → quy trình
+{name}: import cancelled while a dialog is open; choose the file again	{name}: đã hủy nhập khi hộp thoại đang mở; hãy chọn lại tệp
+{name}: {count} step(s) done	{name}: đã xong {count} bước
+{n} command changed	{n} lệnh đã đổi
+{n} command will change	{n} lệnh sẽ đổi
+{n} commands changed	{n} lệnh đã đổi
+{n} commands will change	{n} lệnh sẽ đổi
+{n} entries cut at a limit	{n} mục bị cắt tại giới hạn
+{n} entries were ignored: too many commands	{n} mục đã bị bỏ qua: quá nhiều lệnh
+{n} entry cut at a limit	{n} mục bị cắt tại giới hạn
+{n} entry was ignored: too many commands	{n} mục đã bị bỏ qua: quá nhiều lệnh
+{n} item could not be read	{n} mục không đọc được
+{n} item not matched	{n} mục không khớp
+{n} item without a shortcut	{n} mục không có phím tắt
+{n} items could not be read	{n} mục không đọc được
+{n} items not matched	{n} mục không khớp
+{n} items without a shortcut	{n} mục không có phím tắt
+{n} key read approximately	{n} phím được đọc gần đúng
+{n} keys read approximately	{n} phím được đọc gần đúng
+{n} saved shortcut could not be used	{n} phím tắt đã lưu không dùng được
+{n} saved shortcuts could not be used	{n} phím tắt đã lưu không dùng được
+{n} shortcut also works in another scope	{n} phím tắt cũng hoạt động trong phạm vi khác
+{n} shortcut is assigned more than once	{n} phím tắt được gán nhiều hơn một lần
+{n} shortcuts also work in another scope	{n} phím tắt cũng hoạt động trong phạm vi khác
+{n} shortcuts are assigned more than once	{n} phím tắt được gán nhiều hơn một lần
+{pages} Pages in {spreads} Spreads	{pages} trang trong {spreads} khổ trang đôi
+{panel} Panel	Bảng {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Thêm
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	“{file}” đã tồn tại. Bạn có muốn thay thế không?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}” đã được sửa trong bố cục này. Cập nhật sẽ thay các chỉnh sửa đó bằng văn bản từ tệp.
+“{}” has changes that are not saved. Save them before closing?	“{}” có thay đổi chưa được lưu. Lưu trước khi đóng?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-nhấp để xóa ghi đè
+▲ Modified	▲ Đã sửa đổi
+⚠ Missing	⚠ Thiếu
+⚠ out of date	⚠ đã lỗi thời
+⚠ {chord} is used by {label}	⚠ {chord} đang được dùng bởi {label}
+Opening {name}…	Đang mở {name}…

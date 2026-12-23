@@ -173,5 +173,8 @@ attr_set! {
         change: ChangeMark = ChangeMark::None,
         /// XML: the element this text is tagged with (Tags panel, inline).
         xml_tag: String = String::new(),
+        /// XML: the [`crate::XmlElement`] this text belongs to (0: none). A tag other than that
+        /// element's is a new element inside it; an empty one takes the text out of it.
+        xml_element: u64 = 0,
     }
 }

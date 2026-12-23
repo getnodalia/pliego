@@ -1,0 +1,3041 @@
+# Pliego interface strings (da): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Luk
+  New file \s	  Ny fil
+  OK \s	  OK
+  Open \s	  Åbn
+  Open sample magazine \s	  Åbn eksempelmagasin
+  Save \s	  Gem
+  Update \s	  Opdatér
+ (auto)	 (auto)
+% of all commits	% af alle commits
+(Paragraph Font)	(afsnitsskrifttype)
+(Text Color)	(tekstfarve)
+(Top Level)	(øverste niveau)
+(any)	(enhver)
+(cycles)	(cyklusser)
+(import)	(import)
+(modified)	(ændret)
+(no effects)	(ingen effekter)
+(unchanged)	(uændret)
++ Add Version	+ Tilføj version
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 forældertegn
+1 Ruby Character	1 ruby-tegn
+1 Ruby Character Aki	1 ruby-tegn aki
+1-2-1 (JIS) Rule	1-2-1 (JIS)-regel
+1-2-1 Aki	1-2-1 aki
+1/2 Parent Character	1/2 forældertegn
+1/2 Ruby Character	1/2 ruby-tegn
+180°	180°
+90° CCW	90° mod uret
+90° CW	90° med uret
+A PNG or JPEG file; left empty, the first page is the cover.	En PNG- eller JPEG-fil; står feltet tomt, bliver første side forsiden.
+A command can have at most {n} shortcuts	En kommando kan højst have {n} genveje
+A file per layout	Én fil pr. layout
+A set with this name exists	Et sæt med dette navn findes allerede
+A, B, C, D...	A, B, C, D...
+About	Om
+About Pliego	Om Pliego
+Above/Right	Over/højre
+Absolute Colorimetric	Absolut kolorimetrisk
+Absolute Numbering (instead of Section Numbering)	Absolut nummerering (i stedet for sektionsnummerering)
+Absorb Ideographic Space at Line End	Optag ideografisk mellemrum ved linjeslut
+Accept	Acceptér
+Accept All	Accepter alle
+Accept All Changes	Acceptér alle ændringer
+Accept Change	Accepter ændring
+Across the Line:	Hen over linjen:
+Action	Handling
+Activate Document	Aktivér dokument
+Activate Panel	Aktivér panel
+Actual Size	Faktisk størrelse
+Add	Tilføj
+Add Anchor	Tilføj anker
+Add Anchor Point	Tilføj ankerpunkt
+Add Anchor Point Tool	Værktøj: tilføj ankerpunkt
+Add CMYK Swatch	Tilføj CMYK-farveprøve
+Add Document	Tilføj dokument
+Add Document…	Tilføj dokument…
+Add Hyphenation Exception	Tilføj orddelingsundtagelse
+Add Item	Tilføj element
+Add Page to Spread	Tilføj side til opslag
+Add Selection	Tilføj markering
+Add Selection to Article	Tilføj markering til artikel
+Add Tab	Tilføj tabulator
+Add Unnamed Colors	Tilføj unavngivne farver
+Add a shortcut to {label}	Tilføj en genvej til {label}
+Add an object effect to the selected target	Tilføj en objekteffekt til det valgte mål
+Add and remove pages as the primary text frame's story grows and shrinks	Tilføj og fjern sider, når tekststrømmen i den primære tekstramme vokser og krymper
+Add at least one version.	Tilføj mindst én version.
+Add the selection	Tilføj markeringen
+Add to Dictionary	Føj til ordbog
+Add to Flex Layout	Tilføj til fleksibelt layout
+Add to Previous Spread	Tilføj til forrige opslag
+Add to Swatches	Føj til farveprøver
+Add to the name	Tilføj til navnet
+Added	Tilføjet
+Added Text (highlighted)	Tilføjet tekst (fremhævet)
+Added swatch	Farveprøve tilføjet
+Address:	Adresse:
+Adjust Layout	Justér layout
+Adjust Layout (objects follow the new page size)	Justér layout (objekter følger den nye sidestørrelse)
+Adjust Rotation	Justér rotation
+Adjust Tsume	Justér tsume
+Adjust layout	Justér layout
+Adjust page elements to document changes	Justér sideelementer efter dokumentændringer
+Adjustment When Ruby Is Longer Than Parent	Justering når ruby er længere end forælder
+Advance seconds	Fremrykning i sekunder
+Advanced	Avanceret
+Advanced Character Formats	Avancerede tegnformater
+Advanced Type	Avanceret skrift
+Affix in	Placér i
+After	Efter
+After First:	Efter første:
+After Page	Efter side
+Agates	Agat
+Align	Justér
+Align Center	Centrér
+Align From:	Justér fra:
+Align Left	Venstrejustér
+Align Left Edge	Justér venstre kant
+Align On:	Justér på:
+Align Only First Line to Grid	Justér kun første linje til raster
+Align Right	Højrejustér
+Align Stroke:	Justér kontur:
+Align To	Justér til
+Align away from spine	Justér væk fra ryggen
+Align bottom edges	Juster nederste kanter
+Align center	Justér mod midten
+Align horizontal centers	Justér vandrette midtpunkter
+Align left	Justér mod venstre
+Align left edges	Justér venstre kanter
+Align right	Justér mod højre
+Align right edges	Justér højre kanter
+Align to Baseline Grid	Justér til grundlinjeraster
+Align to Grid:	Justér til raster:
+Align to Key Object	Juster til nøgleobjekt
+Align to Margins	Justér til margener
+Align to Object Centers	Justér til objektcentre
+Align to Object Edges	Justér til objektkanter
+Align to Page	Justér til side
+Align to Selection	Juster til markering
+Align to Spread	Justér til opslag
+Align to baseline grid	Justér til grundlinjeraster
+Align top edges	Juster øverste kanter
+Align towards spine	Justér mod ryggen
+Align vertical centers	Juster lodrette midter
+Align:	Justér:
+Alignment	Justering
+Alignment:	Justering:
+All	Alle
+All Caps	Alle versaler
+All Classes	Alle klasser
+All Commands	Alle kommandoer
+All Documents	Alle dokumenter
+All Inks	Alle blæk
+All Lines in Paragraph	Alle linjer i afsnit
+All Spots to Process	Alle spot-farver til proces
+All layouts in one PDF	Alle layouts i én PDF
+All pages	Alle sider
+All records	Alle poster
+Allow	Tillad
+Allow Selected Spread to Shuffle	Tillad flytning af det valgte opslag
+Allow Spread to Shuffle	Tillad flytning af opslag
+Along the Line:	Langs linjen:
+Alpha Channel	Alfakanal
+Also used by {label}	Bruges også af {label}
+Alt	Alt
+Alt-click clears overrides	Alt-klik fjerner tilsidesættelser
+Alternate Layout Options…	Indstillinger for alternativt layout…
+Alternate layout	Alternativt layout
+Alternating Row Fills	Skiftende rækkefyld
+Anchor	Anker
+Anchor Point(s)	Ankerpunkt(er)
+Anchored Object	Forankret objekt
+Anchored Object Options	Indstillinger for forankret objekt
+Anchored Object Options…	Indstillinger for forankret objekt…
+Anchored Objects	Forankrede objekter
+Angle	Vinkel
+Angle:	Vinkel:
+Any Previous Level	Ethvert tidligere niveau
+Anywhere	Hvor som helst
+Appearance	Udseende
+Appearance of Black	Udseende af sort
+Application	Program
+Applies to fill	Gælder for fyld
+Applies to text	Gælder for tekst
+Apply	Anvend
+Apply "{name}", Clear Overrides	Anvend "{name}", ryd tilsidesættelser
+Apply Attributes (Eyedropper	Anvend egenskaber (pipette
+Apply Attributes (Eyedropper)	Anvend egenskaber (pipette)
+Apply Bullets	Anvend punkttegn
+Apply Cell Style	Anvend celletypografi
+Apply Character Style	Anvend tegnstil
+Apply Color	Anvend farve
+Apply Color (,)	Anvend farve (,)
+Apply Condition	Anvend betingelse
+Apply Gradient	Anvend gradient
+Apply Gradient (.)	Anvend gradient (.)
+Apply None	Anvend ingen
+Apply None (/)	Anvend ingen (/)
+Apply Normal	Anvend normal
+Apply Numbering & Section Options	Anvend nummerering og sektionsindstillinger
+Apply Numbers	Anvend nummerering
+Apply Object Style	Anvend objekttypografi
+Apply Paragraph Style	Anvend afsnitsstil
+Apply Parent	Anvend forælder
+Apply Parent to Pages	Anvend forælder på sider
+Apply Parent to Pages…	Anvend forælder på sider…
+Apply Style to Selection	Anvend typografi på markering
+Apply Style:	Anvend typografi:
+Apply Subscript	Anvend sænket skrift
+Apply Superscript	Anvend hævet skrift
+Apply Table Style	Anvend tabeltypografi
+Apply Text Attributes (Eyedropper)	Anvend tekstegenskaber (pipette)
+Apply To:	Anvend på:
+Apply the changes; objects follow the new page size and margins	Anvend ændringerne; objekter følger den nye sidestørrelse og margener
+Apply to All Spreads	Anvend på alle opslag
+Apply to Stroke	Anvend på streg
+Apply to:	Anvend på:
+Approximated	Tilnærmet
+Arabic	Arabisk
+Arrange	Arrangér
+Arrangement	Opstilling
+Art	Kunst
+Article Options	Indstillinger for artikel
+Articles	Artikler
+Artifact	Artefakt
+Ascent	Overhøjde
+Asset	Aktiv
+Assets	Aktiver
+Assign	Tildel
+Assign to Selected	Tildel til markerede
+Assign {chord} to {label}	Tildel {chord} til {label}
+At End of Document	Ved slutningen af dokumentet
+At Least	Mindst
+At Start of Document	Ved starten af dokumentet
+At Start/End of Paragraph	Ved start/slut af afsnit
+At end	Til slut
+At least 1 s	Mindst 1 s
+At least 2 s	Mindst 2 s
+At least 3 s	Mindst 3 s
+At least 5 s	Mindst 5 s
+Attributes	Attributter
+Attrs	Egenskaber
+Author	Forfatter
+Auto	Auto
+Auto Align at Line Start/End	Automatisk justering ved linjestart/-slut
+Auto Rename	Omdøb automatisk
+Auto Size	Automatisk størrelse
+Auto Tate-Chu-Yoko	Automatisk tate-chu-yoko
+Auto Tate-chu-yoko Settings	Indstillinger for automatisk tate-chu-yoko
+Auto fit	Automatisk tilpasning
+Auto size	Automatisk størrelse
+Auto size reference	Reference for automatisk størrelse
+Auto-Collapse Iconic Panels	Fold ikoniske paneler automatisk sammen
+Auto-Fit	Automatisk tilpasning
+Auto-Size	Autostørrelse
+Auto-Sizing	Autostørrelse
+Autocorrect	Autokorrektion
+Automatic Chapter Numbering	Automatisk kapitelnummerering
+Automatic Page Numbering	Automatisk sidenummerering
+Axis	Akse
+Back	Tilbage
+Balance Columns	Balancér kolonner
+Balance Ragged Lines	Balancér ujævne linjer
+Bands	Bånd
+Bar	Bjælke
+Barbed	Modhager
+Base Color:	Basisfarve:
+Based On	Baseret på
+Based On:	Baseret på:
+Based on Paragraph Style Export Tags	Baseret på eksporttags for afsnitstypografi
+Based on Parent:	Baseret på forælder:
+Based on:	Baseret på:
+Baseline	Grundlinje
+Baseline Grid	Grundlinjeraster
+Baseline Options	Grundlinjeindstillinger
+Baseline Shift	Grundlinjeforskydning
+Baseline Shift:	Grundlinjeforskydning:
+Basic Blending	Simpel blanding
+Basic Character Formats	Grundlæggende tegnformater
+Basic Feather	Simpel udtoning
+Before	Før
+Before Last:	Før sidste:
+Before Page	Før side
+Below/Left	Under/venstre
+Better Spacing	Bedre mellemrum
+Between Entry and Number:	Mellem post og nummer:
+Between syllables (not only at spaces)	Mellem stavelser (ikke kun ved mellemrum)
+Bevel	Afskåret
+Bevel and Emboss	Facet og relief
+Beveled Rectangle	Afskåret rektangel
+Binary assets added	Binære ressourcer tilføjet
+Binary assets removed	Binære ressourcer fjernet
+Bind to frame	Bind til ramme
+Binding	Indbinding
+Binding:	Indbinding:
+Black	Sort
+Black Circle	Sort cirkel
+Black Triangle	Sort trekant
+Blank Document Presets	Forudindstillinger for tomt dokument
+Bleed	Beskæring
+Bleed Marks	Beskæringsmærker
+Bleed and Slug	Beskæring og slug
+Bleed, no marks	Beskæring, uden mærker
+Bleed:	Beskæring:
+Blending	Blanding
+Blinds	Persienner
+Blue	Blå
+Body Rows	Brødtekstrækker
+Bold	Fed
+Book	Bog
+Book Name:	Bognavn:
+Bookmarks	Bogmærker
+Bookmarks panel	Bogmærkepanel
+Border	Kant
+Both	Begge
+Both Sides	Begge sider
+Both pages of the parent spread	Begge sider af forældreopslaget
+Both pages of the spread	Begge sider af opslaget
+Bottom	Nederst
+Bottom Edge:	Nederste kant:
+Bottom Inset	Nederste indvendige margen
+Bottom Left Corner	Nederste venstre hjørne
+Bottom Left:	Nederst til venstre:
+Bottom Right Corner	Nederste højre hjørne
+Bottom Right:	Nederst til højre:
+Bottom:	Nederst:
+Bounding Box (All Layers)	Afgrænsningsboks (alle lag)
+Bounding Box (Visible Layers Only)	Afgrænsningsboks (kun synlige lag)
+Box	Boks
+Break Link to Style	Ophæv forbindelse til typografi
+Break Thread	Bryd forbindelse
+Bring Forward	Flyt fremad
+Bring to Front	Bring forrest
+Brown	Brun
+Built-in sets cannot be changed	Indbyggede sæt kan ikke ændres
+Bullet Character	Punkttegn
+Bullet Character:	Kugletegn:
+Bulleted & Numbered Lists	Punkt- og nummererede lister
+Bulleted List	Punktopstilling
+Bulleted and Numbered Lists	Punkt- og nummererede lister
+Bullets	Punkttegn
+Bullets and Numbering	Kugletegn og nummerering
+Bullets and Numbering…	Kugletegn og nummerering…
+Bullseye	Skydeskive
+Bundled	Medleveret
+Bunri-Kinshi	Bunri-kinshi
+Business Card	Visitkort
+Butt	Stump
+Buttons	Knapper
+Buttons act in interactive PDF export.	Knapper virker i interaktiv PDF-eksport.
+Buttons and Forms	Knapper og formularer
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Kan ikke åbne filen
+Can't Place the File	Kan ikke placere filen
+Cancel	Annuller
+Cancel Import	Annullér import
+Cancel Preview	Annullér forhåndsvisning
+Cancel the new shortcut	Annullér den nye genvej
+Cancelled: the document the dialog was for has closed	Annulleret: dokumentet, dialogen hørte til, er lukket
+Cannot be edited	Kan ikke redigeres
+Cap Height	Versalhøjde
+Cap:	Afslutning:
+Caps Lock	Caps Lock
+Captions	Billedtekster
+Capture	Optag
+Case	Store/små bogstaver
+Case sensitive	Forskel på store og små bogstaver
+Case:	Versalbrug:
+Cell Fill	Cellefyld
+Cell Number:	Cellenummer:
+Cell Options	Celleindstillinger
+Cell Stroke	Cellestreg
+Cell Style	Celletypografi
+Cell Style Options…	Indstillinger for celletypografi…
+Cell Text	Celletekst
+Cell Type	Celletype
+Cell edges	Cellekanter
+Center	Centreret
+Center Content	Centrer indhold
+Center in frame	Centrér i ramme
+Centered	Centreret
+Centered tab	Centreret tabulator
+Centimeters	Centimeter
+Change	Ændr
+Change All	Ændr alle
+Change All (Object	Ændr alle (objekt
+Change All (Object)	Ændr alle (objekt)
+Change Case	Ændr versalbrug
+Change Format Settings	Indstillinger for ændringsformat
+Change Format:	Ændr format:
+Change Panel Layout	Ændr panellayout
+Change Tab	Ændr tabulator
+Change To	Ændr til
+Change fill to:	Ændr fyld til:
+Change to:	Ændr til:
+Change/Find	Find/ændr
+Changed	Ændret
+Changes	Ændringer
+Character	Tegn
+Character Color	Tegnfarve
+Character Formatting	Tegnformatering
+Character Formatting Controls	Betjening af tegnformatering
+Character Settings	Tegnindstillinger
+Character Style	Tegntypografi
+Character Style Options	Indstillinger for tegnstil
+Character Style Options…	Indstillinger for tegntypografi…
+Character Style:	Tegntypografi:
+Character Styles	Tegnstile
+Character Styles panel	Panel for tegntypografier
+Character:	Tegn:
+Characters	Tegn
+Characters After Break:	Tegn efter skift:
+Characters Before Break:	Tegn før skift:
+Characters:	Tegn:
+Check Box	Afkrydsningsfelt
+Check Spelling	Stavekontrol
+Check Spelling…	Kontrollér stavning…
+Check for Updates…	Søg efter opdateringer…
+Checked by default	Markeret som standard
+Chinese	Kinesisk
+Chinese: Simplified	Kinesisk: forenklet
+Chinese: Traditional	Kinesisk: traditionel
+Choices	Valg
+Choke:	Indsnævring:
+Choose Image…	Vælg billede…
+Choose a command…	Vælg en kommando…
+Choose a link.	Vælg et link.
+Choose at least one layout.	Vælg mindst ét layout.
+Choose…	Vælg…
+Ciceros	Cicero
+Circle	Cirkel
+Circle - Solid	Cirkel - massiv
+Class:	Klasse:
+Clear	Ryd
+Clear All	Ryd alle
+Clear All Tabs	Ryd alle tabulatorer
+Clear Conveyor	Ryd transportør
+Clear Frame Fitting Options	Ryd indstillinger for rammetilpasning
+Clear Object Style Overrides	Ryd tilsidesættelser af objekttypografi
+Clear Recent Files	Ryd seneste filer
+Clear Rotation	Ryd rotation
+Clear Transformations	Ryd transformationer
+Clear overrides	Ryd tilsidesættelser
+Clear specified attributes	Ryd angivne egenskaber
+Click a key to see its shortcuts	Klik på en tast for at se dens genveje
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Klik på en linje for at medtage eller udelade den. Dobbeltklik markerer alle ydre eller alle indre linjer; tripelklik markerer eller fravælger alle.
+Click to pin the object relative to the page edge.	Klik for at fastlåse objektet i forhold til sidekanten.
+Clip to Frame	Beskær til ramme
+Clipping Path	Udklipningssti
+Clipping Path Options…	Indstillinger for beskæringssti…
+Clipping Path…	Udklipningssti…
+Close	Luk
+Close Book	Luk bog
+Close Library	Luk bibliotek
+Close Other Panels in Group	Luk andre paneler i gruppen
+Close Panel	Luk panel
+Close Path	Luk sti
+Close Tab Group	Luk fanegruppe
+Close Window	Luk vindue
+Close panel window	Luk panelvindue
+Closed Path	Lukket sti
+Col ←	Kol ←
+Col →	Kol →
+Collapse to Icons	Fold sammen til ikoner
+Collect	Saml
+Collect objects with the Content Collector (B); place them with the Content Placer.	Saml objekter med Indholdssamleren (B); placér dem med Indholdsplaceringen.
+Color	Farve
+Color Blindness – Deuteranopia	Farveblindhed – deuteranopi
+Color Blindness – Protanopia	Farveblindhed – protanopi
+Color Group Options	Indstillinger for farvegruppe
+Color Group Options…	Indstillinger for farvegruppe…
+Color Mode	Farvetilstand
+Color Mode:	Farvetilstand:
+Color Picker	Farvevælger
+Color Settings	Farveindstillinger
+Color Settings…	Farveindstillinger…
+Color Theme	Farvetema
+Color Theme Tool	Værktøj: farvetema
+Color Theme:	Farvetema:
+Color Theme…	Farvetema…
+Color Type	Farvetype
+Color Type:	Farvetype:
+Color font	Farveskrifttype
+Color spectrum	Farvespektrum
+Color:	Farve:
+Colors and Inks	Farver og blæk
+Colors and Inks: {process} process, {spot} spot	Farver og blæk: {process} proces, {spot} spot
+Colour	Farve
+Colour Picker	Farvevælger
+Column	Kolonne
+Column Break	Kolonneskift
+Column Gutter	Kolonnerende
+Column Rules	Kolonnelinjer
+Column Separator	Kolonneseparator
+Column Width	Kolonnebredde
+Column gutter	Kolonnerende
+Column spacing	Kolonneafstand
+Column width	Kolonnebredde
+Columns	Kolonner
+Columns first	Kolonner først
+Columns kind	Kolonnetype
+Columns:	Kolonner:
+Comb	Kam
+Combo Box	Kombinationsfelt
+Comma	Komma
+Command	Kommando
+Command for {item}	Kommando for {item}
+Commands	Kommandoer
+Commercial Printing	Kommerciel tryk
+Commit Preview	Bekræft forhåndsvisning
+Commits	Commits
+Community	Fællesskab
+Community & Project Links	Fællesskab og projektlinks
+Company	Firma
+Company:	Firma:
+Composer	Sætter
+Composer:	Sætter:
+Composition	Sats
+Compress Images	Komprimér billeder
+Compress images	Komprimér billeder
+Compression	Komprimering
+Condition Options…	Indstillinger for betingelse…
+Conditional Text	Betinget tekst
+Conditions	Betingelser
+Conflicts	Konflikter
+Constrain proportions	Bevar proportioner
+Constrain proportions for width and height	Bevar proportioner for bredde og højde
+Contact:	Kontakt:
+Container	Beholder
+Content	Indhold
+Content Collector Tool	Værktøj: Indholdssamler
+Content Fitting	Indholdstilpasning
+Content Placer Tool	Værktøj: Indholdsplacering
+Content:	Indhold:
+Context:	Kontekst:
+Contextual Alternates	Kontekstuelle alternativer
+Contextual Task Bar	Kontekstuel opgavelinje
+Continue	Fortsæt
+Continue Numbering	Fortsæt nummerering
+Continue across stories	Fortsæt på tværs af tekststrømme
+Continue from Previous Number	Fortsæt fra forrige nummer
+Contributors	Bidragydere
+Control	Kontrol
+Controlled by Parent	Styret af forælder
+Convert Bullets and Numbering to Text	Konverter punkttegn og nummerering til tekst
+Convert Cell Type	Konverter celletype
+Convert Cell to Graphic Cell	Konverter celle til grafikcelle
+Convert Cell to Graphic Cell…	Konverter celle til grafikcelle…
+Convert Cell to Text Cell	Konverter celle til tekstcelle
+Convert Color	Konvertér farve
+Convert Direction Point	Konverter retningspunkt
+Convert Direction Point Tool	Værktøj: konverter retningspunkt
+Convert Note to Text	Konverter note til tekst
+Convert Point	Konverter punkt
+Convert Point:	Konverter punkt:
+Convert Points	Konverter punkter
+Convert Rows	Konverter rækker
+Convert Selection to Multi-State Object	Konverter markering til objekt med flere tilstande
+Convert Shape	Konverter form
+Convert Shape:	Konverter form:
+Convert Table to Text	Konverter tabel til tekst
+Convert Table to Text…	Konverter tabel til tekst…
+Convert Text to Table	Konvertér tekst til tabel
+Convert Text to Table…	Konvertér tekst til tabel…
+Convert Variable to Text	Konverter variabel til tekst
+Convert to Button	Konverter til knap
+Convert to Flex Layout	Konverter til fleksibelt layout
+Convert to Form Field	Konverter til formularfelt
+Convert to Liquid Guide	Konverter til flydende hjælpelinje
+Convert to Note	Konverter til note
+Convert to Object	Konverter til objekt
+Convert to Text	Konvertér til tekst
+Conveyor	Transportør
+Copies	Kopier
+Copies:	Kopier:
+Copy	Kopiér
+Copy Link(s	Kopiér link(s
+Copy Link(s) To…	Kopiér link(s) til…
+Copy Report	Kopiér rapport
+Copyright Symbol	Copyrighttegn
+Corner	Hjørne
+Corner Options	Hjørneindstillinger
+Corner Options…	Hjørneindstillinger…
+Corner Shape	Hjørneform
+Corner Size	Hjørnestørrelse
+Corner Size and Shape	Hjørnestørrelse og -form
+Corner Size and Shape:	Hjørnestørrelse og -form:
+Corners	Hjørner
+Corners:	Hjørner:
+Couldn't write recovery data: {error}	Kunne ikke skrive gendannelsesdata: {error}
+Count	Antal
+Count:	Antal:
+Cover	Dæk
+Cover Image:	Forsidebillede:
+Cover image	Forsidebillede
+Create	Opret
+Create Alternate Layout	Opret alternativt layout
+Create Alternate Layout…	Opret alternativ layout…
+Create Flex Layout	Opret fleksibelt layout
+Create Frame	Opret ramme
+Create Guides	Opret hjælpelinjer
+Create Guides…	Opret hjælpelinjer…
+Create Line	Opret linje
+Create Links When Placing Text Files	Opret links, når tekstfiler placeres
+Create Merged Document…	Opret sammenlagt dokument…
+Create New Layer	Opret nyt lag
+Create New Style from Selection	Opret ny typografi ud fra markering
+Create Outlines	Opret konturer
+Create PDF Bookmarks	Opret PDF-bogmærker
+Create Path	Opret sti
+Create Printing Instructions	Opret udskriftsinstruktioner
+Create Table	Opret tabel
+Create Table…	Opret tabel…
+Create as a grid	Opret som raster
+Create new page	Opret ny side
+Create new style	Opret ny typografi
+Crop	Beskær
+Crop Amount	Beskæringsmængde
+Crop Marks	Beskæringsmærker
+Crop to:	Beskær til:
+Cross-Reference Format	Krydshenvisningsformat
+Cross-Reference Formats	Krydshenvisningsformater
+Cross-References	Krydshenvisninger
+Ctrl	Ctrl
+Current Page Number	Aktuelt sidenummer
+Current shortcuts	Aktuelle genveje
+Current shortcuts:	Aktuelle genveje:
+Currently Rendered With	Aktuelt renderet med
+Currently assigned to:	Aktuelt tildelt til:
+Cursor Key:	Piletast:
+Curved	Buet
+Custom	Brugerdefineret
+Custom Page Size…	Brugerdefineret sidestørrelse…
+Custom Tracking/Kerning	Brugerdefineret sporing/kerning
+Cut	Klip
+Cyan	Cyan
+Czech	Tjekkisk
+Danish	Dansk
+Dark	Mørk
+Dark Green	Mørkegrøn
+Dashed	Stiplet
+Data Fields	Datafelter
+Data Merge	Datasammenfletning
+Data Merge Fields	Felter til datasammenfletning
+Data Merge Options	Indstillinger for datasammenfletning
+Decorative	Dekorativ
+Decrease Point Size	Formindsk punktstørrelse
+Default	Standard
+Default Figure Style	Standard talformat
+Default Fill and Stroke	Standardudfyldning og -kontur
+Default Fill and Stroke (D)	Standardfyld og -kontur (D)
+Default Rules	Standardlinjer
+Default View:	Standardvisning:
+Default: {chord}	Standard: {chord}
+Define Cross-Reference Format	Definér krydshenvisningsformat
+Define Cross-Reference Format…	Definér krydshenvisningsformat…
+Define Lists	Definér lister
+Define Lists…	Definér lister…
+Define Text Variable	Definér tekstvariabel
+Define Text Variable…	Definér tekstvariabel…
+Definition	Definition
+Delete	Slet
+Delete All Guides on Spread	Slet alle hjælpelinjer på opslag
+Delete Alternate Layout	Slet alternativt layout
+Delete Anchor Point	Slet ankerpunkt
+Delete Anchor Point Tool	Værktøj: slet ankerpunkt
+Delete Article	Slet artikel
+Delete Bookmark	Slet bogmærke
+Delete Character Style	Slet tegnstil
+Delete Character Style…	Slet tegntypografi…
+Delete Column	Slet kolonne
+Delete Condition	Slet betingelse
+Delete DTD	Slet DTD
+Delete Document Preset	Slet dokumentforudindstilling
+Delete Endnote	Slet slutnote
+Delete Export Preset	Slet eksportforudindstilling
+Delete Footnote	Slet fodnote
+Delete Guide	Slet hjælpelinje
+Delete Hyperlink	Slet hyperlink
+Delete Item	Slet element
+Delete Layer	Slet lag
+Delete List	Slet liste
+Delete Note	Slet note
+Delete Page	Slet side
+Delete Pages	Slet sider
+Delete Paragraph Style	Slet afsnitsstil
+Delete Paragraph Style…	Slet afsnitstypografi…
+Delete Parent	Slet forælder
+Delete Point(s)	Slet punkt(er)
+Delete Points	Slet punkter
+Delete Preset	Slet forudindstilling
+Delete Row	Slet række
+Delete Spread	Slet opslag
+Delete Stroke Style	Slet stregtypografi
+Delete Surrounding Text	Slet omgivende tekst
+Delete Swatch	Slet farveprøve
+Delete Tab	Slet tabulator
+Delete Table	Slet tabel
+Delete Tag	Slet tag
+Delete Text	Slet tekst
+Delete Text Variable	Slet tekstvariabel
+Delete Type from Path	Slet tekst fra sti
+Delete Unused Layers	Slet ubrugte lag
+Delete Workspace	Slet arbejdsområde
+Delete Workspace…	Slet arbejdsområde…
+Delete selected pages	Slet markerede sider
+Delete the character style "{name}"?	Slet tegntypografien "{name}"?
+Delete the paragraph style "{name}"?	Slet afsnitstypografien "{name}"?
+Delete the set “{set}”?	Slet sættet “{set}”?
+Deleted	Slettet
+Depth:	Dybde:
+Descent	Nedstigning
+Deselect All	Fravælg alt
+Deselect Guides	Fravælg hjælpelinjer
+Desired	Ønsket
+Desktop Printing	Skrivebordsudskrivning
+Detach All Objects from Parent	Løsgør alle objekter fra forælder
+Detail pane size	Størrelse på detaljeruden
+Detect Edges	Registrér kanter
+Dialog	Dialog
+Dictionary	Ordbog
+Differs from this document	Afviger fra dette dokument
+Diffused	Diffus
+Digital Publishing	Digital udgivelse
+Digits	Cifre
+Digits:	Cifre:
+Dimensions Include Stroke Weight	Mål inkluderer stregtykkelse
+Dir	Retn.
+Direct Selection Tool	Direkte markeringsværktøj
+Direction	Retning
+Directional Feather	Retningsbestemt udtoning
+Discretionary Hyphen	Betinget bindestreg
+Discretionary Ligatures	Valgfrie ligaturer
+Dismiss	Afvis
+Display All Blacks Accurately	Vis alle sorte nøjagtigt
+Display All Blacks as Rich Black	Vis alle sorte som rich black
+Display Border if Paragraph Splits Across Frames/Columns	Vis kant, hvis afsnit deles over rammer/kolonner
+Display Performance	Visningsydelse
+Display name	Visningsnavn
+Dissolve	Opløs
+Distance	Afstand
+Distance from Parent:	Afstand fra forælder:
+Distance:	Afstand:
+Distribute	Fordel
+Distribute Columns Evenly	Fordel kolonner jævnt
+Distribute Rows Evenly	Fordel rækker jævnt
+Distribute ↔	Fordel ↔
+Distribute ↕	Fordel ↕
+Do Not Align to Baseline Grid	Justér ikke til grundlinjeraster
+Do not Print or Export	Udskriv eller eksportér ikke
+Dock Panel	Dok panel
+Dock panel	Fastgør panel
+Document	Dokument
+Document CMYK	Dokument-CMYK
+Document Chapter Numbering	Kapitelnummerering i dokument
+Document Endnote Options	Indstillinger for dokumentslutnoter
+Document Endnote Options…	Indstillinger for dokumentslutnoter…
+Document Footnote Options	Indstillinger for dokumentfodnoter
+Document Footnote Options...	Indstillinger for dokumentfodnoter...
+Document Footnote Options…	Indstillinger for dokumentfodnoter…
+Document Grid	Dokumentgitter
+Document Name	Dokumentnavn
+Document Preferences	Dokumentindstillinger
+Document Presets	Dokumentforudindstillinger
+Document RGB	Dokument-RGB
+Document Recovery Data	Gendannelsesdata for dokument
+Document Setup	Dokumentopsætning
+Document Setup…	Dokumentopsætning…
+Document…	Dokument…
+Don't Save	Gem ikke
+Don't show again	Vis ikke igen
+Done	Udført
+Dotted	Prikket
+Double Circle	Dobbelt cirkel
+Double Column	Dobbelt kolonne
+Double Left Quotation Marks	Dobbelt venstre anførselstegn
+Double Right Quotation Marks	Dobbelt højre anførselstegn
+Drag Rows or Columns	Træk rækker eller kolonner
+Draw Missing Glyphs from Fallback Fonts	Tegn manglende glyffer fra reserveskrifttyper
+Drop Cap Number of Lines	Antal linjer for opstøbt versal
+Drop Cap One or More Characters	Opstøbt versal: ét eller flere tegn
+Drop Caps	Opstøbte versaler
+Drop Caps and Nested Styles	Opstøbte versaler og indlejrede typografier
+Drop Caps and Nested Styles…	Opstøbte versaler og indlejrede typografier…
+Drop Chars	Opstøbte tegn
+Drop Lines	Opstøbte linjer
+Drop Shadow	Slagskygge
+Drop a Pliego, IDML or PDF file anywhere to open it.	Træk en Pliego-, IDML- eller PDF-fil hvorsomhelst hen for at åbne den.
+Dry run	Tør kørsel
+Duplicate	Duplikér
+Duplicate Alternate Layout	Dubler alternativt layout
+Duplicate Parent Spread	Dubler forældreopslag
+Duplicate Spread	Dubler opslag
+Duplicate Spread at End of Document	Dubler opslag ved dokumentets slutning
+Duplicate version	Dubler version
+Dutch: 2005 Reform	Hollandsk: reform 2005
+Dynamic Spelling	Dynamisk stavekontrol
+EPUB Export Options	Eksportindstillinger for EPUB
+EPUB Split Document	EPUB-opdelt dokument
+EPUB and HTML	EPUB og HTML
+Edge	Kant
+Edit	Redigér
+Edit "{name}"…	Redigér "{name}"…
+Edit Endnote	Redigér slutnote
+Edit Note	Redigér note
+Edit Page	Redigér side
+Edit Parents	Redigér forældre
+Edit Story	Redigér tekststrøm
+Edit in Story Editor	Redigér i tekstredigering
+Edit page size	Redigér sidestørrelse
+Edit the gradient's stops in the Gradient panel.	Redigér gradientens stop i gradientpanelet.
+Edit/Interface Language	Redigér/Grænsefladesprog
+Edit/Spelling	Redigér/Stavning
+Edit/Transparency Blend Space	Redigér/Blandingsrum for gennemsigtighed
+Edit/Transparency Flattener Presets	Redigér/Forudindstillinger for gennemsigtighedsudfladning
+Editorial	Redaktionel
+Effects	Effekter
+Effects: Drop Shadow	Effekter: Slagskygge
+Effects…	Effekter…
+Ellipse	Ellipse
+Ellipse Frame Tool	Værktøj: ellipseramme
+Ellipse Tool	Ellipseværktøj
+Ellipsis	Tre prikker
+Em Box Bottom	Em-boks nederst
+Em Box Bottom/Left	Em-felt nederst/venstre
+Em Box Center	Em-felt midt
+Em Box Center (Down)	Em-boks midte (ned)
+Em Box Height	Em-boks højde
+Em Box Top	Em-boks top
+Em Box Top/Right	Em-felt øverst/højre
+Em Dash	Lang tankestreg
+Em Space	Em-mellemrum
+Email	E-mail
+Email Address:	E-mailadresse:
+Email:	E-mail:
+Embed	Integrér
+Embed Link	Indlejr link
+Embed fonts	Indlejr skrifttyper
+Embedded	Integreret
+Embedded images: {embedded}	Indlejrede billeder: {embedded}
+En Dash	Kort tankestreg
+En Space	En-mellemrum
+Enable Autocorrect	Aktivér autokorrektion
+Enable Dynamic Spelling (underline misspelled words)	Aktivér dynamisk stavekontrol (understreg forkerte ord)
+End	Slut
+End Opacity:	Slutgennemsigtighed:
+End:	Slut:
+Endnotes	Slutnoter
+English: Canadian	Engelsk: canadisk
+English: UK	Engelsk: UK
+English: USA	Engelsk: USA
+Entire Pasteboard	Hele montagebordet
+Entire Publication	Hele publikationen
+Entry Style:	Posttypografi:
+Equal Aki	Lige aki
+Equal fixed heights for the selected rows; cell text may become overset.	Ens faste højder for de markerede rækker; celleteksten kan få overløb.
+Erase	Visk ud
+Erase Tool	Viskelæder
+Esperanto	esperanto
+Essentials	Grundlæggende
+Essentials Classic	Grundlæggende klassisk
+Even Page Break	Lige sideskift
+Exactly	Nøjagtigt
+Exclude Overlap	Udelad overlapning
+Expand	Udvid
+Expand Panels	Udvid paneler
+Export	Eksportér
+Export Book to PDF…	Eksportér bog til PDF…
+Export EPUB	Eksportér EPUB
+Export EPUB (Fixed Layout	Eksportér EPUB (fast layout
+Export EPUB (Fixed Layout)	Eksportér EPUB (fast layout)
+Export EPUB (Fixed Layout)…	Eksportér EPUB (fast layout)…
+Export EPUB (Reflowable	Eksportér EPUB (flydende
+Export EPUB (Reflowable)	Eksportér EPUB (flydende)
+Export EPUB (Reflowable)…	Eksportér EPUB (flydende)…
+Export EPUB…	Eksportér EPUB…
+Export HTML	Eksportér HTML
+Export HTML…	Eksportér HTML…
+Export IDML	Eksportér IDML
+Export IDML…	Eksportér IDML…
+Export Layouts and Versions	Eksportér layouts og versioner
+Export Layouts and Versions…	Eksportér layouts og versioner…
+Export Layout…	Eksportér layout…
+Export PDF	Eksportér PDF
+Export PDF (Interactive)	Eksportér PDF (interaktiv)
+Export PDF (Interactive)…	Eksportér PDF (interaktiv)…
+Export PDF…	Eksportér PDF…
+Export Page as PNG	Eksportér side som PNG
+Export Page as PNG…	Eksportér side som PNG…
+Export PowerPoint…	Eksportér PowerPoint…
+Export Presets	Eksportforudindstillinger
+Export Selection as Snippet	Eksportér markering som uddrag
+Export Tagging	Eksportér tagging
+Export Text	Eksportér tekst
+Export Text…	Eksportér tekst…
+Export XML	Eksportér XML
+Export XML…	Eksportér XML…
+Export a PDF, IDML or package to share — no cloud account needed.	Eksportér en PDF, IDML eller pakke til deling — ingen skyprofil nødvendig.
+Export to Folder	Eksportér til mappe
+Exported {n} files	Eksporterede {n} filer
+Export…	Eksportér…
+Extend Text Selection	Udvid tekstmarkering
+Extension	Filendelse
+Extra Large	Ekstra stor
+Extra Small	Ekstra lille
+Extract Color Theme	Udtræk farvetema
+Extras	Ekstraer
+Eyedropper Tool	Pipetteværktøj
+Eyedropper: drag it onto the page	Pipette: træk den hen over siden
+Facing Pages	Modstående sider
+Facing pages	Modstående sider
+Fade	Udtoning
+Family	Familie
+Fancy	Fancy
+Farsi	Farsi
+Fast	Hurtig
+Fast Display	Hurtig visning
+Favorites	Favoritter
+Fax:	Fax:
+Feather Width:	Udtoningsbredde:
+Feather Widths	Udtoningsbredder
+Fewer Hyphens	Færre orddelinger
+Fewer Options	Færre valgmuligheder
+Figure Space	Talmellemrum
+Figure Style:	Talformat:
+File	Filer
+File Handling	Filhåndtering
+File Info	Filoplysninger
+File Info…	Filoplysninger…
+File/Export	Fil/Eksportér
+Files to export: {n}	Filer til eksport: {n}
+Fill	Fyld
+Fill (X)	Fyld (X)
+Fill Frame Proportionally	Udfyld ramme proportionalt
+Fill proportionally	Udfyld proportionalt
+Fill with Placeholder Text	Udfyld med pladsholdertekst
+Filter:	Filter:
+Filters:	Filtre:
+Find	Find
+Find All	Find alle
+Find Format Settings	Indstillinger for findeformat
+Find Format:	Find format:
+Find Next	Find næste
+Find Object	Find objekt
+Find What	Søg efter
+Find by Script Label	Find efter scriptmærkat
+Find fill:	Find fyld:
+Find what:	Find:
+Find/Change	Find/ændr
+Find/Change…	Find/ændr…
+Find/Replace Font	Find/erstat skrifttype
+Find/Replace Font…	Find/erstat skrifttype…
+Finnish	Finsk
+First	Første
+First Baseline	Første basislinje
+First Line Indent:	Indrykning af første linje:
+First Line Left Indent	Venstre indrykning af første linje
+First Object Above	Første objekt ovenover
+First Page	Første side
+First Spread	Første opslag
+First baseline	Første grundlinje
+First baseline min	Mindste første grundlinje
+First commit	Første commit
+Fisheye	Fiskeøje
+Fit Content Proportionally	Tilpas indhold proportionalt
+Fit Content to Frame	Tilpas indhold til ramme
+Fit Frame to Content	Tilpas ramme til indhold
+Fit Guides to:	Tilpas hjælpelinjer til:
+Fit Page in Window	Tilpas side til vindue
+Fit Selection in Window	Tilpas markering til vindue
+Fit Spread in Window	Tilpas opslag til vindue
+Fit Text	Tilpas tekst
+Fit content to frame	Tilpas indhold til ramme
+Fit frame height to text	Tilpas rammehøjde til tekst
+Fit proportionally	Tilpas proportionalt
+Fit to	Tilpas til
+Fit to Width	Tilpas til bredde
+Fitting	Tilpasning
+Fitting:	Tilpasning:
+Fixed	Fast
+Fixed Keys	Faste taster
+Fixed Number	Fast nummer
+Fixed Width	Fast bredde
+Fixed layout	Fast layout
+Flatten	Fladgør
+Flattener Preview	Udjævningsforhåndsvisning
+Flattener preset	Forudindstilling for udfladning
+Flex End	Flex-slut
+Flex Layout	Fleksibelt layout
+Flex Layout Options	Indstillinger for fleksibelt layout
+Flex Start	Flex-start
+Flip	Vend
+Flip Horizontal	Vend vandret
+Flip Vertical	Vend lodret
+Float Panel	Flydende panel
+Float Tab Group	Flydende fanegruppe
+Float panel	Flydende panel
+Flush Space	Fast mellemrum
+Folder name	Mappenavn
+Font	Skrifttype
+Font Family	Skrifttypefamilie
+Font Family:	Skriftfamilie:
+Font Size	Skriftstørrelse
+Font Size:	Skriftstørrelse:
+Font Style	Skrifttypestil
+Font Style:	Skriftstil:
+Font size	Skriftstørrelse
+Fonts	Skrifttyper
+Fonts in Document	Skrifttyper i dokumentet
+Fonts in Document: {count}    Missing: {missing}	Skrifttyper i dokument: {count}    Mangler: {missing}
+Fonts: {used} in use, {missing} unavailable	Skrifttyper: {used} i brug, {missing} utilgængelige
+Footer Rows	Sidefodsrækker
+Footnote Formatting	Fodnoteformatering
+Footnote Options	Indstillinger for fodnoter
+Footnote Reference	Fodnotehenvisning
+Footnote Reference Number in Text	Fodnotehenvisningsnummer i tekst
+Footnote Text	Fodnotetekst
+Footnotes	Fodnoter
+Force	Tving
+Forced Line Break	Tvunget linjeskift
+Form Field	Formularfelt
+Form Field Type	Formularfelttype
+Form Fields	Formularfelter
+Format	Format
+Format:	Format:
+Formatting Affects Text	Formatering påvirker tekst
+Formatting affects container (J)	Formatering påvirker beholder (J)
+Formatting affects text (J)	Formatering påvirker tekst (J)
+Found	Fundet
+Fractions	Brøker
+Frame	Ramme
+Frame Break	Rammeskift
+Frame Edges	Rammekanter
+Frame Fitting	Rammetilpasning
+Frame Fitting Options	Indstillinger for rammetilpasning
+Frame Fitting Options…	Indstillinger for rammetilpasning…
+Free Transform Tool	Fri transformeringsværktøj
+French	Fransk
+French: Canadian	Fransk: canadisk
+From	Fra
+Full Justify	Lige margener
+Full screen	Fuld skærm
+GREP	GREP
+GREP Style	GREP-typografi
+GREP Styles	GREP-typografier
+GREP Styles…	GREP-typografier…
+Gap Color:	Mellemrumsfarve:
+Gap Tint:	Mellemrumstoning:
+Gap Tool	Mellemrumsværktøj
+General	Generelt
+Generate Index	Generér register
+Generate Index…	Generér register…
+Generate Live Caption	Generér live-billedtekst
+Generate QR Code	Generér QR-kode
+Generate QR Code…	Generér QR-kode…
+Generate Static Caption	Generér statisk billedtekst
+Georgian	georgisk
+German: 2006 Reform	Tysk: reform 2006
+German: Swiss 2006 Reform	Tysk: schweizisk reform 2006
+Get Cell Stroke	Hent cellestreg
+Get Help and Give Feedback…	Få hjælp og giv feedback…
+Get Story	Hent tekststrøm
+Get Table	Hent tabel
+Get Tabs	Hent tabulatorer
+Get help, share your layouts and shape what we build next.	Få hjælp, del dine layouts og vær med til at forme det, vi bygger næste gang.
+Global Light	Globalt lys
+Global Light…	Globalt lys…
+Glyph Scaling:	Skalering af glyffer:
+Glyphs	Glyffer
+Glyphs…	Glyffer…
+Go Back	Gå tilbage
+Go Forward	Gå frem
+Go To	Gå til
+Go To First Page	Gå til første side
+Go To Last Page	Gå til sidste side
+Go To Link	Gå til link
+Go To Next Page	Gå til næste side
+Go To Page	Gå til side
+Go To Previous Page	Gå til forrige side
+Go To Source	Gå til kilde
+Go To URL	Gå til URL
+Go to Conflict	Gå til konflikt
+Go to Footnote Reference	Gå til fodnotehenvisning
+Go to Page	Gå til side
+Go to Page…	Gå til side…
+Gold	Guld
+Grab bag	Samlebeholder
+Gradient	Gradient
+Gradient Feather	Gradient-udtoning
+Gradient Feather Tool	Værktøj: gradient-udtoning
+Gradient Stops	Gradientstop
+Gradient Swatch Tool	Værktøj: gradientfarveprøve
+Graphic	Grafik
+Graphic…	Grafik…
+Gray	Grå
+Greek	Græsk
+Green	Grøn
+Grep	GREP
+Grid Alignment:	Rasterjustering:
+Grid Settings	Rasterindstillinger
+Grid view	Gittervisning
+Gridify	Gør til raster
+Grids	Rastre
+Grids & Guides	Rastre og hjælpelinjer
+Grids in Back	Rastre bagved
+Group	Gruppe
+Group Ruby	Gruppér ruby
+Group Tab Group with	Gruppér fanegruppe med
+Group Transparency	Gruppegennemsigtighed
+Group with	Gruppér med
+Group:	Gruppe:
+Guide-Based	Hjælpelinjebaseret
+Guide-based	Hjælpelinjebaseret
+Guides	Hjælpelinjer
+Guides & Pasteboard	Hjælpelinjer og montagebord
+Gutter	Rende
+Gutter:	Spalteafstand:
+Gyoudori:	Gyoudori:
+H&J Violations	H&J-overtrædelser
+H:	H:
+Hair Space	Hårfint mellemrum
+Hand Tool	Håndværktøj
+Hanging Type:	Hængende typografi:
+Hard Kinsoku	Hård kinsoku
+Header Rows	Sidehovedsrækker
+Heading	Overskrift
+Heading style	Overskriftstypografi
+Hebrew	Hebraisk
+Height	Højde
+Height Only	Kun højde
+Height and Width	Højde og bredde
+Height and width	Højde og bredde
+Height only	Kun højde
+Height:	Højde:
+Help	Hjælp
+Hidden	Skjult
+Hidden Characters	Skjulte tegn
+Hide	Skjul
+Hide Bar	Skjul linjen
+Hide Guides	Skjul hjælpelinjer
+Hide Menu Item	Skjul menupunkt
+Hide Others	Skjul andre
+Hide Rulers	Skjul linealer
+Hide Styles	Skjul snit
+Hide/Lock Others	Skjul/lås andre
+High Contrast	Høj kontrast
+High Quality	Høj kvalitet
+High Quality Display	Visning i høj kvalitet
+High Resolution	Høj opløsning
+Highlight	Fremhæv
+Highlight:	Fremhævning:
+Hindi	Hindi
+Historical Forms	Historiske former
+History	Historik
+Home	Start
+Horizontal	Vandret
+Horizontal Gridline Every:	Vandret hjælperaster hver:
+Horizontal Kana	Vandrette kana
+Horizontal Margins:	Vandrette margener:
+Horizontal Offset	Vandret forskydning
+Horizontal Scale	Vandret skalering
+Horizontal Scale:	Vandret skalering:
+Horizontal Spacing	Vandret afstand
+Horizontal:	Vandret:
+Hungarian	ungarsk
+Hyperlink Options…	Hyperlinkindstillinger…
+Hyperlink from the selected text or frames	Hyperlink fra den valgte tekst eller de valgte rammer
+Hyperlinks	Hyperlinks
+Hyperlinks & Cross-References	Hyperlinks og krydshenvisninger
+Hyperlinks Cross-References	Hyperlinks og krydshenvisninger
+Hyphen Limit:	Bindestregsgrænse:
+Hyphenate	Orddeling
+Hyphenate Across Column	Del på tværs af kolonne
+Hyphenate Capitalized Words	Orddel ord med stort begyndelsesbogstav
+Hyphenate Last Word	Del sidste ord
+Hyphenation	Orddeling
+Hyphenation Exceptions	Orddelingsundtagelser
+Hyphenation Settings	Indstillinger for orddeling
+Hyphenation Zone:	Orddelingszone:
+Hyphenation…	Orddeling…
+Hyphens and Dashes	Bindestreger og tankestreger
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF nederst
+ICF Top	ICF top
+IT	IT
+Identifier	Identifikator
+Idml	Idml
+Ids	Id'er
+Ignore	Ignorér
+Ignore Optical Margin	Ignorér optisk margen
+Ignore Text Wrap	Ignorér tekstombrydning
+Image	Billede
+Import	Importér
+Import File	Importér fil
+Import InDesign Shortcut Set	Importér InDesign-genvejssæt
+Import Options	Importindstillinger
+Import Options: Styles	Importindstillinger: typografier
+Import Warnings	Importadvarsler
+Import XML	Importér XML
+Import XML…	Importér XML…
+Import as New Set	Importér som nyt sæt
+Import cancelled: the originating document has closed	Import annulleret: det oprindelige dokument er lukket
+Import “{set}”	Importér “{set}”
+Imported	Importeret
+Imported as “{set}”	Importeret som “{set}”
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	Importerede {count} genveje fra “{set}”; {unmatched} elementer blev ikke matchet, {unreadable} kunne ikke læses.
+Import…	Importér…
+In Next Column	I næste kolonne
+In Next Frame	I næste ramme
+In justified Arabic text	I justeret arabisk tekst
+Inches	Tommer
+Inches Decimal	Tommer decimal
+Include Bleed	Medtag beskæring
+Include IDML	Inkludér IDML
+Include PDF (Print)	Inkludér PDF (udskrivning)
+Include Paragraph Styles:	Inkludér afsnitstypografier:
+Include Prefix when Numbering Pages	Inkludér præfiks ved nummerering af sider
+Include Roman Characters	Inkludér romerske tegn
+Include Stroke Weight	Inkludér stregtykkelse
+Include document bleed	Inkludér dokumentets beskæring
+Include inside edges	Inkludér indvendige kanter
+Include prefix	Inkludér præfiks
+Include when exporting	Inkludér ved eksport
+Includes work by other open-source authors (see NOTICE).	Indeholder arbejde af andre open source-forfattere (se NOTICE).
+Increase Point Size	Forøg punktstørrelse
+Increment Every:	Forøg hver:
+Indent	Indrykning
+Indent to Here	Indrykning hertil
+Indents and Spacing	Indrykninger og afstand
+Index	Indeks
+Index Page References	Indeks sidehenvisninger
+Info	Info
+Ink Limit	Blækgrænse
+Ink Limit 300%	Blækgrænse 300%
+Ink Manager	Blækhåndtering
+Inner Glow	Indre glød
+Inner Shadow	Indre skygge
+Insert	Indsæt
+Insert Anchored Object	Indsæt forankret objekt
+Insert Anchored Object…	Indsæt forankret objekt…
+Insert Break Character	Indsæt skiftetegn
+Insert Column	Indsæt kolonne
+Insert Column Left	Indsæt kolonne til venstre
+Insert Column Right	Indsæt kolonne til højre
+Insert Column Rule	Indsæt kolonnelinje
+Insert Cross-Reference	Indsæt krydshenvisning
+Insert Cross-Reference…	Indsæt krydshenvisning…
+Insert Endnote	Indsæt slutnote
+Insert Field	Indsæt felt
+Insert Footnote	Indsæt fodnote
+Insert Kashidas:	Indsæt kashidaer:
+Insert Math Expression	Indsæt matematisk udtryk
+Insert Math Expression…	Indsæt matematisk udtryk…
+Insert Page	Indsæt side
+Insert Page After	Indsæt side efter
+Insert Pages	Indsæt sider
+Insert Pages…	Indsæt sider…
+Insert Row	Indsæt række
+Insert Row Above	Indsæt række ovenfor
+Insert Row Below	Indsæt række nedenfor
+Insert Special Character	Indsæt specialtegn
+Insert Table…	Indsæt tabel…
+Insert Variable	Indsæt variabel
+Insert White Space	Indsæt hvidt mellemrum
+Insert field	Indsæt felt
+Insert:	Indsæt:
+Inset	Indrykning
+Inset Spacing	Indvendig afstand
+Inset spacing	Indvendig afstand
+Inside	Indvendig
+Inside Gutter:	Indvendig rende:
+Inside:	Indeni:
+Inspect Document	Undersøg dokument
+Installed	Installeret
+Instructions	Instruktioner
+Instructions:	Instruktioner:
+Intent	Hensigt
+Intent:	Hensigt:
+Interactive	Interaktiv
+Interactive for PDF	Interaktiv til PDF
+Interface	Grænseflade
+Interface Color Theme	Farvetema for grænseflade
+Interface Language	Grænsefladesprog
+Internet Standard RGB (sRGB)	Internetstandard-RGB (sRGB)
+Intersect	Skæring
+Invalid panel layout; restored the default dock	Ugyldigt panellayout; standarddocken er gendannet
+Invalid value	Ugyldig værdi
+Inverse Rounded	Omvendt afrundet
+Inverse Rounded Rectangle	Omvendt afrundet rektangel
+Invert	Invertér
+Inward	Indad
+Isolate Blending	Isolér blanding
+Italian	Italiensk
+Italic	Kursiv
+Japanese	Japansk
+Japanese Composition Settings	Indstillinger for japansk sats
+Join	Forbind
+Join Path	Forbind sti
+Join our Discord	Deltag i vores Discord
+Join the Nodalia Discord	Deltag i Nodalia Discord
+Join the Nodalia Discord…	Deltag i Nodalia Discord…
+Join the Nodalia community	Deltag i Nodalia-fællesskabet
+Join the community	Deltag i fællesskabet
+Join:	Sammenføjning:
+Jumbo	Jumbo
+Jump Object	Spring objekt over
+Jump to Next Column	Spring til næste kolonne
+Justification	Justering
+Justification Alternates	Justeringsalternativer
+Justification…	Justering…
+Justify	Justér
+Justify Left	Venstrejustér
+Justify all lines	Justér alle linjer
+Justify with last line aligned center	Justér med sidste linje centreret
+Justify with last line aligned left	Justér med sidste linje venstrejusteret
+Justify with last line aligned right	Justér med sidste linje højrejusteret
+Kanji	Kanji
+Keep Both	Behold begge
+Keep In Frame	Behold i ramme
+Keep Lines Together	Hold linjer sammen
+Keep Options	Fastholdelsesindstillinger
+Keep Options…	Fastholdelsesindstillinger…
+Keep Violations	Behold overtrædelser
+Keep the banner on screen	Behold banneret på skærmen
+Keep with Next:	Hold sammen med næste:
+Keep within column	Hold inden for kolonnen
+Kenten	Kenten
+Kenten Color	Kenten-farve
+Kenten Settings	Kenten-indstillinger
+Kenten Type:	Kenten-type:
+Kerning	Kerning
+Kerning/Tracking Step	Trin for kerning/sporing
+Kerning/Tracking:	Kerning/sporing:
+Kerning:	Kerning:
+Key Object	Nøgleobjekt
+Key: {key}	Tast: {key}
+Keyboard	Tastatur
+Keyboard Increments	Tastaturtrin
+Keyboard Shortcuts	Tastaturgenveje
+Keyboard Shortcuts (JSON)	Tastaturgenveje (JSON)
+Keyboard Shortcuts…	Tastaturgenveje…
+Keyboard: US	Tastatur: US
+Keyboard: US (macOS)	Tastatur: US (macOS)
+Kind	Type
+Kind:	Type:
+Kinsoku Set:	Kinsoku-sæt:
+Kinsoku Type:	Kinsoku-type:
+Knockout Group	Knockout-gruppe
+Korean	Koreansk
+Korean Kinsoku	Koreansk kinsoku
+Korean Line Breaks:	Linjeskift på koreansk:
+Lab	Lab
+Lab Color Space View	Visning af Lab-farverum
+Label	Etiket
+Landscape	Liggende
+Language	Sprog
+Language:	Sprog:
+Large	Stor
+Large Sample Text Size	Stor prøvetekststørrelse
+Last	Sidste
+Last Line Right Indent	Højre indrykning af sidste linje
+Last Object Below	Sidste objekt nedenunder
+Last Page	Sidste side
+Last Spread	Sidste opslag
+Last commit	Seneste commit
+Latex	Latex
+Layer Options	Lagindstillinger
+Layer Options for "{name}"…	Indstillinger for lag "{name}"…
+Layer Options…	Lagindstillinger…
+Layers	Lag
+Layout	Layout
+Layout Options	Layoutindstillinger
+Layout page	Layoutside
+Layout/Index	Layout/Register
+Layout/Pages	Layout/Sider
+Layouts:	Layouts:
+Layout…	Layout…
+Leader:	Ledetegn:
+Leading	Linjeafstand
+Leading Model:	Linjeafstandsmodel:
+Leading:	Linjeafstand:
+Learn	Lær
+Left	Venstre
+Left Indent	Venstre indrykning
+Left Indent:	Venstre indrykning:
+Left to Right	Venstre til højre
+Left-aligned tab	Venstrejusteret tabulator
+Left/Right Position:	Venstre/højre position:
+Left/Top	Venstre/top
+Left:	Venstre:
+Legacy Macintosh RGB	Ældre Macintosh RGB
+Legal	Legal
+Letter	Letter
+Letter - Half	Letter - halv
+Letter Spacing:	Bogstavafstand:
+Level:	Niveau:
+Library	Bibliotek
+Library Contents	Indhold i bibliotek
+Library Items	Bibliotekselementer
+Ligatures	Ligaturer
+Light	Lys
+Light Blue	Lyseblå
+Limit	Grænse
+Line	Linje
+Line Break Options	Indstillinger for linjeskift
+Line Spacing:	Linjeafstand:
+Line Tool	Linjeværktøj
+Line breaks	Linjeskift
+Line delta	Linjeforskel
+Linear	Lineær
+Lines +/−	Linjer +/−
+Lines added	Linjer tilføjet
+Lines deleted	Linjer slettet
+Lines:	Linjer:
+Link To:	Link til:
+Link images	Forbind billeder
+Linked Stories	Forbundne tekststrømme
+Links	Links
+Links and Images	Links og billeder
+Links and Images: {found} linked, {modified} changed, {missing} not found	Links og billeder: {found} forbundet, {modified} ændret, {missing} ikke fundet
+Liquid Layout	Flydende layout
+Liquid Page Rule	Flydende sideregel
+Liquid Page Rule:	Flydende sideregel:
+Liquid guides	Flydende hjælpelinjer
+List Box	Listefelt
+List Composite Fonts	Vis sammensatte skrifttyper
+List Documents	Liste over dokumenter
+List Styles	Listetypografier
+List Styles in File	Listetypografier i fil
+List Tools	Liste over værktøjer
+List Type:	Listetype:
+List view	Listevisning
+List:	Liste:
+Load All Text Styles…	Indlæs alle tekstypografier…
+Load Character Styles…	Indlæs tegnstile…
+Load DTD	Indlæs DTD
+Load DTD…	Indlæs DTD…
+Load Paragraph Styles…	Indlæs afsnitsstile…
+Load Place Cursor	Indlæs placeringsmarkør
+Load Profile…	Indlæs profil…
+Load Styles	Indlæs typografier
+Load Styles…	Indlæs typografier…
+Load Swatches	Indlæs farveprøver
+Load Swatches…	Indlæs farveprøver…
+Load cursor	Indlæsningsmarkør
+Loading fonts…	Indlæser skrifttyper…
+Load…	Indlæs…
+Localized Forms	Lokaliserede former
+Location:	Placering:
+Lock	Lås
+Lock Column Guides	Lås kolonnehjælpelinjer
+Lock Guides	Lås hjælpelinjer
+Lock Layer	Lås lag
+Lock Others	Lås andre
+Lock Workspace	Lås arbejdsområde
+Lock Zero Point	Lås nulpunkt
+Loop	Gentag
+Low Resolution	Lav opløsning
+Magenta	Magenta
+Magnification:	Forstørrelse:
+Main Menu	Hovedmenu
+Make Compound	Lav sammensat sti
+Make Compound Path	Opret sammensat kurve
+Make all settings the same	Gør alle indstillinger ens
+Map Styles to Tags	Knyt typografier til tags
+Margins	Margener
+Margins and Columns	Margener og kolonner
+Margins and Columns…	Margener og kolonner…
+Margins:	Margener:
+Mark Positioning	Placering af markører
+Marker	Markør
+Markers	Markører
+Marks	Mærker
+Marks and Bleeds	Mærker og udløb
+Matched without change	Matchet uden ændring
+Math Expression SVG	Matematisk udtryk SVG
+Maximize	Maksimér
+Maximize Frame	Maksimér ramme
+Maximize/Restore Window	Maksimér/gendan vindue
+Maximum	Maksimum
+Maximum:	Maksimum:
+Measure Tool	Måleværktøj
+Media	Medie
+Media Options	Mediaindstillinger
+Medium	Mellem
+Medium Dark	Mellemmørk
+Medium Light	Mellemlys
+Medium Resolution	Middelopløsning
+Medium Sample Text Size	Mellem prøvetekststørrelse
+Menu Customization	Tilpasning af menu
+Menus	Menuer
+Menus…	Menuer…
+Merge Cells	Flet celler
+Merge Consecutive Borders and Shading	Flet sammenhængende kanter og skravering
+Merge Layers	Flet lag
+Merge into Active Layer	Flet i aktivt lag
+Merge options	Sammenfletningsindstillinger
+Merged PRs	Flettede PR'er
+Message	Meddelelse
+Message:	Meddelelse:
+Metrics	Metrik
+Millimeters	Millimeter
+Min:	Min.:
+Minimize	Minimér
+Minimize Window	Minimér vindue
+Minimum	Minimum
+Minimum Height	Mindste højde
+Minimum Scale:	Mindste skalering:
+Minimum Space Before First Footnote:	Mindste afstand før første fodnote:
+Minimum Width	Mindste bredde
+Minimum height	Mindste højde
+Minimum width	Mindste bredde
+Minus Back	Minus bagerst
+Missing	Mangler
+Missing Glyphs	Manglende glyffer
+Missing only	Kun manglende
+Misspelled word → Correction (one per line):	Forkert stavet ord → rettelse (én pr. linje):
+Miter	Spids
+Miter Limit:	Spidsgrænse:
+Mobile	Mobil
+Mobile 1080 × 1920	Mobil 1080 × 1920
+Mobile 390 × 844	Mobil 390 × 844
+Mode	Tilstand
+Mode:	Tilstand:
+Models	Modeller
+Modified	Ændret
+Modifier on	Modifikator til
+Mojikumi Set:	Mojikumi-sæt:
+Monitor RGB	Skærm-RGB
+Monospaced	Monospaced
+More	Mere
+More Nodalia apps	Flere Nodalia-apps
+More Options	Flere indstillinger
+Move	Flyt
+Move Anchors	Flyt ankre
+Move Caret	Flyt indsætningspunkt
+Move Column	Flyt kolonne
+Move Column Guide	Flyt kolonnehjælpelinje
+Move Gap	Flyt mellemrum
+Move Guide	Flyt hjælpelinje
+Move Guides	Flyt hjælpelinjer
+Move Layer	Flyt lag
+Move Pages	Flyt sider
+Move Pages…	Flyt sider…
+Move Panel	Flyt panel
+Move Panel to New Window	Flyt panel til nyt vindue
+Move Row	Flyt række
+Move Selection Here	Flyt markering hertil
+Move Tab	Flyt fane
+Move Window	Flyt vindue
+Move panel column	Flyt panelkolonne
+Move panel window	Flyt panelvindue
+Move tab group	Flyt fanegruppe
+Move to Color Group	Flyt til farvegruppe
+Move to Group	Flyt til gruppe
+Move to Layer	Flyt til lag
+Multiline	Flere linjer
+Multiple Objects	Flere objekter
+Multiple records	Flere poster
+N/A	Ikke relevant
+Name	Navn
+Name (A–Z)	Navn (A–Å)
+Name with Color Value	Navn med farveværdi
+Name:	Navn:
+Native	Indbygget
+Nested Line Styles	Indlejrede linjetypografier
+Nested Styles	Indlejrede typografier
+Never (continuous)	Aldrig (løbende)
+New	Ny
+New Article	Ny artikel
+New Article from Selection	Ny artikel ud fra markering
+New Book	Ny bog
+New Bookmark	Nyt bogmærke
+New Bookmark for This Page	Nyt bogmærke til denne side
+New Book…	Ny bog…
+New Cell Style	Ny celletypografi
+New Cell Style…	Ny celletypografi…
+New Character Style	Ny tegnstil
+New Character Style…	Ny tegnstil…
+New Color Group	Ny farvegruppe
+New Color Group with Swatch	Ny farvegruppe med farveprøve
+New Color Swatch…	Ny farveprøve…
+New Condition	Ny betingelse
+New Condition…	Ny betingelse…
+New Cross-Reference	Ny krydshenvisning
+New Document	Nyt dokument
+New Document…	Nyt dokument…
+New GREP Style	Ny GREP-typografi
+New Guide	Ny hjælpelinje
+New Hyperlink	Nyt hyperlink
+New Hyperlink Destination	Nyt hyperlinkmål
+New Hyperlink Destination…	Nyt hyperlinkmål…
+New Hyperlink…	Nyt hyperlink…
+New Layer	Nyt lag
+New Layer…	Nyt lag…
+New Library	Nyt bibliotek
+New Library…	Nyt bibliotek…
+New Line Style	Ny linjetypografi
+New Nested Style	Ny indlejret typografi
+New Note	Ny note
+New Note at Cursor	Ny note ved markøren
+New Object Style…	Ny objekttypografi…
+New Page Reference	Ny sidehenvisning
+New Page Reference…	Ny sidehenvisning…
+New Paragraph Style	Ny afsnitsstil
+New Paragraph Style…	Ny afsnitsstil…
+New Parent	Ny forælder
+New Parent…	Ny forælder…
+New Section	Ny sektion
+New Set…	Nyt sæt…
+New Stroke Style	Ny stregtypografi
+New Stroke Style…	Ny stregtypografi…
+New Swatch	Ny farveprøve
+New Table Style	Ny tabelstil
+New Table Style…	Ny tabelstil…
+New Tag	Nyt tag
+New Window	Nyt vindue
+New Workspace	Nyt arbejdsområde
+New Workspace…	Nyt arbejdsområde…
+New condition name	Nyt betingelsesnavn
+New file	Ny fil
+New group…	Ny gruppe…
+New shortcut:	Ny genvej:
+New shortcut: {chord}	Ny genvej: {chord}
+New tag	Nyt tag
+Next	Næste
+Next Cell	Næste celle
+Next Document	Næste dokument
+Next Note	Næste note
+Next Object Above	Næste objekt ovenover
+Next Object Below	Næste objekt nedenunder
+Next Object in Group	Næste objekt i gruppe
+Next Page	Næste side
+Next Page Number	Næste sidenummer
+Next Spread	Næste opslag
+Next Style:	Næste typografi:
+No Adjustment	Ingen justering
+No Break	Ingen ombrydning
+No Line Breaks	Ingen linjeskift
+No Selection	Ingen markering
+No Text Wrap	Ingen tekstombrydning
+No articles: exports follow page order.	Ingen artikler: eksport følger sidernes rækkefølge.
+No book open.	Ingen bog åben.
+No bookmarks. They become the PDF outline.	Ingen bogmærker. De bliver til PDF'ens disposition.
+No changes.	Ingen ændringer.
+No conditions. Create one, then select text and click it to apply.	Ingen betingelser. Opret en, og markér derefter tekst og klik på den for at anvende den.
+No conflicts	Ingen konflikter
+No contributor data was built into this copy.	Der er ingen bidragyderdata indbygget i denne kopi.
+No data source	Ingen datakilde
+No document open	Intet åbent dokument
+No document.	Intet dokument.
+No errors	Ingen fejl
+No fonts match	Ingen skrifttyper matcher
+No hyperlinks. Select text or a frame, type a URL and click New.	Ingen hyperlinks. Markér tekst eller en ramme, skriv en URL, og klik på Ny.
+No library open.	Intet bibliotek åbent.
+No matches	Ingen træf
+No matching commands	Ingen kommandoer passer
+No model credits were built into this copy.	Der er ingen modelkreditering indbygget i denne kopi.
+No notes in this document.	Ingen noter i dette dokument.
+No placed graphics.	Ingen placerede grafikker.
+No scripts. Add one below.	Ingen scripts. Tilføj et nedenfor.
+No spot inks	Ingen spot-blæk
+No style named {name}	Ingen typografi ved navn {name}
+No text anchors in this document.	Ingen tekstankre i dette dokument.
+No text selected	Ingen tekst markeret
+Nodalia App Page	Nodalia app-side
+Nodalia App Page…	Nodalia app-side…
+Nodalia Website	Nodalia-websted
+Nodalia Website…	Nodalia-websted…
+Nonbreaking Hyphen	Ikke-brydende bindestreg
+Nonbreaking Space	Ikke-brydende mellemrum
+None	Ingen
+None (keep transparency)	Ingen (bevar gennemsigtighed)
+Nonprinting	Udskrives ikke
+Normal	Normal
+Normal (W)	Normal (W)
+Norwegian: Bokmål	Norsk: bokmål
+Not a button	Ikke en knap
+Not a form field	Ikke et formularfelt
+Not assigned	Ikke tildelt
+Not changed	Ikke ændret
+Not matched	Ikke matchet
+Note Tool	Noteværktøj
+Note text	Noteteks
+Notes	Noter
+Nothing uses this key	Ingen bruger denne tast
+Now used by {label}	Bruges nu af {label}
+Number	Nummer
+Number of Columns	Antal kolonner
+Number of Pages	Antal sider
+Number of Pages:	Antal sider:
+Number of Recent Items to Display:	Antal nylige elementer, der vises:
+Number of Sides:	Antal sider:
+Number of columns	Antal kolonner
+Number:	Antal:
+Numbered List	Nummereret liste
+Numbering	Nummerering
+Numbering & Section Options	Nummerering og sektionsindstillinger
+Numbering & Section Options…	Nummerering og sektionsindstillinger…
+Numbering and Formatting	Nummerering og formatering
+Numbers	Tal
+OBJECT	OBJEKT
+OK	OK
+OK changes all: text and paragraph/character styles.	OK ændrer alt: tekst og afsnits-/tegntypografier.
+OVERSET	OVERLØB
+Object	Objekt
+Object & Layout	Objekt og layout
+Object Constraints:	Objektbegrænsninger:
+Object Export Options	Eksportindstillinger for objekt
+Object Export Options…	Eksportindstillinger for objekt…
+Object Layer Options	Indstillinger for objektlag
+Object Layer Options…	Indstillinger for objektlag…
+Object Layers	Objektlag
+Object Liquid Settings	Indstillinger for flydende objekt
+Object States	Objekttilstande
+Object Style	Objekttypografi
+Object Style Options…	Indstillinger for objekttypografi…
+Object Styles	Objekttypografier
+Object is pinned relative to the page edge. Click to release.	Objektet er fastlåst i forhold til sidekanten. Klik for at frigive.
+Object point	Objektpunkt
+Object-Based	Objektbaseret
+Object-based	Objektbaseret
+Object/Anchored Object	Objekt/Forankret objekt
+Object/Arrange	Objekt/Arranger
+Object/Captions	Objekt/Billedtekster
+Object/Clipping Path	Objekt/Beskæringssti
+Object/Content	Objekt/Indhold
+Object/Convert Point	Objekt/Konverter punkt
+Object/Convert Shape	Objekt/Konverter form
+Object/Effects	Objekt/Effekter
+Object/Fitting	Objekt/Tilpasning
+Object/Pathfinder	Objekt/Stifinder
+Object/Paths	Objekt/Stier
+Object/Select	Objekt/Markér
+Object/Transform	Objekt/Transformér
+Object/Transform Again	Objekt/Transformér igen
+Object:	Objekt:
+Odd Page Break	Ulige sideskift
+Off	Fra
+Offset	Forskydning
+Offset from Parent	Forskydning fra forælder
+Offset:	Forskydning:
+Offsets	Forskydninger
+On	Til
+On Next Even Page	På næste lige side
+On Next Odd Page	På næste ulige side
+On Next Page	På næste side
+On Release	Ved slip
+On Release Action	Handling ved slip
+On Screen:	På skærm:
+On your computer	På din computer
+One record	Én post
+Only Align First Line to Grid	Justér kun første linje til raster
+Opacity	Opacitet
+Opacity:	Opacitet:
+Open	Åbn
+Open Book	Åbn bog
+Open Bytes	Åbn bytes
+Open IDML	Åbn IDML
+Open Library	Åbn bibliotek
+Open Path	Åben sti
+Open Recent	Åbn seneste
+Open Recent File	Åbn nylig fil
+Open source. No telemetry.	Open source. Ingen telemetri.
+OpenType	OpenType
+OpenType All Small Caps	OpenType alle kapitæler
+OpenType Denominator	OpenType nævner
+OpenType Features	OpenType-funktioner
+OpenType Numerator	OpenType tæller
+OpenType Subscript	OpenType sænket skrift
+OpenType Superscript	OpenType hævet skrift
+OpenType font	OpenType-skrifttype
+Open…	Åbn…
+Optical	Optisk
+Optical Margin Alignment	Optisk marginjustering
+Optical Margin Size	Størrelse på optisk margen
+Option	Valgmulighed
+Options	Indstillinger
+Options for Black on RGB and Grayscale Devices	Indstillinger for sort på RGB- og gråtoneenheder
+Orange	Orange
+Ordinal	Ordenstal
+Org	Org.
+Organization:	Organisation:
+Orientation	Orientering
+Orientation:	Orientering:
+Origin:	Oprindelse:
+Orthogonal Line	Ortogonal linje
+Other	Andet
+Other Styles:	Andre typografier:
+Outer Glow	Ydre glød
+Output	Output
+Output All Blacks Accurately	Udskriv alle sorte nøjagtigt
+Output All Blacks as Rich Black	Udskriv alle sorte som rich black
+Outside	Udvendig
+Outside Gutter:	Ydre rende:
+Outside:	Udenfor:
+Overprint	Overprint
+Overprint Fill	Overtryksfyld
+Overprint Gap	Overprint mellemrum
+Overprint Preview	Overprint-forhåndsvisning
+Overprint Stroke	Overtrykskontur
+Overprint [Black] Swatch at 100%	Overprint [Sort]-farveprøve ved 100%
+Override All Parent Page Items	Tilsidesæt alle forældersideelementer
+PDF Preset:	PDF-forudindstilling:
+PDF import cancelled: the originating document has closed	PDF-import annulleret: det oprindelige dokument er lukket
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR'er
+Package	Pakke
+Packaged {count} files into {dir}	Pakkede {count} filer i {dir}
+Package…	Pakke…
+Page	Side
+Page (1–{count}):	Side (1–{count}):
+Page Break	Sideskift
+Page Information	Sideinformation
+Page Number:	Sidenummer:
+Page Numbering	Sidenummerering
+Page Options	Sideindstillinger
+Page Range	Sideinterval
+Page Range:	Sideinterval:
+Page Size	Sidestørrelse
+Page Size:	Sidestørrelse:
+Page Tool	Sideværktøj
+Page Transition	Sideovergang
+Page Transitions	Sideovergange
+Page break before	Sideskift før
+Page layout	Sidelayout
+Page layout for print and screen — fast, open and scriptable.	Sidelayout til tryk og skærm — hurtigt, åbent og scriptbart.
+Page · PPI	Side · PPI
+Page:	Side:
+Pages	Sider
+Pages Fixed	Sider fastlåst
+Pages on Top	Sider øverst
+Pages:	Sider:
+Panel Layout	Panellayout
+Panel Locations	Panelplaceringer
+Panel Options	Panelindstillinger
+Panel Options…	Panelindstillinger…
+Panel or context	Panel eller kontekst
+Panels	Paneler
+Para style	Afsnitstypografi
+Paragraph	Afsnit
+Paragraph Border	Afsnitskant
+Paragraph Borders and Shading	Afsnitskanter og skravering
+Paragraph Borders and Shading…	Afsnitskanter og skravering…
+Paragraph Composer	Afsnitssætter
+Paragraph Formatting	Afsnitsformatering
+Paragraph Formatting Controls	Betjening af afsnitsformatering
+Paragraph Layout:	Afsnitslayout:
+Paragraph Return	Afsnitsskift
+Paragraph Rules	Afsnitslinjer
+Paragraph Rules…	Afsnitslinjer…
+Paragraph Shading	Afsnitsskravering
+Paragraph Spacing Limit:	Grænse for afsnitsafstand:
+Paragraph Style	Afsnitstypografi
+Paragraph Style Options	Indstillinger for afsnitsstil
+Paragraph Style Options…	Indstillinger for afsnitstypografi…
+Paragraph Style:	Afsnitstypografi:
+Paragraph Styles	Afsnitsstile
+Paragraph Styles panel	Panel for afsnitstypografier
+Paragraph Symbol	Afsnitstegn
+Paragraph alignment	Afsnitsjustering
+Paragraphs	Afsnit
+Parent	Forælder
+Parent Character Spacing:	Forældertegnafstand:
+Parent Options	Indstillinger for forælder
+Parent Options…	Indstillinger for forælder…
+Parent Page Size	Forældersidestørrelse
+Parent Pages	Forældersider
+Parent's Font	Forælderens skrifttype
+Parent:	Forælder:
+Parents	Forældre
+Parents Fixed	Forældre fastlåst
+Parents on Top	Forældre øverst
+Part of the Nodalia suite of open creative tools.	En del af Nodalia-pakken med åbne kreative værktøjer.
+Pass csv, rows, or bytes from the control channel.	Send csv, rækker eller bytes fra kontrolkanalen.
+Paste	Indsæt
+Paste Into	Indsæt i
+Paste Vector Art	Indsæt vektorgrafik
+Paste in Place	Indsæt på plads
+Paste without Formatting	Indsæt uden formatering
+Pasteboard Options	Indstillinger for montagebord
+Path	Sti
+Pathfinder	Pathfinder
+Pathfinder:	Stifinder:
+Paths	Stier
+Paths:	Stier:
+Pattern	Mønster
+Pdf	PDF
+Pdf crop	PDF-beskæring
+Pdf page	PDF-side
+Pen Tool	Pen-værktøj
+Pencil Tool	Blyantværktøj
+Per-Character Ruby	Ruby pr. tegn
+Perceptual	Perceptuel
+Phone	Telefon
+Phone:	Telefon:
+Picas	Picas
+Pick a file in the folder holding the moved graphics	Vælg en fil i mappen med de flyttede grafikker
+Pin Bar Position	Fastgør linjens placering
+Pin bottom	Fastlås bund
+Pin left	Fastlås venstre
+Pin right	Fastlås højre
+Pin top	Fastlås top
+Pin:	Fastlås:
+Pixels	Pixels
+Place	Placér
+Place Caret	Placér indsætningspunkt
+Place Item	Placér element
+Place Loaded Graphic	Placér indlæst grafik
+Place PDF	Placér PDF
+Place Snippet	Placér uddrag
+Place and Link	Placér og forbind
+Place the insertion point in a table, or create one.	Placér indsætningspunktet i en tabel, eller opret en.
+Place with Import Options	Placér med importindstillinger
+Place with Import Options…	Placér med importindstillinger…
+Place…	Placér…
+Plain	Almindelig
+Plain Text	Ren tekst
+Play on Page Load	Afspil ved sideindlæsning
+Plays in EPUB export; print and PDF show the poster.	Afspilles ved EPUB-eksport; ved tryk og PDF vises plakaten.
+Pliego	Pliego
+Pliego Updates	Pliego-opdateringer
+Pliego Website	Pliego-websted
+Pliego Website…	Pliego-websted…
+Pliego on GitHub	Pliego på GitHub
+Pliego on GitHub…	Pliego på GitHub…
+Pliego page	Pliego-side
+Points	Punkter
+Polish	Polsk
+Polygon	Polygon
+Polygon Frame Tool	Værktøj: polygonramme
+Polygon Settings	Indstillinger for polygon
+Polygon Settings…	Indstillinger for polygon…
+Polygon Tool	Polygonværktøj
+Portrait	Stående
+Portuguese	Portugisisk
+Portuguese: Brazilian	Portugisisk: brasiliansk
+Pos	Pos
+Position	Placering
+Position panel above text frame	Placér panel over tekstramme
+Position:	Position:
+Postcard	Postkort
+Poster	Plakat
+Precise	Præcis
+Preferences	Præferencer
+Preferences…	Indstillinger…
+Prefix	Præfiks
+Prefix:	Præfiks:
+Preflight	Preflight
+Preflight Document	Preflight-kontrol af dokument
+Preflight Panel…	Preflight-panel…
+Presentation	Præsentation
+Preset	Forudindstilling
+Preset Details	Forudindstillingsdetaljer
+Preset Name	Forudindstillingens navn
+Preset name	Navn på forudindstilling
+Preset saved.	Forudindstilling gemt.
+Preset:	Forudindstilling:
+Press keys…	Tryk på taster…
+Preview	Forhåndsvisning
+Preview (W)	Forhåndsvisning (W)
+Preview Change	Forhåndsvisning af ændring
+Preview Record	Forhåndsvisningspost
+Previous	Forrige
+Previous Cell	Forrige celle
+Previous Document	Forrige dokument
+Previous Note	Forrige note
+Previous Object in Group	Forrige objekt i gruppe
+Previous Page	Forrige side
+Previous Page Number	Forrige sidenummer
+Previous Spread	Forrige opslag
+Primary Text Frame	Primær tekstramme
+Primary text frame	Primær tekstramme
+Print	Udskriv
+Print Booklet	Udskriv hæfte
+Print Booklet…	Udskriv hæfte…
+Print Layer	Udskriftslag
+Print each layout separately	Udskriv hvert layout separat
+Print: marks + bleed	Tryk: mærker + beskæring
+Printer	Printer
+Printer's Marks	Trykkermærker
+Printer:	Printer:
+Printers	Printere
+Printing / Exporting:	Udskrivning / eksport:
+Printing Instructions	Udskriftsinstruktioner
+Printing and Proofing	Udskrivning og prøvetrykning
+Print…	Udskriv…
+Prioritize Adjustment Amount	Prioritér justeringsmængde
+Process	Proces
+Process Black	Proces sort
+Process Cyan	Proces cyan
+Process Magenta	Proces magenta
+Process Yellow	Proces gul
+Projecting	Fremspring
+Proof Colors	Korrekturfarver
+Proof Setup	Korrekturopsætning
+Properties	Egenskaber
+Properties Panel	Egenskabspanel
+Proportional	Proportional
+Proportional Lining	Proportionale versaltal
+Proportional Metrics	Proportionale metrikker
+Proportional Oldstyle	Proportionale gammelstil-tal
+Punctuation Space	Tegnsætningsmellemrum
+Push	Skub
+Push In First	Skub først ind
+Push Out First	Skub ud først
+Push Out Only	Skub kun ud
+Put each version in its own folder	Placér hver version i sin egen mappe
+Quality\s	Kvalitet
+Quarter Space	Fjerdedelsmellemrum
+Quick Actions	Hurtige handlinger
+Quick Apply	Hurtig anvendelse
+Quick Apply…	Hurtig anvendelse…
+Quit Pliego	Afslut Pliego
+Quotation Marks	Anførselstegn
+RGB	RGB
+RGB Color Space View	Visning af RGB-farverum
+RGB:	RGB:
+Radial	Radial
+Radio Button	Alternativknap
+Range	Interval
+Range:	Interval:
+Rasterize	Rasterisér
+Re-center	Centrér igen
+Real name	Rigtigt navn
+Recent	Seneste
+Recent Files	Seneste filer
+Recent files	Seneste filer
+Recently Used	Senest brugte
+Record	Optag
+Records per page	Poster pr. side
+Recover Documents	Gendan dokumenter
+Recovery Data	Gendannelsesdata
+Rect	Rekt.
+Rectangle	Rektangel
+Rectangle Frame Tool	Værktøj: rektangulær ramme
+Rectangle Tool	Rektangelværktøj
+Red	Rød
+Redefine Character Style	Omdefinér tegnstil
+Redefine Document Style	Omdefiner dokumenttypografi
+Redefine Paragraph Style	Omdefinér afsnitsstil
+Redefine Style	Omdefiner typografi
+Redefine styles	Omdefiner typografier
+Redo	Gentag
+Ref	Ref.
+Ref char style	Ref. tegntypografi
+Ref position	Ref.-position
+Reference Point	Referencepunkt
+Registered Trademark Symbol	Registreret varemærketegn
+Reject	Afvis
+Reject All	Afvis alle
+Reject All Changes	Afvis alle ændringer
+Reject Change	Afvis ændring
+Relative Colorimetric	Relativ kolorimetrisk
+Relative To:	I forhold til:
+Release	Slip
+Release Compound Path	Frigør sammensat kurve
+Release State to Objects	Frigør tilstand til objekter
+Release to Objects	Frigør til objekter
+Relink	Genopret link
+Relink to Folder	Genopret link til mappe
+Relink to Folder…	Genopret link til mappe…
+Relinked {count}	Genoprettet link: {count}
+Relink…	Sammenkæd igen…
+Reload Fonts	Genindlæs skrifttyper
+Remove	Fjern
+Remove All Local Overrides	Fjern alle lokale tilsidesættelser
+Remove Conditions from Selection	Fjern betingelser fra markering
+Remove Data Source	Fjern datakilde
+Remove Document	Fjern dokument
+Remove Existing Ruler Guides	Fjern eksisterende lineal-hjælpelinjer
+Remove Field	Fjern felt
+Remove Flex Layout	Fjern fleksibelt layout
+Remove Frame from Thread	Fjern ramme fra forbindelse
+Remove Hyphenation Exception	Fjern orddelingsundtagelse
+Remove Styles and Formatting from Text and Tables	Fjern typografier og formatering fra tekst og tabeller
+Remove existing	Fjern eksisterende
+Remove from Article	Fjern fra artikel
+Remove from Recent	Fjern fra seneste
+Remove version	Fjern version
+Remove {chord} from {label}	Fjern {chord} fra {label}
+Remove »	Fjern »
+Rename	Omdøb
+Rename Bookmark	Omdøb bogmærke
+Rename…	Omdøb…
+Render	Gengiv
+Rensuuji	Rensuuji
+Reorder Objects	Omarrangér objekter
+Reorder in Flex Layout	Omarrangér i fleksibelt layout
+Repeat	Gentag
+Repeat Header Rows	Gentag overskriftsrækker
+Repeat Tab	Gentag tabulator
+Replace All	Erstat alle
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Erstat alle opdaterer denne skrifttype i hele teksten og typografierne. Udført beholder de resterende reserveskrifttyper.
+Replace Existing Table of Contents	Erstat eksisterende indholdsfortegnelse
+Replace File?	Erstat fil?
+Replace With	Erstat med
+Replace with:	Erstat med:
+Report an Issue	Rapportér et problem
+Report an Issue…	Rapportér et problem…
+Report an issue	Rapportér et problem
+Required	Påkrævet
+Reset	Nulstil
+Reset All	Nulstil alle
+Reset All to Defaults	Nulstil alle til standardværdierne
+Reset All…	Nulstil alle…
+Reset Bar Position	Nulstil linjens placering
+Reset Indents	Nulstil indrykninger
+Reset Shortcuts	Nulstil genveje
+Reset To Base	Nulstil til grundlag
+Reset Workspace	Nulstil arbejdsområde
+Resize	Ændr størrelse
+Resize Page	Ændr størrelse på side
+Resize Row or Column	Ændr størrelse på række eller kolonne
+Resize Window	Ændr størrelse på vindue
+Resize height	Ændr højde
+Resize panel window	Ændr størrelse på panelvindue
+Resize panels	Ændr størrelse på paneler
+Resize width	Ændr bredde
+Resize with Page:	Ændr størrelse med side:
+Resize:	Størrelse:
+Restart	Genstart
+Restart Numbering	Start nummerering forfra
+Restart Numbering Every:	Start nummerering forfra hver:
+Restart Numbers at This Level After:	Start nummerering på dette niveau igen efter:
+Restart/Continue Numbering	Start/fortsæt nummerering
+Restore	Gendan
+Restore Frame Size	Gendan rammestørrelse
+Restore every default shortcut in this set?	Gendan alle standardgenveje i dette sæt?
+Restore the default for {label}	Gendan standarden for {label}
+Reverse	Omvendt
+Reverse Column	Vend kolonne
+Reverse Path	Vend sti
+Reverse Row	Vend række
+Reverse the gradient	Vend gradienten
+Reverse the order	Vend rækkefølgen
+Revert	Gendan
+Revert Set	Gendan sæt
+Right	Højre
+Right Indent	Højre indrykning
+Right Indent Tab	Højre indrykningstabulator
+Right Indent:	Højre indrykning:
+Right to Left	Højre til venstre
+Right-aligned tab	Højrejusteret tabulator
+Right-click: stroke, groups	Højreklik: streg, grupper
+Right/Bottom	Højre/bund
+Right:	Højre:
+Roman Baseline	Romersk grundlinje
+Roman Italics	Romersk kursiv
+Roman Word Break	Romersk ordskift
+Rotate	Rotér
+Rotate 180°	Rotér 180°
+Rotate 90° Clockwise	Rotér 90° med uret
+Rotate 90° Counterclockwise	Roter 90° mod uret
+Rotate Roman Characters in Vertical Text	Roter romerske tegn i lodret tekst
+Rotate Spread	Roter opslag
+Rotate Tool	Roteringsværktøj
+Rotation	Rotation
+Rotation Angle	Rotationsvinkel
+Round	Rund
+Rounded	Afrundet
+Rounded Rectangle	Afrundet rektangel
+Row	Række
+Row Height	Rækkehøjde
+Row Separator	Rækkeseparator
+Row gutter	Rækkerende
+Row spacing	Rækkeafstand
+Row ↑	Række ↑
+Row ↓	Række ↓
+Rows	Rækker
+Rows first	Rækker først
+Rows:	Rækker:
+Ruby	Ruby
+Ruby Color	Ruby-farve
+Ruby Font and Size	Ruby-skrifttype og -størrelse
+Ruby Overhang:	Ruby-overhæng:
+Ruby Placement and Spacing	Placering og afstand for ruby
+Ruby Type:	Ruby-type:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Linje
+Rule Above	Linje ovenfor
+Rule Below	Linje nedenunder
+Rule On	Linje til
+Ruler Guide	Lineal-hjælpelinje
+Ruler Units	Linealenheder
+Ruler Zero Point	Linealens nulpunkt
+Rulers	Linealer
+Rulers & Grids	Linealer og rastre
+Run	Kør
+Run Script	Kør script
+Run in	Løbende
+Russian	Russisk
+Same as Previous Document in the Book	Samme som forrige dokument i bogen
+Sample	Prøve
+Sample Color (Eyedropper)	Prøv farve (pipette)
+Sample Document	Eksempeldokument
+Sample Magazine	Eksempelmagasin
+Sans Serif	Sans serif
+Satin	Satin
+Saturation	Mætning
+Save	Gem
+Save As	Gem som
+Save As…	Gem som…
+Save Document Preset	Gem dokumentforudindstilling
+Save Document Preset As:	Gem dokumentforudindstilling som:
+Save Export Preset	Gem eksportforudindstilling
+Save Preset	Gem forudindstilling
+Save Recovery Data	Gem gendannelsesdata
+Save Swatches for Exchange	Gem farveprøver til udveksling
+Save Swatches for Exchange…	Gem farveprøver til udveksling…
+Save a Copy	Gem en kopi
+Save a Copy…	Gem en kopi…
+Save changes to “{set}”?	Gem ændringer til “{set}”?
+Save recovery data every:	Gem gendannelsesdata hver:
+Saved	Gemt
+Saved Presets	Gemte forudindstillinger
+Saved to {path}	Gemt i {path}
+Saves which bars show and where the panels are.	Gemmer hvilke bjælker der vises, og hvor panelerne er.
+Scale	Skalér
+Scale Tool	Skaleringsværktøj
+Scale X Percentage	Skalering X i procent
+Scale Y Percentage	Skalering Y i procent
+Scale for Descenders	Skalering for nedstigere
+Scissors Tool	Saksværktøj
+Scope	Omfang
+Scope:	Omfang:
+Screen	Skærm
+Screen Mode	Skærmtilstand
+Screen and Email	Skærm og e-mail
+Script	Script
+Script Label	Scriptmærkat
+Scripts	Scripts
+Search	Søg
+Search by key	Søg efter tast
+Search commands	Søg i kommandoer
+Search fonts	Søg i skrifttyper
+Search styles and commands…	Søg i typografier og kommandoer…
+Search:	Søg:
+Search: character or U+code	Søg: tegn eller U+kode
+Section	Sektion
+Section Marker	Sektionsmarkør
+Section Marker:	Sektionsmarkør:
+Section Prefix:	Sektionspræfiks:
+Section Symbol	Paragraftegn
+Section headings	Sektionsoverskrifter
+Select	Markér
+Select All	Markér alt
+Select All Guides	Vælg alle hjælpelinjer
+Select All on Layer	Vælg alt på lag
+Select Cells	Vælg celler
+Select Column	Vælg kolonne
+Select Data Source…	Vælg datakilde…
+Select Frame	Vælg ramme
+Select Guide	Vælg hjælpelinje
+Select Page	Vælg side
+Select Paragraph	Markér afsnit
+Select Parent Page	Vælg forældreside
+Select Row	Markér række
+Select Sentence	Markér sætning
+Select Story	Vælg tekststrøm
+Select Table	Markér tabel
+Select Text	Markér tekst
+Select Text Unit	Vælg tekstenhed
+Select Tool	Markeringsværktøj
+Select Word	Markér ord
+Select a command first	Vælg først en kommando
+Select a command to see and change its shortcuts	Vælg en kommando for at se og ændre dens genveje
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Markér en placeret video eller lyd (Fil › Placér en .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Markér et objekt eller en tekst for at farvelægge dens fyld eller streg.
+Select an object to color its fill or stroke.	Markér et objekt for at farvelægge dets fyld eller streg.
+Select an object to give its fill a gradient.	Markér et objekt for at give dets fyld en gradient.
+Select an object to make it a button.	Markér et objekt for at gøre det til en knap.
+Select an object.	Markér et objekt.
+Select text or a text frame.	Vælg tekst eller en tekstramme.
+Select text to apply a condition	Markér tekst for at anvende en betingelse
+Select two or more objects (or a group) to make a multi-state object.	Markér to eller flere objekter (eller en gruppe) for at lave et objekt med flere tilstande.
+Select; drag to move the selection to another layer	Markér; træk for at flytte markeringen til et andet lag
+Selected Text	Markeret tekst
+Selection	Markering
+Selection Attributes	Markeringsegenskaber
+Selection Tool	Markeringsværktøj
+Send Backward	Send bagud
+Send to Back	Send bagerst
+Sent {count} page(s) to {printer}	Sendte {count} side(r) til {printer}
+Sentence case	Stort begyndelsesbogstav
+Separated by commas	Adskilt af kommaer
+Separating…	Separerer…
+Separations Preview	Separationsforhåndsvisning
+Separator	Separator
+Separator:	Skilletegn:
+Serialize	Serialisér
+Serif	Serif
+Sesame Dot	Sesamprik
+Set	Angiv
+Set Active Layer	Angiv aktivt lag
+Set Anchor	Angiv anker
+Set Composite Font	Angiv sammensat skrifttype
+Set Cross-Reference Format	Angiv krydshenvisningsformat
+Set Footnote Text	Angiv fodnotetekst
+Set OpenType Features	Angiv OpenType-funktioner
+Set Shortcut	Angiv genvej
+Set Story Text	Angiv tekststrømstekst
+Set Visibility / Lock	Angiv synlighed / lås
+Set name:	Sætnavn:
+Set over the selected text; empty removes it.	Sættes over den markerede tekst; tomt felt fjerner den.
+Set:	Sæt:
+Settings for:	Indstillinger for:
+Settings…	Indstillinger…
+Shading	Skravering
+Shadow:	Skygge:
+Shape	Form
+Share	Del
+Sharp	Skarp
+Shatai	Shatai
+Shear	Skæv
+Shear Tool	Vrideværktøj
+Shear X Angle	Skævvinkel X
+Shift	Shift
+Shortcut	Genvej
+Shortcut Sets	Genvejssæt
+Show	Vis
+Show / hide text with this condition	Vis / skjul tekst med denne betingelse
+Show All Layers	Vis alle lag
+Show All Menu Items	Vis alle menupunkter
+Show All on Spread	Vis alle på opslag
+Show Baseline Grid	Vis grundlinjeraster
+Show CJK Features	Vis CJK-funktioner
+Show Controls	Vis betjening
+Show Document Grid	Vis dokumentraster
+Show Favorites Only	Vis kun favoritter
+Show Flex Controls	Vis fleksibel betjening
+Show Font Names in English	Vis skrifttypenavne på engelsk
+Show Guides	Vis hjælpelinjer
+Show Hidden Characters	Vis skjulte tegn
+Show Layer	Vis lag
+Show Note Anchors in Layout View	Vis notankre i layoutvisning
+Show Panel	Vis panel
+Show Parent Page Overlay	Vis overlay for forældreside
+Show Prefix/Suffix in:	Vis præfiks/suffiks i:
+Show Problems Only	Vis kun problemer
+Show Recently Added	Vis nyligt tilføjede
+Show Rulers	Vis linealer
+Show Similar Fonts	Vis lignende skrifttyper
+Show State	Vis tilstand
+Show Styles	Vis snit
+Show Tag Markers	Vis tagmarkører
+Show Thumbnails	Vis miniaturer
+Show Vertically	Vis lodret
+Show in the text	Vis i teksten
+Show the Loading Banner	Vis indlæsningsbanner
+Show the Typography panel	Vis typografipanelet
+Show/Hide Baseline Grid	Vis/skjul grundlinjeraster
+Show/Hide Depth Ruler	Vis/skjul dybdelineal
+Show/Hide Document Grid	Vis/skjul dokumentraster
+Show/Hide Frame Edges	Vis/skjul rammekanter
+Show/Hide Guides	Vis/skjul hjælpelinjer
+Show/Hide Hidden Characters	Vis/skjul skjulte tegn
+Show/Hide Panels	Vis/skjul paneler
+Show/Hide Panels Except Tools	Vis/skjul paneler undtagen værktøjer
+Show/Hide Rulers	Vis/skjul linealer
+Show/Hide Tagged Frames	Vis/skjul taggede rammer
+Show/Hide Text Threads	Vis/skjul tekstforbindelser
+Show:	Vis:
+Shows the plates the exported PDF prints.	Viser de plader, den eksporterede PDF udskriver.
+Shrink Ruby Width Automatically	Formindsk ruby-bredde automatisk
+Signature	Signatur
+Signature Field	Signaturfelt
+Similar to {family}	Svarer til {family}
+Simple	Enkel
+Simple - Wide	Enkel - bred
+Simplified Chinese Kinsoku	Kinsoku for forenklet kinesisk
+Simulate Paper Color	Simulér papirfarve
+Single Column	Enkelt kolonne
+Single Left Quotation Mark	Enkelt venstre anførselstegn
+Single Paragraph Style	Enkelt afsnitstypografi
+Single Right Quotation Mark	Enkelt højre anførselstegn
+Single record	Enkelt post
+Single-line	Enkelt linje
+Single-line Composer	Enlinjesætter
+Sixth Space	Sjettedelsmellemrum
+Size	Størrelse
+Size:	Størrelse:
+Skew (False Italic)	Skæv (falsk kursiv)
+Skew:	Skævhed:
+Skipped	Sprunget over
+Slab Serif	Egyptienne
+Slashed Zero	Skåret nul
+Slug	Slug
+Slug:	Slug:
+Small	Lille
+Small Black Circle	Lille sort cirkel
+Small Caps	Kapitæler
+Small Sample Text Size	Lille prøvetekststørrelse
+Small White Circle	Lille hvid cirkel
+Smart Dimensions	Smarte mål
+Smart Guide Options	Indstillinger for smarte hjælpelinjer
+Smart Guides	Smarte hjælpelinjer
+Smart Spacing	Smart afstand
+Smart Text Reflow	Smart tekstomflyd
+Smooth	Glat
+Smooth Tool	Udglatningsværktøj
+Snap to Document Grid	Fastgør til dokumentraster
+Snap to Guides	Fastgør til hjælpelinjer
+Snap to Zone	Fastgør til zone
+Soft Kinsoku	Blød kinsoku
+Softer	Blødere
+Solid	Massiv
+Sort	Sortér
+Sort Entries in Alphabetical Order	Sortér poster alfabetisk
+Source	Kilde
+Source:	Kilde:
+Space	Mellemrum
+Space After	Mellemrum efter
+Space After Span:	Afstand efter spænd:
+Space After Split:	Afstand efter opdeling:
+Space After:	Afstand efter:
+Space Around	Mellemrum omkring
+Space Before	Mellemrum før
+Space Before Span:	Afstand før spænd:
+Space Before Split:	Afstand før opdeling:
+Space Before:	Afstand før:
+Space Between	Mellemrum imellem
+Space Between Footnotes:	Afstand mellem fodnoter:
+Space Between Paragraphs Using Same Style	Afstand mellem afsnit med samme typografi
+Space Evenly	Fordel jævnt
+Space after	Mellemrum efter
+Space before	Mellemrum før
+Space between	Mellemrum imellem
+Spacing	Afstand
+Spacing Options	Afstandsindstillinger
+Span Columns	Spænd over kolonner
+Span Columns…	Spænd over kolonner…
+Span Footnotes Across Columns	Fodnoter over flere kolonner
+Span columns	Spænd over kolonner
+Spanish	Spansk
+Specify attributes to change	Angiv egenskaber, der skal ændres
+Specify attributes to find	Angiv egenskaber, der skal findes
+Speed	Hastighed
+Spelling	Stavning
+Spine	Ryg
+Split	Opdel
+Split Cell Horizontally	Opdel celle vandret
+Split Cell Vertically	Opdel celle lodret
+Split Column	Del kolonne
+Split Document	Opdel dokument
+Split Document (EPUB only)	Opdel dokument (kun EPUB)
+Split Note	Opdel note
+Split Path	Opdel sti
+Split Window	Opdel vindue
+Spot	Spot
+Spread	Opslag
+Spread:	Spredning:
+Spreads	Opslag
+Spreads of up to 10 pages	Opslag med op til 10 sider
+Square	Firkant
+Square - Solid	Firkant - massiv
+Standard	Standard
+Standard:	Standard:
+Star Inset:	Stjerneindrykning:
+Start	Start
+Start #	Start nr.
+Start At	Start ved
+Start Chapter Numbering at:	Start kapitelnummerering ved:
+Start Opacity:	Startgennemsigtighed:
+Start Page #	Startside nr.
+Start Page #:	Startside nr.:
+Start Page Numbering at:	Start sidenummerering ved:
+Start Paragraph:	Startafsnit:
+Start Section	Start sektion
+Start a new document	Start et nyt dokument
+Start at	Start ved
+Start at:	Start ved:
+Start number	Startnummer
+Start page	Startside
+Start/End:	Start/slut:
+Start:	Start:
+Starting…	Starter…
+State Options	Tilstandsindstillinger
+Status	Status
+Step and Repeat	Trin og gentag
+Step and Repeat…	Trin og gentag…
+Stop Color:	Stopfarve:
+Stop Preview	Stop forhåndsvisning
+Story	Tekststrøm
+Story Column Direction	Kolonneretning for tekststrøm
+Story Direction	Tekstretning
+Story Editor	Tekstredigering
+Story Editor Display	Visning i tekstredigering
+Story Editor — {count} words	Tekstredigering — {count} ord
+Story Options	Indstillinger for tekststrøm
+Story {story} ← story {parent}	Tekststrøm {story} ← tekststrøm {parent}
+Straight Double Quotation Marks	Lige dobbelte anførselstegn
+Straight Hash	Lige streg
+Straight Single Quotation Mark (Apostrophe)	Lige enkelt anførselstegn (apostrof)
+Strikethrough	Gennemstreget
+Strikethrough On	Gennemstreg til
+Strikethrough Options	Indstillinger for gennemstregning
+Stripes	Striber
+Stroke	Streg
+Stroke (X)	Streg (X)
+Stroke Behind Fill	Streg bag fyld
+Stroke Styles	Stregtypografier
+Stroke Type	Stregtype
+Stroke Weight	Stregtykkelse
+Strokes and Fills…	Streger og fyld…
+Structure	Struktur
+Style	Typografi
+Style Mapping	Typografikortlægning
+Style Name	Typografinavn
+Style Name Conflicts	Konflikter i typografinavne
+Style Name:	Typografinavn:
+Style Options	Stilindstillinger
+Style Settings:	Typografiindstillinger:
+Style Source	Typografikilde
+Style source	Typografikilde
+Style:	Typografi:
+Styles	Stile
+Styles in Table of Contents	Typografier i indholdsfortegnelse
+Styles panel	Typografipanel
+Stylistic Alternates	Stilistiske alternativer
+Stylistic Set	Stilsæt
+Stylistic Sets	Stilistiske sæt
+Subdivisions:	Underinddelinger:
+Subject	Emne
+Subject:	Emne:
+Subpath	Underordnet sti
+Subscript	Sænket skrift
+Subscript:	Sænket skrift:
+Substituted	Erstattet
+Substituted Fonts	Erstattede skrifttyper
+Subtract	Træk fra
+Suffix	Suffiks
+Suffix:	Suffiks:
+Suggestions	Forslag
+Suggestions ({n})	Forslag ({n})
+Summarize…	Opsummér…
+Summary	Oversigt
+Super	Hævet
+Superscript	Hævet skrift
+Superscript:	Hævet skrift:
+Suppress Text Wrap When Layer is Hidden	Undertryk tekstombrydning, når laget er skjult
+Swap Fill and Stroke	Byt udfyldning og kontur
+Swap Fill and Stroke (Shift+X)	Ombyt fyld og kontur (Skift+X)
+Swap Text Fill and Stroke	Byt tekstfyld og -streg
+Swash	Svungen
+Swatch Name	Farveprøvenavn
+Swatch Name:	Farveprøvenavn:
+Swatch Options	Indstillinger for farveprøve
+Swatch Options…	Farveprøveindstillinger…
+Swatches	Farveprøver
+Swedish	Svensk
+Symbol	Symbol
+Symbols	Symboler
+Symmetrical	Symmetrisk
+Synchronize	Synkronisér
+Synchronize Book	Synkronisér bog
+System default	Systemstandard
+Tab	Tabulator
+Tab Character	Tabulator
+Tab Position:	Tabulatorposition:
+Tab aligned on a character	Tabulator justeret på et tegn
+Table	Tabel
+Table Dimensions	Tabelstørrelse
+Table Options	Tabelindstillinger
+Table Panel	Tabelpanel
+Table Style	Tabeltypografi
+Table Style Options…	Indstillinger for tabeltypografi…
+Table of Contents	Indholdsfortegnelse
+Table of Contents Entries	Indholdsfortegnelsens poster
+Table of Contents…	Indholdsfortegnelse…
+Table/Convert Cell Type	Tabel/Konverter celletype
+Table/Delete	Tabel/Slet
+Table/Insert	Tabel/Indsæt
+Table/Select	Tabel/Markér
+Tablet 1024 × 1366	Tablet 1024 × 1366
+Tabloid	Tabloid
+Tabs	Tabulatorer
+Tabular Lining	Tabulære versaltal
+Tabular Oldstyle	Tabulære gammelstil-tal
+Tag Frame	Tag ramme
+Tag Text	Tag tekst
+Tag the selection	Tag markeringen
+Tag:	Tag:
+Tagged	Tagget
+Tagged PDF	Tagget PDF
+Tags	Tags
+Take It	Tag den
+Take It and Go to Conflict	Tag den, og gå til konflikt
+Taken from other commands	Taget fra andre kommandoer
+Takes effect the next time Pliego starts.	Træder i kraft, næste gang Pliego starter.
+Tan	Gulbrun
+Target	Mål
+Tate-Chu-Yoko	Tate-chu-yoko
+Tate-chu-yoko Digits:	Tate-chu-yoko-cifre:
+Tate-chu-yoko Settings	Indstillinger for Tate-chu-yoko
+Teal	Blågrøn
+Technique:	Teknik:
+Text	Tekst
+Text After:	Tekst efter:
+Text Anchor	Tekstankre
+Text Anchors	Tekstankre
+Text Color	Tekstfarve
+Text Display Options	Indstillinger for tekstvisning
+Text Field	Tekstfelt
+Text Frame	Tekstramme
+Text Frame Options	Indstillinger for tekstramme
+Text Frame Options…	Indstillinger for tekstramme…
+Text Message	Tekstbesked
+Text Style	Tekstypografi
+Text Variables	Tekstvariabler
+Text Wrap	Tekstombrydning
+Text:	Tekst:
+The affected page contains objects. Delete the page anyway?	Den berørte side indeholder objekter. Slet siden alligevel?
+The affected pages contain objects. Delete the pages anyway?	De berørte sider indeholder objekter. Slet siderne alligevel?
+The document has one layout: all its pages are exported.	Dokumentet har ét layout: alle dets sider eksporteres.
+The file is too large	Filen er for stor
+The fill isn't a gradient.	Fyldet er ikke en gradient.
+The library is empty. Select objects and Add Selection.	Biblioteket er tomt. Markér objekter, og klik på Tilføj markering.
+The name is empty, too long or has control characters	Navnet er tomt, for langt eller indeholder kontroltegn
+The object changes height as the page changes height. Click to lock the object height.	Objektet ændrer højde, når siden ændrer højde. Klik for at låse objektets højde.
+The object changes width as the page changes width. Click to lock the object width.	Objektet ændrer bredde, når siden ændrer bredde. Klik for at låse objektets bredde.
+The object's height is locked. Click to let the object change height as the page changes height.	Objektets højde er låst. Klik for at lade objektet ændre højde, når siden ændrer højde.
+The object's width is locked. Click to let the object change width as the page changes width.	Objektets bredde er låst. Klik for at lade objektet ændre bredde, når siden ændrer bredde.
+The scope {scope} is unknown	Omfanget {scope} er ukendt
+The selected fonts have no OpenType features.	De valgte skrifttyper har ingen OpenType-funktioner.
+The set was not found	Sættet blev ikke fundet
+The stroke isn't a gradient.	Stregen er ikke en gradient.
+The structure is valid.	Strukturen er gyldig.
+There are too many sets	Der er for mange sæt
+Thick - Thick	Tyk - tyk
+Thick - Thin	Tyk - tynd
+Thick - Thin - Thick	Tyk - tynd - tyk
+Thin - Thick	Tynd - tyk
+Thin - Thick - Thin	Tynd - tyk - tynd
+Thin - Thin	Tynd - tynd
+Thin Space	Tyndt mellemrum
+Third Space	Tredjedelsmellemrum
+This PDF has no layers.	Denne PDF har ingen lag.
+This command is unknown	Denne kommando er ukendt
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Dokumentet bruger utilgængelige skrifttyper. Vælg erstatninger, eller vælg Udført for at fortsætte med reserveskrifttyper.
+This file is from a newer version (format {n})	Denne fil stammer fra en nyere version (format {n})
+This is not a nodalia-keymap file	Dette er ikke en nodalia-keymap-fil
+This is not a shortcut set file	Dette er ikke en fil med genvejssæt
+This page	Denne side
+This page is	Denne side er
+This story was edited in the layout: you'll be asked before those edits are replaced	Denne tekststrøm er redigeret i layoutet: du bliver spurgt, før disse redigeringer erstattes
+This style is in use. Text using it will be reassigned to:	Denne typografi er i brug. Tekst, der bruger den, tildeles igen til:
+This swatch can't be edited.	Denne farveprøve kan ikke redigeres.
+Thread Text Frames	Forbind tekstrammer
+Threshold	Tærskel
+Tint	Nuance
+Tint %	Tone %
+Tint:	Tone:
+Title	Titel
+Title Case	Stort bogstav i hvert ord
+Title:	Titel:
+Titling Alternates	Titelalternativer
+To Body	Til brødtekst
+To Footer	Til sidefod
+To Header	Til sidehoved
+To Text:	Til tekst:
+To family	Til familie
+To spread	Til opslag
+To style	Til typografi
+Toc title	Titel på indholdsfortegnelse
+Toggle Fill and Stroke	Skift mellem fyld og streg
+Toggle Normal/Preview	Skift mellem normal og forhåndsvisning
+Toggle Presentation	Skift præsentation
+Toggle Selection	Skift markering
+Toggle Text and Cell Selection	Skift markering af tekst og celler
+Toggle double column	Skift dobbelt kolonne
+Tolerance	Tolerance
+Too many shortcuts are assigned	Der er tildelt for mange genveje
+Tools	Værktøjer
+Tools Panel:	Værktøjspanel:
+Tools: Double Column	Værktøjer: dobbelt kolonne
+Top	Øverst
+Top Edge:	Øverste kant:
+Top Inset	Øverste indvendige margen
+Top Left Corner	Øverste venstre hjørne
+Top Left:	Øverst til venstre:
+Top Margin	Øvre sidekant
+Top Right Corner	Øverste højre hjørne
+Top Right:	Øverst til højre:
+Top of Page	Øverst på siden
+Top:	Øverst:
+Topics	Emner
+Track Changes	Følg ændringer
+Track Changes in All Stories	Spor ændringer i alle tekststrømme
+Tracking	Sporing
+Tracking:	Sporing:
+Trademark Symbol	Varemærketegn
+Traditional Chinese Kinsoku	Kinsoku for traditionel kinesisk
+Transform	Transformér
+Transform Again	Transformér igen
+Transform Again Individually	Transformér igen enkeltvis
+Transform Panel	Transformationspanel
+Transform Sequence Again	Gentag transformationssekvens
+Transform Sequence Again Individually	Gentag transformationssekvens enkeltvis
+Transform Values	Transformér værdier
+Transformations are Totals	Transformationer er samlede
+Transition	Overgang
+Transitions play in interactive PDF (full-screen mode).	Overgange afspilles i interaktiv PDF (fuldskærmstilstand).
+Transparency	Gennemsigtighed
+Transparency Blend Space	Blandingsrum for gennemsigtighed
+Transparency Flattener	Gennemsigtighedsudfladning
+Transparency Flattener Presets	Fladgøringsforudindstillinger
+Transparency…	Gennemsigtighed…
+Triangle	Trekant
+Triangle - Wide	Trekant - bred
+Trim	Trim
+TrueType font	TrueType-skrifttype
+Turkish	Tyrkisk
+Type	Type
+Type & Tables	Skrift og tabeller
+Type Options	Tekstindstillinger
+Type Tool	Tekstværktøj
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Skriv et ord med ~ ved hver tilladt deling (ek~sem~pel); uden ~ bliver ordet aldrig orddelt.
+Type on a Path	Tekst på kurve
+Type on a Path Options	Indstillinger for tekst på kurve
+Type on a Path Options…	Indstillinger for tekst på kurve…
+Type on a Path Tool	Tekst på sti-værktøj
+Type/Bulleted and Numbered Lists	Tekst/Punkt- og nummererede lister
+Type/Change Case	Tekst/Ændr versalbrug
+Type/Hyperlinks & Cross-References	Tekst/Hyperlinks og krydshenvisninger
+Type/Insert Break Character	Tekst/Indsæt skilletegn
+Type/Insert Special Character/Hyphens and Dashes	Tekst/Indsæt specialtegn/Bindestreger og tankestreger
+Type/Insert Special Character/Markers	Tekst/Indsæt specialtegn/Markører
+Type/Insert Special Character/Other	Tekst/Indsæt specialtegn/Andre
+Type/Insert Special Character/Quotation Marks	Tekst/Indsæt specialtegn/Anførselstegn
+Type/Insert Special Character/Symbols	Tekst/Indsæt specialtegn/Symboler
+Type/Insert White Space	Tekst/Indsæt hvidt mellemrum
+Type/Proof Setup	Tekst/Korrekturopsætning
+Type/Rotate Spread	Tekst/Roter opslag
+Type/Separations Preview	Tekst/Forhåndsvisning af separationer
+Type/Story Direction	Tekst/Tekstretning
+Type/Text Variables	Tekst/Tekstvariabler
+Type/Track Changes	Tekst/Spor ændringer
+Type/Type on a Path	Tekst/Tekst på sti
+Type:	Type:
+Type…	Skrift…
+Typical	Typisk
+Typical Display	Typisk visning
+Typography	Typografi
+UI Scaling	UI-skalering
+UI Size:	Grænsefladestørrelse:
+UPPERCASE	STORE BOGSTAVER
+URL:	URL:
+US Business Card	Amerikansk visitkort
+Ukrainian	Ukrainsk
+Unassigned	Ikke tildelt
+Uncover	Afdæk
+Underline	Understreget
+Underline On	Understreg til
+Underline Options	Indstillinger for understregning
+Undo	Fortryd
+Ungroup	Fjern gruppering
+Ungroup Color Group	Afgruppér farvegruppe
+Units	Enheder
+Units & Increments	Enheder og trin
+Unlimited	Ubegrænset
+Unlink	Fjern forbindelse
+Unlock	Lås op
+Unlock All Layers	Lås alle lag op
+Unlock All on Spread	Lås alle op på opslag
+Unlock Zero Point	Lås nulpunkt op
+Unmerge	Ophæv sammenlægning
+Unmerge Cells	Ophæv sammenlægning af celler
+Unreadable	Ulæselig
+Unsaved Changes	Ugemte ændringer
+Untag Selection	Fjern tag fra markering
+Until the app is ready	Indtil appen er klar
+Up/Down Position:	Op/ned-position:
+Update	Opdatér
+Update Data Source	Opdatér datakilde
+Update Index	Opdatér indeks
+Update Link	Opdatér sammenkædning
+Update Numbering	Opdatér nummerering
+Update Table of Contents	Opdatér indholdsfortegnelse
+Update check is not supported in the web browser.	Søgning efter opdateringer understøttes ikke i webbrowseren.
+Url	URL
+Use	Brug
+Use Black Point Compensation	Brug sortpunktskompensation
+Use Custom Baseline Grid	Brug brugerdefineret grundlinjeraster
+Use Default	Brug standard
+Use Document Style Definition	Brug dokumenttypografidefinition
+Use File Defaults	Brug filstandarder
+Use Global Light	Brug globalt lys
+Use OpenType Pro Ruby Glyphs	Brug OpenType Pro ruby-glyffer
+Use Paragraph Gyoudori	Brug afsnits-gyoudori
+Use Typographer's Quotes	Brug typografiske anførselstegn
+Use minimum height	Brug mindste højde
+Use minimum width	Brug mindste bredde
+Use the Desktop's Title Bar	Brug skrivebordets titellinje
+User Dictionary	Brugerordbog
+User Dictionary (this document)	Brugerordbog (dette dokument)
+User Dictionary Words	Ord i brugerordbog
+User Dictionary…	Brugerordbog…
+Username	Brugernavn
+Utilities	Hjælpeprogrammer
+VA	VA
+Validate	Valider
+Validate from Root Element	Valider fra rodelement
+Value	Værdi
+Variable Font	Variabel skrifttype
+Variable font	Variabel skrifttype
+Version	Version
+Versions	Versioner
+Vertical	Lodret
+Vertical Gridline Every:	Lodret hjælperaster hver:
+Vertical Justification	Lodret justering
+Vertical Margins:	Lodrette margener:
+Vertical Scale	Lodret skalering
+Vertical Scale:	Lodret skalering:
+Vertical Spacing	Lodret afstand
+Vertical Type Tool	Lodret tekstværktøj
+Vertical Type on a Path Tool	Lodret tekst på sti-værktøj
+Vertical justification	Lodret justering
+Vertical:	Lodret:
+View	Vis
+View Options	Visningsindstillinger
+View Threshold:	Visningsgrænse:
+View/Display Performance	Vis/Visningsydelse
+View/Extras	Vis/Ekstra
+View/Grids & Guides	Vis/Rastre og hjælpelinjer
+View/Proof Setup	Vis/Korrekturopsætning
+View/Rotate Spread	Vis/Roter opslag
+View/Screen Mode	Vis/Skærmtilstand
+View/Separations Preview	Vis/Forhåndsvisning af separationer
+View/Structure	Vis/Struktur
+Violet	Violet
+Visible	Synlig
+W:	B:
+Warichu	Warichu
+Warichu Settings	Indstillinger for Warichu
+Warichu Size:	Warichu-størrelse:
+Warning	Advarsel
+Wavy	Bølget
+Web	Web
+Web 1024 × 768	Web 1024 × 768
+Web 1366 × 768	Web 1366 × 768
+Web 1920 × 1080	Web 1920 × 1080
+Web Hyperlink	Webhyperlink
+Website	Websted
+Weight	Vægt
+Weight:	Vægt:
+Welcome to Pliego	Velkommen til Pliego
+When Scaling	Ved skalering
+White Circle	Hvid cirkel
+White Sesame Dot	Hvid sesamprik
+White Triangle	Hvid trekant
+Whole word	Hele ord
+Width	Bredde
+Width Only	Kun bredde
+Width only	Kun bredde
+Width:	Bredde:
+Will change	Ændres
+Win	Win
+Window	Vindue
+Window/Arrange	Vindue/Arranger
+Window/Interactive	Vindue/Interaktiv
+Window/Interface Color Theme	Vindue/Farvetema for grænseflade
+Window/Output	Vindue/Output
+Window/Panels	Vindue/Paneler
+Window/Type & Tables	Vindue/Skrift og tabeller
+Window/Utilities	Vindue/Hjælpeprogrammer
+Wipe	Visk
+With Shortcut	Med genvej
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Med et ændringsformat og tomt felt under Ændr til bevares den fundne tekst, og den formateres kun
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Med et findeformat findes kun tekst, der har formatet. Med tomt felt under Søg efter findes al tekst med formatet
+Word	Ord
+Word Spacing:	Ordafstand:
+Words with at Least:	Ord med mindst:
+Words, one per line:	Ord, ét pr. linje:
+Working CMYK	Arbejds-CMYK
+Workspace	Arbejdsområde
+Wrap Around Bounding Box	Omslut afgrænsningsboks
+Wrap Around Object Shape	Omslut objektets form
+Wrap Content	Ombryd indhold
+X Offset:	X-forskydning:
+X offset	X-forskydning
+X relative	X-relativ
+X:	X:
+Y Offset:	Y-forskydning:
+Y offset	Y-forskydning
+Y:	Y:
+Yellow	Gul
+Your Recent Items	Dine nylige elementer
+Zoom In	Zoom ind
+Zoom Out	Zoom ud
+Zoom To	Zoom til
+Zoom Tool	Zoomværktøj
+[Any Style]	[Enhver typografi]
+[Automatic]	[Automatisk]
+[Basic Paragraph]	[Grundlæggende afsnit]
+[Basic] (working) ▾	[Grundlæggende] (arbejdsversion) ▾
+[Black] Overprint	[Sort] overprint
+[Custom]	[Brugerdefineret]
+[Default]	[Standard]
+[No Group]	[Ingen gruppe]
+[No Language]	[Intet sprog]
+[No Paragraph Style]	[Ingen afsnitstypografi]
+[None]	[Ingen]
+[None] — choose a colour on the ramp.	[Ingen] — vælg en farve på skalaen.
+[Same style]	[Samme typografi]
+a, b, c, d...	a, b, c, d...
+bottom	bund
+center	midte
+characters	tegn
+chars	tegn
+digits	cifre
+document	dokument
+dropcap	opstøbt versal
+emSpace	em-mellemrum
+empty shortcut	tom genvej
+enSpace	en-mellemrum
+error	fejl
+errors	fejl
+for	for
+forcedLineBreak	tvunget linjeskift
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — hjælp, feedback og vis-og-fortæl
+graphic	grafik
+hyphens	bindestreger
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	billedredigering
+in a context that is not imported	i en kontekst, der ikke er importeret
+interface design and prototyping	grænsefladedesign og prototyper
+items	elementer
+justify	blokjustér
+key sequences are not supported	tastesekvenser understøttes ikke
+layer	lag
+layers	lag
+letters	bogstaver
+line	linje
+line {n}	linje {n}
+lines	linjer
+lowercase	små bogstaver
+modifier {key} given twice	modifikator {key} angivet to gange
+more than one command fits	mere end én kommando passer
+motion graphics and visual effects	motion graphics og visuelle effekter
+no command has this name	ingen kommando har dette navn
+not separated	ikke adskilt
+numeric keypad key read as main key	nummertastaturets tast læst som hovedtast
+objects	objekter
+only a command of the other kind fits (tool or menu command)	kun en kommando af den anden type passer (værktøj eller menukommando)
+page {n}	side {n}
+pages	sider
+photo library and raw development	fotobibliotek og rawfremkaldelse
+press keys	tryk på taster
+reading, organizing and protecting PDFs	læsning, ordning og beskyttelse af PDF'er
+reserved by the system	reserveret af systemet
+selection	markering
+sentences	sætninger
+stories	tekststrømme
+story	tekststrøm
+tab	tabulator
+taken by a later entry	taget af en senere post
+taken by {label}	taget af {label}
+text	tekst
+the default printer	standardprinteren
+the scope is unknown	omfanget er ukendt
+the scope name is not valid	omfangsnavnet er ugyldigt
+the set's shortcuts could not be added	sættets genveje kunne ikke tilføjes
+the shortcut has no key	genvejen har ingen tast
+the shortcut is too long	genvejen er for lang
+the shortcuts could not be removed	genvejene kunne ikke fjernes
+through	gennem
+top	øverst
+unassigned	ikke tildelt
+unknown key {key}	ukendt tast {key}
+unknown modifier {key}	ukendt modifikator {key}
+unsupported modifier {key}	ikke-understøttet modifikator {key}
+unused	ubrugte
+up to	op til
+vector illustration	vektorillustration
+video editing, color and sound	videoredigering, farve og lyd
+warnings	advarsler
+words	ord
+x Height	x-højde
+{chord} (Default)	{chord} (standard)
+{chord} (press again for a double press)	{chord} (tryk igen for dobbelttryk)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} er reserveret af systemet
+{chord} was removed from {label}	{chord} blev fjernet fra {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	Bidragsydere: {contributors} · commits: {commits}
+{count} characters don't fit	{count} tegn passer ikke
+{count} conflict(s): {names}	{count} konflikt(er): {names}
+{count} glyphs — click to insert at the text cursor	{count} glyffer — klik for at indsætte ved tekstmarkøren
+{count} match(es)	{count} træf
+{count} replacement(s) made	{count} erstatning(er) udført
+{count} shortcuts are reserved by the system and were left out.	{count} genveje er reserveret af systemet og blev udeladt.
+{key}: listed more than once	{key}: angivet mere end én gang
+{key}: no command has this name	{key}: ingen kommando har dette navn
+{key}: part of the entry was dropped	{key}: en del af posten blev fjernet
+{key}: the scope in “{text}” is unknown	{key}: omfanget i “{text}” er ukendt
+{key}: {text} is reserved by the system	{key}: {text} er reserveret af systemet
+{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” er ikke en genvej ({error})
+{label} (Changed)	{label} (ændret)
+{label} (cycles)	{label} (cyklusser)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, begge virker)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} beholder sine genveje (matchet med et panelmenunavn)
+{label}: press keys	{label}: tryk på taster
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (bruges nu af {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (dobbeltklik: farvevælger)
+{menu} Menu	Menuen {menu}
+{name} → process	{name} → proces
+{name}: import cancelled while a dialog is open; choose the file again	{name}: import annulleret, mens en dialog var åben; vælg filen igen
+{name}: {count} step(s) done	{name}: {count} trin udført
+{n} command changed	{n} kommando ændret
+{n} command will change	{n} kommando ændres
+{n} commands changed	{n} kommandoer ændret
+{n} commands will change	{n} kommandoer ændres
+{n} entries cut at a limit	{n} poster afkortet ved en grænse
+{n} entries were ignored: too many commands	{n} poster blev ignoreret: for mange kommandoer
+{n} entry cut at a limit	{n} post afkortet ved en grænse
+{n} entry was ignored: too many commands	{n} post blev ignoreret: for mange kommandoer
+{n} item could not be read	{n} element kunne ikke læses
+{n} item not matched	{n} element ikke matchet
+{n} item without a shortcut	{n} element uden genvej
+{n} items could not be read	{n} elementer kunne ikke læses
+{n} items not matched	{n} elementer ikke matchet
+{n} items without a shortcut	{n} elementer uden genvej
+{n} key read approximately	{n} tast læst omtrentligt
+{n} keys read approximately	{n} taster læst omtrentligt
+{n} saved shortcut could not be used	{n} gemt genvej kunne ikke bruges
+{n} saved shortcuts could not be used	{n} gemte genveje kunne ikke bruges
+{n} shortcut also works in another scope	{n} genvej virker også i et andet omfang
+{n} shortcut is assigned more than once	{n} genvej er tildelt mere end én gang
+{n} shortcuts also work in another scope	{n} genveje virker også i et andet omfang
+{n} shortcuts are assigned more than once	{n} genveje er tildelt mere end én gang
+{pages} Pages in {spreads} Spreads	{pages} sider i {spreads} opslag
+{panel} Panel	Panel {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Tilføj
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	“{file}” findes allerede. Vil du erstatte den?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}” er redigeret i dette layout. Opdatering erstatter disse redigeringer med teksten fra filen.
+“{}” has changes that are not saved. Save them before closing?	“{}” har ændringer, der ikke er gemt. Gem dem, før der lukkes?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-klik fjerner tilsidesættelser
+▲ Modified	▲ Ændret
+⚠ Missing	⚠ Mangler
+⚠ out of date	⚠ forældet
+⚠ {chord} is used by {label}	⚠ {chord} bruges af {label}
+Opening {name}…	Åbner {name}…

@@ -32,6 +32,7 @@ mod swatches;
 mod table;
 mod text_attrs;
 mod values;
+mod xml_structure;
 
 use document::IndexTopic;
 use frame::margins_of;
@@ -261,6 +262,9 @@ struct Importer<'r> {
     /// Tab lists [`TabStop::sanitized_list`] had to repair (an import warning).
     repaired_tab_lists: usize,
     toc: Option<pliego_doc::Toc>,
+    xml: xml_structure::XmlImport,
+    /// Graphic `Self` → the frame it is in.
+    graphic_items: HashMap<String, ItemId>,
 }
 
 impl<'r> Importer<'r> {
@@ -341,6 +345,8 @@ impl<'r> Importer<'r> {
             modified: None,
             repaired_tab_lists: 0,
             toc: None,
+            xml: Default::default(),
+            graphic_items: HashMap::new(),
         }
     }
 
@@ -535,6 +541,7 @@ impl<'r> Importer<'r> {
         for e in top.iter().filter(|e| e.local() == "TextVariable") {
             self.text_variable(e);
         }
+        self.xml_structure(top);
         // Stories (ids first so frames can reference them).
         let mut pending_stories = Vec::new();
         for e in top.iter().filter(|e| e.local() == "Story") {
@@ -828,6 +835,7 @@ impl<'r> Importer<'r> {
         // Cross-reference text the format generates exactly is generated again; any other was
         // typed over it and is kept (needs the destinations, resolved above).
         d.drop_generated_xref_text();
+        self.place_xml(&mut d);
         Ok((d, std::mem::take(&mut self.warnings)))
     }
 }

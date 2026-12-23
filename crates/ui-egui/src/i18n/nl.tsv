@@ -1,0 +1,3041 @@
+# Pliego interface strings (nl): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Sluiten
+  New file \s	  Nieuw bestand
+  OK \s	  OK
+  Open \s	  Openen
+  Open sample magazine \s	  Voorbeeldmagazine openen
+  Save \s	  Opslaan
+  Update \s	  Bijwerken
+ (auto)	 (automatisch)
+% of all commits	% van alle commits
+(Paragraph Font)	(alinealettertype)
+(Text Color)	(Tekstkleur)
+(Top Level)	(Hoogste niveau)
+(any)	(willekeurig)
+(cycles)	(cycli)
+(import)	(importeren)
+(modified)	(gewijzigd)
+(no effects)	(geen effecten)
+(unchanged)	(ongewijzigd)
++ Add Version	+ Versie toevoegen
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 bovenliggend teken
+1 Ruby Character	1 ruby-teken
+1 Ruby Character Aki	1 ruby-teken Aki
+1-2-1 (JIS) Rule	1-2-1-regel (JIS)
+1-2-1 Aki	1-2-1 Aki
+1/2 Parent Character	1/2 bovenliggend teken
+1/2 Ruby Character	1/2 ruby-teken
+180°	180°
+90° CCW	90° tegen de klok in
+90° CW	90° met de klok mee
+A PNG or JPEG file; left empty, the first page is the cover.	Een PNG- of JPEG-bestand; leeg gelaten, dan is de eerste pagina de omslag.
+A command can have at most {n} shortcuts	Een opdracht kan maximaal {n} sneltoetsen hebben
+A file per layout	Eén bestand per lay-out
+A set with this name exists	Er bestaat al een set met deze naam
+A, B, C, D...	A, B, C, D...
+About	Over
+About Pliego	Over Pliego
+Above/Right	Boven/rechts
+Absolute Colorimetric	Absoluut colorimetrisch
+Absolute Numbering (instead of Section Numbering)	Absolute nummering (in plaats van sectienummering)
+Absorb Ideographic Space at Line End	Ideografische spatie aan regeleinde opnemen
+Accept	Accepteren
+Accept All	Alles accepteren
+Accept All Changes	Alle wijzigingen accepteren
+Accept Change	Wijziging accepteren
+Across the Line:	Over de regel:
+Action	Actie
+Activate Document	Document activeren
+Activate Panel	Paneel activeren
+Actual Size	Werkelijke grootte
+Add	Toevoegen
+Add Anchor	Anker toevoegen
+Add Anchor Point	Ankerpunt toevoegen
+Add Anchor Point Tool	Ankerpuntgereedschap toevoegen
+Add CMYK Swatch	CMYK-staal toevoegen
+Add Document	Document toevoegen
+Add Document…	Document toevoegen…
+Add Hyphenation Exception	Uitzondering voor afbreken toevoegen
+Add Item	Item toevoegen
+Add Page to Spread	Pagina aan spread toevoegen
+Add Selection	Selectie toevoegen
+Add Selection to Article	Selectie aan artikel toevoegen
+Add Tab	Tab toevoegen
+Add Unnamed Colors	Naamloze kleuren toevoegen
+Add a shortcut to {label}	Een sneltoets toevoegen aan {label}
+Add an object effect to the selected target	Een objecteffect toevoegen aan het geselecteerde doel
+Add and remove pages as the primary text frame's story grows and shrinks	Pagina's toevoegen en verwijderen naarmate het verhaal van het primaire tekstkader groeit en krimpt
+Add at least one version.	Voeg minstens één versie toe.
+Add the selection	Selectie toevoegen
+Add to Dictionary	Aan woordenboek toevoegen
+Add to Flex Layout	Toevoegen aan flexibele lay-out
+Add to Previous Spread	Toevoegen aan vorig spread
+Add to Swatches	Aan stalen toevoegen
+Add to the name	Toevoegen aan de naam
+Added	Toegevoegd
+Added Text (highlighted)	Toegevoegde tekst (gemarkeerd)
+Added swatch	Staal toegevoegd
+Address:	Adres:
+Adjust Layout	Lay-out aanpassen
+Adjust Layout (objects follow the new page size)	Lay-out aanpassen (objecten volgen het nieuwe paginaformaat)
+Adjust Rotation	Rotatie aanpassen
+Adjust Tsume	Tsume aanpassen
+Adjust layout	Lay-out aanpassen
+Adjust page elements to document changes	Paginaelementen aanpassen aan documentwijzigingen
+Adjustment When Ruby Is Longer Than Parent	Aanpassing wanneer ruby langer is dan bovenliggende tekst
+Advance seconds	Seconden vooruit
+Advanced	Geavanceerd
+Advanced Character Formats	Geavanceerde tekenopmaak
+Advanced Type	Geavanceerde tekst
+Affix in	Bevestigen in
+After	Na
+After First:	Na eerste:
+After Page	Na pagina
+Agates	Agaat
+Align	Uitlijnen
+Align Center	Centreren
+Align From:	Uitlijnen vanaf:
+Align Left	Links uitlijnen
+Align Left Edge	Linkerrand uitlijnen
+Align On:	Uitlijnen op:
+Align Only First Line to Grid	Alleen eerste regel uitlijnen op raster
+Align Right	Rechts uitlijnen
+Align Stroke:	Lijn uitlijnen:
+Align To	Uitlijnen op
+Align away from spine	Van de rug af uitlijnen
+Align bottom edges	Onderranden uitlijnen
+Align center	Centreren
+Align horizontal centers	Horizontale middens uitlijnen
+Align left	Links uitlijnen
+Align left edges	Linkerranden uitlijnen
+Align right	Rechts uitlijnen
+Align right edges	Rechterranden uitlijnen
+Align to Baseline Grid	Uitlijnen op grondlijnenraster
+Align to Grid:	Uitlijnen op raster:
+Align to Key Object	Uitlijnen op sleutelobject
+Align to Margins	Uitlijnen op marges
+Align to Object Centers	Uitlijnen op objectmiddelpunten
+Align to Object Edges	Uitlijnen op objectranden
+Align to Page	Uitlijnen op pagina
+Align to Selection	Uitlijnen op selectie
+Align to Spread	Uitlijnen op spread
+Align to baseline grid	Uitlijnen op grondlijnenraster
+Align top edges	Bovenranden uitlijnen
+Align towards spine	Naar de rug uitlijnen
+Align vertical centers	Verticale middens uitlijnen
+Align:	Uitlijnen:
+Alignment	Uitlijning
+Alignment:	Uitlijning:
+All	Alle
+All Caps	Hoofdletters
+All Classes	Alle klassen
+All Commands	Alle opdrachten
+All Documents	Alle documenten
+All Inks	Alle inkten
+All Lines in Paragraph	Alle regels in alinea
+All Spots to Process	Alle steunkleuren naar proces
+All layouts in one PDF	Alle lay-outs in één PDF
+All pages	Alle pagina's
+All records	Alle records
+Allow	Toestaan
+Allow Selected Spread to Shuffle	Geselecteerd spread laten schuiven toestaan
+Allow Spread to Shuffle	Spread laten schuiven toestaan
+Along the Line:	Langs de regel:
+Alpha Channel	Alfakanaal
+Also used by {label}	Ook gebruikt door {label}
+Alt	Alt
+Alt-click clears overrides	Alt-klik wist overschrijvingen
+Alternate Layout Options…	Opties alternatieve lay-out…
+Alternate layout	Alternatieve lay-out
+Alternating Row Fills	Afwisselende rijvullingen
+Anchor	Anker
+Anchor Point(s)	Ankerpunt(en)
+Anchored Object	Verankerd object
+Anchored Object Options	Opties verankerd object
+Anchored Object Options…	Opties verankerd object…
+Anchored Objects	Verankerde objecten
+Angle	Hoek
+Angle:	Hoek:
+Any Previous Level	Elk vorig niveau
+Anywhere	Overal
+Appearance	Verschijningsvorm
+Appearance of Black	Weergave van zwart
+Application	Toepassing
+Applies to fill	Geldt voor vulling
+Applies to text	Geldt voor tekst
+Apply	Toepassen
+Apply "{name}", Clear Overrides	"{name}" toepassen, overschrijvingen wissen
+Apply Attributes (Eyedropper	Kenmerken toepassen (pipet
+Apply Attributes (Eyedropper)	Kenmerken toepassen (pipet)
+Apply Bullets	Opsommingstekens toepassen
+Apply Cell Style	Celstijl toepassen
+Apply Character Style	Tekenstijl toepassen
+Apply Color	Kleur toepassen
+Apply Color (,)	Kleur toepassen (,)
+Apply Condition	Voorwaarde toepassen
+Apply Gradient	Verloop toepassen
+Apply Gradient (.)	Verloop toepassen (.)
+Apply None	Geen toepassen
+Apply None (/)	Geen toepassen (/)
+Apply Normal	Normaal toepassen
+Apply Numbering & Section Options	Nummering en sectieopties toepassen
+Apply Numbers	Nummers toepassen
+Apply Object Style	Objectstijl toepassen
+Apply Paragraph Style	Alineastijl toepassen
+Apply Parent	Hoofdpagina toepassen
+Apply Parent to Pages	Hoofdpagina toepassen op pagina's
+Apply Parent to Pages…	Hoofdpagina toepassen op pagina's…
+Apply Style to Selection	Stijl op selectie toepassen
+Apply Style:	Stijl toepassen:
+Apply Subscript	Subscript toepassen
+Apply Superscript	Superscript toepassen
+Apply Table Style	Tabelstijl toepassen
+Apply Text Attributes (Eyedropper)	Tekstkenmerken toepassen (pipet)
+Apply To:	Toepassen op:
+Apply the changes; objects follow the new page size and margins	Wijzigingen toepassen; objecten volgen het nieuwe paginaformaat en de nieuwe marges
+Apply to All Spreads	Op alle spreads toepassen
+Apply to Stroke	Op lijn toepassen
+Apply to:	Toepassen op:
+Approximated	Benaderd
+Arabic	Arabisch
+Arrange	Rangschikken
+Arrangement	Rangschikking
+Art	Illustratie
+Article Options	Artikelopties
+Articles	Artikelen
+Artifact	Artefact
+Ascent	Stijghoogte
+Asset	Asset
+Assets	Assets
+Assign	Toewijzen
+Assign to Selected	Toewijzen aan selectie
+Assign {chord} to {label}	{chord} toewijzen aan {label}
+At End of Document	Aan het einde van het document
+At Least	Minimaal
+At Start of Document	Aan het begin van het document
+At Start/End of Paragraph	Aan begin/einde van alinea
+At end	Aan het einde
+At least 1 s	Minstens 1 s
+At least 2 s	Minstens 2 s
+At least 3 s	Minstens 3 s
+At least 5 s	Minstens 5 s
+Attributes	Kenmerken
+Attrs	Kenmerken
+Author	Auteur
+Auto	Automatisch
+Auto Align at Line Start/End	Automatisch uitlijnen aan begin/einde van regel
+Auto Rename	Automatisch hernoemen
+Auto Size	Automatisch formaat
+Auto Tate-Chu-Yoko	Automatisch tate-chu-yoko
+Auto Tate-chu-yoko Settings	Instellingen automatisch tate-chu-yoko
+Auto fit	Automatisch passend
+Auto size	Automatisch formaat
+Auto size reference	Referentie automatisch formaat
+Auto-Collapse Iconic Panels	Pictogrampanelen automatisch samenvouwen
+Auto-Fit	Automatisch passend
+Auto-Size	Automatisch formaat
+Auto-Sizing	Automatisch formaat aanpassen
+Autocorrect	Automatisch corrigeren
+Automatic Chapter Numbering	Automatische hoofdstuknummering
+Automatic Page Numbering	Automatische paginanummering
+Axis	As
+Back	Terug
+Balance Columns	Kolommen egaliseren
+Balance Ragged Lines	Ongelijke regels in balans brengen
+Bands	Banden
+Bar	Balk
+Barbed	Weerhaak
+Base Color:	Basiskleur:
+Based On	Gebaseerd op
+Based On:	Gebaseerd op:
+Based on Paragraph Style Export Tags	Gebaseerd op exporttags van alinea-stijl
+Based on Parent:	Gebaseerd op hoofdpagina:
+Based on:	Gebaseerd op:
+Baseline	Basislijn
+Baseline Grid	Grondlijnenraster
+Baseline Options	Grondlijnopties
+Baseline Shift	Basislijnverschuiving
+Baseline Shift:	Grondlijnverschuiving:
+Basic Blending	Basisovervloeiing
+Basic Character Formats	Basistekenopmaak
+Basic Feather	Eenvoudige vervaging
+Before	Voor
+Before Last:	Voor laatste:
+Before Page	Voor pagina
+Below/Left	Onder/links
+Better Spacing	Betere spatiëring
+Between Entry and Number:	Tussen vermelding en nummer:
+Between syllables (not only at spaces)	Tussen lettergrepen (niet alleen bij spaties)
+Bevel	Afschuining
+Bevel and Emboss	Afschuining en reliëf
+Beveled Rectangle	Rechthoek met afgeschuinde hoeken
+Binary assets added	Binaire bestanden toegevoegd
+Binary assets removed	Binaire bestanden verwijderd
+Bind to frame	Binden aan kader
+Binding	Binding
+Binding:	Binding:
+Black	Zwart
+Black Circle	Zwarte cirkel
+Black Triangle	Zwarte driehoek
+Blank Document Presets	Voorinstellingen leeg document
+Bleed	Afloop
+Bleed Marks	Afloopmarkeringen
+Bleed and Slug	Afloop en slug
+Bleed, no marks	Afloop, geen markeringen
+Bleed:	Afrulling:
+Blending	Overvloeien
+Blinds	Jaloezie
+Blue	Blauw
+Body Rows	Hoofdrijen
+Bold	Vet
+Book	Boek
+Book Name:	Boeknaam:
+Bookmarks	Bladwijzers
+Bookmarks panel	Paneel bladwijzers
+Border	Rand
+Both	Beide
+Both Sides	Beide zijden
+Both pages of the parent spread	Beide pagina's van het bovenliggende spread
+Both pages of the spread	Beide pagina's van het spread
+Bottom	Onder
+Bottom Edge:	Onderrand:
+Bottom Inset	Ondermarge tekst
+Bottom Left Corner	Linkeronderhoek
+Bottom Left:	Linksonder:
+Bottom Right Corner	Rechteronderhoek
+Bottom Right:	Rechtsonder:
+Bottom:	Onder:
+Bounding Box (All Layers)	Begrenzingskader (alle lagen)
+Bounding Box (Visible Layers Only)	Begrenzingskader (alleen zichtbare lagen)
+Box	Kader
+Break Link to Style	Koppeling met stijl verbreken
+Break Thread	Draad onderbreken
+Bring Forward	Vooraan zetten
+Bring to Front	Naar voren plaatsen
+Brown	Bruin
+Built-in sets cannot be changed	Ingebouwde sets kunnen niet worden gewijzigd
+Bullet Character	Opsommingsteken
+Bullet Character:	Opsommingsteken:
+Bulleted & Numbered Lists	Opsommings- en genummerde lijsten
+Bulleted List	Opsommingslijst
+Bulleted and Numbered Lists	Opsommingstekens en genummerde lijsten
+Bullets	Opsommingstekens
+Bullets and Numbering	Opsommingstekens en nummering
+Bullets and Numbering…	Opsommingstekens en nummering…
+Bullseye	Schietschijf
+Bundled	Meegeleverd
+Bunri-Kinshi	Bunri-kinshi
+Business Card	Visitekaartje
+Butt	Stomp
+Buttons	Knoppen
+Buttons act in interactive PDF export.	Knoppen werken bij interactief PDF-exporteren.
+Buttons and Forms	Knoppen en formulieren
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Het bestand kan niet worden geopend
+Can't Place the File	Het bestand kan niet worden geplaatst
+Cancel	Annuleren
+Cancel Import	Import annuleren
+Cancel Preview	Voorbeeld annuleren
+Cancel the new shortcut	De nieuwe sneltoets annuleren
+Cancelled: the document the dialog was for has closed	Geannuleerd: het document waarvoor het dialoogvenster was, is gesloten
+Cannot be edited	Kan niet worden bewerkt
+Cap Height	Kaphoogte
+Cap:	Lijneinde:
+Caps Lock	Caps Lock
+Captions	Bijschriften
+Capture	Vastleggen
+Case	Hoofdletters
+Case sensitive	Hoofdlettergevoelig
+Case:	Hoofdletters:
+Cell Fill	Celvulling
+Cell Number:	Celnummer:
+Cell Options	Celopties
+Cell Stroke	Celkader
+Cell Style	Celstijl
+Cell Style Options…	Celstijlopties…
+Cell Text	Celtekst
+Cell Type	Celtype
+Cell edges	Celranden
+Center	Midden
+Center Content	Inhoud centreren
+Center in frame	Midden in kader
+Centered	Gecentreerd
+Centered tab	Gecentreerde tab
+Centimeters	Centimeter
+Change	Wijzigen
+Change All	Alles wijzigen
+Change All (Object	Alles wijzigen (object
+Change All (Object)	Alles wijzigen (object)
+Change Case	Hoofdletters wijzigen
+Change Format Settings	Instellingen opmaak wijzigen
+Change Format:	Opmaak wijzigen:
+Change Panel Layout	Paneelindeling wijzigen
+Change Tab	Tab wijzigen
+Change To	Vervangen door
+Change fill to:	Vulling wijzigen in:
+Change to:	Wijzigen in:
+Change/Find	Wijzigen/zoeken
+Changed	Gewijzigd
+Changes	Wijzigingen
+Character	Teken
+Character Color	Tekenkleur
+Character Formatting	Tekenopmaak
+Character Formatting Controls	Opmaakregelaars voor tekens
+Character Settings	Tekeninstellingen
+Character Style	Tekenstijl
+Character Style Options	Tekenstijlopties
+Character Style Options…	Opties tekenstijl…
+Character Style:	Tekenstijl:
+Character Styles	Tekenstijlen
+Character Styles panel	Paneel tekenstijlen
+Character:	Teken:
+Characters	Tekens
+Characters After Break:	Tekens na afbreking:
+Characters Before Break:	Tekens voor afbreking:
+Characters:	Tekens:
+Check Box	Selectievakje
+Check Spelling	Spelling controleren
+Check Spelling…	Spelling controleren…
+Check for Updates…	Controleren op updates…
+Checked by default	Standaard aangevinkt
+Chinese	Chinees
+Chinese: Simplified	Chinees: vereenvoudigd
+Chinese: Traditional	Chinees: traditioneel
+Choices	Keuzes
+Choke:	Inkrimpen:
+Choose Image…	Afbeelding kiezen…
+Choose a command…	Kies een opdracht…
+Choose a link.	Kies een link.
+Choose at least one layout.	Kies minstens één lay-out.
+Choose…	Kiezen…
+Ciceros	Cicero's
+Circle	Cirkel
+Circle - Solid	Cirkel - vol
+Class:	Klasse:
+Clear	Wissen
+Clear All	Alles wissen
+Clear All Tabs	Alle tabs wissen
+Clear Conveyor	Transporteur leegmaken
+Clear Frame Fitting Options	Opties voor kaderpassing wissen
+Clear Object Style Overrides	Objectstijloverschrijvingen wissen
+Clear Recent Files	Recente bestanden wissen
+Clear Rotation	Rotatie wissen
+Clear Transformations	Transformaties wissen
+Clear overrides	Overschrijvingen wissen
+Clear specified attributes	Opgegeven kenmerken wissen
+Click a key to see its shortcuts	Klik op een toets om de sneltoetsen te zien
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Klik op een lijn om die op te nemen of uit te sluiten. Dubbelklik selecteert alle buitenste of alle binnenste lijnen; drievoudig klikken selecteert of wist alles.
+Click to pin the object relative to the page edge.	Klik om het object vast te zetten ten opzichte van de paginarand.
+Clip to Frame	Uitknippen tot kader
+Clipping Path	Uitknippad
+Clipping Path Options…	Opties uitknippad…
+Clipping Path…	Uitknippad…
+Close	Sluiten
+Close Book	Boek sluiten
+Close Library	Bibliotheek sluiten
+Close Other Panels in Group	Andere panelen in groep sluiten
+Close Panel	Paneel sluiten
+Close Path	Pad sluiten
+Close Tab Group	Tabgroep sluiten
+Close Window	Venster sluiten
+Close panel window	Paneelvenster sluiten
+Closed Path	Gesloten pad
+Col ←	Kol ←
+Col →	Kol →
+Collapse to Icons	Samenvouwen tot pictogrammen
+Collect	Verzamelen
+Collect objects with the Content Collector (B); place them with the Content Placer.	Objecten verzamelen met de Inhoudsverzamelaar (B); plaats ze met de Inhoudsplaatser.
+Color	Kleur
+Color Blindness – Deuteranopia	Kleurenblindheid – deuteranopie
+Color Blindness – Protanopia	Kleurenblindheid – protanopie
+Color Group Options	Kleurgroepopties
+Color Group Options…	Kleurgroepopties…
+Color Mode	Kleurmodus
+Color Mode:	Kleurmodus:
+Color Picker	Kleurkiezer
+Color Settings	Kleurinstellingen
+Color Settings…	Kleurinstellingen…
+Color Theme	Kleurthema
+Color Theme Tool	Kleurthemagereedschap
+Color Theme:	Kleurthema:
+Color Theme…	Kleurthema…
+Color Type	Kleurtype
+Color Type:	Kleurtype:
+Color font	Kleurenlettertype
+Color spectrum	Kleurspectrum
+Color:	Kleur:
+Colors and Inks	Kleuren en inkten
+Colors and Inks: {process} process, {spot} spot	Kleuren en inkten: {process} proces, {spot} spot
+Colour	Kleur
+Colour Picker	Kleurkiezer
+Column	Kolom
+Column Break	Kolomeinde
+Column Gutter	Kolomgoot
+Column Rules	Kolomlijnen
+Column Separator	Kolomscheidingsteken
+Column Width	Kolombreedte
+Column gutter	Kolomgoot
+Column spacing	Kolomafstand
+Column width	Kolombreedte
+Columns	Kolommen
+Columns first	Eerst kolommen
+Columns kind	Soort kolommen
+Columns:	Kolommen:
+Comb	Kam
+Combo Box	Keuzelijst met invoerveld
+Comma	Komma
+Command	Opdracht
+Command for {item}	Opdracht voor {item}
+Commands	Opdrachten
+Commercial Printing	Commerciële druk
+Commit Preview	Voorbeeld doorvoeren
+Commits	Commits
+Community	Community
+Community & Project Links	Gemeenschaps- en projectlinks
+Company	Bedrijf
+Company:	Bedrijf:
+Composer	Samensteller
+Composer:	Opmaker:
+Composition	Compositie
+Compress Images	Afbeeldingen comprimeren
+Compress images	Afbeeldingen comprimeren
+Compression	Compressie
+Condition Options…	Voorwaardeopties…
+Conditional Text	Voorwaardelijke tekst
+Conditions	Voorwaarden
+Conflicts	Conflicten
+Constrain proportions	Verhoudingen vastzetten
+Constrain proportions for width and height	Verhoudingen vastzetten voor breedte en hoogte
+Contact:	Contact:
+Container	Container
+Content	Inhoud
+Content Collector Tool	Inhoudsverzamelaar
+Content Fitting	Inhoud passend maken
+Content Placer Tool	Inhoudsplaatser
+Content:	Inhoud:
+Context:	Context:
+Contextual Alternates	Contextuele alternatieven
+Contextual Task Bar	Contextuele taakbalk
+Continue	Doorgaan
+Continue Numbering	Nummering doorzetten
+Continue across stories	Doorlopen over verhalen
+Continue from Previous Number	Doorgaan vanaf vorig nummer
+Contributors	Bijdragers
+Control	Bediening
+Controlled by Parent	Bepaald door bovenliggend
+Convert Bullets and Numbering to Text	Opsommingstekens en nummering naar tekst converteren
+Convert Cell Type	Celtype converteren
+Convert Cell to Graphic Cell	Cel naar grafische cel converteren
+Convert Cell to Graphic Cell…	Cel naar grafische cel converteren…
+Convert Cell to Text Cell	Cel naar tekstcel converteren
+Convert Color	Kleur omzetten
+Convert Direction Point	Richtingspunt converteren
+Convert Direction Point Tool	Richtingspuntgereedschap converteren
+Convert Note to Text	Notitie naar tekst converteren
+Convert Point	Punt converteren
+Convert Point:	Punt converteren:
+Convert Points	Punten converteren
+Convert Rows	Rijen converteren
+Convert Selection to Multi-State Object	Selectie naar object met meerdere toestanden converteren
+Convert Shape	Vorm converteren
+Convert Shape:	Vorm converteren:
+Convert Table to Text	Tabel naar tekst converteren
+Convert Table to Text…	Tabel naar tekst converteren…
+Convert Text to Table	Tekst naar tabel converteren
+Convert Text to Table…	Tekst naar tabel converteren…
+Convert Variable to Text	Variabele naar tekst converteren
+Convert to Button	Naar knop converteren
+Convert to Flex Layout	Converteren naar flexibele lay-out
+Convert to Form Field	Naar formulierveld converteren
+Convert to Liquid Guide	Converteren naar vloeibare hulplijn
+Convert to Note	Naar notitie converteren
+Convert to Object	Converteren naar object
+Convert to Text	Naar tekst converteren
+Conveyor	Transporteur
+Copies	Kopieën
+Copies:	Kopieën:
+Copy	Kopiëren
+Copy Link(s	Link(s) kopiëren
+Copy Link(s) To…	Link(s) kopiëren naar…
+Copy Report	Rapport kopiëren
+Copyright Symbol	Copyrightteken
+Corner	Hoek
+Corner Options	Hoekopties
+Corner Options…	Hoekopties…
+Corner Shape	Hoekvorm
+Corner Size	Hoekgrootte
+Corner Size and Shape	Hoekgrootte en -vorm
+Corner Size and Shape:	Hoekgrootte en -vorm:
+Corners	Hoeken
+Corners:	Hoeken:
+Couldn't write recovery data: {error}	Herstelgegevens konden niet worden geschreven: {error}
+Count	Aantal
+Count:	Aantal:
+Cover	Bedekken
+Cover Image:	Omslagafbeelding:
+Cover image	Omslagafbeelding
+Create	Maken
+Create Alternate Layout	Alternatieve lay-out maken
+Create Alternate Layout…	Alternatieve lay-out maken…
+Create Flex Layout	Flexibele lay-out maken
+Create Frame	Kader maken
+Create Guides	Hulplijnen maken
+Create Guides…	Hulplijnen maken…
+Create Line	Lijn maken
+Create Links When Placing Text Files	Koppelingen maken bij het plaatsen van tekstbestanden
+Create Merged Document…	Samengevoegd document maken…
+Create New Layer	Nieuwe laag maken
+Create New Style from Selection	Nieuwe stijl maken van selectie
+Create Outlines	Omzetten in curven
+Create PDF Bookmarks	PDF-bladwijzers maken
+Create Path	Pad maken
+Create Printing Instructions	Afdrukinstructies maken
+Create Table	Tabel maken
+Create Table…	Tabel maken…
+Create as a grid	Als raster maken
+Create new page	Nieuwe pagina maken
+Create new style	Nieuwe stijl maken
+Crop	Bijsnijden
+Crop Amount	Bijsnijdingshoeveelheid
+Crop Marks	Snijtekens
+Crop to:	Bijsnijden op:
+Cross-Reference Format	Kruisverwijzingsindeling
+Cross-Reference Formats	Kruisverwijzingsindelingen
+Cross-References	Kruisverwijzingen
+Ctrl	Ctrl
+Current Page Number	Huidig paginanummer
+Current shortcuts	Huidige sneltoetsen
+Current shortcuts:	Huidige sneltoetsen:
+Currently Rendered With	Momenteel weergegeven met
+Currently assigned to:	Momenteel toegewezen aan:
+Cursor Key:	Cursortoets:
+Curved	Gebogen
+Custom	Aangepast
+Custom Page Size…	Aangepast paginaformaat…
+Custom Tracking/Kerning	Aangepaste spatiëring/kerning
+Cut	Knippen
+Cyan	Cyaan
+Czech	Tsjechisch
+Danish	Deens
+Dark	Donker
+Dark Green	Donkergroen
+Dashed	Gestreept
+Data Fields	Gegevensvelden
+Data Merge	Gegevenssamenvoeging
+Data Merge Fields	Samenvoegvelden
+Data Merge Options	Opties gegevenssamenvoeging
+Decorative	Decoratief
+Decrease Point Size	Puntgrootte verkleinen
+Default	Standaard
+Default Figure Style	Standaard cijferstijl
+Default Fill and Stroke	Standaard vulling en streek
+Default Fill and Stroke (D)	Standaard vulling en lijn (D)
+Default Rules	Standaardlijnen
+Default View:	Standaardweergave:
+Default: {chord}	Standaard: {chord}
+Define Cross-Reference Format	Kruisverwijzingsindeling definiëren
+Define Cross-Reference Format…	Kruisverwijzingsindeling definiëren…
+Define Lists	Lijsten definiëren
+Define Lists…	Lijsten definiëren…
+Define Text Variable	Tekstvariabele definiëren
+Define Text Variable…	Tekstvariabele definiëren…
+Definition	Definitie
+Delete	Verwijderen
+Delete All Guides on Spread	Alle hulplijnen op spread verwijderen
+Delete Alternate Layout	Alternatieve lay-out verwijderen
+Delete Anchor Point	Ankerpunt verwijderen
+Delete Anchor Point Tool	Ankerpuntgereedschap verwijderen
+Delete Article	Artikel verwijderen
+Delete Bookmark	Bladwijzer verwijderen
+Delete Character Style	Tekenstijl verwijderen
+Delete Character Style…	Tekenstijl verwijderen…
+Delete Column	Kolom verwijderen
+Delete Condition	Voorwaarde verwijderen
+Delete DTD	DTD verwijderen
+Delete Document Preset	Documentvoorinstelling verwijderen
+Delete Endnote	Eindnoot verwijderen
+Delete Export Preset	Exportvoorinstelling verwijderen
+Delete Footnote	Voetnoot verwijderen
+Delete Guide	Hulplijn verwijderen
+Delete Hyperlink	Hyperlink verwijderen
+Delete Item	Item verwijderen
+Delete Layer	Laag verwijderen
+Delete List	Lijst verwijderen
+Delete Note	Notitie verwijderen
+Delete Page	Pagina verwijderen
+Delete Pages	Pagina's verwijderen
+Delete Paragraph Style	Alineastijl verwijderen
+Delete Paragraph Style…	Alineastijl verwijderen…
+Delete Parent	Hoofdpagina verwijderen
+Delete Point(s)	Punt(en) verwijderen
+Delete Points	Punten verwijderen
+Delete Preset	Voorinstelling verwijderen
+Delete Row	Rij verwijderen
+Delete Spread	Spread verwijderen
+Delete Stroke Style	Lijnstijl verwijderen
+Delete Surrounding Text	Omliggende tekst verwijderen
+Delete Swatch	Kleurstaal verwijderen
+Delete Tab	Tabstop verwijderen
+Delete Table	Tabel verwijderen
+Delete Tag	Tag verwijderen
+Delete Text	Tekst verwijderen
+Delete Text Variable	Tekstvariabele verwijderen
+Delete Type from Path	Tekst uit pad verwijderen
+Delete Unused Layers	Ongebruikte lagen verwijderen
+Delete Workspace	Werkruimte verwijderen
+Delete Workspace…	Werkruimte verwijderen…
+Delete selected pages	Geselecteerde pagina's verwijderen
+Delete the character style "{name}"?	Tekenstijl "{name}" verwijderen?
+Delete the paragraph style "{name}"?	Alineastijl "{name}" verwijderen?
+Delete the set “{set}”?	Set “{set}” verwijderen?
+Deleted	Verwijderd
+Depth:	Diepte:
+Descent	Afdaling
+Deselect All	Alles deselecteren
+Deselect Guides	Hulplijnen deselecteren
+Desired	Gewenst
+Desktop Printing	Desktopafdruk
+Detach All Objects from Parent	Alle objecten van hoofdpagina losmaken
+Detail pane size	Grootte detailvenster
+Detect Edges	Randen detecteren
+Dialog	Dialoogvenster
+Dictionary	Woordenboek
+Differs from this document	Wijkt af van dit document
+Diffused	Gediffundeerd
+Digital Publishing	Digitaal publiceren
+Digits	Cijfers
+Digits:	Cijfers:
+Dimensions Include Stroke Weight	Afmetingen inclusief lijndikte
+Dir	Map
+Direct Selection Tool	Direct-selectiegereedschap
+Direction	Richting
+Directional Feather	Richtingsverloop
+Discretionary Hyphen	Discretionair afbreekteken
+Discretionary Ligatures	Optionele ligaturen
+Dismiss	Sluiten
+Display All Blacks Accurately	Alle zwarttinten nauwkeurig weergeven
+Display All Blacks as Rich Black	Alle zwarttinten weergeven als rijk zwart
+Display Border if Paragraph Splits Across Frames/Columns	Rand tonen als alinea over kaders/kolommen wordt gesplitst
+Display Performance	Weergaveprestaties
+Display name	Weergavenaam
+Dissolve	Oplossen
+Distance	Afstand
+Distance from Parent:	Afstand tot bovenliggende:
+Distance:	Afstand:
+Distribute	Verdelen
+Distribute Columns Evenly	Kolommen gelijkmatig verdelen
+Distribute Rows Evenly	Rijen gelijkmatig verdelen
+Distribute ↔	Verdelen ↔
+Distribute ↕	Verdelen ↕
+Do Not Align to Baseline Grid	Niet uitlijnen op grondlijnenraster
+Do not Print or Export	Niet afdrukken of exporteren
+Dock Panel	Paneel vastzetten
+Dock panel	Paneel vastzetten
+Document	Document
+Document CMYK	Document-CMYK
+Document Chapter Numbering	Hoofdstuknummering document
+Document Endnote Options	Eindnootopties voor document
+Document Endnote Options…	Opties eindnoten voor document…
+Document Footnote Options	Voetnootopties voor document
+Document Footnote Options...	Opties voetnoten voor document...
+Document Footnote Options…	Opties voetnoten voor document…
+Document Grid	Documentraster
+Document Name	Documentnaam
+Document Preferences	Documentvoorkeuren
+Document Presets	Documentvoorinstellingen
+Document RGB	Document-RGB
+Document Recovery Data	Herstelgegevens document
+Document Setup	Documentinstellingen
+Document Setup…	Documentinstellingen…
+Document…	Document…
+Don't Save	Niet opslaan
+Don't show again	Niet meer tonen
+Done	Gereed
+Dotted	Gestippeld
+Double Circle	Dubbele cirkel
+Double Column	Dubbele kolom
+Double Left Quotation Marks	Dubbele aanhalingstekens links
+Double Right Quotation Marks	Dubbele aanhalingstekens rechts
+Drag Rows or Columns	Rijen of kolommen slepen
+Draw Missing Glyphs from Fallback Fonts	Ontbrekende glyphs tekenen uit terugvalletters
+Drop Cap Number of Lines	Aantal regels initiaal
+Drop Cap One or More Characters	Eén of meer tekens initiaal
+Drop Caps	Initialen
+Drop Caps and Nested Styles	Initialen en geneste stijlen
+Drop Caps and Nested Styles…	Initialen en geneste stijlen…
+Drop Chars	Initiaaltekens
+Drop Lines	Initiaalregels
+Drop Shadow	Slagschaduw
+Drop a Pliego, IDML or PDF file anywhere to open it.	Sleep een Pliego-, IDML- of PDF-bestand ergens naartoe om het te openen.
+Dry run	Proefrun
+Duplicate	Dupliceren
+Duplicate Alternate Layout	Alternatieve lay-out dupliceren
+Duplicate Parent Spread	Hoofdspread dupliceren
+Duplicate Spread	Spread dupliceren
+Duplicate Spread at End of Document	Spread aan het einde van het document dupliceren
+Duplicate version	Versie dupliceren
+Dutch: 2005 Reform	Nederlands: hervorming 2005
+Dynamic Spelling	Dynamische spellingcontrole
+EPUB Export Options	EPUB-exportopties
+EPUB Split Document	EPUB-document splitsen
+EPUB and HTML	EPUB en HTML
+Edge	Rand
+Edit	Bewerken
+Edit "{name}"…	"{name}" bewerken…
+Edit Endnote	Eindnoot bewerken
+Edit Note	Notitie bewerken
+Edit Page	Pagina bewerken
+Edit Parents	Hoofdpagina's bewerken
+Edit Story	Verhaal bewerken
+Edit in Story Editor	Bewerken in verhaaleditor
+Edit page size	Paginaformaat bewerken
+Edit the gradient's stops in the Gradient panel.	Bewerk de verloopstops in het paneel Verloop.
+Edit/Interface Language	Bewerken/Taal van interface
+Edit/Spelling	Bewerken/Spelling
+Edit/Transparency Blend Space	Bewerken/Transparantie-overvloeiruimte
+Edit/Transparency Flattener Presets	Bewerken/Vooraf ingestelde transparantie-egalisators
+Editorial	Redactioneel
+Effects	Effecten
+Effects: Drop Shadow	Effecten: slagschaduw
+Effects…	Effecten…
+Ellipse	Ellips
+Ellipse Frame Tool	Ellipskadergereedschap
+Ellipse Tool	Ellipsgereedschap
+Ellipsis	Beletselteken
+Em Box Bottom	Em-vak onder
+Em Box Bottom/Left	Em-vak onder/links
+Em Box Center	Em-vak midden
+Em Box Center (Down)	Em-vak midden (omlaag)
+Em Box Height	Em-vakhoogte
+Em Box Top	Em-vak boven
+Em Box Top/Right	Em-vak boven/rechts
+Em Dash	Em-streepje
+Em Space	Em-spatie
+Email	E-mail
+Email Address:	E-mailadres:
+Email:	E-mail:
+Embed	Insluiten
+Embed Link	Link insluiten
+Embed fonts	Lettertypen insluiten
+Embedded	Ingesloten
+Embedded images: {embedded}	Ingesloten afbeeldingen: {embedded}
+En Dash	En-streepje
+En Space	En-spatie
+Enable Autocorrect	Automatisch corrigeren inschakelen
+Enable Dynamic Spelling (underline misspelled words)	Dynamische spellingcontrole inschakelen (foutief gespelde woorden onderstrepen)
+End	Einde
+End Opacity:	Eindopaciteit:
+End:	Einde:
+Endnotes	Eindnoten
+English: Canadian	Engels: Canadees
+English: UK	Engels: VK
+English: USA	Engels: VS
+Entire Pasteboard	Hele plakboard
+Entire Publication	Volledige publicatie
+Entry Style:	Vermeldingsstijl:
+Equal Aki	Gelijke Aki
+Equal fixed heights for the selected rows; cell text may become overset.	Gelijke vaste hoogten voor de geselecteerde rijen; celtekst kan overzet worden.
+Erase	Gummen
+Erase Tool	Gumgereedschap
+Esperanto	Esperanto
+Essentials	Essentials
+Essentials Classic	Essentials Classic
+Even Page Break	Even paginaregeleinde
+Exactly	Precies
+Exclude Overlap	Overlap uitsluiten
+Expand	Uitbreiden
+Expand Panels	Panelen uitvouwen
+Export	Exporteren
+Export Book to PDF…	Boek exporteren naar PDF…
+Export EPUB	EPUB exporteren
+Export EPUB (Fixed Layout	EPUB exporteren (vaste lay-out
+Export EPUB (Fixed Layout)	EPUB exporteren (vaste lay-out)
+Export EPUB (Fixed Layout)…	EPUB exporteren (vaste lay-out)…
+Export EPUB (Reflowable	EPUB exporteren (reflowable
+Export EPUB (Reflowable)	EPUB exporteren (vloeibaar)
+Export EPUB (Reflowable)…	EPUB exporteren (reflowable)…
+Export EPUB…	EPUB exporteren…
+Export HTML	HTML exporteren
+Export HTML…	HTML exporteren…
+Export IDML	IDML exporteren
+Export IDML…	IDML exporteren…
+Export Layouts and Versions	Lay-outs en versies exporteren
+Export Layouts and Versions…	Lay-outs en versies exporteren…
+Export Layout…	Lay-out exporteren…
+Export PDF	PDF exporteren
+Export PDF (Interactive)	PDF exporteren (interactief)
+Export PDF (Interactive)…	PDF exporteren (interactief)…
+Export PDF…	PDF exporteren…
+Export Page as PNG	Pagina exporteren als PNG
+Export Page as PNG…	Pagina exporteren als PNG…
+Export PowerPoint…	PowerPoint exporteren…
+Export Presets	Exportvoorinstellingen
+Export Selection as Snippet	Selectie exporteren als fragment
+Export Tagging	Taggen exporteren
+Export Text	Tekst exporteren
+Export Text…	Tekst exporteren…
+Export XML	XML exporteren
+Export XML…	XML exporteren…
+Export a PDF, IDML or package to share — no cloud account needed.	Exporteer een PDF, IDML of pakket om te delen — geen cloudaccount nodig.
+Export to Folder	Exporteren naar map
+Exported {n} files	{n} bestanden geëxporteerd
+Export…	Exporteren…
+Extend Text Selection	Tekstselectie uitbreiden
+Extension	Extensie
+Extra Large	Extra groot
+Extra Small	Extra klein
+Extract Color Theme	Kleurthema extraheren
+Extras	Extra's
+Eyedropper Tool	Pipetgereedschap
+Eyedropper: drag it onto the page	Pipet: sleep naar de pagina
+Facing Pages	Tegenover elkaar liggende pagina's
+Facing pages	Tegenoverliggende pagina's
+Fade	Vervagen
+Family	Familie
+Fancy	Fancy
+Farsi	Farsi
+Fast	Snel
+Fast Display	Snelle weergave
+Favorites	Favorieten
+Fax:	Fax:
+Feather Width:	Vervagingsbreedte:
+Feather Widths	Vervagingsbreedten
+Fewer Hyphens	Minder afbreekstreepjes
+Fewer Options	Minder opties
+Figure Space	Cijferspatie
+Figure Style:	Cijferstijl:
+File	Bestand
+File Handling	Bestandsverwerking
+File Info	Bestandsinfo
+File Info…	Bestandsinfo…
+File/Export	Bestand/Exporteren
+Files to export: {n}	Te exporteren bestanden: {n}
+Fill	Vulling
+Fill (X)	Vulling (X)
+Fill Frame Proportionally	Kader proportioneel vullen
+Fill proportionally	Proportioneel vullen
+Fill with Placeholder Text	Vullen met plaatshoudertekst
+Filter:	Filter:
+Filters:	Filters:
+Find	Zoeken
+Find All	Alles zoeken
+Find Format Settings	Instellingen opmaak zoeken
+Find Format:	Opmaak zoeken:
+Find Next	Volgende zoeken
+Find Object	Object zoeken
+Find What	Zoeken naar
+Find by Script Label	Zoeken op scriptlabel
+Find fill:	Vulling zoeken:
+Find what:	Zoeken naar:
+Find/Change	Zoeken/wijzigen
+Find/Change…	Zoeken/wijzigen…
+Find/Replace Font	Lettertype zoeken/vervangen
+Find/Replace Font…	Lettertype zoeken/vervangen…
+Finnish	Fins
+First	Eerste
+First Baseline	Eerste basislijn
+First Line Indent:	Eerste regel inspringen:
+First Line Left Indent	Inspringing eerste regel links
+First Object Above	Eerste object erboven
+First Page	Eerste pagina
+First Spread	Eerste spread
+First baseline	Eerste grondlijn
+First baseline min	Minimum eerste grondlijn
+First commit	Eerste commit
+Fisheye	Visoog
+Fit Content Proportionally	Inhoud proportioneel passend maken
+Fit Content to Frame	Inhoud aanpassen aan kader
+Fit Frame to Content	Kader aanpassen aan inhoud
+Fit Guides to:	Hulplijnen passend maken op:
+Fit Page in Window	Pagina passend in venster
+Fit Selection in Window	Selectie in venster passend maken
+Fit Spread in Window	Spread passend in venster
+Fit Text	Tekst passend maken
+Fit content to frame	Inhoud passend maken in kader
+Fit frame height to text	Kaderhoogte aan tekst aanpassen
+Fit proportionally	Proportioneel passend maken
+Fit to	Passend maken op
+Fit to Width	Passend maken op breedte
+Fitting	Passend maken
+Fitting:	Passend maken:
+Fixed	Vast
+Fixed Keys	Vaste toetsen
+Fixed Number	Vast nummer
+Fixed Width	Vaste breedte
+Fixed layout	Vaste lay-out
+Flatten	Platmaken
+Flattener Preview	Afvlakvoorbeeld
+Flattener preset	Vooraf ingestelde egalisator
+Flex End	Flex-einde
+Flex Layout	Flexibele lay-out
+Flex Layout Options	Opties flexibele lay-out
+Flex Start	Flex-begin
+Flip	Spiegelen
+Flip Horizontal	Horizontaal spiegelen
+Flip Vertical	Verticaal spiegelen
+Float Panel	Paneel losmaken
+Float Tab Group	Tabgroep zwevend maken
+Float panel	Paneel losmaken
+Flush Space	Vaste spatie
+Folder name	Mapnaam
+Font	Lettertype
+Font Family	Lettertypefamilie
+Font Family:	Lettertypefamilie:
+Font Size	Lettergrootte
+Font Size:	Lettergrootte:
+Font Style	Lettertypestijl
+Font Style:	Letterstijl:
+Font size	Lettergrootte
+Fonts	Lettertypen
+Fonts in Document	Lettertypen in document
+Fonts in Document: {count}    Missing: {missing}	Lettertypen in document: {count}    Ontbrekend: {missing}
+Fonts: {used} in use, {missing} unavailable	Lettertypen: {used} in gebruik, {missing} niet beschikbaar
+Footer Rows	Voetregels
+Footnote Formatting	Voetnootopmaak
+Footnote Options	Voetnootopties
+Footnote Reference	Verwijzing naar voetnoot
+Footnote Reference Number in Text	Voetnootverwijzingsnummer in tekst
+Footnote Text	Voetnoottekst
+Footnotes	Voetnoten
+Force	Forceren
+Forced Line Break	Gedwongen regeleinde
+Form Field	Formulierveld
+Form Field Type	Type formulierveld
+Form Fields	Formuliervelden
+Format	Opmaak
+Format:	Opmaak:
+Formatting Affects Text	Opmaak beïnvloedt tekst
+Formatting affects container (J)	Opmaak beïnvloedt container (J)
+Formatting affects text (J)	Opmaak beïnvloedt tekst (J)
+Found	Gevonden
+Fractions	Breuken
+Frame	Kader
+Frame Break	Kaderregeleinde
+Frame Edges	Kaderranden
+Frame Fitting	Kaderpassing
+Frame Fitting Options	Opties voor kaderpassing
+Frame Fitting Options…	Opties kaderpassing…
+Free Transform Tool	Vrije transformatie-gereedschap
+French	Frans
+French: Canadian	Frans: Canadees
+From	Van
+Full Justify	Volledig uitvullen
+Full screen	Volledig scherm
+GREP	GREP
+GREP Style	GREP-stijl
+GREP Styles	GREP-stijlen
+GREP Styles…	GREP-stijlen…
+Gap Color:	Tussenruimtekleur:
+Gap Tint:	Tussenruimte tint:
+Gap Tool	Gatengereedschap
+General	Algemeen
+Generate Index	Register genereren
+Generate Index…	Register genereren…
+Generate Live Caption	Live-ondertiteling genereren
+Generate QR Code	QR-code genereren
+Generate QR Code…	QR-code genereren…
+Generate Static Caption	Statisch bijschrift genereren
+Georgian	Georgisch
+German: 2006 Reform	Duits: hervorming 2006
+German: Swiss 2006 Reform	Duits: Zwitserse hervorming 2006
+Get Cell Stroke	Celkader overnemen
+Get Help and Give Feedback…	Hulp krijgen en feedback geven…
+Get Story	Verhaal ophalen
+Get Table	Tabel ophalen
+Get Tabs	Tabs overnemen
+Get help, share your layouts and shape what we build next.	Krijg hulp, deel je lay-outs en help bepalen wat we hierna bouwen.
+Global Light	Globaal licht
+Global Light…	Globaal licht…
+Glyph Scaling:	Glyphschaal:
+Glyphs	Glyphs
+Glyphs…	Glyphs…
+Go Back	Terug
+Go Forward	Vooruit
+Go To	Ga naar
+Go To First Page	Naar eerste pagina
+Go To Last Page	Naar laatste pagina
+Go To Link	Naar koppeling gaan
+Go To Next Page	Naar volgende pagina
+Go To Page	Naar pagina
+Go To Previous Page	Naar vorige pagina
+Go To Source	Naar bron gaan
+Go To URL	Naar URL
+Go to Conflict	Naar conflict gaan
+Go to Footnote Reference	Naar voetnootverwijzing gaan
+Go to Page	Naar pagina gaan
+Go to Page…	Naar pagina gaan…
+Gold	Goud
+Grab bag	Grabbelzak
+Gradient	Verloop
+Gradient Feather	Verloopvervaging
+Gradient Feather Tool	Verloopvervagingsgereedschap
+Gradient Stops	Verloopstops
+Gradient Swatch Tool	Verloopkleurstaalgereedschap
+Graphic	Illustratie
+Graphic…	Grafisch…
+Gray	Grijs
+Greek	Grieks
+Green	Groen
+Grep	Grep
+Grid Alignment:	Rasteruitlijning:
+Grid Settings	Rasterinstellingen
+Grid view	Rasterweergave
+Gridify	Rasterizeren
+Grids	Rasters
+Grids & Guides	Rasters en hulplijnen
+Grids in Back	Rasters op de achtergrond
+Group	Groeperen
+Group Ruby	Ruby groeperen
+Group Tab Group with	Tabgroep groeperen met
+Group Transparency	Groepstransparantie
+Group with	Groeperen met
+Group:	Groep:
+Guide-Based	Op hulplijn gebaseerd
+Guide-based	Op hulplijn gebaseerd
+Guides	Hulplijnen
+Guides & Pasteboard	Hulplijnen en plakboard
+Gutter	Goot
+Gutter:	Goot:
+Gyoudori:	Gyoudori:
+H&J Violations	Overtredingen afbreken en uitvullen
+H:	H:
+Hair Space	Haarspatie
+Hand Tool	Handgereedschap
+Hanging Type:	Hangende tekst:
+Hard Kinsoku	Harde kinsoku
+Header Rows	Kopregels
+Heading	Kop
+Heading style	Kopstijl
+Hebrew	Hebreeuws
+Height	Hoogte
+Height Only	Alleen hoogte
+Height and Width	Hoogte en breedte
+Height and width	Hoogte en breedte
+Height only	Alleen hoogte
+Height:	Hoogte:
+Help	Help
+Hidden	Verborgen
+Hidden Characters	Verborgen tekens
+Hide	Verbergen
+Hide Bar	Balk verbergen
+Hide Guides	Hulplijnen verbergen
+Hide Menu Item	Menu-item verbergen
+Hide Others	Overige verbergen
+Hide Rulers	Linialen verbergen
+Hide Styles	Stijlen verbergen
+Hide/Lock Others	Andere verbergen/vergrendelen
+High Contrast	Hoog contrast
+High Quality	Hoge kwaliteit
+High Quality Display	Weergave van hoge kwaliteit
+High Resolution	Hoge resolutie
+Highlight	Markeren
+Highlight:	Markering:
+Hindi	Hindi
+Historical Forms	Historische vormen
+History	Geschiedenis
+Home	Start
+Horizontal	Horizontaal
+Horizontal Gridline Every:	Horizontale rasterlijn elke:
+Horizontal Kana	Horizontale kana
+Horizontal Margins:	Horizontale marges:
+Horizontal Offset	Horizontale verschuiving
+Horizontal Scale	Horizontale schaal
+Horizontal Scale:	Horizontale schaal:
+Horizontal Spacing	Horizontale spatiëring
+Horizontal:	Horizontaal:
+Hungarian	Hongaars
+Hyperlink Options…	Hyperlinkopties…
+Hyperlink from the selected text or frames	Hyperlink van de geselecteerde tekst of kaders
+Hyperlinks	Hyperlinks
+Hyperlinks & Cross-References	Hyperlinks en kruisverwijzingen
+Hyperlinks Cross-References	Hyperlinks kruisverwijzingen
+Hyphen Limit:	Afbreeklimiet:
+Hyphenate	Afbreken
+Hyphenate Across Column	Over kolom afbreken
+Hyphenate Capitalized Words	Woorden met een hoofdletter afbreken
+Hyphenate Last Word	Laatste woord afbreken
+Hyphenation	Afbreken
+Hyphenation Exceptions	Uitzonderingen voor afbreken
+Hyphenation Settings	Afbreekinstellingen
+Hyphenation Zone:	Afbreekzone:
+Hyphenation…	Afbreken…
+Hyphens and Dashes	Afbreekstreepjes en gedachtestreepjes
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF onder
+ICF Top	ICF boven
+IT	IT
+Identifier	Identificatie
+Idml	IDML
+Ids	Id's
+Ignore	Negeren
+Ignore Optical Margin	Optische marge negeren
+Ignore Text Wrap	Tekstomloop negeren
+Image	Afbeelding
+Import	Importeren
+Import File	Bestand importeren
+Import InDesign Shortcut Set	InDesign-sneltoetsenset importeren
+Import Options	Importopties
+Import Options: Styles	Importopties: stijlen
+Import Warnings	Importwaarschuwingen
+Import XML	XML importeren
+Import XML…	XML importeren…
+Import as New Set	Importeren als nieuwe set
+Import cancelled: the originating document has closed	Import geannuleerd: het oorspronkelijke document is gesloten
+Import “{set}”	“{set}” importeren
+Imported	Geïmporteerd
+Imported as “{set}”	Geïmporteerd als “{set}”
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	{count} sneltoetsen geïmporteerd uit “{set}”; {unmatched} items niet overeengekomen, {unreadable} onleesbaar.
+Import…	Importeren…
+In Next Column	In volgende kolom
+In Next Frame	In volgend kader
+In justified Arabic text	In uitgevulde Arabische tekst
+Inches	Inches
+Inches Decimal	Inches decimaal
+Include Bleed	Afrulling opnemen
+Include IDML	IDML opnemen
+Include PDF (Print)	PDF (afdrukken) opnemen
+Include Paragraph Styles:	Alinea-stijlen opnemen:
+Include Prefix when Numbering Pages	Voorvoegsel meenemen bij het nummeren van pagina's
+Include Roman Characters	Romeinse tekens opnemen
+Include Stroke Weight	Lijndikte meerekenen
+Include document bleed	Documentafloop meenemen
+Include inside edges	Binnenranden opnemen
+Include prefix	Voorvoegsel opnemen
+Include when exporting	Opnemen bij exporteren
+Includes work by other open-source authors (see NOTICE).	Bevat werk van andere open-sourceauteurs (zie NOTICE).
+Increase Point Size	Puntgrootte vergroten
+Increment Every:	Verhogen elke:
+Indent	Inspringen
+Indent to Here	Inspringen tot hier
+Indents and Spacing	Inspringen en afstand
+Index	Index
+Index Page References	Verwijzingen naar indexpagina's
+Info	Info
+Ink Limit	Inktlimiet
+Ink Limit 300%	Inktlimiet 300%
+Ink Manager	Inktbeheer
+Inner Glow	Gloed binnen
+Inner Shadow	Binnenschaduw
+Insert	Invoegen
+Insert Anchored Object	Verankerd object invoegen
+Insert Anchored Object…	Verankerd object invoegen…
+Insert Break Character	Onderbrekingsteken invoegen
+Insert Column	Kolom invoegen
+Insert Column Left	Kolom links invoegen
+Insert Column Right	Kolom rechts invoegen
+Insert Column Rule	Kolomlijn invoegen
+Insert Cross-Reference	Kruisverwijzing invoegen
+Insert Cross-Reference…	Kruisverwijzing invoegen…
+Insert Endnote	Eindnoot invoegen
+Insert Field	Veld invoegen
+Insert Footnote	Voetnoot invoegen
+Insert Kashidas:	Kashida's invoegen:
+Insert Math Expression	Wiskundige uitdrukking invoegen
+Insert Math Expression…	Wiskundige uitdrukking invoegen…
+Insert Page	Pagina invoegen
+Insert Page After	Pagina invoegen na
+Insert Pages	Pagina's invoegen
+Insert Pages…	Pagina's invoegen…
+Insert Row	Rij invoegen
+Insert Row Above	Rij boven invoegen
+Insert Row Below	Rij onder invoegen
+Insert Special Character	Speciaal teken invoegen
+Insert Table…	Tabel invoegen…
+Insert Variable	Variabele invoegen
+Insert White Space	Witruimte invoegen
+Insert field	Veld invoegen
+Insert:	Invoegen:
+Inset	Inspringing
+Inset Spacing	Inspringingsafstand
+Inset spacing	Inspringafstand
+Inside	Binnen
+Inside Gutter:	Binnengoot:
+Inside:	Binnen:
+Inspect Document	Document inspecteren
+Installed	Geïnstalleerd
+Instructions	Instructies
+Instructions:	Instructies:
+Intent	Weergavewijze
+Intent:	Intentie:
+Interactive	Interactief
+Interactive for PDF	Interactief voor PDF
+Interface	Interface
+Interface Color Theme	Kleurthema interface
+Interface Language	Interfacetaal
+Internet Standard RGB (sRGB)	Internetstandaard RGB (sRGB)
+Intersect	Snijden
+Invalid panel layout; restored the default dock	Ongeldige paneelindeling; de standaarddock is hersteld
+Invalid value	Ongeldige waarde
+Inverse Rounded	Omgekeerd afgerond
+Inverse Rounded Rectangle	Omgekeerde afgeronde rechthoek
+Invert	Omkeren
+Inward	Naar binnen
+Isolate Blending	Vermenging isoleren
+Italian	Italiaans
+Italic	Cursief
+Japanese	Japans
+Japanese Composition Settings	Instellingen Japanse compositie
+Join	Verbinden
+Join Path	Pad samenvoegen
+Join our Discord	Word lid van onze Discord
+Join the Nodalia Discord	Word lid van de Nodalia-Discord
+Join the Nodalia Discord…	Word lid van de Nodalia Discord…
+Join the Nodalia community	Word lid van de Nodalia-community
+Join the community	Word lid van de community
+Join:	Verbinden:
+Jumbo	Jumbo
+Jump Object	Object overslaan
+Jump to Next Column	Naar volgende kolom springen
+Justification	Uitvulling
+Justification Alternates	Uitvulalternaten
+Justification…	Uitvullen…
+Justify	Uitvullen
+Justify Left	Links uitlijnen
+Justify all lines	Alle regels uitvullen
+Justify with last line aligned center	Uitvullen met laatste regel gecentreerd
+Justify with last line aligned left	Uitvullen met laatste regel links uitgelijnd
+Justify with last line aligned right	Uitvullen met laatste regel rechts uitgelijnd
+Kanji	Kanji
+Keep Both	Beide behouden
+Keep In Frame	Binnen kader houden
+Keep Lines Together	Regels bij elkaar houden
+Keep Options	Behoudopties
+Keep Options…	Opties voor bewaren…
+Keep Violations	Overtredingen behouden
+Keep the banner on screen	Banner op het scherm houden
+Keep with Next:	Bij volgende houden:
+Keep within column	Binnen kolom houden
+Kenten	Kenten
+Kenten Color	Kententekleur
+Kenten Settings	Kenteninstellingen
+Kenten Type:	Kententype:
+Kerning	Kerning
+Kerning/Tracking Step	Stap kerning/spatiëring
+Kerning/Tracking:	Kerning/spatiëring:
+Kerning:	Kerning:
+Key Object	Sleutelobject
+Key: {key}	Toets: {key}
+Keyboard	Toetsenbord
+Keyboard Increments	Toetsenbordstappen
+Keyboard Shortcuts	Sneltoetsen
+Keyboard Shortcuts (JSON)	Sneltoetsen (JSON)
+Keyboard Shortcuts…	Sneltoetsen…
+Keyboard: US	Toetsenbord: VS
+Keyboard: US (macOS)	Toetsenbord: US (macOS)
+Kind	Soort
+Kind:	Soort:
+Kinsoku Set:	Kinsoku-set:
+Kinsoku Type:	Kinsoku-type:
+Knockout Group	Knockoutgroep
+Korean	Koreaans
+Korean Kinsoku	Koreaanse kinsoku
+Korean Line Breaks:	Koreaanse regeleinden:
+Lab	Lab
+Lab Color Space View	Weergave Lab-kleurruimte
+Label	Label
+Landscape	Liggend
+Language	Taal
+Language:	Taal:
+Large	Groot
+Large Sample Text Size	Grootte groot voorbeeldtekst
+Last	Laatste
+Last Line Right Indent	Inspringing laatste regel rechts
+Last Object Below	Laatste object eronder
+Last Page	Laatste pagina
+Last Spread	Laatste spread
+Last commit	Laatste commit
+Latex	Latex
+Layer Options	Laagopties
+Layer Options for "{name}"…	Laagopties voor "{name}"…
+Layer Options…	Laagopties…
+Layers	Lagen
+Layout	Lay-out
+Layout Options	Lay-outopties
+Layout page	Lay-outpagina
+Layout/Index	Lay-out/Register
+Layout/Pages	Lay-out/Pagina's
+Layouts:	Lay-outs:
+Layout…	Lay-out…
+Leader:	Opvulteken:
+Leading	Interlinie
+Leading Model:	Interlinieermodel:
+Leading:	Lettergrad:
+Learn	Leren
+Left	Links
+Left Indent	Links inspringen
+Left Indent:	Inspringing links:
+Left to Right	Links naar rechts
+Left-aligned tab	Links uitgelijnde tab
+Left/Right Position:	Positie links/rechts:
+Left/Top	Links/boven
+Left:	Links:
+Legacy Macintosh RGB	RGB voor oudere Macintosh
+Legal	Legal
+Letter	Letter
+Letter - Half	Brief - halve
+Letter Spacing:	Letterafstand:
+Level:	Niveau:
+Library	Bibliotheek
+Library Contents	Bibliotheekinhoud
+Library Items	Bibliotheekitems
+Ligatures	Ligaturen
+Light	Licht
+Light Blue	Lichtblauw
+Limit	Limiet
+Line	Lijn
+Line Break Options	Regelafbrekingsopties
+Line Spacing:	Regelafstand:
+Line Tool	Lijngereedschap
+Line breaks	Regelafbrekingen
+Line delta	Regelverschil
+Linear	Lineair
+Lines +/−	Regels +/−
+Lines added	Regels toegevoegd
+Lines deleted	Regels verwijderd
+Lines:	Regels:
+Link To:	Koppelen aan:
+Link images	Afbeeldingen koppelen
+Linked Stories	Gekoppelde verhalen
+Links	Koppelingen
+Links and Images	Koppelingen en afbeeldingen
+Links and Images: {found} linked, {modified} changed, {missing} not found	Koppelingen en afbeeldingen: {found} gekoppeld, {modified} gewijzigd, {missing} niet gevonden
+Liquid Layout	Vloeibare lay-out
+Liquid Page Rule	Vloeibare paginaregel
+Liquid Page Rule:	Vloeibare paginaregel:
+Liquid guides	Vloeibare hulplijnen
+List Box	Lijstvak
+List Composite Fonts	Samengestelde lettertypen weergeven
+List Documents	Documenten weergeven
+List Styles	Stijlen weergeven
+List Styles in File	Lijststijlen in bestand
+List Tools	Lijsttools weergeven
+List Type:	Lijsttype:
+List view	Lijstweergave
+List:	Lijst:
+Load All Text Styles…	Alle tekststijlen laden…
+Load Character Styles…	Tekenstijlen laden…
+Load DTD	DTD laden
+Load DTD…	DTD laden…
+Load Paragraph Styles…	Alineastijlen laden…
+Load Place Cursor	Plaatsingscursor laden
+Load Profile…	Profiel laden…
+Load Styles	Stijlen laden
+Load Styles…	Stijlen laden…
+Load Swatches	Kleurstalen laden
+Load Swatches…	Stalen laden…
+Load cursor	Laadcursor
+Loading fonts…	Lettertypen laden…
+Load…	Laden…
+Localized Forms	Gelokaliseerde vormen
+Location:	Locatie:
+Lock	Vergrendelen
+Lock Column Guides	Kolomhulplijnen vergrendelen
+Lock Guides	Hulplijnen vergrendelen
+Lock Layer	Laag vergrendelen
+Lock Others	Overigen vergrendelen
+Lock Workspace	Werkruimte vergrendelen
+Lock Zero Point	Nulpunt vergrendelen
+Loop	Herhalen
+Low Resolution	Lage resolutie
+Magenta	Magenta
+Magnification:	Vergroting:
+Main Menu	Hoofdmenu
+Make Compound	Samengesteld maken
+Make Compound Path	Samengesteld pad maken
+Make all settings the same	Alle instellingen gelijk maken
+Map Styles to Tags	Stijlen aan labels koppelen
+Margins	Marges
+Margins and Columns	Marges en kolommen
+Margins and Columns…	Marges en kolommen…
+Margins:	Marges:
+Mark Positioning	Markeringspositionering
+Marker	Markering
+Markers	Markeringen
+Marks	Markeringen
+Marks and Bleeds	Steker en afloop
+Matched without change	Overeenkomst zonder wijziging
+Math Expression SVG	Wiskundige uitdrukking SVG
+Maximize	Maximaliseren
+Maximize Frame	Frame maximaliseren
+Maximize/Restore Window	Venster maximaliseren/herstellen
+Maximum	Maximum
+Maximum:	Maximum:
+Measure Tool	Meten-gereedschap
+Media	Media
+Media Options	Mediaopties
+Medium	Middel
+Medium Dark	Gemiddeld donker
+Medium Light	Gemiddeld licht
+Medium Resolution	Middelmatige resolutie
+Medium Sample Text Size	Grootte middelgrote voorbeeldtekst
+Menu Customization	Menu-aanpassing
+Menus	Menu's
+Menus…	Menu's…
+Merge Cells	Cellen samenvoegen
+Merge Consecutive Borders and Shading	Opeenvolgende randen en arcering samenvoegen
+Merge Layers	Lagen samenvoegen
+Merge into Active Layer	Samenvoegen met actieve laag
+Merge options	Samenvoegopties
+Merged PRs	Samengevoegde PR's
+Message	Bericht
+Message:	Bericht:
+Metrics	Metrisch
+Millimeters	Millimeters
+Min:	Min.:
+Minimize	Minimaliseren
+Minimize Window	Venster minimaliseren
+Minimum	Minimum
+Minimum Height	Minimale hoogte
+Minimum Scale:	Minimale schaal:
+Minimum Space Before First Footnote:	Minimale ruimte voor eerste voetnoot:
+Minimum Width	Minimale breedte
+Minimum height	Minimale hoogte
+Minimum width	Minimale breedte
+Minus Back	Min achterkant
+Missing	Ontbreekt
+Missing Glyphs	Ontbrekende glyphs
+Missing only	Alleen ontbrekende
+Misspelled word → Correction (one per line):	Verkeerd gespelde woord → correctie (één per regel):
+Miter	Verstek
+Miter Limit:	Hoeklimiet:
+Mobile	Mobiel
+Mobile 1080 × 1920	Mobiel 1080 × 1920
+Mobile 390 × 844	Mobiel 390 × 844
+Mode	Modus
+Mode:	Modus:
+Models	Modellen
+Modified	Gewijzigd
+Modifier on	Modifier aan
+Mojikumi Set:	Mojikumi-set:
+Monitor RGB	Monitor-RGB
+Monospaced	Monospace
+More	Meer
+More Nodalia apps	Meer Nodalia-apps
+More Options	Meer opties
+Move	Verplaatsen
+Move Anchors	Ankers verplaatsen
+Move Caret	Cursor verplaatsen
+Move Column	Kolom verplaatsen
+Move Column Guide	Kolomhulplijn verplaatsen
+Move Gap	Tussenruimte verplaatsen
+Move Guide	Hulplijn verplaatsen
+Move Guides	Hulplijnen verplaatsen
+Move Layer	Laag verplaatsen
+Move Pages	Pagina's verplaatsen
+Move Pages…	Pagina's verplaatsen…
+Move Panel	Paneel verplaatsen
+Move Panel to New Window	Paneel naar nieuw venster verplaatsen
+Move Row	Rij verplaatsen
+Move Selection Here	Selectie hierheen verplaatsen
+Move Tab	Tab verplaatsen
+Move Window	Venster verplaatsen
+Move panel column	Paneelkolom verplaatsen
+Move panel window	Paneelvenster verplaatsen
+Move tab group	Tabgroep verplaatsen
+Move to Color Group	Verplaatsen naar kleurgroep
+Move to Group	Verplaatsen naar groep
+Move to Layer	Naar laag verplaatsen
+Multiline	Meerregelig
+Multiple Objects	Meerdere objecten
+Multiple records	Meerdere records
+N/A	n.v.t.
+Name	Naam
+Name (A–Z)	Naam (A–Z)
+Name with Color Value	Naam met kleurwaarde
+Name:	Naam:
+Native	Native
+Nested Line Styles	Geneste lijnstijlen
+Nested Styles	Geneste stijlen
+Never (continuous)	Nooit (doorlopend)
+New	Nieuw
+New Article	Nieuw artikel
+New Article from Selection	Nieuw artikel van selectie
+New Book	Nieuw boek
+New Bookmark	Nieuw bladwijzer
+New Bookmark for This Page	Nieuw bladwijzer voor deze pagina
+New Book…	Nieuw boek…
+New Cell Style	Nieuwe celstijl
+New Cell Style…	Nieuwe celstijl…
+New Character Style	Nieuwe tekenstijl
+New Character Style…	Nieuwe tekenstijl…
+New Color Group	Nieuwe kleurgroep
+New Color Group with Swatch	Nieuwe kleurgroep met staal
+New Color Swatch…	Nieuw kleurstaal…
+New Condition	Nieuwe voorwaarde
+New Condition…	Nieuwe voorwaarde…
+New Cross-Reference	Nieuwe kruisverwijzing
+New Document	Nieuw document
+New Document…	Nieuw document…
+New GREP Style	Nieuwe GREP-stijl
+New Guide	Nieuwe hulplijn
+New Hyperlink	Nieuwe hyperlink
+New Hyperlink Destination	Nieuwe hyperlinkbestemming
+New Hyperlink Destination…	Nieuwe hyperlinkbestemming…
+New Hyperlink…	Nieuwe hyperlink…
+New Layer	Nieuwe laag
+New Layer…	Nieuwe laag…
+New Library	Nieuwe bibliotheek
+New Library…	Nieuwe bibliotheek…
+New Line Style	Nieuwe lijnstijl
+New Nested Style	Nieuwe geneste stijl
+New Note	Nieuwe notitie
+New Note at Cursor	Nieuwe notitie bij cursor
+New Object Style…	Nieuwe objectstijl…
+New Page Reference	Nieuwe paginaverwijzing
+New Page Reference…	Nieuwe paginaverwijzing…
+New Paragraph Style	Nieuwe alineastijl
+New Paragraph Style…	Nieuwe alineastijl…
+New Parent	Nieuwe hoofdpagina
+New Parent…	Nieuwe hoofdpagina…
+New Section	Nieuwe sectie
+New Set…	Nieuwe set…
+New Stroke Style	Nieuwe lijnstijl
+New Stroke Style…	Nieuwe lijnstijl…
+New Swatch	Nieuw kleurstaal
+New Table Style	Nieuwe tabelstijl
+New Table Style…	Nieuwe tabelstijl…
+New Tag	Nieuwe tag
+New Window	Nieuw venster
+New Workspace	Nieuwe werkruimte
+New Workspace…	Nieuwe werkruimte…
+New condition name	Nieuwe voorwaardenaam
+New file	Nieuw bestand
+New group…	Nieuwe groep…
+New shortcut:	Nieuwe sneltoets:
+New shortcut: {chord}	Nieuwe sneltoets: {chord}
+New tag	Nieuwe tag
+Next	Volgende
+Next Cell	Volgende cel
+Next Document	Volgend document
+Next Note	Volgende notitie
+Next Object Above	Volgende object erboven
+Next Object Below	Volgende object eronder
+Next Object in Group	Volgend object in groep
+Next Page	Volgende pagina
+Next Page Number	Volgend paginanummer
+Next Spread	Volgende spread
+Next Style:	Volgende stijl:
+No Adjustment	Geen aanpassing
+No Break	Niet afbreken
+No Line Breaks	Geen regelafbrekingen
+No Selection	Geen selectie
+No Text Wrap	Geen tekstomloop
+No articles: exports follow page order.	Geen artikelen: export volgt de paginavolgorde.
+No book open.	Geen boek geopend.
+No bookmarks. They become the PDF outline.	Geen bladwijzers. Ze worden de PDF-inhoudsopgave.
+No changes.	Geen wijzigingen.
+No conditions. Create one, then select text and click it to apply.	Geen voorwaarden. Maak er een aan, selecteer tekst en klik erop om toe te passen.
+No conflicts	Geen conflicten
+No contributor data was built into this copy.	Er zijn geen bijdragergegevens in deze versie opgenomen.
+No data source	Geen gegevensbron
+No document open	Geen document geopend
+No document.	Geen document.
+No errors	Geen fouten
+No fonts match	Geen lettertypen gevonden
+No hyperlinks. Select text or a frame, type a URL and click New.	Geen hyperlinks. Selecteer tekst of een kader, typ een URL en klik op Nieuw.
+No library open.	Geen bibliotheek geopend.
+No matches	Geen overeenkomsten
+No matching commands	Geen overeenkomende opdrachten
+No model credits were built into this copy.	Er zijn geen modelvermeldingen in deze versie opgenomen.
+No notes in this document.	Geen notities in dit document.
+No placed graphics.	Geen geplaatste afbeeldingen.
+No scripts. Add one below.	Geen scripts. Voeg hieronder er een toe.
+No spot inks	Geen steunkleurinkten
+No style named {name}	Geen stijl met de naam {name}
+No text anchors in this document.	Geen tekstankers in dit document.
+No text selected	Geen tekst geselecteerd
+Nodalia App Page	Pagina van Nodalia-app
+Nodalia App Page…	Nodalia-apppagina…
+Nodalia Website	Nodalia-website
+Nodalia Website…	Nodalia-website…
+Nonbreaking Hyphen	Niet-afbrekend koppelteken
+Nonbreaking Space	Niet-afbrekende spatie
+None	Geen
+None (keep transparency)	Geen (transparantie behouden)
+Nonprinting	Niet-afdrukbaar
+Normal	Normaal
+Normal (W)	Normaal (web)
+Norwegian: Bokmål	Noors: Bokmål
+Not a button	Geen knop
+Not a form field	Geen formulierveld
+Not assigned	Niet toegewezen
+Not changed	Niet gewijzigd
+Not matched	Niet overeengekomen
+Note Tool	Notitiegereedschap
+Note text	Notitietekst
+Notes	Notities
+Nothing uses this key	Geen enkele opdracht gebruikt deze toets
+Now used by {label}	Nu in gebruik door {label}
+Number	Nummer
+Number of Columns	Aantal kolommen
+Number of Pages	Aantal pagina's
+Number of Pages:	Aantal pagina's:
+Number of Recent Items to Display:	Aantal weer te geven recente items:
+Number of Sides:	Aantal zijden:
+Number of columns	Aantal kolommen
+Number:	Aantal:
+Numbered List	Genummerde lijst
+Numbering	Nummering
+Numbering & Section Options	Nummering en sectieopties
+Numbering & Section Options…	Nummering en sectieopties…
+Numbering and Formatting	Nummering en opmaak
+Numbers	Nummers
+OBJECT	OBJECT
+OK	OK
+OK changes all: text and paragraph/character styles.	OK wijzigt alles: tekst en alinea-/tekenstijlen.
+OVERSET	OVERSET
+Object	Object
+Object & Layout	Object en lay-out
+Object Constraints:	Objectbeperkingen:
+Object Export Options	Exportopties object
+Object Export Options…	Exportopties object…
+Object Layer Options	Opties voor objectlaag
+Object Layer Options…	Opties objectlagen…
+Object Layers	Objectlagen
+Object Liquid Settings	Instellingen vloeibaar object
+Object States	Objectstatussen
+Object Style	Objectstijl
+Object Style Options…	Opties objectstijl…
+Object Styles	Objectstijlen
+Object is pinned relative to the page edge. Click to release.	Object is vastgezet ten opzichte van de paginarand. Klik om los te maken.
+Object point	Objectpunt
+Object-Based	Op object gebaseerd
+Object-based	Op object gebaseerd
+Object/Anchored Object	Object/Verankerd object
+Object/Arrange	Object/Rangschikken
+Object/Captions	Object/Bijschriften
+Object/Clipping Path	Object/Uitknippad
+Object/Content	Object/Inhoud
+Object/Convert Point	Object/Punt converteren
+Object/Convert Shape	Object/Vorm converteren
+Object/Effects	Object/Effecten
+Object/Fitting	Object/Passend maken
+Object/Pathfinder	Object/Pathfinder
+Object/Paths	Object/Paden
+Object/Select	Object/Selecteren
+Object/Transform	Object/Transformeren
+Object/Transform Again	Object/Opnieuw transformeren
+Object:	Object:
+Odd Page Break	Oneven paginaregeleinde
+Off	Uit
+Offset	Verschuiving
+Offset from Parent	Verschuiving ten opzichte van bovenliggende
+Offset:	Offset:
+Offsets	Verschuivingen
+On	Aan
+On Next Even Page	Op volgende even pagina
+On Next Odd Page	Op volgende oneven pagina
+On Next Page	Op volgende pagina
+On Release	Bij loslaten
+On Release Action	Actie bij loslaten
+On Screen:	Op scherm:
+On your computer	Op je computer
+One record	Eén record
+Only Align First Line to Grid	Alleen eerste regel uitlijnen op raster
+Opacity	Dekking
+Opacity:	Dekking:
+Open	Openen
+Open Book	Boek openen
+Open Bytes	Bytes openen
+Open IDML	IDML openen
+Open Library	Bibliotheek openen
+Open Path	Open pad
+Open Recent	Recent geopend
+Open Recent File	Recent bestand openen
+Open source. No telemetry.	Open source. Geen telemetrie.
+OpenType	OpenType
+OpenType All Small Caps	OpenType alle kapitalen
+OpenType Denominator	OpenType noemer
+OpenType Features	OpenType-functies
+OpenType Numerator	OpenType teller
+OpenType Subscript	OpenType subscript
+OpenType Superscript	OpenType-superscript
+OpenType font	OpenType-lettertype
+Open…	Openen…
+Optical	Optisch
+Optical Margin Alignment	Optische marge-uitlijning
+Optical Margin Size	Grootte optische marge
+Option	Optie
+Options	Opties
+Options for Black on RGB and Grayscale Devices	Opties voor zwart op RGB- en grijswaardeapparaten
+Orange	Oranje
+Ordinal	Ordinaal
+Org	Org
+Organization:	Organisatie:
+Orientation	Richting
+Orientation:	Oriëntatie:
+Origin:	Oorsprong:
+Orthogonal Line	Orthogonale lijn
+Other	Overig
+Other Styles:	Andere stijlen:
+Outer Glow	Gloed buiten
+Output	Uitvoer
+Output All Blacks Accurately	Alle zwarttinten nauwkeurig uitvoeren
+Output All Blacks as Rich Black	Alle zwarttinten uitvoeren als rijk zwart
+Outside	Buiten
+Outside Gutter:	Buitengoot:
+Outside:	Buiten:
+Overprint	Overdrukken
+Overprint Fill	Vulling overdrukken
+Overprint Gap	Overdrukspleet
+Overprint Preview	Overprintvoorbeeld
+Overprint Stroke	Lijn overdrukken
+Overprint [Black] Swatch at 100%	Kleurstaal [Zwart] overdrukken op 100%
+Override All Parent Page Items	Alle items van hoofdpagina overschrijven
+PDF Preset:	PDF-voorinstelling:
+PDF import cancelled: the originating document has closed	PDF-import geannuleerd: het oorspronkelijke document is gesloten
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR's
+Package	Verpakken
+Packaged {count} files into {dir}	{count} bestanden ingepakt in {dir}
+Package…	Verpakken…
+Page	Pagina
+Page (1–{count}):	Pagina (1–{count}):
+Page Break	Pagina-einde
+Page Information	Paginagegevens
+Page Number:	Paginanummer:
+Page Numbering	Paginanummering
+Page Options	Paginaopties
+Page Range	Paginabereik
+Page Range:	Paginabereik:
+Page Size	Paginaformaat
+Page Size:	Paginaformaat:
+Page Tool	Paginagereedschap
+Page Transition	Paginatransitie
+Page Transitions	Paginatransities
+Page break before	Pagina-einde voor
+Page layout	Paginalay-out
+Page layout for print and screen — fast, open and scriptable.	Pagina-indeling voor print en scherm — snel, open en scriptbaar.
+Page · PPI	Pagina · PPI
+Page:	Pagina:
+Pages	Pagina's
+Pages Fixed	Pagina's vastgezet
+Pages on Top	Pagina's bovenaan
+Pages:	Pagina's:
+Panel Layout	Paneellay-out
+Panel Locations	Paneellocaties
+Panel Options	Paneelopties
+Panel Options…	Paneelopties…
+Panel or context	Paneel of context
+Panels	Panelen
+Para style	Alinea-stijl
+Paragraph	Alinea
+Paragraph Border	Alineakader
+Paragraph Borders and Shading	Alineaboorden en arcering
+Paragraph Borders and Shading…	Alineaboorden en arcering…
+Paragraph Composer	Alineasamensteller
+Paragraph Formatting	Alineaopmaak
+Paragraph Formatting Controls	Opmaakregelaars voor alinea's
+Paragraph Layout:	Alinea-lay-out:
+Paragraph Return	Alinea-einde
+Paragraph Rules	Alinealijnen
+Paragraph Rules…	Alinealijnen…
+Paragraph Shading	Alineaarcering
+Paragraph Spacing Limit:	Limiet alineaafstand:
+Paragraph Style	Alineastijl
+Paragraph Style Options	Alineastijlopties
+Paragraph Style Options…	Alineastijlopties…
+Paragraph Style:	Alineastijl:
+Paragraph Styles	Alineastijlen
+Paragraph Styles panel	Paneel alineastijlen
+Paragraph Symbol	Alineateken
+Paragraph alignment	Alinea-uitlijning
+Paragraphs	Alinea's
+Parent	Bovenliggend
+Parent Character Spacing:	Spatiëring bovenliggend teken:
+Parent Options	Hoofdpaginaopties
+Parent Options…	Hoofdpaginaopties…
+Parent Page Size	Paginaformaat bovenliggende pagina
+Parent Pages	Hoofdpagina's
+Parent's Font	Lettertype van bovenliggende
+Parent:	Hoofdstijl:
+Parents	Hoofdpagina's
+Parents Fixed	Hoofdpagina's vastgezet
+Parents on Top	Hoofdpagina's bovenaan
+Part of the Nodalia suite of open creative tools.	Onderdeel van de Nodalia-suite van open creatieve tools.
+Pass csv, rows, or bytes from the control channel.	Geef csv, rijen of bytes door via het besturingskanaal.
+Paste	Plakken
+Paste Into	Plakken in
+Paste Vector Art	Vectorillustratie plakken
+Paste in Place	Plakken op dezelfde plaats
+Paste without Formatting	Plakken zonder opmaak
+Pasteboard Options	Plakboardopties
+Path	Pad
+Pathfinder	Padvinder
+Pathfinder:	Pathfinder:
+Paths	Paden
+Paths:	Paden:
+Pattern	Patroon
+Pdf	PDF
+Pdf crop	PDF-bijsnijding
+Pdf page	PDF-pagina
+Pen Tool	Pengereedschap
+Pencil Tool	Potloodgereedschap
+Per-Character Ruby	Ruby per teken
+Perceptual	Perceptueel
+Phone	Telefoon
+Phone:	Telefoon:
+Picas	Pica's
+Pick a file in the folder holding the moved graphics	Kies een bestand in de map met de verplaatste afbeeldingen
+Pin Bar Position	Balkpositie vastzetten
+Pin bottom	Onderkant vastzetten
+Pin left	Linkerkant vastzetten
+Pin right	Rechterkant vastzetten
+Pin top	Bovenkant vastzetten
+Pin:	Vastzetten:
+Pixels	Pixels
+Place	Plaatsen
+Place Caret	Cursor plaatsen
+Place Item	Item plaatsen
+Place Loaded Graphic	Geladen grafisch element plaatsen
+Place PDF	PDF plaatsen
+Place Snippet	Fragment plaatsen
+Place and Link	Plaatsen en koppelen
+Place the insertion point in a table, or create one.	Plaats het invoegpunt in een tabel, of maak er een.
+Place with Import Options	Plaatsen met importopties
+Place with Import Options…	Plaatsen met importopties…
+Place…	Plaatsen…
+Plain	Vlak
+Plain Text	Platte tekst
+Play on Page Load	Afspelen bij laden van pagina
+Plays in EPUB export; print and PDF show the poster.	Wordt afgespeeld bij EPUB-export; print en PDF tonen de poster.
+Pliego	Pliego
+Pliego Updates	Pliego-updates
+Pliego Website	Pliego-website
+Pliego Website…	Pliego-website…
+Pliego on GitHub	Pliego op GitHub
+Pliego on GitHub…	Pliego op GitHub…
+Pliego page	Pliego-pagina
+Points	Punten
+Polish	Pools
+Polygon	Veelhoek
+Polygon Frame Tool	Veelhoekkadergereedschap
+Polygon Settings	Veelhoekinstellingen
+Polygon Settings…	Veelhoekinstellingen…
+Polygon Tool	Veelhoekgereedschap
+Portrait	Staand
+Portuguese	Portugees
+Portuguese: Brazilian	Portugees: Braziliaans
+Pos	Pos
+Position	Positie
+Position panel above text frame	Paneel boven tekstkader plaatsen
+Position:	Positie:
+Postcard	Ansichtkaart
+Poster	Poster
+Precise	Nauwkeurig
+Preferences	Voorkeuren
+Preferences…	Voorkeuren…
+Prefix	Voorvoegsel
+Prefix:	Voorvoegsel:
+Preflight	Preflight
+Preflight Document	Document preflight
+Preflight Panel…	Preflight-paneel…
+Presentation	Presentatie
+Preset	Voorinstelling
+Preset Details	Details voorinstelling
+Preset Name	Naam voorinstelling
+Preset name	Naam voorinstelling
+Preset saved.	Voorinstelling opgeslagen.
+Preset:	Voorinstelling:
+Press keys…	Druk op toetsen…
+Preview	Voorbeeld
+Preview (W)	Voorbeeld (web)
+Preview Change	Wijziging bekijken
+Preview Record	Voorbeeldrecord
+Previous	Vorige
+Previous Cell	Vorige cel
+Previous Document	Vorig document
+Previous Note	Vorige notitie
+Previous Object in Group	Vorig object in groep
+Previous Page	Vorige pagina
+Previous Page Number	Vorig paginanummer
+Previous Spread	Vorige spread
+Primary Text Frame	Primair tekstkader
+Primary text frame	Primair tekstkader
+Print	Afdrukken
+Print Booklet	Boekje afdrukken
+Print Booklet…	Boekje afdrukken…
+Print Layer	Laag afdrukken
+Print each layout separately	Elke lay-out apart afdrukken
+Print: marks + bleed	Afdrukken: markeringen + afloop
+Printer	Printer
+Printer's Marks	Drukkersmerken
+Printer:	Printer:
+Printers	Printers
+Printing / Exporting:	Afdrukken/exporteren:
+Printing Instructions	Afdrukinstructies
+Printing and Proofing	Afdrukken en proefdrukken
+Print…	Afdrukken…
+Prioritize Adjustment Amount	Aanpassingshoeveelheid prioriteren
+Process	Proces
+Process Black	Procesgebied zwart
+Process Cyan	Procescyaan
+Process Magenta	Procesmagenta
+Process Yellow	Procesgeel
+Projecting	Uitstekend
+Proof Colors	Proofkleuren
+Proof Setup	Proofinstelling
+Properties	Eigenschappen
+Properties Panel	Eigenschappenpaneel
+Proportional	Proportioneel
+Proportional Lining	Proportionele lijncijfers
+Proportional Metrics	Proportionele metingen
+Proportional Oldstyle	Proportionele oudstijl
+Punctuation Space	Leestekenspatie
+Push	Duwen
+Push In First	Eerst naar binnen duwen
+Push Out First	Eerst uitschuiven
+Push Out Only	Alleen naar buiten duwen
+Put each version in its own folder	Elke versie in een eigen map zetten
+Quality\s	Kwaliteit
+Quarter Space	Kwart spatie
+Quick Actions	Snelle acties
+Quick Apply	Snel toepassen
+Quick Apply…	Snel toepassen…
+Quit Pliego	Pliego afsluiten
+Quotation Marks	Aanhalingstekens
+RGB	RGB
+RGB Color Space View	Weergave RGB-kleurruimte
+RGB:	RGB:
+Radial	Radiaal
+Radio Button	Keuzerondje
+Range	Bereik
+Range:	Bereik:
+Rasterize	Rasteriseren
+Re-center	Opnieuw centreren
+Real name	Echte naam
+Recent	Recent
+Recent Files	Recente bestanden
+Recent files	Recente bestanden
+Recently Used	Recent gebruikt
+Record	Opnemen
+Records per page	Records per pagina
+Recover Documents	Documenten herstellen
+Recovery Data	Herstelgegevens
+Rect	Rechthoek
+Rectangle	Rechthoek
+Rectangle Frame Tool	Rechthoekkadergereedschap
+Rectangle Tool	Rechthoekgereedschap
+Red	Rood
+Redefine Character Style	Tekenstijl opnieuw definiëren
+Redefine Document Style	Documentstijl opnieuw definiëren
+Redefine Paragraph Style	Alineastijl opnieuw definiëren
+Redefine Style	Stijl opnieuw definiëren
+Redefine styles	Stijlen opnieuw definiëren
+Redo	Opnieuw uitvoeren
+Ref	Verw.
+Ref char style	Verw. tekenstijl
+Ref position	Verw. positie
+Reference Point	Referentiepunt
+Registered Trademark Symbol	Geregistreerd handelsmerkteken
+Reject	Afwijzen
+Reject All	Alles weigeren
+Reject All Changes	Alle wijzigingen weigeren
+Reject Change	Wijziging weigeren
+Relative Colorimetric	Relatief colorimetrisch
+Relative To:	Relatief aan:
+Release	Loslaten
+Release Compound Path	Samengesteld pad vrijgeven
+Release State to Objects	Status vrijgeven aan objecten
+Release to Objects	Vrijgeven aan objecten
+Relink	Opnieuw koppelen
+Relink to Folder	Opnieuw koppelen aan map
+Relink to Folder…	Opnieuw koppelen aan map…
+Relinked {count}	{count} opnieuw gekoppeld
+Relink…	Opnieuw koppelen…
+Reload Fonts	Lettertypen opnieuw laden
+Remove	Verwijderen
+Remove All Local Overrides	Alle lokale overschrijvingen verwijderen
+Remove Conditions from Selection	Voorwaarden uit selectie verwijderen
+Remove Data Source	Gegevensbron verwijderen
+Remove Document	Document verwijderen
+Remove Existing Ruler Guides	Bestaande liniaalhulplijnen verwijderen
+Remove Field	Veld verwijderen
+Remove Flex Layout	Flexibele lay-out verwijderen
+Remove Frame from Thread	Kader uit draad verwijderen
+Remove Hyphenation Exception	Uitzondering voor afbreken verwijderen
+Remove Styles and Formatting from Text and Tables	Stijlen en opmaak verwijderen uit tekst en tabellen
+Remove existing	Bestaande verwijderen
+Remove from Article	Uit artikel verwijderen
+Remove from Recent	Verwijderen uit recente bestanden
+Remove version	Versie verwijderen
+Remove {chord} from {label}	{chord} verwijderen uit {label}
+Remove »	Verwijderen »
+Rename	Hernoemen
+Rename Bookmark	Bladwijzer hernoemen
+Rename…	Hernoemen…
+Render	Renderen
+Rensuuji	Opeenvolgende cijfers
+Reorder Objects	Objecten herordenen
+Reorder in Flex Layout	Herordenen in flexibele lay-out
+Repeat	Herhalen
+Repeat Header Rows	Koprijen herhalen
+Repeat Tab	Tabstop herhalen
+Replace All	Alles vervangen
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Alles vervangen werkt dit lettertype bij in de hele tekst en alle stijlen. Gereed behoudt de resterende terugvalletters.
+Replace Existing Table of Contents	Bestaande inhoudsopgave vervangen
+Replace File?	Bestand vervangen?
+Replace With	Vervangen door
+Replace with:	Vervangen door:
+Report an Issue	Probleem melden
+Report an Issue…	Probleem melden…
+Report an issue	Een probleem melden
+Required	Vereist
+Reset	Resetten
+Reset All	Alles resetten
+Reset All to Defaults	Alles terugzetten naar standaardwaarden
+Reset All…	Alles herstellen…
+Reset Bar Position	Balkpositie herstellen
+Reset Indents	Inspringingen resetten
+Reset Shortcuts	Sneltoetsen resetten
+Reset To Base	Terugzetten naar basis
+Reset Workspace	Werkruimte herstellen
+Resize	Formaat wijzigen
+Resize Page	Pagina wijzigen van formaat
+Resize Row or Column	Rij of kolom formaat wijzigen
+Resize Window	Venster formaat wijzigen
+Resize height	Hoogte wijzigen
+Resize panel window	Paneelvenster formaat wijzigen
+Resize panels	Panelen formaat wijzigen
+Resize width	Breedte wijzigen
+Resize with Page:	Formaat wijzigen met pagina:
+Resize:	Formaat wijzigen:
+Restart	Opnieuw starten
+Restart Numbering	Nummering opnieuw beginnen
+Restart Numbering Every:	Nummering opnieuw beginnen elke:
+Restart Numbers at This Level After:	Nummers op dit niveau opnieuw beginnen na:
+Restart/Continue Numbering	Nummering opnieuw beginnen/doorzetten
+Restore	Herstellen
+Restore Frame Size	Kaderformaat herstellen
+Restore every default shortcut in this set?	Alle standaardsneltoetsen in deze set herstellen?
+Restore the default for {label}	De standaard voor {label} herstellen
+Reverse	Omkeren
+Reverse Column	Kolom omkeren
+Reverse Path	Pad omkeren
+Reverse Row	Rij omkeren
+Reverse the gradient	Verloop omkeren
+Reverse the order	Volgorde omkeren
+Revert	Terugzetten
+Revert Set	Set terugzetten
+Right	Rechts
+Right Indent	Rechts inspringen
+Right Indent Tab	Rechter inspringingstab
+Right Indent:	Rechterinspringing:
+Right to Left	Rechts naar links
+Right-aligned tab	Rechts uitgelijnde tab
+Right-click: stroke, groups	Rechtermuisklik: lijn, groepen
+Right/Bottom	Rechts/onder
+Right:	Rechts:
+Roman Baseline	Romeinse basislijn
+Roman Italics	Romeinse cursief
+Roman Word Break	Romeinse woordafbreking
+Rotate	Roteren
+Rotate 180°	180° roteren
+Rotate 90° Clockwise	90° rechtsom roteren
+Rotate 90° Counterclockwise	90° tegen de klok in roteren
+Rotate Roman Characters in Vertical Text	Romeinse tekens roteren in verticale tekst
+Rotate Spread	Spread roteren
+Rotate Tool	Draaien-gereedschap
+Rotation	Rotatie
+Rotation Angle	Rotatiehoek
+Round	Rond
+Rounded	Afgerond
+Rounded Rectangle	Afgeronde rechthoek
+Row	Rij
+Row Height	Rijhoogte
+Row Separator	Rijscheidingsteken
+Row gutter	Rijgoot
+Row spacing	Rijafstand
+Row ↑	Rij ↑
+Row ↓	Rij ↓
+Rows	Rijen
+Rows first	Eerst rijen
+Rows:	Rijen:
+Ruby	Ruby
+Ruby Color	Rubykleur
+Ruby Font and Size	Ruby-lettertype en -grootte
+Ruby Overhang:	Ruby-overhang:
+Ruby Placement and Spacing	Ruby-plaatsing en -spatiëring
+Ruby Type:	Ruby-type:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Lijn
+Rule Above	Regel boven
+Rule Below	Lijn onder
+Rule On	Regel aan
+Ruler Guide	Liniaalhulplijn
+Ruler Units	Liniaaleenheden
+Ruler Zero Point	Liniaalnulpunt
+Rulers	Linialen
+Rulers & Grids	Linialen & rasters
+Run	Uitvoeren
+Run Script	Script uitvoeren
+Run in	Inlopen
+Russian	Russisch
+Same as Previous Document in the Book	Zelfde als vorig document in het boek
+Sample	Voorbeeld
+Sample Color (Eyedropper)	Kleur bemonsteren (pipet)
+Sample Document	Voorbeelddocument
+Sample Magazine	Voorbeeldmagazine
+Sans Serif	Schreefloos
+Satin	Satijn
+Saturation	Verzadiging
+Save	Opslaan
+Save As	Opslaan als
+Save As…	Opslaan als…
+Save Document Preset	Documentvoorinstelling opslaan
+Save Document Preset As:	Documentvoorinstelling opslaan als:
+Save Export Preset	Exportvoorinstelling opslaan
+Save Preset	Voorinstelling opslaan
+Save Recovery Data	Herstelgegevens opslaan
+Save Swatches for Exchange	Kleurstalen opslaan voor uitwisseling
+Save Swatches for Exchange…	Stalen opslaan voor uitwisseling…
+Save a Copy	Kopie opslaan
+Save a Copy…	Kopie opslaan…
+Save changes to “{set}”?	Wijzigingen in “{set}” opslaan?
+Save recovery data every:	Herstelgegevens opslaan elke:
+Saved	Opgeslagen
+Saved Presets	Opgeslagen voorinstellingen
+Saved to {path}	Opgeslagen in {path}
+Saves which bars show and where the panels are.	Bewaart welke balken zichtbaar zijn en waar de panelen staan.
+Scale	Schalen
+Scale Tool	Schalen-gereedschap
+Scale X Percentage	Schaal X-percentage
+Scale Y Percentage	Schaal Y-percentage
+Scale for Descenders	Schaal voor aflopers
+Scissors Tool	Schaar-gereedschap
+Scope	Bereik
+Scope:	Bereik:
+Screen	Scherm
+Screen Mode	Schermmodus
+Screen and Email	Scherm en e-mail
+Script	Script
+Script Label	Scriptlabel
+Scripts	Scripts
+Search	Zoeken
+Search by key	Zoeken op toets
+Search commands	Opdrachten zoeken
+Search fonts	Lettertypen zoeken
+Search styles and commands…	Stijlen en opdrachten zoeken…
+Search:	Zoeken:
+Search: character or U+code	Zoeken: teken of U+code
+Section	Sectie
+Section Marker	Sectiemarkering
+Section Marker:	Sectiemarkering:
+Section Prefix:	Sectievoorvoegsel:
+Section Symbol	Sectieteken
+Section headings	Sectiekoppen
+Select	Selecteren
+Select All	Alles selecteren
+Select All Guides	Alle hulplijnen selecteren
+Select All on Layer	Alles op laag selecteren
+Select Cells	Cellen selecteren
+Select Column	Kolom selecteren
+Select Data Source…	Gegevensbron selecteren…
+Select Frame	Kader selecteren
+Select Guide	Hulplijn selecteren
+Select Page	Pagina selecteren
+Select Paragraph	Alinea selecteren
+Select Parent Page	Hoofdpagina selecteren
+Select Row	Rij selecteren
+Select Sentence	Zin selecteren
+Select Story	Verhaal selecteren
+Select Table	Tabel selecteren
+Select Text	Tekst selecteren
+Select Text Unit	Tekseenheid selecteren
+Select Tool	Gereedschap selecteren
+Select Word	Woord selecteren
+Select a command first	Selecteer eerst een opdracht
+Select a command to see and change its shortcuts	Selecteer een opdracht om de sneltoetsen te bekijken en te wijzigen
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Selecteer een geplaatste video of geluid (Bestand › Plaats een .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Selecteer een object of tekst om de vulling of lijn te kleuren.
+Select an object to color its fill or stroke.	Selecteer een object om de vulling of lijn te kleuren.
+Select an object to give its fill a gradient.	Selecteer een object om de vulling een verloop te geven.
+Select an object to make it a button.	Selecteer een object om het een knop te maken.
+Select an object.	Selecteer een object.
+Select text or a text frame.	Selecteer tekst of een tekstkader.
+Select text to apply a condition	Selecteer tekst om een voorwaarde toe te passen
+Select two or more objects (or a group) to make a multi-state object.	Selecteer twee of meer objecten (of een groep) om een object met meerdere toestanden te maken.
+Select; drag to move the selection to another layer	Selecteren; slepen om de selectie naar een andere laag te verplaatsen
+Selected Text	Geselecteerde tekst
+Selection	Selectie
+Selection Attributes	Selectiekenmerken
+Selection Tool	Selectie-gereedschap
+Send Backward	Naar achteren
+Send to Back	Naar achteren zetten
+Sent {count} page(s) to {printer}	{count} pagina('s) naar {printer} verzonden
+Sentence case	Zinsvorm
+Separated by commas	Gescheiden door komma's
+Separating…	Scheiden…
+Separations Preview	Scheidingsvoorbeeld
+Separator	Scheidingsteken
+Separator:	Scheidingsteken:
+Serialize	Serialiseren
+Serif	Schreef
+Sesame Dot	Sesamstip
+Set	Instellen
+Set Active Layer	Actieve laag instellen
+Set Anchor	Anker instellen
+Set Composite Font	Samengesteld lettertype instellen
+Set Cross-Reference Format	Kruisverwijzingsindeling instellen
+Set Footnote Text	Voetnoottekst instellen
+Set OpenType Features	OpenType-kenmerken instellen
+Set Shortcut	Sneltoets instellen
+Set Story Text	Verhaaltekst instellen
+Set Visibility / Lock	Zichtbaarheid/vergrendeling instellen
+Set name:	Setnaam:
+Set over the selected text; empty removes it.	Boven de geselecteerde tekst zetten; leeg verwijdert het.
+Set:	Set:
+Settings for:	Instellingen voor:
+Settings…	Instellingen…
+Shading	Arcering
+Shadow:	Schaduw:
+Shape	Vorm
+Share	Delen
+Sharp	Scherp
+Shatai	Shatai
+Shear	Afschuinen
+Shear Tool	Schuintrek-gereedschap
+Shear X Angle	Afschuiningshoek X
+Shift	Shift
+Shortcut	Sneltoets
+Shortcut Sets	Sneltoetssets
+Show	Tonen
+Show / hide text with this condition	Tekst met deze voorwaarde tonen/verbergen
+Show All Layers	Alle lagen weergeven
+Show All Menu Items	Alle menu-items tonen
+Show All on Spread	Alles op spread tonen
+Show Baseline Grid	Grondlijnenraster tonen
+Show CJK Features	CJK-kenmerken tonen
+Show Controls	Bedieningselementen tonen
+Show Document Grid	Documentraster tonen
+Show Favorites Only	Alleen favorieten tonen
+Show Flex Controls	Flexibele bedieningselementen tonen
+Show Font Names in English	Lettertypenamen in het Engels weergeven
+Show Guides	Hulplijnen tonen
+Show Hidden Characters	Verborgen tekens tonen
+Show Layer	Laag tonen
+Show Note Anchors in Layout View	Notitieankers tonen in lay-outweergave
+Show Panel	Paneel tonen
+Show Parent Page Overlay	Overlay hoofdpagina tonen
+Show Prefix/Suffix in:	Voor-/achtervoegsel tonen in:
+Show Problems Only	Alleen problemen tonen
+Show Recently Added	Recent toegevoegde tonen
+Show Rulers	Linialen tonen
+Show Similar Fonts	Vergelijkbare lettertypen tonen
+Show State	Status tonen
+Show Styles	Stijlen tonen
+Show Tag Markers	Labelmarkeringen tonen
+Show Thumbnails	Miniaturen weergeven
+Show Vertically	Verticaal tonen
+Show in the text	Tonen in de tekst
+Show the Loading Banner	Laadbanner tonen
+Show the Typography panel	Paneel Typografie tonen
+Show/Hide Baseline Grid	Grondlijnenraster tonen/verbergen
+Show/Hide Depth Ruler	Dieptelineaal tonen/verbergen
+Show/Hide Document Grid	Documentraster tonen/verbergen
+Show/Hide Frame Edges	Kaderranden tonen/verbergen
+Show/Hide Guides	Hulplijnen tonen/verbergen
+Show/Hide Hidden Characters	Verborgen tekens tonen/verbergen
+Show/Hide Panels	Panelen tonen/verbergen
+Show/Hide Panels Except Tools	Panelen behalve gereedschappen tonen/verbergen
+Show/Hide Rulers	Linialen tonen/verbergen
+Show/Hide Tagged Frames	Getagde kaders tonen/verbergen
+Show/Hide Text Threads	Tekstdraden tonen/verbergen
+Show:	Tonen:
+Shows the plates the exported PDF prints.	Toont de platen die de geëxporteerde PDF afdrukt.
+Shrink Ruby Width Automatically	Rubybreedte automatisch verkleinen
+Signature	Handtekening
+Signature Field	Handtekeningveld
+Similar to {family}	Vergelijkbaar met {family}
+Simple	Eenvoudig
+Simple - Wide	Eenvoudig - breed
+Simplified Chinese Kinsoku	Vereenvoudigde Chinese kinsoku
+Simulate Paper Color	Papierkleur simuleren
+Single Column	Eén kolom
+Single Left Quotation Mark	Enkel aanhalingsteken links
+Single Paragraph Style	Enkele alineastijl
+Single Right Quotation Mark	Enkel aanhalingsteken rechts
+Single record	Enkel record
+Single-line	Enkele regel
+Single-line Composer	Compositie per regel
+Sixth Space	Zesde spatie
+Size	Grootte
+Size:	Grootte:
+Skew (False Italic)	Scheef (valse cursief)
+Skew:	Scheefheid:
+Skipped	Overgeslagen
+Slab Serif	Slab-schreef
+Slashed Zero	Doorgestreepte nul
+Slug	Slug
+Slug:	Slug:
+Small	Klein
+Small Black Circle	Kleine zwarte cirkel
+Small Caps	Kapitalen
+Small Sample Text Size	Grootte kleine voorbeeldtekst
+Small White Circle	Kleine witte cirkel
+Smart Dimensions	Slimme maatvoering
+Smart Guide Options	Opties slimme hulplijnen
+Smart Guides	Slimme hulplijnen
+Smart Spacing	Slimme afstand
+Smart Text Reflow	Slimme tekstherschikking
+Smooth	Vloeiend maken
+Smooth Tool	Gladmaken-gereedschap
+Snap to Document Grid	Vastklikken aan documentraster
+Snap to Guides	Vastklikken aan hulplijnen
+Snap to Zone	Vastklikken aan zone
+Soft Kinsoku	Zachte kinsoku
+Softer	Zachter
+Solid	Doorgetrokken
+Sort	Sorteren
+Sort Entries in Alphabetical Order	Vermeldingen alfabetisch sorteren
+Source	Bron
+Source:	Bron:
+Space	Spatie
+Space After	Ruimte na
+Space After Span:	Ruimte na overspanning:
+Space After Split:	Ruimte na splitsing:
+Space After:	Ruimte na:
+Space Around	Ruimte eromheen
+Space Before	Ruimte voor
+Space Before Span:	Ruimte voor overspanning:
+Space Before Split:	Ruimte voor splitsing:
+Space Before:	Ruimte voor:
+Space Between	Ruimte ertussen
+Space Between Footnotes:	Ruimte tussen voetnoten:
+Space Between Paragraphs Using Same Style	Ruimte tussen alinea's met dezelfde stijl
+Space Evenly	Gelijkmatig verdelen
+Space after	Ruimte na
+Space before	Ruimte voor
+Space between	Ruimte tussen
+Spacing	Spatiëring
+Spacing Options	Afstandsopties
+Span Columns	Kolommen overspannen
+Span Columns…	Kolommen overspannen…
+Span Footnotes Across Columns	Voetnoten over kolommen laten lopen
+Span columns	Kolommen overspannen
+Spanish	Spaans
+Specify attributes to change	Kenmerken opgeven om te wijzigen
+Specify attributes to find	Kenmerken opgeven om te zoeken
+Speed	Snelheid
+Spelling	Spelling
+Spine	Rug
+Split	Splitsen
+Split Cell Horizontally	Cel horizontaal splitsen
+Split Cell Vertically	Cel verticaal splitsen
+Split Column	Kolom splitsen
+Split Document	Document splitsen
+Split Document (EPUB only)	Document splitsen (alleen EPUB)
+Split Note	Notitie splitsen
+Split Path	Pad splitsen
+Split Window	Venster splitsen
+Spot	Steunkleur
+Spread	Spread
+Spread:	Spreiding:
+Spreads	Spreads
+Spreads of up to 10 pages	Spreads van maximaal 10 pagina's
+Square	Vierkant
+Square - Solid	Vierkant - vol
+Standard	Standaard
+Standard:	Standaard:
+Star Inset:	Sterinspringing:
+Start	Begin
+Start #	Start #
+Start At	Beginnen bij
+Start Chapter Numbering at:	Hoofdstuknummering beginnen bij:
+Start Opacity:	Beginopaciteit:
+Start Page #	Startpaginanummer
+Start Page #:	Startpagina nr.:
+Start Page Numbering at:	Paginanummering beginnen bij:
+Start Paragraph:	Begin alinea:
+Start Section	Sectie beginnen
+Start a new document	Nieuw document starten
+Start at	Beginnen bij
+Start at:	Beginnen om:
+Start number	Beginnummer
+Start page	Beginpagina
+Start/End:	Begin/einde:
+Start:	Begin:
+Starting…	Starten…
+State Options	Statusopties
+Status	Status
+Step and Repeat	Stap en herhaling
+Step and Repeat…	Stap en herhaling…
+Stop Color:	Stopkleur:
+Stop Preview	Voorbeeld stoppen
+Story	Tekst
+Story Column Direction	Kolomrichting verhaal
+Story Direction	Tekstrichting
+Story Editor	Verhaaleditor
+Story Editor Display	Weergave verhaaleditor
+Story Editor — {count} words	Verhaaleditor — {count} woorden
+Story Options	Verhaalopties
+Story {story} ← story {parent}	Verhaal {story} ← verhaal {parent}
+Straight Double Quotation Marks	Rechte dubbele aanhalingstekens
+Straight Hash	Rechte arcering
+Straight Single Quotation Mark (Apostrophe)	Rechte enkele aanhalingsteken (apostrof)
+Strikethrough	Doorhalen
+Strikethrough On	Doorhalen aan
+Strikethrough Options	Opties doorhalen
+Stripes	Strepen
+Stroke	Lijn
+Stroke (X)	Lijn (X)
+Stroke Behind Fill	Lijn achter vulling
+Stroke Styles	Lijnstijlen
+Stroke Type	Lijntype
+Stroke Weight	Contourdikte
+Strokes and Fills…	Lijnen en vullingen…
+Structure	Structuur
+Style	Stijl
+Style Mapping	Stijltoewijzing
+Style Name	Stijlnaam
+Style Name Conflicts	Conflicten in stijlnamen
+Style Name:	Stijlnaam:
+Style Options	Stijlopties
+Style Settings:	Stijlinstellingen:
+Style Source	Stijlbron
+Style source	Stijlbron
+Style:	Stijl:
+Styles	Stijlen
+Styles in Table of Contents	Stijlen in inhoudsopgave
+Styles panel	Paneel stijlen
+Stylistic Alternates	Stilistische alternatieven
+Stylistic Set	Stilistische set
+Stylistic Sets	Stilistische sets
+Subdivisions:	Onderverdelingen:
+Subject	Onderwerp
+Subject:	Onderwerp:
+Subpath	Subpad
+Subscript	Subscript
+Subscript:	Subscript:
+Substituted	Vervangen
+Substituted Fonts	Vervangen lettertypen
+Subtract	Aftrekken
+Suffix	Achtervoegsel
+Suffix:	Achtervoegsel:
+Suggestions	Suggesties
+Suggestions ({n})	Suggesties ({n})
+Summarize…	Samenvatten…
+Summary	Samenvatting
+Super	Super
+Superscript	Superscript
+Superscript:	Superscript:
+Suppress Text Wrap When Layer is Hidden	Tekstomloop onderdrukken wanneer laag verborgen is
+Swap Fill and Stroke	Vulling en streek omwisselen
+Swap Fill and Stroke (Shift+X)	Vulling en lijn omwisselen (Shift+X)
+Swap Text Fill and Stroke	Tekstvulling en -lijn omwisselen
+Swash	Sierletters
+Swatch Name	Kleurstaalnaam
+Swatch Name:	Staalnaam:
+Swatch Options	Kleurstaalopties
+Swatch Options…	Staalopties…
+Swatches	Stalen
+Swedish	Zweeds
+Symbol	Symbool
+Symbols	Symbolen
+Symmetrical	Symmetrisch
+Synchronize	Synchroniseren
+Synchronize Book	Boek synchroniseren
+System default	Systeemstandaard
+Tab	Tab
+Tab Character	Tabteken
+Tab Position:	Tabpositie:
+Tab aligned on a character	Tab uitgelijnd op een teken
+Table	Tabel
+Table Dimensions	Tabelafmetingen
+Table Options	Tabelopties
+Table Panel	Tabelpaneel
+Table Style	Tabelstijl
+Table Style Options…	Tabelstijlopties…
+Table of Contents	Inhoudsopgave
+Table of Contents Entries	Inhoudsopgavevermeldingen
+Table of Contents…	Inhoudsopgave…
+Table/Convert Cell Type	Tabel/Celtype converteren
+Table/Delete	Tabel/Verwijderen
+Table/Insert	Tabel/Invoegen
+Table/Select	Tabel/Selecteren
+Tablet 1024 × 1366	Tablet 1024 × 1366
+Tabloid	Tabloid
+Tabs	Tabs
+Tabular Lining	Tabelcijfers, lijnend
+Tabular Oldstyle	Tabelcijfers oudstijl
+Tag Frame	Kader taggen
+Tag Text	Tekst taggen
+Tag the selection	Selectie labelen
+Tag:	Label:
+Tagged	Getagd
+Tagged PDF	Getagde PDF
+Tags	Tags
+Take It	Overnemen
+Take It and Go to Conflict	Overnemen en naar conflict gaan
+Taken from other commands	Overgenomen van andere opdrachten
+Takes effect the next time Pliego starts.	Wordt van kracht bij de volgende start van Pliego.
+Tan	Tan
+Target	Doel
+Tate-Chu-Yoko	Tate-chu-yoko
+Tate-chu-yoko Digits:	Tate-chu-yoko-cijfers:
+Tate-chu-yoko Settings	Tate-chu-yoko-instellingen
+Teal	Blauwgroen
+Technique:	Techniek:
+Text	Tekst
+Text After:	Tekst erna:
+Text Anchor	Tekstanker
+Text Anchors	Tekstankers
+Text Color	Tekstkleur
+Text Display Options	Weergaveopties tekst
+Text Field	Tekstveld
+Text Frame	Tekstkader
+Text Frame Options	Opties tekstkader
+Text Frame Options…	Opties tekstkader…
+Text Message	Tekstbericht
+Text Style	Tekststijl
+Text Variables	Tekstvariabelen
+Text Wrap	Tekstomloop
+Text:	Tekst:
+The affected page contains objects. Delete the page anyway?	De betreffende pagina bevat objecten. Toch de pagina verwijderen?
+The affected pages contain objects. Delete the pages anyway?	De betreffende pagina's bevatten objecten. Toch de pagina's verwijderen?
+The document has one layout: all its pages are exported.	Het document heeft één lay-out: alle pagina's worden geëxporteerd.
+The file is too large	Het bestand is te groot
+The fill isn't a gradient.	De vulling is geen verloop.
+The library is empty. Select objects and Add Selection.	De bibliotheek is leeg. Selecteer objecten en klik op Selectie toevoegen.
+The name is empty, too long or has control characters	De naam is leeg, te lang of bevat besturingstekens
+The object changes height as the page changes height. Click to lock the object height.	Het object verandert in hoogte mee met de paginahoogte. Klik om de objecthoogte te vergrendelen.
+The object changes width as the page changes width. Click to lock the object width.	Het object verandert in breedte mee met de paginabreedte. Klik om de objectbreedte te vergrendelen.
+The object's height is locked. Click to let the object change height as the page changes height.	De objecthoogte is vergrendeld. Klik om het object mee te laten veranderen in hoogte met de paginahoogte.
+The object's width is locked. Click to let the object change width as the page changes width.	De objectbreedte is vergrendeld. Klik om het object mee te laten veranderen in breedte met de paginabreedte.
+The scope {scope} is unknown	Het bereik {scope} is onbekend
+The selected fonts have no OpenType features.	De geselecteerde lettertypen hebben geen OpenType-kenmerken.
+The set was not found	De set is niet gevonden
+The stroke isn't a gradient.	De lijn is geen verloop.
+The structure is valid.	De structuur is geldig.
+There are too many sets	Er zijn te veel sets
+Thick - Thick	Dik - dik
+Thick - Thin	Dik - dun
+Thick - Thin - Thick	Dik - dun - dik
+Thin - Thick	Dun - dik
+Thin - Thick - Thin	Dun - dik - dun
+Thin - Thin	Dun - dun
+Thin Space	Dunne spatie
+Third Space	Derde spatie
+This PDF has no layers.	Deze PDF heeft geen lagen.
+This command is unknown	Deze opdracht is onbekend
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Dit document gebruikt niet-beschikbare lettertypen. Kies vervangers, of selecteer Gereed om verder te gaan met terugvalletters.
+This file is from a newer version (format {n})	Dit bestand is van een nieuwere versie (indeling {n})
+This is not a nodalia-keymap file	Dit is geen nodalia-keymap-bestand
+This is not a shortcut set file	Dit is geen sneltoetssetbestand
+This page	Deze pagina
+This page is	Deze pagina is
+This story was edited in the layout: you'll be asked before those edits are replaced	Dit verhaal is in de lay-out bewerkt: u wordt gevraagd voordat die bewerkingen worden vervangen
+This style is in use. Text using it will be reassigned to:	Deze stijl is in gebruik. Tekst die hem gebruikt wordt opnieuw toegewezen aan:
+This swatch can't be edited.	Dit kleurstaal kan niet worden bewerkt.
+Thread Text Frames	Tekstkaders aan draad koppelen
+Threshold	Drempel
+Tint	Tint
+Tint %	Tint %
+Tint:	Tint:
+Title	Titel
+Title Case	Koptitel
+Title:	Titel:
+Titling Alternates	Titelalternatieven
+To Body	Naar hoofdtekst
+To Footer	Naar voettekst
+To Header	Naar koptekst
+To Text:	Naar tekst:
+To family	Naar familie
+To spread	Naar spread
+To style	Naar stijl
+Toc title	Titel inhoudsopgave
+Toggle Fill and Stroke	Vulling en lijn wisselen
+Toggle Normal/Preview	Normaal/voorbeeld wisselen
+Toggle Presentation	Presentatie wisselen
+Toggle Selection	Selectie wisselen
+Toggle Text and Cell Selection	Tekst- en celselectie wisselen
+Toggle double column	Dubbele kolom wisselen
+Tolerance	Tolerantie
+Too many shortcuts are assigned	Er zijn te veel sneltoetsen toegewezen
+Tools	Gereedschappen
+Tools Panel:	Gereedschapspaneel:
+Tools: Double Column	Hulpmiddelen: dubbele kolom
+Top	Boven
+Top Edge:	Bovenrand:
+Top Inset	Bovenmarge tekst
+Top Left Corner	Linkerbovenhoek
+Top Left:	Linksboven:
+Top Margin	Bovenmarge
+Top Right Corner	Rechterbovenhoek
+Top Right:	Rechtsboven:
+Top of Page	Bovenkant van pagina
+Top:	Boven:
+Topics	Onderwerpen
+Track Changes	Wijzigingen bijhouden
+Track Changes in All Stories	Wijzigingen bijhouden in alle verhalen
+Tracking	Spatiëring
+Tracking:	Spatiëring:
+Trademark Symbol	Handelsmerkteken
+Traditional Chinese Kinsoku	Traditionele Chinese kinsoku
+Transform	Transformeren
+Transform Again	Opnieuw transformeren
+Transform Again Individually	Opnieuw transformeren afzonderlijk
+Transform Panel	Transformatiepaneel
+Transform Sequence Again	Reeks opnieuw transformeren
+Transform Sequence Again Individually	Reeks opnieuw transformeren afzonderlijk
+Transform Values	Transformatiewaarden
+Transformations are Totals	Transformaties zijn totalen
+Transition	Overgang
+Transitions play in interactive PDF (full-screen mode).	Overgangen worden afgespeeld in interactieve PDF (volledig schermmodus).
+Transparency	Transparantie
+Transparency Blend Space	Transparantie-overvloeiruimte
+Transparency Flattener	Transparantie-egalisator
+Transparency Flattener Presets	Voorinstellingen voor transparantieafvlakking
+Transparency…	Transparantie…
+Triangle	Driehoek
+Triangle - Wide	Driehoek - breed
+Trim	Bijsnijden
+TrueType font	TrueType-lettertype
+Turkish	Turks
+Type	Tekst
+Type & Tables	Tekst en tabellen
+Type Options	Tekstopties
+Type Tool	Type-gereedschap
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Typ een woord met ~ op elk toegestaan breekpunt (ex~am~ple); zonder ~ wordt het woord nooit afgebroken.
+Type on a Path	Tekst op pad
+Type on a Path Options	Opties voor tekst op pad
+Type on a Path Options…	Opties voor tekst op pad…
+Type on a Path Tool	Typen op pad
+Type/Bulleted and Numbered Lists	Tekst/Opsommings- en genummerde lijsten
+Type/Change Case	Tekst/Hoofdletters wijzigen
+Type/Hyperlinks & Cross-References	Tekst/Hyperlinks en kruisverwijzingen
+Type/Insert Break Character	Tekst/Breekteken invoegen
+Type/Insert Special Character/Hyphens and Dashes	Tekst/Speciaal teken invoegen/Afbreekstreepjes en gedachtestreepjes
+Type/Insert Special Character/Markers	Tekst/Speciaal teken invoegen/Markeringen
+Type/Insert Special Character/Other	Tekst/Speciaal teken invoegen/Overig
+Type/Insert Special Character/Quotation Marks	Tekst/Speciaal teken invoegen/Aanhalingstekens
+Type/Insert Special Character/Symbols	Tekst/Speciaal teken invoegen/Symbolen
+Type/Insert White Space	Tekst/Witruimte invoegen
+Type/Proof Setup	Tekst/Proofinstelling
+Type/Rotate Spread	Tekst/Spread roteren
+Type/Separations Preview	Tekst/Scheidingsvoorbeeld
+Type/Story Direction	Tekst/Verhaalrichting
+Type/Text Variables	Tekst/Tekstvariabelen
+Type/Track Changes	Tekst/Wijzigingen bijhouden
+Type/Type on a Path	Tekst/Tekst op een pad
+Type:	Type:
+Type…	Tekst…
+Typical	Typisch
+Typical Display	Typische weergave
+Typography	Typografie
+UI Scaling	UI-schaling
+UI Size:	UI-grootte:
+UPPERCASE	HOOFDLETTERS
+URL:	URL:
+US Business Card	Amerikaans visitekaartje
+Ukrainian	Oekraïens
+Unassigned	Niet toegewezen
+Uncover	Onthullen
+Underline	Onderstrepen
+Underline On	Onderstreping aan
+Underline Options	Opties onderstreping
+Undo	Ongedaan maken
+Ungroup	Groepering opheffen
+Ungroup Color Group	Kleurgroep opheffen
+Units	Eenheden
+Units & Increments	Eenheden en stappen
+Unlimited	Onbeperkt
+Unlink	Koppeling verbreken
+Unlock	Ontgrendelen
+Unlock All Layers	Alle lagen ontgrendelen
+Unlock All on Spread	Alles op spread ontgrendelen
+Unlock Zero Point	Nulpunt ontgrendelen
+Unmerge	Samenvoegen opheffen
+Unmerge Cells	Cellen niet meer samenvoegen
+Unreadable	Onleesbaar
+Unsaved Changes	Niet-opgeslagen wijzigingen
+Untag Selection	Selectie ontaggen
+Until the app is ready	Totdat de app klaar is
+Up/Down Position:	Positie omhoog/omlaag:
+Update	Bijwerken
+Update Data Source	Gegevensbron bijwerken
+Update Index	Index bijwerken
+Update Link	Koppeling bijwerken
+Update Numbering	Nummering bijwerken
+Update Table of Contents	Inhoudsopgave bijwerken
+Update check is not supported in the web browser.	Controleren op updates wordt niet ondersteund in de webbrowser.
+Url	URL
+Use	Gebruiken
+Use Black Point Compensation	Zwartpuntcompensatie gebruiken
+Use Custom Baseline Grid	Aangepast grondlijnraster gebruiken
+Use Default	Standaard gebruiken
+Use Document Style Definition	Documentstijldefinitie gebruiken
+Use File Defaults	Standaardwaarden van bestand gebruiken
+Use Global Light	Globaal licht gebruiken
+Use OpenType Pro Ruby Glyphs	OpenType Pro-ruby-glyphs gebruiken
+Use Paragraph Gyoudori	Alinea-gyoudori gebruiken
+Use Typographer's Quotes	Typografische aanhalingstekens gebruiken
+Use minimum height	Minimale hoogte gebruiken
+Use minimum width	Minimale breedte gebruiken
+Use the Desktop's Title Bar	Titelbalk van het bureaublad gebruiken
+User Dictionary	Gebruikerswoordenboek
+User Dictionary (this document)	Gebruikerswoordenboek (dit document)
+User Dictionary Words	Woorden in gebruikerswoordenboek
+User Dictionary…	Gebruikerswoordenboek…
+Username	Gebruikersnaam
+Utilities	Hulpprogramma's
+VA	VA
+Validate	Valideren
+Validate from Root Element	Valideren vanaf rootelement
+Value	Waarde
+Variable Font	Variabel lettertype
+Variable font	Variabel lettertype
+Version	Versie
+Versions	Versies
+Vertical	Verticaal
+Vertical Gridline Every:	Verticale rasterlijn elke:
+Vertical Justification	Verticale uitlijning
+Vertical Margins:	Verticale marges:
+Vertical Scale	Verticale schaal
+Vertical Scale:	Verticale schaal:
+Vertical Spacing	Verticale spatiëring
+Vertical Type Tool	Verticaal tekstgereedschap
+Vertical Type on a Path Tool	Verticaal typen op pad
+Vertical justification	Verticale uitvulling
+Vertical:	Verticaal:
+View	Weergave
+View Options	Weergaveopties
+View Threshold:	Weergavedrempel:
+View/Display Performance	Weergave/Weergaveprestaties
+View/Extras	Weergave/Extra's
+View/Grids & Guides	Weergave/Rasters en hulplijnen
+View/Proof Setup	Weergave/Proofinstelling
+View/Rotate Spread	Weergave/Spread roteren
+View/Screen Mode	Weergave/Schermmodus
+View/Separations Preview	Weergave/Scheidingsvoorbeeld
+View/Structure	Weergave/Structuur
+Violet	Violet
+Visible	Zichtbaar
+W:	B:
+Warichu	Warichu
+Warichu Settings	Warichu-instellingen
+Warichu Size:	Warichu-grootte:
+Warning	Waarschuwing
+Wavy	Golvend
+Web	Web
+Web 1024 × 768	Web 1024 × 768
+Web 1366 × 768	Web 1366 × 768
+Web 1920 × 1080	Web 1920 × 1080
+Web Hyperlink	Webhyperlink
+Website	Website
+Weight	Gewicht
+Weight:	Gewicht:
+Welcome to Pliego	Welkom bij Pliego
+When Scaling	Bij schalen
+White Circle	Witte cirkel
+White Sesame Dot	Witte sesamstip
+White Triangle	Witte driehoek
+Whole word	Hele woord
+Width	Breedte
+Width Only	Alleen breedte
+Width only	Alleen breedte
+Width:	Breedte:
+Will change	Wordt gewijzigd
+Win	Win
+Window	Venster
+Window/Arrange	Venster/Rangschikken
+Window/Interactive	Venster/Interactief
+Window/Interface Color Theme	Venster/Kleurthema interface
+Window/Output	Venster/Uitvoer
+Window/Panels	Venster/Panelen
+Window/Type & Tables	Venster/Tekst en tabellen
+Window/Utilities	Venster/Hulpprogramma's
+Wipe	Wegvegen
+With Shortcut	Met sneltoets
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Met een wijzigingsopmaak en niets bij Wijzigen in blijft de gevonden tekst staan en wordt alleen de opmaak aangepast
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Met een zoekopmaak wordt alleen tekst met die opmaak gevonden; als Zoeken naar leeg is, wordt alle tekst met die opmaak gevonden
+Word	Woord
+Word Spacing:	Woordafstand:
+Words with at Least:	Woorden met minstens:
+Words, one per line:	Woorden, één per regel:
+Working CMYK	Werk-CMYK
+Workspace	Werkruimte
+Wrap Around Bounding Box	Tekstomloop om begrenzingskader
+Wrap Around Object Shape	Tekstomloop om objectvorm
+Wrap Content	Inhoud omlopen
+X Offset:	X-verschuiving:
+X offset	X-verschuiving
+X relative	X relatief
+X:	X:
+Y Offset:	Y-verschuiving:
+Y offset	Y-verschuiving
+Y:	Y:
+Yellow	Geel
+Your Recent Items	Uw recente items
+Zoom In	Inzoomen
+Zoom Out	Uitzoomen
+Zoom To	Zoomen naar
+Zoom Tool	Zoomgereedschap
+[Any Style]	[Alle stijlen]
+[Automatic]	[Automatisch]
+[Basic Paragraph]	[Basisalinea]
+[Basic] (working) ▾	[Basis] (werkversie) ▾
+[Black] Overprint	[Zwart] Overdrukken
+[Custom]	[Aangepast]
+[Default]	[Standaard]
+[No Group]	[Geen groep]
+[No Language]	[Geen taal]
+[No Paragraph Style]	[Geen alineastijl]
+[None]	[Geen]
+[None] — choose a colour on the ramp.	[Geen] — kies een kleur op de schaal.
+[Same style]	[Dezelfde stijl]
+a, b, c, d...	a, b, c, d...
+bottom	onder
+center	midden
+characters	tekens
+chars	tekens
+digits	cijfers
+document	document
+dropcap	initiaal
+emSpace	em-spatie
+empty shortcut	lege sneltoets
+enSpace	en-spatie
+error	fout
+errors	fouten
+for	voor
+forcedLineBreak	geforceerdeRegeleinde
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — hulp, feedback en laten zien wat je hebt gemaakt
+graphic	afbeelding
+hyphens	afbreekstreepjes
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	beeldbewerking
+in a context that is not imported	in een context die niet is geïmporteerd
+interface design and prototyping	interfaceontwerp en prototypen
+items	items
+justify	uitvullen
+key sequences are not supported	toetsreeksen worden niet ondersteund
+layer	laag
+layers	lagen
+letters	letters
+line	regel
+line {n}	regel {n}
+lines	regels
+lowercase	kleine letters
+modifier {key} given twice	modifier {key} twee keer opgegeven
+more than one command fits	meer dan één opdracht past
+motion graphics and visual effects	bewegende beelden en visuele effecten
+no command has this name	geen opdracht heeft deze naam
+not separated	niet gescheiden
+numeric keypad key read as main key	numeriek toetsenblok-toets gelezen als hoofdtoets
+objects	objecten
+only a command of the other kind fits (tool or menu command)	alleen een opdracht van het andere type past (gereedschap of menuopdracht)
+page {n}	pagina {n}
+pages	pagina's
+photo library and raw development	fotobibliotheek en raw-ontwikkeling
+press keys	toetsen indrukken
+reading, organizing and protecting PDFs	PDF's lezen, ordenen en beveiligen
+reserved by the system	gereserveerd door het systeem
+selection	selectie
+sentences	zinnen
+stories	verhalen
+story	verhaal
+tab	tab
+taken by a later entry	ingenomen door een latere vermelding
+taken by {label}	ingenomen door {label}
+text	tekst
+the default printer	de standaardprinter
+the scope is unknown	het bereik is onbekend
+the scope name is not valid	de bereiknaam is niet geldig
+the set's shortcuts could not be added	de sneltoetsen van de set konden niet worden toegevoegd
+the shortcut has no key	de sneltoets heeft geen toets
+the shortcut is too long	de sneltoets is te lang
+the shortcuts could not be removed	de sneltoetsen konden niet worden verwijderd
+through	t/m
+top	boven
+unassigned	niet toegewezen
+unknown key {key}	onbekende toets {key}
+unknown modifier {key}	onbekende modifier {key}
+unsupported modifier {key}	niet-ondersteunde modifier {key}
+unused	ongebruikt
+up to	tot
+vector illustration	vectorillustratie
+video editing, color and sound	video bewerken, kleur en geluid
+warnings	waarschuwingen
+words	woorden
+x Height	x-hoogte
+{chord} (Default)	{chord} (standaard)
+{chord} (press again for a double press)	{chord} (opnieuw indrukken voor dubbele druk)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} is gereserveerd door het systeem
+{chord} was removed from {label}	{chord} is verwijderd uit {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	{contributors} bijdragers · {commits} commits
+{count} characters don't fit	{count} tekens passen niet
+{count} conflict(s): {names}	{count} conflict(en): {names}
+{count} glyphs — click to insert at the text cursor	{count} glyphs — klik om in te voegen op de tekstcursor
+{count} match(es)	{count} overeenkomst(en)
+{count} replacement(s) made	{count} vervanging(en) uitgevoerd
+{count} shortcuts are reserved by the system and were left out.	{count} sneltoetsen zijn gereserveerd door het systeem en zijn overgeslagen.
+{key}: listed more than once	{key}: meer dan één keer vermeld
+{key}: no command has this name	{key}: geen opdracht heeft deze naam
+{key}: part of the entry was dropped	{key}: een deel van de vermelding is weggelaten
+{key}: the scope in “{text}” is unknown	{key}: het bereik in “{text}” is onbekend
+{key}: {text} is reserved by the system	{key}: {text} is gereserveerd door het systeem
+{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” is geen sneltoets ({error})
+{label} (Changed)	{label} (gewijzigd)
+{label} (cycles)	{label} (cycli)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, beide werken)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} behoudt zijn sneltoetsen (overeengekomen op naam van een paneelmenu)
+{label}: press keys	{label}: toetsen indrukken
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (nu in gebruik door {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (dubbelklikken: kleurkiezer)
+{menu} Menu	Menu {menu}
+{name} → process	{name} → proces
+{name}: import cancelled while a dialog is open; choose the file again	{name}: import geannuleerd terwijl een dialoogvenster open was; kies het bestand opnieuw
+{name}: {count} step(s) done	{name}: {count} stap(pen) voltooid
+{n} command changed	{n} opdracht gewijzigd
+{n} command will change	{n} opdracht wordt gewijzigd
+{n} commands changed	{n} opdrachten gewijzigd
+{n} commands will change	{n} opdrachten worden gewijzigd
+{n} entries cut at a limit	{n} vermeldingen afgekapt bij een limiet
+{n} entries were ignored: too many commands	{n} vermeldingen zijn genegeerd: te veel opdrachten
+{n} entry cut at a limit	{n} vermelding afgekapt bij een limiet
+{n} entry was ignored: too many commands	{n} vermelding is genegeerd: te veel opdrachten
+{n} item could not be read	{n} item kon niet worden gelezen
+{n} item not matched	{n} item niet overeengekomen
+{n} item without a shortcut	{n} item zonder sneltoets
+{n} items could not be read	{n} items konden niet worden gelezen
+{n} items not matched	{n} items niet overeengekomen
+{n} items without a shortcut	{n} items zonder sneltoets
+{n} key read approximately	{n} toets benaderend gelezen
+{n} keys read approximately	{n} toetsen benaderend gelezen
+{n} saved shortcut could not be used	{n} opgeslagen sneltoets kon niet worden gebruikt
+{n} saved shortcuts could not be used	{n} opgeslagen sneltoetsen konden niet worden gebruikt
+{n} shortcut also works in another scope	{n} sneltoets werkt ook in een ander bereik
+{n} shortcut is assigned more than once	{n} sneltoets is meer dan één keer toegewezen
+{n} shortcuts also work in another scope	{n} sneltoetsen werken ook in een ander bereik
+{n} shortcuts are assigned more than once	{n} sneltoetsen zijn meer dan één keer toegewezen
+{pages} Pages in {spreads} Spreads	{pages} pagina's in {spreads} spreads
+{panel} Panel	Paneel {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Toevoegen
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	“{file}” bestaat al. Wilt u het vervangen?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}” is in deze lay-out bewerkt. Bijwerken vervangt die bewerkingen door de tekst uit het bestand.
+“{}” has changes that are not saved. Save them before closing?	“{}” heeft niet-opgeslagen wijzigingen. Opslaan voordat het wordt gesloten?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-klik wist overschrijvingen
+▲ Modified	▲ Gewijzigd
+⚠ Missing	⚠ Ontbreekt
+⚠ out of date	⚠ verouderd
+⚠ {chord} is used by {label}	⚠ {chord} wordt gebruikt door {label}
+Opening {name}…	{name} wordt geopend…

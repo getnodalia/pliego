@@ -1,0 +1,3041 @@
+# Pliego interface strings (bg): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Затваряне
+  New file \s	  Нов файл
+  OK \s	  OK
+  Open \s	  Отваряне
+  Open sample magazine \s	  Отваряне на примерно списание
+  Save \s	  Запазване
+  Update \s	  Актуализиране
+ (auto)	 (автоматично)
+% of all commits	% от всички подавания
+(Paragraph Font)	(Шрифт на абзаца)
+(Text Color)	(Цвят на текста)
+(Top Level)	(Най-горно ниво)
+(any)	(произволен)
+(cycles)	(цикли)
+(import)	(импорт)
+(modified)	(променен)
+(no effects)	(без ефекти)
+(unchanged)	(непроменен)
++ Add Version	+ Добавяне на версия
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 родителски знак
+1 Ruby Character	1 знак за ruby
+1 Ruby Character Aki	1 знак за ruby Аки
+1-2-1 (JIS) Rule	Правило 1-2-1 (JIS)
+1-2-1 Aki	1-2-1 Аки
+1/2 Parent Character	1/2 родителски знак
+1/2 Ruby Character	1/2 знак за ruby
+180°	180°
+90° CCW	90° обратно на часовниковата стрелка
+90° CW	90° по часовниковата стрелка
+A PNG or JPEG file; left empty, the first page is the cover.	PNG или JPEG файл; ако е празно, първата страница е корицата.
+A command can have at most {n} shortcuts	Една команда може да има най-много {n} клавишни комбинации
+A file per layout	Един файл за оформление
+A set with this name exists	Съществува набор с това име
+A, B, C, D...	А, Б, В, Г...
+About	Относно
+About Pliego	Относно Pliego
+Above/Right	Горе/Дясно
+Absolute Colorimetric	Абсолютен колориметричен
+Absolute Numbering (instead of Section Numbering)	Абсолютно номериране (вместо номериране по раздели)
+Absorb Ideographic Space at Line End	Поглъщане на идеографския интервал в края на реда
+Accept	Приемане
+Accept All	Приемане на всички
+Accept All Changes	Приемане на всички промени
+Accept Change	Приемане на промяна
+Across the Line:	През реда:
+Action	Действие
+Activate Document	Активиране на документ
+Activate Panel	Активиране на панела
+Actual Size	Действителен размер
+Add	Добавяне
+Add Anchor	Добавяне на котва
+Add Anchor Point	Добавяне на опорна точка
+Add Anchor Point Tool	Инструмент „Добавяне на опорна точка“
+Add CMYK Swatch	Добавяне на CMYK образец
+Add Document	Добавяне на документ
+Add Document…	Добавяне на документ…
+Add Hyphenation Exception	Добавяне на изключение за пренасяне
+Add Item	Добавяне на елемент
+Add Page to Spread	Добавяне на страница към разгъвката
+Add Selection	Добавяне на избраното
+Add Selection to Article	Добавяне на избраното към статия
+Add Tab	Добавяне на табулация
+Add Unnamed Colors	Добавяне на неименувани цветове
+Add a shortcut to {label}	Добавяне на клавишна комбинация за {label}
+Add an object effect to the selected target	Добавяне на ефект към обекта за избраната цел
+Add and remove pages as the primary text frame's story grows and shrinks	Добавя и премахва страници, когато историята на основния текстов фрейм расте или се свива
+Add at least one version.	Добавете поне една версия.
+Add the selection	Добавяне на избраното
+Add to Dictionary	Добавяне в речника
+Add to Flex Layout	Добавяне към гъвкаво оформление
+Add to Previous Spread	Добавяне към предишната разгъвка
+Add to Swatches	Добавяне към образци
+Add to the name	Добавяне към името
+Added	Добавен
+Added Text (highlighted)	Добавен текст (осветен)
+Added swatch	Добавен образец
+Address:	Адрес:
+Adjust Layout	Нагласяне на оформлението
+Adjust Layout (objects follow the new page size)	Нагласяне на оформлението (обектите следват новия размер на страницата)
+Adjust Rotation	Нагласяне на завъртането
+Adjust Tsume	Нагласяне на цуме
+Adjust layout	Нагласяне на оформлението
+Adjust page elements to document changes	Нагласяне на елементите на страницата според промените в документа
+Adjustment When Ruby Is Longer Than Parent	Нагласяне, когато ruby е по-дълъг от родителския текст
+Advance seconds	Секунди за преминаване
+Advanced	Разширени
+Advanced Character Formats	Разширени формати на знаци
+Advanced Type	Разширена типография
+Affix in	Прикрепяне в
+After	След
+After First:	След първите:
+After Page	След страницата
+Agates	Агати
+Align	Подравняване
+Align Center	Центриране
+Align From:	Подравняване от:
+Align Left	Подравняване вляво
+Align Left Edge	Подравняване по левия ръб
+Align On:	Подравняване спрямо:
+Align Only First Line to Grid	Подравняване само на първия ред към мрежата
+Align Right	Подравняване вдясно
+Align Stroke:	Подравняване на щрих:
+Align To	Подравняване към
+Align away from spine	Подравняване от гърба
+Align bottom edges	Подравняване на долните ръбове
+Align center	Центрирано подравняване
+Align horizontal centers	Центриране хоризонтално
+Align left	Подравняване ляво
+Align left edges	Подравняване по левите краища
+Align right	Подравняване дясно
+Align right edges	Подравняване по десните краища
+Align to Baseline Grid	Подравняване към базовата мрежа
+Align to Grid:	Подравняване към мрежата:
+Align to Key Object	Подравняване спрямо ключов обект
+Align to Margins	Подравняване към полетата
+Align to Object Centers	Привързване към центровете на обектите
+Align to Object Edges	Привързване към краищата на обектите
+Align to Page	Подравняване спрямо страницата
+Align to Selection	Подравняване спрямо селекцията
+Align to Spread	Подравняване към разгъвката
+Align to baseline grid	Подравняване към базовата мрежа
+Align top edges	Подравняване на горните ръбове
+Align towards spine	Подравняване към гърба
+Align vertical centers	Подравняване на вертикалните центрове
+Align:	Подравняване:
+Alignment	Подравняване
+Alignment:	Подравняване:
+All	Всички
+All Caps	Всички главни
+All Classes	Всички класове
+All Commands	Всички команди
+All Documents	Всички документи
+All Inks	Всички мастила
+All Lines in Paragraph	Всички редове в абзаца
+All Spots to Process	Всички плашки към процес
+All layouts in one PDF	Всички оформления в един PDF
+All pages	Всички страници
+All records	Всички записи
+Allow	Разрешаване
+Allow Selected Spread to Shuffle	Разрешаване на разместване на избраната разгъвка
+Allow Spread to Shuffle	Разрешаване на разместване на разгъвката
+Along the Line:	По реда:
+Alpha Channel	Алфа канал
+Also used by {label}	Използва се и от {label}
+Alt	Alt
+Alt-click clears overrides	Alt-щракване изчиства промените
+Alternate Layout Options…	Опции за алтернативно оформление…
+Alternate layout	Алтернативно оформление
+Alternating Row Fills	Редуващи се запълвания на редове
+Anchor	Котва
+Anchor Point(s)	Котвена точка(и)
+Anchored Object	Котвен обект
+Anchored Object Options	Опции за свързания обект
+Anchored Object Options…	Опции за котвения обект…
+Anchored Objects	Котвени обекти
+Angle	Ъгъл
+Angle:	Ъгъл:
+Any Previous Level	Всяко предишно ниво
+Anywhere	Навсякъде
+Appearance	Външен вид
+Appearance of Black	Външен вид на черното
+Application	Приложение
+Applies to fill	Важи за запълване
+Applies to text	Важи за текст
+Apply	Прилагане
+Apply "{name}", Clear Overrides	Прилагане на „{name}“, изчистване на промените
+Apply Attributes (Eyedropper	Прилагане на атрибути (пипетка
+Apply Attributes (Eyedropper)	Прилагане на атрибути (пипетка)
+Apply Bullets	Прилагане на маркери
+Apply Cell Style	Прилагане на стил на клетка
+Apply Character Style	Прилагане на стил на знаци
+Apply Color	Прилагане на цвят
+Apply Color (,)	Прилагане на цвят (,)
+Apply Condition	Прилагане на условие
+Apply Gradient	Прилагане на преливане
+Apply Gradient (.)	Прилагане на преливане (.)
+Apply None	Без приложение
+Apply None (/)	Прилагане без цвят (/)
+Apply Normal	Прилагане на нормален
+Apply Numbering & Section Options	Прилагане на номериране и опции за раздели
+Apply Numbers	Прилагане на номера
+Apply Object Style	Прилагане на стил на обект
+Apply Paragraph Style	Прилагане на стил на абзац
+Apply Parent	Прилагане на родител
+Apply Parent to Pages	Прилагане на родител към страниците
+Apply Parent to Pages…	Прилагане на родителя към страниците…
+Apply Style to Selection	Прилагане на стил към избраното
+Apply Style:	Прилагане на стил:
+Apply Subscript	Прилагане на долен индекс
+Apply Superscript	Прилагане на горен индекс
+Apply Table Style	Прилагане на стил на таблица
+Apply Text Attributes (Eyedropper)	Прилагане на текстови атрибути (пипетка)
+Apply To:	Прилагане към:
+Apply the changes; objects follow the new page size and margins	Прилагане на промените; обектите следват новия размер на страницата и полетата
+Apply to All Spreads	Прилагане към всички разгъвки
+Apply to Stroke	Прилагане към щриха
+Apply to:	Прилагане към:
+Approximated	Приблизително
+Arabic	Арабски
+Arrange	Подреждане
+Arrangement	Подреждане
+Art	Произведение
+Article Options	Опции за статия
+Articles	Статии
+Artifact	Артефакт
+Ascent	Възходяща линия
+Asset	Ресурс
+Assets	Ресурси
+Assign	Назначаване
+Assign to Selected	Назначаване на избраното
+Assign {chord} to {label}	Назначаване на {chord} към {label}
+At End of Document	В края на документа
+At Least	Поне
+At Start of Document	В началото на документа
+At Start/End of Paragraph	В началото/края на абзаца
+At end	В края
+At least 1 s	Най-малко 1 s
+At least 2 s	Най-малко 2 s
+At least 3 s	Най-малко 3 s
+At least 5 s	Най-малко 5 s
+Attributes	Атрибути
+Attrs	Атрибути
+Author	Автор
+Auto	Автоматично
+Auto Align at Line Start/End	Автоматично подравняване в началото/края на реда
+Auto Rename	Автоматично преименуване
+Auto Size	Автоматичен размер
+Auto Tate-Chu-Yoko	Автоматичен Tate-Chu-Yoko
+Auto Tate-chu-yoko Settings	Настройки на автоматичния Tate-chu-yoko
+Auto fit	Автоматично побиране
+Auto size	Автоматичен размер
+Auto size reference	Референция за автоматичен размер
+Auto-Collapse Iconic Panels	Автоматично свиване на иконизираните панели
+Auto-Fit	Автоматично побиране
+Auto-Size	Автоматичен размер
+Auto-Sizing	Автоматичен размер
+Autocorrect	Автокорекция
+Automatic Chapter Numbering	Автоматично номериране на глави
+Automatic Page Numbering	Автоматично номериране на страници
+Axis	Ос
+Back	Назад
+Balance Columns	Балансиране на колоните
+Balance Ragged Lines	Балансиране на неравните редове
+Bands	Ленти
+Bar	Лента
+Barbed	С кукички
+Base Color:	Основен цвят:
+Based On	Базиран на
+Based On:	Базиран на:
+Based on Paragraph Style Export Tags	Базирано на етикетите за експорт на стила на абзаца
+Based on Parent:	Базиран на родител:
+Based on:	Базиран на:
+Baseline	Базова линия
+Baseline Grid	Базова мрежа
+Baseline Options	Опции за базовата линия
+Baseline Shift	Отстъп на базовата линия
+Baseline Shift:	Изместване на базовата линия:
+Basic Blending	Основно смесване
+Basic Character Formats	Основни формати на знаци
+Basic Feather	Основно затъмняване на ръба
+Before	Преди
+Before Last:	Преди последните:
+Before Page	Преди страницата
+Below/Left	Долу/Ляво
+Better Spacing	По-добро разстояние
+Between Entry and Number:	Между записа и номера:
+Between syllables (not only at spaces)	Между сричките (не само при интервали)
+Bevel	Скосяване
+Bevel and Emboss	Вътрешно и външно скосяване
+Beveled Rectangle	Правоъгълник със скосени ръбове
+Binary assets added	Добавени двоични ресурси
+Binary assets removed	Премахнати двоични ресурси
+Bind to frame	Свързване с фрейма
+Binding	Подвързване
+Binding:	Подвързване:
+Black	Черно
+Black Circle	Черен кръг
+Black Triangle	Черен триъгълник
+Blank Document Presets	Предварителни настройки на празен документ
+Bleed	Излизане извън формата
+Bleed Marks	Маркировки за изрязване
+Bleed and Slug	Излизане извън формата и маркировка
+Bleed, no marks	Излизане извън формата, без маркировки
+Bleed:	Изтичане:
+Blending	Смесване
+Blinds	Жалузи
+Blue	Синьо
+Body Rows	Редове на тялото
+Bold	Получер
+Book	Книга
+Book Name:	Име на книгата:
+Bookmarks	Отметки
+Bookmarks panel	Панел с отметки
+Border	Рамка
+Both	И двете
+Both Sides	От двете страни
+Both pages of the parent spread	Двете страници на родителската разгъвка
+Both pages of the spread	Двете страници на разгъвката
+Bottom	Долу
+Bottom Edge:	Долен ръб:
+Bottom Inset	Долен вътрешен отстъп
+Bottom Left Corner	Долен ляв ъгъл
+Bottom Left:	Долу ляво:
+Bottom Right Corner	Долен десен ъгъл
+Bottom Right:	Долу дясно:
+Bottom:	Долу:
+Bounding Box (All Layers)	Ограничаваща кутия (всички слоеве)
+Bounding Box (Visible Layers Only)	Ограничаваща кутия (само видимите слоеве)
+Box	Кутия
+Break Link to Style	Прекъсване на връзката със стила
+Break Thread	Прекъсване на нишката
+Bring Forward	Преместване напред
+Bring to Front	Преместване най-отпред
+Brown	Кафяв
+Built-in sets cannot be changed	Вградените набори не могат да се променят
+Bullet Character	Знак за точка
+Bullet Character:	Знак за булет:
+Bulleted & Numbered Lists	Списъци с точки и номерация
+Bulleted List	Списък с точки
+Bulleted and Numbered Lists	Списъци с точки и номерация
+Bullets	Маркери
+Bullets and Numbering	Булети и номериране
+Bullets and Numbering…	Булети и номериране…
+Bullseye	Мишена
+Bundled	Вграден
+Bunri-Kinshi	Бунри-кинши
+Business Card	Визитка
+Butt	Крайно
+Buttons	Бутони
+Buttons act in interactive PDF export.	Бутоните действат при интерактивния PDF експорт.
+Buttons and Forms	Бутони и формуляри
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Файлът не може да се отвори
+Can't Place the File	Файлът не може да се постави
+Cancel	Отказ
+Cancel Import	Отказване на импорта
+Cancel Preview	Отказване на прегледа
+Cancel the new shortcut	Отказване на новата клавишна комбинация
+Cancelled: the document the dialog was for has closed	Отказано: документът, за който е диалогът, е затворен
+Cannot be edited	Не може да се редактира
+Cap Height	Височина на главни букви
+Cap:	Край:
+Caps Lock	Caps Lock
+Captions	Надписи
+Capture	Заснемане
+Case	Регистър
+Case sensitive	Съобразяване с главните и малките букви
+Case:	Регистър:
+Cell Fill	Запълване на клетката
+Cell Number:	Номер на клетката:
+Cell Options	Опции за клетка
+Cell Stroke	Щрих на клетката
+Cell Style	Стил на клетка
+Cell Style Options…	Опции за стила на клетка…
+Cell Text	Текст на клетка
+Cell Type	Тип на клетката
+Cell edges	Ръбове на клетката
+Center	Център
+Center Content	Центриране на съдържанието
+Center in frame	Центриране във фрейма
+Centered	Центрирано
+Centered tab	Центрирана табулация
+Centimeters	Сантиметри
+Change	Промяна
+Change All	Промяна на всички
+Change All (Object	Промяна на всички (обект
+Change All (Object)	Промяна на всички (обект)
+Change Case	Промяна на регистъра
+Change Format Settings	Настройки на формат за промяна
+Change Format:	Формат за промяна:
+Change Panel Layout	Промяна на оформлението на панела
+Change Tab	Промяна на табулация
+Change To	Промяна на
+Change fill to:	Промяна на запълването на:
+Change to:	Промяна на:
+Change/Find	Промяна/Търсене
+Changed	Променен
+Changes	Промени
+Character	Знак
+Character Color	Цвят на знаците
+Character Formatting	Форматиране на знаци
+Character Formatting Controls	Контроли за форматиране на знаци
+Character Settings	Настройки на знаците
+Character Style	Стил на знак
+Character Style Options	Опции за стил на знак
+Character Style Options…	Опции за стил на знаци…
+Character Style:	Стил на знаците:
+Character Styles	Стилове на знаци
+Character Styles panel	Панел със стилове на знаци
+Character:	Знак:
+Characters	Знаци
+Characters After Break:	Знаци след прекъсването:
+Characters Before Break:	Знаци преди прекъсването:
+Characters:	Знаци:
+Check Box	Квадратче за отметка
+Check Spelling	Проверка на правописа
+Check Spelling…	Проверка на правописа…
+Check for Updates…	Проверка за актуализации…
+Checked by default	Отметнато по подразбиране
+Chinese	Китайски
+Chinese: Simplified	Китайски: опростен
+Chinese: Traditional	Китайски: традиционен
+Choices	Избори
+Choke:	Изтъняване:
+Choose Image…	Избиране на изображение…
+Choose a command…	Изберете команда…
+Choose a link.	Изберете връзка.
+Choose at least one layout.	Изберете поне едно оформление.
+Choose…	Избор…
+Ciceros	Цицеро
+Circle	Кръг
+Circle - Solid	Кръг – плътен
+Class:	Клас:
+Clear	Изчистване
+Clear All	Изчистване на всичко
+Clear All Tabs	Изчистване на всички табулации
+Clear Conveyor	Изчистване на транспортьора
+Clear Frame Fitting Options	Изчистване на опциите за побиране във фрейм
+Clear Object Style Overrides	Изчистване на промените в стила на обекта
+Clear Recent Files	Изчистване на скорошните файлове
+Clear Rotation	Изчистване на завъртането
+Clear Transformations	Изчистване на трансформациите
+Clear overrides	Изчистване на промените
+Clear specified attributes	Изчистване на посочените атрибути
+Click a key to see its shortcuts	Щракнете върху клавиш, за да видите клавишните му комбинации
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Щракнете върху линия, за да я включите или изключите. Двойно щракване избира всички външни или всички вътрешни линии; тройно щракване избира или изчиства всички.
+Click to pin the object relative to the page edge.	Щракнете, за да закрепите обекта спрямо ръба на страницата.
+Clip to Frame	Изрязване по фрейма
+Clipping Path	Път за изрязване
+Clipping Path Options…	Опции за път за изрязване…
+Clipping Path…	Път за изрязване…
+Close	Затваряне
+Close Book	Затваряне на книга
+Close Library	Затваряне на библиотеката
+Close Other Panels in Group	Затваряне на другите панели в групата
+Close Panel	Затваряне на панела
+Close Path	Затваряне на пътя
+Close Tab Group	Затваряне на групата раздели
+Close Window	Затваряне на прозореца
+Close panel window	Затваряне на прозореца на панела
+Closed Path	Затворен път
+Col ←	Кол. ←
+Col →	Кол. →
+Collapse to Icons	Свиване до икони
+Collect	Събиране
+Collect objects with the Content Collector (B); place them with the Content Placer.	Събиране на обекти с Колектора на съдържание (B); поставете ги с Поставителя на съдържание.
+Color	Цвят
+Color Blindness – Deuteranopia	Далтонизъм – дейтеранопия
+Color Blindness – Protanopia	Далтонизъм – протанопия
+Color Group Options	Опции за цветова група
+Color Group Options…	Опции за цветова група…
+Color Mode	Цветен режим
+Color Mode:	Цветен режим:
+Color Picker	Палитра с цвят
+Color Settings	Цветови настройки
+Color Settings…	Цветови настройки…
+Color Theme	Цветова тема
+Color Theme Tool	Инструмент Цветова тема
+Color Theme:	Цветова тема:
+Color Theme…	Цветова тема…
+Color Type	Тип на цвета
+Color Type:	Цветен тип:
+Color font	Цветен шрифт
+Color spectrum	Цветен спектър
+Color:	Цвят:
+Colors and Inks	Цветове и мастила
+Colors and Inks: {process} process, {spot} spot	Цветове и мастила: {process} процесни, {spot} спотови
+Colour	Цвят
+Colour Picker	Палитра с цвят
+Column	Колона
+Column Break	Прекъсване на колона
+Column Gutter	Междуколонно разстояние
+Column Rules	Линии на колоните
+Column Separator	Разделител на колони
+Column Width	Ширина на колоната
+Column gutter	Междуколонно разстояние
+Column spacing	Разстояние между колоните
+Column width	Ширина на колоната
+Columns	Колони
+Columns first	Първо колоните
+Columns kind	Вид на колоните
+Columns:	Колони:
+Comb	Гребен
+Combo Box	Комбинирано поле
+Comma	Запетая
+Command	Команда
+Command for {item}	Команда за {item}
+Commands	Команди
+Commercial Printing	Търговски печат
+Commit Preview	Подаване на прегледа
+Commits	Подавания
+Community	Общност
+Community & Project Links	Връзки към общността и проекта
+Company	Фирма
+Company:	Фирма:
+Composer	Компоновчик
+Composer:	Съставител:
+Composition	Композиция
+Compress Images	Компресиране на изображенията
+Compress images	Компресиране на изображенията
+Compression	Компресия
+Condition Options…	Опции за условие…
+Conditional Text	Условен текст
+Conditions	Условия
+Conflicts	Конфликти
+Constrain proportions	Запазване на пропорциите
+Constrain proportions for width and height	Ограничаване на пропорциите за ширина и височина
+Contact:	Контакт:
+Container	Контейнер
+Content	Съдържание
+Content Collector Tool	Инструмент Колектор на съдържание
+Content Fitting	Побиране на съдържанието
+Content Placer Tool	Инструмент Поставител на съдържание
+Content:	Съдържание:
+Context:	Контекст:
+Contextual Alternates	Контекстни алтернативи
+Contextual Task Bar	Контекстна лента със задачи
+Continue	Продължаване
+Continue Numbering	Продължаване на номерацията
+Continue across stories	Продължаване през историите
+Continue from Previous Number	Продължаване от предишния номер
+Contributors	Сътрудници
+Control	Контрол
+Controlled by Parent	Управлява се от родителя
+Convert Bullets and Numbering to Text	Преобразуване на маркирани и номерирани списъци в текст
+Convert Cell Type	Преобразуване на типа клетка
+Convert Cell to Graphic Cell	Преобразуване на клетка в графична клетка
+Convert Cell to Graphic Cell…	Преобразуване на клетка в графична клетка…
+Convert Cell to Text Cell	Преобразуване на клетка в текстова клетка
+Convert Color	Конвертиране на цвят
+Convert Direction Point	Преобразуване на точка на посока
+Convert Direction Point Tool	Инструмент Преобразуване на точка на посока
+Convert Note to Text	Преобразуване на бележка в текст
+Convert Point	Преобразуване на точка
+Convert Point:	Преобразуване на точка:
+Convert Points	Преобразуване на точки
+Convert Rows	Преобразуване на редове
+Convert Selection to Multi-State Object	Преобразуване на избраното в обект с няколко състояния
+Convert Shape	Преобразуване на форма
+Convert Shape:	Преобразуване на форма:
+Convert Table to Text	Преобразуване на таблица в текст
+Convert Table to Text…	Преобразуване на таблица в текст…
+Convert Text to Table	Преобразуване на текст в таблица
+Convert Text to Table…	Преобразуване на текст в таблица…
+Convert Variable to Text	Преобразуване на променлива в текст
+Convert to Button	Преобразуване в бутон
+Convert to Flex Layout	Преобразуване в гъвкаво оформление
+Convert to Form Field	Преобразуване в поле на формуляр
+Convert to Liquid Guide	Преобразуване в течно направляващо
+Convert to Note	Преобразуване в бележка
+Convert to Object	Преобразуване в обект
+Convert to Text	Преобразуване в текст
+Conveyor	Транспортьор
+Copies	Копия
+Copies:	Копия:
+Copy	Копиране
+Copy Link(s	Копиране на връзките
+Copy Link(s) To…	Копиране на връзките към…
+Copy Report	Копиране на отчет
+Copyright Symbol	Символ за авторско право
+Corner	Ъгъл
+Corner Options	Опции за ъгли
+Corner Options…	Опции за ъгли…
+Corner Shape	Форма на ъгъла
+Corner Size	Размер на ъгъла
+Corner Size and Shape	Размер и форма на ъгъла
+Corner Size and Shape:	Размер и форма на ъгъла:
+Corners	Ъгли
+Corners:	Ъгли:
+Couldn't write recovery data: {error}	Данните за възстановяване не може да се запишат: {error}
+Count	Брой
+Count:	Брой:
+Cover	Покриване
+Cover Image:	Изображение на корицата:
+Cover image	Изображение на корицата
+Create	Създаване
+Create Alternate Layout	Създаване на алтернативно оформление
+Create Alternate Layout…	Създаване на алтернативно оформление…
+Create Flex Layout	Създаване на гъвкаво оформление
+Create Frame	Създаване на фрейм
+Create Guides	Създаване на водачи
+Create Guides…	Създаване на водачи…
+Create Line	Създаване на линия
+Create Links When Placing Text Files	Създаване на връзки при поставяне на текстови файлове
+Create Merged Document…	Създаване на сляп документ…
+Create New Layer	Създаване на нов слой
+Create New Style from Selection	Създаване на нов стил от избраното
+Create Outlines	Създаване на контур
+Create PDF Bookmarks	Създаване на отметки в PDF
+Create Path	Създаване на път
+Create Printing Instructions	Създаване на инструкции за печат
+Create Table	Създаване на таблица
+Create Table…	Създаване на таблица…
+Create as a grid	Създаване като мрежа
+Create new page	Създаване на нова страница
+Create new style	Създаване на нов стил
+Crop	Изрязване
+Crop Amount	Размер на изрязването
+Crop Marks	Знаци за изрязване
+Crop to:	Изрязване до:
+Cross-Reference Format	Формат на кръстосана препратка
+Cross-Reference Formats	Формати за кръстосани препратки
+Cross-References	Кръстосани препратки
+Ctrl	Ctrl
+Current Page Number	Номер на текущата страница
+Current shortcuts	Текущи клавишни комбинации
+Current shortcuts:	Текущи клавишни комбинации:
+Currently Rendered With	В момента изобразено с
+Currently assigned to:	В момента назначено към:
+Cursor Key:	Клавиш за курсора:
+Curved	Извит
+Custom	Потребителски
+Custom Page Size…	Размер на страницата по избор…
+Custom Tracking/Kerning	Персонално проследяване/кернинг
+Cut	Изрязване
+Cyan	Циан
+Czech	Чешки
+Danish	Датски
+Dark	Тъмен
+Dark Green	Тъмнозелен
+Dashed	Пунктирана
+Data Fields	Полета на данните
+Data Merge	Сливане на данни
+Data Merge Fields	Полета за обединяване на данни
+Data Merge Options	Опции за сливане на данни
+Decorative	Декоративни
+Decrease Point Size	Намаляване на размера на шрифта
+Default	По подразбиране
+Default Figure Style	Стандартен стил на цифрите
+Default Fill and Stroke	Запълване и щрих по подразбиране
+Default Fill and Stroke (D)	Запълване и щрих по подразбиране (D)
+Default Rules	Стандартни правила
+Default View:	Изглед по подразбиране:
+Default: {chord}	По подразбиране: {chord}
+Define Cross-Reference Format	Дефиниране на формат за кръстосана препратка
+Define Cross-Reference Format…	Дефиниране на формат за кръстосана препратка…
+Define Lists	Дефиниране на списъци
+Define Lists…	Дефиниране на списъци…
+Define Text Variable	Дефиниране на текстова променлива
+Define Text Variable…	Дефиниране на текстова променлива…
+Definition	Дефиниция
+Delete	Изтриване
+Delete All Guides on Spread	Изтриване на всички водачи в разгъвката
+Delete Alternate Layout	Изтриване на алтернативно оформление
+Delete Anchor Point	Изтриване на опорна точка
+Delete Anchor Point Tool	Инструмент „Изтриване на опорна точка“
+Delete Article	Изтриване на статия
+Delete Bookmark	Изтриване на отметка
+Delete Character Style	Изтриване на стил за знаци
+Delete Character Style…	Изтриване на стила на знаците…
+Delete Column	Изтриване на колона
+Delete Condition	Изтриване на условие
+Delete DTD	Изтриване на DTD
+Delete Document Preset	Изтриване на предварителна настройка на документа
+Delete Endnote	Изтриване на бележка в края
+Delete Export Preset	Изтриване на набор за експортиране
+Delete Footnote	Изтриване на бележка под линия
+Delete Guide	Изтриване на водач
+Delete Hyperlink	Изтриване на хипервръзка
+Delete Item	Изтриване на елемент
+Delete Layer	Изтриване на слой
+Delete List	Изтриване на списък
+Delete Note	Изтриване на бележка
+Delete Page	Изтриване на страница
+Delete Pages	Изтриване на страници
+Delete Paragraph Style	Изтриване на стил за абзаци
+Delete Paragraph Style…	Изтриване на стила на абзаца…
+Delete Parent	Изтриване на родител
+Delete Point(s)	Изтриване на точка(и)
+Delete Points	Изтриване на точките
+Delete Preset	Изтриване на предварителна настройка
+Delete Row	Изтриване на ред
+Delete Spread	Изтриване на разгъвката
+Delete Stroke Style	Изтриване на стил на щрих
+Delete Surrounding Text	Изтриване на заобикалящия текст
+Delete Swatch	Изтриване на образец
+Delete Tab	Изтриване на табулация
+Delete Table	Изтриване на таблица
+Delete Tag	Изтриване на етикет
+Delete Text	Изтриване на текст
+Delete Text Variable	Изтриване на текстова променлива
+Delete Type from Path	Изтриване на текст от път
+Delete Unused Layers	Изтриване на неизползваните слоеве
+Delete Workspace	Изтриване на работно пространство
+Delete Workspace…	Изтриване на работното пространство…
+Delete selected pages	Изтриване на избраните страници
+Delete the character style "{name}"?	Да се изтрие ли стилът на знаците „{name}“?
+Delete the paragraph style "{name}"?	Да се изтрие ли стилът на абзаца „{name}“?
+Delete the set “{set}”?	Да се изтрие ли наборът „{set}“?
+Deleted	Изтрито
+Depth:	Дълбочина:
+Descent	Низходяща част
+Deselect All	Отмяна на всички избрани
+Deselect Guides	Отмяна на избора на водачите
+Desired	Желано
+Desktop Printing	Настолен печат
+Detach All Objects from Parent	Отделяне на всички обекти от родителя
+Detail pane size	Размер на панела с подробности
+Detect Edges	Откриване на ръбове
+Dialog	Диалогов прозорец
+Dictionary	Речник
+Differs from this document	Различава се от този документ
+Diffused	Разсеяно
+Digital Publishing	Цифрово издаване
+Digits	Цифри
+Digits:	Цифри:
+Dimensions Include Stroke Weight	Размерите включват дебелината на щриха
+Dir	Дир
+Direct Selection Tool	Инструмент „Директен избор“
+Direction	Посока
+Directional Feather	Посочна растежа
+Discretionary Hyphen	Избираемо сричкопренасяне
+Discretionary Ligatures	Избираеми лигатури
+Dismiss	Затвори
+Display All Blacks Accurately	Показване на цялото черно точно
+Display All Blacks as Rich Black	Показване на цялото черно като наситено черно
+Display Border if Paragraph Splits Across Frames/Columns	Показване на рамка, ако абзацът се разделя между фреймове/колони
+Display Performance	Производителност на показа
+Display name	Показвано име
+Dissolve	Разтваряне
+Distance	Разстояние
+Distance from Parent:	Разстояние от родителя:
+Distance:	Разстояние:
+Distribute	Разпределение
+Distribute Columns Evenly	Разпределяне на колоните поравно
+Distribute Rows Evenly	Разпределяне на редовете поравно
+Distribute ↔	Разпределяне ↔
+Distribute ↕	Разпределяне ↕
+Do Not Align to Baseline Grid	Без подравняване към базовата мрежа
+Do not Print or Export	Да не се печата и експортира
+Dock Panel	Закотвен панел
+Dock panel	Закачен панел
+Document	Документ
+Document CMYK	CMYK на документа
+Document Chapter Numbering	Номериране на глави в документа
+Document Endnote Options	Опции за бележки в края на документа
+Document Endnote Options…	Опции за бележки в края на документа…
+Document Footnote Options	Опции за бележки под линия на документа
+Document Footnote Options...	Опции за бележки под линия на документа...
+Document Footnote Options…	Опции за бележки под линия на документа…
+Document Grid	Мрежа на документа
+Document Name	Име на документа
+Document Preferences	Предпочитания за документа
+Document Presets	Предварителни настройки за документа
+Document RGB	RGB на документа
+Document Recovery Data	Данни за възстановяване на документа
+Document Setup	Настройка на документ
+Document Setup…	Настройка на документ…
+Document…	Документ…
+Don't Save	Не записвай
+Don't show again	Да не се показва отново
+Done	Готово
+Dotted	Точкирана
+Double Circle	Двоен кръг
+Double Column	Две колони
+Double Left Quotation Marks	Двойни лява кавичка
+Double Right Quotation Marks	Двойни дясна кавичка
+Drag Rows or Columns	Плъзнете редове или колони
+Draw Missing Glyphs from Fallback Fonts	Рисуване на липсващите глифове от резервните шрифтове
+Drop Cap Number of Lines	Брой редове на инициала
+Drop Cap One or More Characters	Инициал от един или повече знака
+Drop Caps	Инициали
+Drop Caps and Nested Styles	Начални букви и вложени стилове
+Drop Caps and Nested Styles…	Инициали и вложени стилове…
+Drop Chars	Инициални знаци
+Drop Lines	Инициални редове
+Drop Shadow	Падаща сянка
+Drop a Pliego, IDML or PDF file anywhere to open it.	Пуснете файл Pliego, IDML или PDF навсякъде, за да го отворите.
+Dry run	Пробно изпълнение
+Duplicate	Дублиране
+Duplicate Alternate Layout	Дублиране на алтернативно оформление
+Duplicate Parent Spread	Дублиране на родителската разгъвка
+Duplicate Spread	Дублиране на разгъвка
+Duplicate Spread at End of Document	Дублиране на разгъвката в края на документа
+Duplicate version	Дублирана версия
+Dutch: 2005 Reform	Нидерландски: реформа 2005
+Dynamic Spelling	Динамична проверка на правописа
+EPUB Export Options	Опции за експорт в EPUB
+EPUB Split Document	Разделяне на документа за EPUB
+EPUB and HTML	EPUB и HTML
+Edge	Роб
+Edit	Редактиране
+Edit "{name}"…	Редактиране на „{name}“…
+Edit Endnote	Редактиране на бележка в края
+Edit Note	Редактиране на бележка
+Edit Page	Редактиране на страница
+Edit Parents	Редактиране на родителите
+Edit Story	Редактиране на историята
+Edit in Story Editor	Редактиране в редактора на истории
+Edit page size	Редактиране на размера на страницата
+Edit the gradient's stops in the Gradient panel.	Редактирайте спирките на преливането в панела „Преливане“.
+Edit/Interface Language	Редактиране/Език на интерфейса
+Edit/Spelling	Редактиране/Проверка на правописа
+Edit/Transparency Blend Space	Редактиране/Пространство за смесване на прозрачността
+Edit/Transparency Flattener Presets	Редактиране/Предварителни настройки на изравнителя за прозрачност
+Editorial	Редакция
+Effects	Ефекти
+Effects: Drop Shadow	Ефекти: сянка
+Effects…	Ефекти…
+Ellipse	Елипса
+Ellipse Frame Tool	Инструмент Елиптичен фрейм
+Ellipse Tool	Инструмент Елипса
+Ellipsis	Многоточие
+Em Box Bottom	Долен край на em квадрата
+Em Box Bottom/Left	Долно/ляво на квадратната касетка (Em Box)
+Em Box Center	Център на квадратната касетка (Em Box)
+Em Box Center (Down)	Център на em квадрата (надолу)
+Em Box Height	Височина на em квадрата
+Em Box Top	Горен край на em квадрата
+Em Box Top/Right	Горно/дясно на квадратната касетка (Em Box)
+Em Dash	Дълго тире
+Em Space	Em интервал
+Email	Имейл
+Email Address:	Адрес за имейл:
+Email:	Имейл:
+Embed	Вграждане
+Embed Link	Вграждане на връзка
+Embed fonts	Вграждане на шрифтовете
+Embedded	Вградено
+Embedded images: {embedded}	Вградени изображения: {embedded}
+En Dash	Средно тире
+En Space	En интервал
+Enable Autocorrect	Включване на автокорекцията
+Enable Dynamic Spelling (underline misspelled words)	Включване на динамичната проверка на правописа (подчертаване на грешните думи)
+End	Край
+End Opacity:	Крайна непрозрачност:
+End:	Край:
+Endnotes	Бележки в края
+English: Canadian	Английски: канадски
+English: UK	Английски: Великобритания
+English: USA	Английски: САЩ
+Entire Pasteboard	Цялата работна площ
+Entire Publication	Цялото издание
+Entry Style:	Стил на записа:
+Equal Aki	Равен Аки
+Equal fixed heights for the selected rows; cell text may become overset.	Равни фиксирани височини за избраните редове; текстът в клетките може да се препълни.
+Erase	Изтриване
+Erase Tool	Инструмент Гума
+Esperanto	есперанто
+Essentials	Основни
+Essentials Classic	Основни класически
+Even Page Break	Прекъсване на четната страница
+Exactly	Точно
+Exclude Overlap	Изключване на припокриването
+Expand	Разширяване
+Expand Panels	Разгъване на панелите
+Export	Експортиране
+Export Book to PDF…	Експортиране на книга в PDF…
+Export EPUB	Експортиране в EPUB
+Export EPUB (Fixed Layout	Експортиране в EPUB (фиксирано оформление
+Export EPUB (Fixed Layout)	Експортиране в EPUB (фиксирано оформление)
+Export EPUB (Fixed Layout)…	Експортиране в EPUB (фиксирано оформление)…
+Export EPUB (Reflowable	Експортиране в EPUB (с пренасяне
+Export EPUB (Reflowable)	Експортиране в EPUB (с пренасяне)
+Export EPUB (Reflowable)…	Експортиране в EPUB (с пренасяне)…
+Export EPUB…	Експортиране в EPUB…
+Export HTML	Експортиране в HTML
+Export HTML…	Експортиране в HTML…
+Export IDML	Експортиране в IDML
+Export IDML…	Експортиране в IDML…
+Export Layouts and Versions	Експортиране на оформления и версии
+Export Layouts and Versions…	Експортиране на оформления и версии…
+Export Layout…	Експортиране на оформление…
+Export PDF	Експортиране в PDF
+Export PDF (Interactive)	Експортиране в PDF (интерактивен)
+Export PDF (Interactive)…	Експортиране в PDF (интерактивен)…
+Export PDF…	Експортиране в PDF…
+Export Page as PNG	Експортиране на страницата като PNG
+Export Page as PNG…	Експортиране на страницата като PNG…
+Export PowerPoint…	Експортиране в PowerPoint…
+Export Presets	Набори за експортиране
+Export Selection as Snippet	Експортиране на избраното като фрагмент
+Export Tagging	Експортиране на етикетите
+Export Text	Експортиране на текст
+Export Text…	Експортиране на текст…
+Export XML	Експортиране в XML
+Export XML…	Експортиране на XML…
+Export a PDF, IDML or package to share — no cloud account needed.	Експортирайте PDF, IDML или пакет за споделяне — не е нужен облачен акаунт.
+Export to Folder	Експортиране в папка
+Exported {n} files	Експортирани {n} файла
+Export…	Експортиране…
+Extend Text Selection	Разширяване на избора на текст
+Extension	Разширение
+Extra Large	Много голям
+Extra Small	Много малък
+Extract Color Theme	Извличане на цветова тема
+Extras	Допълнително
+Eyedropper Tool	Инструмент „Пипета“
+Eyedropper: drag it onto the page	Пипетка: плъзнете я върху страницата
+Facing Pages	Срещуположни страници
+Facing pages	Срещуположни страници
+Fade	Избледняване
+Family	Семейство
+Fancy	Фантазийен
+Farsi	Фарси
+Fast	Бързо
+Fast Display	Бърз показ
+Favorites	Любими
+Fax:	Факс:
+Feather Width:	Ширина на перото:
+Feather Widths	Ширини на перото
+Fewer Hyphens	По-малко пренасяния
+Fewer Options	По-малко опции
+Figure Space	Цифрово разстояние
+Figure Style:	Стил на цифрите:
+File	Файл
+File Handling	Работа с файлове
+File Info	Информация за файла
+File Info…	Информация за файла…
+File/Export	Файл/Експортиране
+Files to export: {n}	Файлове за експорт: {n}
+Fill	Запълване
+Fill (X)	Запълване (X)
+Fill Frame Proportionally	Пропорционално запълване на фрейма
+Fill proportionally	Запълване пропорционално
+Fill with Placeholder Text	Запълване с примесен текст
+Filter:	Филтър:
+Filters:	Филтри:
+Find	Търсене
+Find All	Намиране на всички
+Find Format Settings	Настройки на формат за търсене
+Find Format:	Формат за търсене:
+Find Next	Намиране на следващото
+Find Object	Намиране на обект
+Find What	Търсене на
+Find by Script Label	Намиране по етикет на скрипт
+Find fill:	Намиране на запълване:
+Find what:	Търсене на:
+Find/Change	Търсене/Промяна
+Find/Change…	Търсене/Промяна…
+Find/Replace Font	Търсене и замяна на шрифт
+Find/Replace Font…	Търсене и замяна на шрифт…
+Finnish	Фински
+First	Първи
+First Baseline	Първа базисна линия
+First Line Indent:	Отстъп на първия ред:
+First Line Left Indent	Лява отстъпка на първия ред
+First Object Above	Първият обект отгоре
+First Page	Първа страница
+First Spread	Първа разгъвка
+First baseline	Първа базова линия
+First baseline min	Минимум за първата базова линия
+First commit	Първо подаване
+Fisheye	Рибешко око
+Fit Content Proportionally	Пропорционално побиране на съдържанието
+Fit Content to Frame	Побиране на съдържанието в рамката
+Fit Frame to Content	Побиране на рамката към съдържанието
+Fit Guides to:	Побиране на водачите към:
+Fit Page in Window	Побиране на страницата в прозореца
+Fit Selection in Window	Побиране на избраното в прозореца
+Fit Spread in Window	Побиране на разгъвката в прозореца
+Fit Text	Побиране на текста
+Fit content to frame	Побиране на съдържанието във фрейма
+Fit frame height to text	Побиране на височината на фрейма към текста
+Fit proportionally	Побиране пропорционално
+Fit to	Побиране към
+Fit to Width	Побиране по ширина
+Fitting	Побиране
+Fitting:	Побиране:
+Fixed	Фиксирано
+Fixed Keys	Фиксирани клавиши
+Fixed Number	Фиксиран номер
+Fixed Width	Фиксирана ширина
+Fixed layout	Фиксирано оформление
+Flatten	Сплескване
+Flattener Preview	Преглед на сплескването
+Flattener preset	Предварителна настройка на изравнителя
+Flex End	Край на гъвкавото
+Flex Layout	Гъвкаво оформление
+Flex Layout Options	Опции за гъвкаво оформление
+Flex Start	Начало на гъвкавото
+Flip	Обръщане
+Flip Horizontal	Хоризонтално обръщане
+Flip Vertical	Вертикално обръщане
+Float Panel	Плаващ панел
+Float Tab Group	Плаваща група от раздели
+Float panel	Плаващ панел
+Flush Space	Интервал с подравняване
+Folder name	Име на папката
+Font	Шрифт
+Font Family	Семейство шрифтове
+Font Family:	Семейство шрифтове:
+Font Size	Размер на шрифта
+Font Size:	Размер на шрифта:
+Font Style	Стил на шрифта
+Font Style:	Стил на шрифта:
+Font size	Размер на шрифта
+Fonts	Шрифтове
+Fonts in Document	Шрифтове в документа
+Fonts in Document: {count}    Missing: {missing}	Шрифтове в документа: {count}    Липсващи: {missing}
+Fonts: {used} in use, {missing} unavailable	Шрифтове: {used} в употреба, {missing} недостъпни
+Footer Rows	Редове на долен колонтитул
+Footnote Formatting	Форматиране на бележка под линия
+Footnote Options	Опции за бележки под линия
+Footnote Reference	Препратка към бележка под линия
+Footnote Reference Number in Text	Номер на препратката към бележка под линия в текста
+Footnote Text	Текст на бележка под линия
+Footnotes	Бележки под линия
+Force	Принудително
+Forced Line Break	Принудително пренасяне на нов ред
+Form Field	Поле на формуляр
+Form Field Type	Вид на полето на формуляр
+Form Fields	Формуляри
+Format	Формат
+Format:	Формат:
+Formatting Affects Text	Форматирането засяга текста
+Formatting affects container (J)	Форматирането засяга контейнера (J)
+Formatting affects text (J)	Форматирането засяга текста (J)
+Found	Намерено
+Fractions	Дроби
+Frame	Фрейм
+Frame Break	Прекъсване на фрейма
+Frame Edges	Ръбове на фрейма
+Frame Fitting	Побиране на фрейма
+Frame Fitting Options	Опции за побиране на фрейма
+Frame Fitting Options…	Опции за побиране на фрейма…
+Free Transform Tool	Инструмент за свободно трансформиране
+French	Френски
+French: Canadian	Френски: канадски
+From	От
+Full Justify	Пълно двустранно
+Full screen	На цял екран
+GREP	GREP
+GREP Style	Стил GREP
+GREP Styles	Стилове GREP
+GREP Styles…	GREP стилове…
+Gap Color:	Цвят на празнината:
+Gap Tint:	Междинен тон:
+Gap Tool	Инструмент Празнина
+General	Общи
+Generate Index	Генериране на индекс
+Generate Index…	Генериране на индекс…
+Generate Live Caption	Създаване на жив надпис
+Generate QR Code	Генериране на QR код
+Generate QR Code…	Генериране на QR код…
+Generate Static Caption	Генериране на статична надпис
+Georgian	грузински
+German: 2006 Reform	Немски: реформа 2006
+German: Swiss 2006 Reform	Немски: швейцарска реформа 2006
+Get Cell Stroke	Вземане на щриха на клетката
+Get Help and Give Feedback…	Помощ и обратна връзка…
+Get Story	Вземане на история
+Get Table	Вземане на таблица
+Get Tabs	Вземане на раздели
+Get help, share your layouts and shape what we build next.	Получете помощ, споделете оформленията си и помогнете за следващото, което ще създадем.
+Global Light	Глобална светлина
+Global Light…	Глобална светлина…
+Glyph Scaling:	Мащабиране на знаците:
+Glyphs	Глифи
+Glyphs…	Глифове…
+Go Back	Назад
+Go Forward	Напред
+Go To	Отиване до
+Go To First Page	Към първата страница
+Go To Last Page	Към последната страница
+Go To Link	Към връзката
+Go To Next Page	Към следващата страница
+Go To Page	Към страница
+Go To Previous Page	Към предишната страница
+Go To Source	Отиване към източника
+Go To URL	Към URL
+Go to Conflict	Към конфликтите
+Go to Footnote Reference	Отиване към препратката към бележка под линия
+Go to Page	Отиване на страница
+Go to Page…	Отиване на страница…
+Gold	Златен
+Grab bag	Торба с разни
+Gradient	Градиент
+Gradient Feather	Преливане на посока
+Gradient Feather Tool	Инструмент Преливане на контур
+Gradient Stops	Спирки на преливането
+Gradient Swatch Tool	Инструмент Образец на преливане
+Graphic	Графика
+Graphic…	Графика…
+Gray	Сиво
+Greek	Гръцки
+Green	Зелено
+Grep	GREP
+Grid Alignment:	Подравняване на мрежата:
+Grid Settings	Настройки на мрежата
+Grid view	Изглед мрежа
+Gridify	Направляване към мрежа
+Grids	Мрежи
+Grids & Guides	Мрежи и водачи
+Grids in Back	Мрежите отзад
+Group	Групиране
+Group Ruby	Групиране на ruby
+Group Tab Group with	Групиране на групата раздели с
+Group Transparency	Прозрачност на групата
+Group with	Групиране с
+Group:	Група:
+Guide-Based	По водач
+Guide-based	По водач
+Guides	Водачи
+Guides & Pasteboard	Водачи и работна площ
+Gutter	Улей
+Gutter:	Улей:
+Gyoudori:	Gyoudori:
+H&J Violations	Нарушения на H&J
+H:	В:
+Hair Space	Тънък интервал
+Hand Tool	Инструмент „Ръка“
+Hanging Type:	Висящ текст:
+Hard Kinsoku	Твърд Kinsoku
+Header Rows	Редове на заглавка
+Heading	Заглавие
+Heading style	Стил на заглавие
+Hebrew	Иврит
+Height	Височина
+Height Only	Само височина
+Height and Width	Височина и ширина
+Height and width	Височина и ширина
+Height only	Само височина
+Height:	Височина:
+Help	Помощ
+Hidden	Скрит
+Hidden Characters	Скрити знаци
+Hide	Скриване
+Hide Bar	Скриване на лентата
+Hide Guides	Скриване на водачите
+Hide Menu Item	Скриване на елемента от менюто
+Hide Others	Скриване на другите
+Hide Rulers	Скриване на линийките
+Hide Styles	Скриване на стиловете
+Hide/Lock Others	Скриване/заключване на останалите
+High Contrast	Висок контраст
+High Quality	Високо качество
+High Quality Display	Дисплей с високо качество
+High Resolution	Висока разделителна способност
+Highlight	Осветяване
+Highlight:	Осветяване:
+Hindi	Хинди
+Historical Forms	Исторически форми
+History	История
+Home	Начало
+Horizontal	Хоризонтално
+Horizontal Gridline Every:	Хоризонтална линия на мрежата през:
+Horizontal Kana	Хоризонтален кана
+Horizontal Margins:	Хоризонтални полета:
+Horizontal Offset	Хоризонтално отместване
+Horizontal Scale	Хоризонтален мащаб
+Horizontal Scale:	Хоризонтален мащаб:
+Horizontal Spacing	Хоризонтално разстояние
+Horizontal:	Хоризонтално:
+Hungarian	унгарски
+Hyperlink Options…	Опции за хипервръзка…
+Hyperlink from the selected text or frames	Хипервръзка от избрания текст или фреймове
+Hyperlinks	Хипервръзки
+Hyperlinks & Cross-References	Хипервръзки и кръстосани препратки
+Hyperlinks Cross-References	Хипервръзки и кръстосани препратки
+Hyphen Limit:	Лимит на тиретата:
+Hyphenate	Пренасяне на думи
+Hyphenate Across Column	Пренасяне през колона
+Hyphenate Capitalized Words	Пренасяне на думи с главна буква
+Hyphenate Last Word	Пренасяне на последната дума
+Hyphenation	Пренасяне
+Hyphenation Exceptions	Изключения за пренасяне
+Hyphenation Settings	Настройки за пренасяне
+Hyphenation Zone:	Зона за пренасяне:
+Hyphenation…	Пренасяне…
+Hyphens and Dashes	Чертички и тирета
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF долу
+ICF Top	ICF горе
+IT	IT
+Identifier	Идентификатор
+Idml	IDML
+Ids	Идентификатори
+Ignore	Игнориране
+Ignore Optical Margin	Игнориране на оптичното поле
+Ignore Text Wrap	Игнориране на обтичането на текста
+Image	Изображение
+Import	Импортиране
+Import File	Импортиране на файл
+Import InDesign Shortcut Set	Импортиране на набор от клавишни комбинации на InDesign
+Import Options	Опции за импортиране
+Import Options: Styles	Опции за импорт: стилове
+Import Warnings	Предупреждения при импорт
+Import XML	Импортиране на XML
+Import XML…	Импортиране на XML…
+Import as New Set	Импортиране като нов набор
+Import cancelled: the originating document has closed	Импортирането е отказано: изходният документ е затворен
+Import “{set}”	Импортиране на „{set}“
+Imported	Импортирано
+Imported as “{set}”	Импортирано като „{set}“
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	Импортирани {count} клавишни комбинации от „{set}“; {unmatched} елемента не съвпаднаха, {unreadable} нечетими.
+Import…	Импортиране…
+In Next Column	В следващата колона
+In Next Frame	В следващия фрейм
+In justified Arabic text	В подравнен арабски текст
+Inches	Инчове
+Inches Decimal	Децимални инчове
+Include Bleed	Включване на изтичане
+Include IDML	Включване на IDML
+Include PDF (Print)	Включване на PDF (за печат)
+Include Paragraph Styles:	Включване на стиловете на абзаците:
+Include Prefix when Numbering Pages	Включване на префикса при номериране на страниците
+Include Roman Characters	Включване на римските знаци
+Include Stroke Weight	Включване на дебелината на щриха
+Include document bleed	Включване на излизането извън формата на документа
+Include inside edges	Включване на вътрешните ръбове
+Include prefix	Включване на префикса
+Include when exporting	Включване при експортиране
+Includes work by other open-source authors (see NOTICE).	Включва работа на други автори с отворен код (вижте NOTICE).
+Increase Point Size	Увеличаване на размера на шрифта
+Increment Every:	Увеличаване през:
+Indent	Отстъп
+Indent to Here	Отстъп до тук
+Indents and Spacing	Отстъпи и разстояние
+Index	Индекс
+Index Page References	Индексиране на номерата на страници
+Info	Информация
+Ink Limit	Ограничение на мастилото
+Ink Limit 300%	Ограничение на мастилото 300%
+Ink Manager	Мениджър на мастила
+Inner Glow	Вътрешно сияние
+Inner Shadow	Вътрешна сянка
+Insert	Вмъкване
+Insert Anchored Object	Вмъкване на свързан обект
+Insert Anchored Object…	Вмъкване на котвен обект…
+Insert Break Character	Вмъкване на знак за прекъсване
+Insert Column	Вмъкване на колона
+Insert Column Left	Вмъкване на колона вляво
+Insert Column Right	Вмъкване на колона вдясно
+Insert Column Rule	Вмъкване на линия на колона
+Insert Cross-Reference	Вмъкване на кръстосана препратка
+Insert Cross-Reference…	Вмъкване на препратка…
+Insert Endnote	Вмъкване на бележка в края
+Insert Field	Вмъкване на поле
+Insert Footnote	Вмъкване на бележка под линия
+Insert Kashidas:	Вмъкване на кашида:
+Insert Math Expression	Вмъкване на математически израз
+Insert Math Expression…	Вмъкване на математически израз…
+Insert Page	Вмъкване на страница
+Insert Page After	Вмъкване на страница след
+Insert Pages	Вмъкване на страници
+Insert Pages…	Вмъкване на страници…
+Insert Row	Вмъкване на ред
+Insert Row Above	Вмъкване на ред над
+Insert Row Below	Вмъкване на ред под
+Insert Special Character	Вмъкване на специален знак
+Insert Table…	Вмъкване на таблица…
+Insert Variable	Вмъкване на променлива
+Insert White Space	Вмъкване на бяло пространство
+Insert field	Вмъкване на поле
+Insert:	Вмъкване:
+Inset	Вътрешно отместване
+Inset Spacing	Вътрешни отмествания
+Inset spacing	Вътрешно разстояние
+Inside	От вътрешната страна
+Inside Gutter:	Вътрешен кант:
+Inside:	Вътре:
+Inspect Document	Проверка на документа
+Installed	Инсталиран
+Instructions	Инструкции
+Instructions:	Инструкции:
+Intent	Намерение
+Intent:	Намерение:
+Interactive	Интерактивно
+Interactive for PDF	Интерактивно за PDF
+Interface	Интерфейс
+Interface Color Theme	Цветова тема на интерфейса
+Interface Language	Език на интерфейса
+Internet Standard RGB (sRGB)	Интернет стандартен RGB (sRGB)
+Intersect	Пресечение
+Invalid panel layout; restored the default dock	Невалидно оформление на панелите; възстановена е стандартната докинг подредба
+Invalid value	Невалидна стойност
+Inverse Rounded	Обратен заоблен
+Inverse Rounded Rectangle	Обърнат правоъгълник със закръглени ъгли
+Invert	Инвертиране
+Inward	Навътре
+Isolate Blending	Изолиране на сливането
+Italian	Италиански
+Italic	Курсив
+Japanese	Японски
+Japanese Composition Settings	Настройки за японска композиция
+Join	Свързване
+Join Path	Свързване на път
+Join our Discord	Присъединете се към нашия Discord
+Join the Nodalia Discord	Присъединете се към Discord на Nodalia
+Join the Nodalia Discord…	Присъединяване към Discord на Nodalia…
+Join the Nodalia community	Присъединете се към общността на Nodalia
+Join the community	Присъединете се към общността
+Join:	Съединяване:
+Jumbo	Джъмбо
+Jump Object	Обект за прескачане
+Jump to Next Column	Прескачане към следващата колона
+Justification	Подравняване
+Justification Alternates	Алтернативи за подравняване
+Justification…	Подравняване…
+Justify	Двустранно подравняване
+Justify Left	Подравняване вляво
+Justify all lines	Двустранно подравняване на всички редове
+Justify with last line aligned center	Двустранно подравняване с центриран последен ред
+Justify with last line aligned left	Двустранно подравняване с ляво подравнен последен ред
+Justify with last line aligned right	Двустранно подравняване с дясно подравнен последен ред
+Kanji	Кандзи
+Keep Both	Запазване и на двете
+Keep In Frame	Запази във фрейма
+Keep Lines Together	Редовете заедно
+Keep Options	Опции за задържане
+Keep Options…	Опции за задържане…
+Keep Violations	Запазване на нарушенията
+Keep the banner on screen	Банерът да остане на екрана
+Keep with Next:	Задържане със следващия:
+Keep within column	Задържане в колоната
+Kenten	Kenten
+Kenten Color	Цвят на Kenten
+Kenten Settings	Настройки на Kenten
+Kenten Type:	Вид на Kenten:
+Kerning	Кернинг
+Kerning/Tracking Step	Стъпка на кернинга/проследяването
+Kerning/Tracking:	Кернинг/проследяване:
+Kerning:	Кернинг:
+Key Object	Ключов обект
+Key: {key}	Клавиш: {key}
+Keyboard	Клавиатура
+Keyboard Increments	Клавишни стъпки
+Keyboard Shortcuts	Клавишни комбинации
+Keyboard Shortcuts (JSON)	Клавишни комбинации (JSON)
+Keyboard Shortcuts…	Клавишни комбинации…
+Keyboard: US	Клавиатура: САЩ
+Keyboard: US (macOS)	Клавиатура: US (macOS)
+Kind	Вид
+Kind:	Вид:
+Kinsoku Set:	Набор Kinsoku:
+Kinsoku Type:	Вид Kinsoku:
+Knockout Group	Група с изрязване
+Korean	Корейски
+Korean Kinsoku	Корейски Kinsoku
+Korean Line Breaks:	Преноси на редове в корейски текст:
+Lab	Lab
+Lab Color Space View	Изглед на цветовото пространство Lab
+Label	Етикет
+Landscape	Пейзаж
+Language	Език
+Language:	Език:
+Large	Голям
+Large Sample Text Size	Размер на голям примерен текст
+Last	Последен
+Last Line Right Indent	Дясна отстъпка на последния ред
+Last Object Below	Последният обект отдолу
+Last Page	Последна страница
+Last Spread	Последна разгъвка
+Last commit	Последно подаване
+Latex	Latex
+Layer Options	Опции за слоя
+Layer Options for "{name}"…	Опции за слоя „{name}“…
+Layer Options…	Опции за слоя…
+Layers	Слоеве
+Layout	Оформление
+Layout Options	Опции за оформлението
+Layout page	Страница на оформлението
+Layout/Index	Оформление/Индекс
+Layout/Pages	Оформление/Страници
+Layouts:	Оформления:
+Layout…	Оформление…
+Leader:	Запълващ знак:
+Leading	Междуредие
+Leading Model:	Модел на интерлиняжа:
+Leading:	Интерлиняж:
+Learn	Учене
+Left	Ляво
+Left Indent	Ляв отстъп
+Left Indent:	Лява отстъпка:
+Left to Right	Отляво надясно
+Left-aligned tab	Табулация с ляво подравняване
+Left/Right Position:	Позиция ляво/дясно:
+Left/Top	Ляво/горе
+Left:	Ляво:
+Legacy Macintosh RGB	Остарял RGB на Macintosh
+Legal	Legal
+Letter	Буква
+Letter - Half	Писмо – половин
+Letter Spacing:	Разстояние между буквите:
+Level:	Ниво:
+Library	Библиотека
+Library Contents	Съдържание на библиотеката
+Library Items	Елементи на библиотеката
+Ligatures	Лигатури
+Light	Светъл
+Light Blue	Светлосиньо
+Limit	Ограничение
+Line	Линия
+Line Break Options	Опции за прекъсване на редовете
+Line Spacing:	Разстояние между редовете:
+Line Tool	Инструмент Линия
+Line breaks	Прекъсвания на редовете
+Line delta	Разлика в редовете
+Linear	Линеен
+Lines +/−	Редове +/−
+Lines added	Добавени редове
+Lines deleted	Изтрити редове
+Lines:	Редове:
+Link To:	Връзка към:
+Link images	Свързване на изображенията
+Linked Stories	Свързани истории
+Links	Връзки
+Links and Images	Връзки и изображения
+Links and Images: {found} linked, {modified} changed, {missing} not found	Изображения и връзки: {found} свързани, {modified} променени, {missing} ненамерени
+Liquid Layout	Течно оформление
+Liquid Page Rule	Правило за течно оформление на страница
+Liquid Page Rule:	Правило за течна страница:
+Liquid guides	Течни направляващи водачи
+List Box	Списъчно поле
+List Composite Fonts	Списък на съставните шрифтове
+List Documents	Списък на документите
+List Styles	Списък на стиловете
+List Styles in File	Стилове на списъците във файла
+List Tools	Списък на инструментите
+List Type:	Вид на списъка:
+List view	Изглед списък
+List:	Списък:
+Load All Text Styles…	Зареждане на всички текстови стилове…
+Load Character Styles…	Зареждане на стилове на знаци…
+Load DTD	Зареждане на DTD
+Load DTD…	Зареждане на DTD…
+Load Paragraph Styles…	Зареждане на стилове на абзац…
+Load Place Cursor	Зареждане на показалеца за поставяне
+Load Profile…	Зареждане на профил…
+Load Styles	Зареждане на стилове
+Load Styles…	Зареждане на стилове…
+Load Swatches	Зареждане на образци
+Load Swatches…	Зареждане на образци…
+Load cursor	Зареждане на курсора
+Loading fonts…	Зареждане на шрифтове…
+Load…	Зареждане…
+Localized Forms	Локализирани форми
+Location:	Местоположение:
+Lock	Заключване
+Lock Column Guides	Заключване на водачите на колоните
+Lock Guides	Заключване на водачите
+Lock Layer	Заключване на слоя
+Lock Others	Заключване на другите
+Lock Workspace	Заключване на работното пространство
+Lock Zero Point	Заключване на нулевата точка
+Loop	Цикъл
+Low Resolution	Ниска разделителна способност
+Magenta	Магента
+Magnification:	Увеличение:
+Main Menu	Главно меню
+Make Compound	Създаване на съставен път
+Make Compound Path	Създаване на съставен път
+Make all settings the same	Задаване на всички настройки еднакви
+Map Styles to Tags	Съпоставяне на стиловете с етикети
+Margins	Полета
+Margins and Columns	Полета и колони
+Margins and Columns…	Полета и колони…
+Margins:	Полета:
+Mark Positioning	Позициониране на маркировките
+Marker	Маркер
+Markers	Маркери
+Marks	Маркировки
+Marks and Bleeds	Маркери и изтичане
+Matched without change	Съвпаднало без промяна
+Math Expression SVG	SVG на математически израз
+Maximize	Максимизиране
+Maximize Frame	Максимизиране на кадъра
+Maximize/Restore Window	Максимизиране/възстановяване на прозореца
+Maximum	Максимум
+Maximum:	Максимум:
+Measure Tool	Инструмент „Мерна единица“
+Media	Медия
+Media Options	Опции за медия
+Medium	Среден
+Medium Dark	Средно тъмно
+Medium Light	Средно светло
+Medium Resolution	Средна разделителна способност
+Medium Sample Text Size	Среден размер на примерния текст
+Menu Customization	Персонализиране на менютата
+Menus	Менюта
+Menus…	Менюта…
+Merge Cells	Сливане на клетки
+Merge Consecutive Borders and Shading	Сливане на съседни рамки и засенчване
+Merge Layers	Сливане на слоеве
+Merge into Active Layer	Сливане в активния слой
+Merge options	Опции за сливане
+Merged PRs	Слети PR
+Message	Съобщение
+Message:	Съобщение:
+Metrics	Метрики
+Millimeters	Милиметри
+Min:	Мин.:
+Minimize	Минимизиране
+Minimize Window	Минимизиране на прозореца
+Minimum	Минимум
+Minimum Height	Минимална височина
+Minimum Scale:	Минимален мащаб:
+Minimum Space Before First Footnote:	Минимално разстояние преди първата бележка под линия:
+Minimum Width	Минимална ширина
+Minimum height	Минимална височина
+Minimum width	Минимална ширина
+Minus Back	Минус заден
+Missing	Липсващ
+Missing Glyphs	Липсващи глифове
+Missing only	Само липсващите
+Misspelled word → Correction (one per line):	Грешна дума → поправка (по една на ред):
+Miter	Скосено
+Miter Limit:	Ограничение на острите ъгли:
+Mobile	Мобилни
+Mobile 1080 × 1920	Мобилен 1080 × 1920
+Mobile 390 × 844	Мобилен 390 × 844
+Mode	Режим
+Mode:	Режим:
+Models	Модели
+Modified	Модифицирано
+Modifier on	Модификатор включен
+Mojikumi Set:	Набор Mojikumi:
+Monitor RGB	RGB на монитора
+Monospaced	Моноширинен
+More	Още
+More Nodalia apps	Още приложения на Nodalia
+More Options	Още опции
+Move	Преместване
+Move Anchors	Преместване на опорни точки
+Move Caret	Преместване на курсора
+Move Column	Преместване на колона
+Move Column Guide	Преместване на направляващ водач на колона
+Move Gap	Преместване на празното място
+Move Guide	Преместване на водач
+Move Guides	Преместване на водачите
+Move Layer	Преместване на слой
+Move Pages	Преместване на страници
+Move Pages…	Преместване на страници…
+Move Panel	Преместване на панела
+Move Panel to New Window	Преместване на панела в нов прозорец
+Move Row	Преместване на ред
+Move Selection Here	Преместване на избраното тук
+Move Tab	Преместване на раздела
+Move Window	Преместване на прозореца
+Move panel column	Преместване на колоната с панели
+Move panel window	Преместване на прозореца на панела
+Move tab group	Преместване на групата раздели
+Move to Color Group	Преместване в цветова група
+Move to Group	Преместване в група
+Move to Layer	Преместване в слой
+Multiline	Многоредов
+Multiple Objects	Няколко обекта
+Multiple records	Множество записи
+N/A	Н/П
+Name	Име
+Name (A–Z)	Име (A–Я)
+Name with Color Value	Име със стойност на цвета
+Name:	Име:
+Native	Роден
+Nested Line Styles	Стилове на вложени линии
+Nested Styles	Вложени стилове
+Never (continuous)	Никога (непрекъснато)
+New	Нов
+New Article	Нова статия
+New Article from Selection	Нова статия от избраното
+New Book	Нова книга
+New Bookmark	Нова отметка
+New Bookmark for This Page	Нова отметка за тази страница
+New Book…	Нова книга…
+New Cell Style	Нов стил на клетка
+New Cell Style…	Нов стил на клетка…
+New Character Style	Нов стил на знак
+New Character Style…	Нов стил на знак…
+New Color Group	Нова цветова група
+New Color Group with Swatch	Нова цветова група с образец
+New Color Swatch…	Нов цветови образец…
+New Condition	Ново условие
+New Condition…	Ново условие…
+New Cross-Reference	Нова препратка
+New Document	Нов документ
+New Document…	Нов документ…
+New GREP Style	Нов GREP стил
+New Guide	Нов водач
+New Hyperlink	Нова хипервръзка
+New Hyperlink Destination	Ново място на хипервръзка
+New Hyperlink Destination…	Ново място на хипервръзка…
+New Hyperlink…	Нова хипервръзка…
+New Layer	Нов слой
+New Layer…	Нов слой…
+New Library	Нова библиотека
+New Library…	Нова библиотека…
+New Line Style	Нов стил на линия
+New Nested Style	Нов вложен стил
+New Note	Нова бележка
+New Note at Cursor	Нова бележка при курсора
+New Object Style…	Нов стил на обект…
+New Page Reference	Нова препратка към страница
+New Page Reference…	Нова препратка към страница…
+New Paragraph Style	Нов стил на абзац
+New Paragraph Style…	Нов стил на абзац…
+New Parent	Нов родител
+New Parent…	Нов родител…
+New Section	Нов раздел
+New Set…	Нов набор…
+New Stroke Style	Нов стил на щрих
+New Stroke Style…	Нов стил на щрих…
+New Swatch	Нов образец
+New Table Style	Нов стил на таблица
+New Table Style…	Нов стил на таблица…
+New Tag	Нов етикет
+New Window	Нов прозорец
+New Workspace	Ново работно пространство
+New Workspace…	Ново работно пространство…
+New condition name	Ново име на условие
+New file	Нов файл
+New group…	Нова група…
+New shortcut:	Нова клавишна комбинация:
+New shortcut: {chord}	Нова клавишна комбинация: {chord}
+New tag	Нов етикет
+Next	Напред
+Next Cell	Следваща клетка
+Next Document	Следващ документ
+Next Note	Следваща бележка
+Next Object Above	Следващ обект отгоре
+Next Object Below	Следващ обект отдолу
+Next Object in Group	Следващият обект в групата
+Next Page	Следваща страница
+Next Page Number	Номер на следващата страница
+Next Spread	Следваща разгъвка
+Next Style:	Следващ стил:
+No Adjustment	Без нагаждане
+No Break	Без пренос
+No Line Breaks	Без прекъсване на редовете
+No Selection	Няма селекция
+No Text Wrap	Без обтичане на текста
+No articles: exports follow page order.	Няма статии: експортът следва реда на страниците.
+No book open.	Няма отворена книга.
+No bookmarks. They become the PDF outline.	Няма отметки. Те стават съдържание на PDF.
+No changes.	Няма промени.
+No conditions. Create one, then select text and click it to apply.	Няма условия. Създайте едно, после изберете текст и щракнете върху него, за да го приложите.
+No conflicts	Няма конфликти
+No contributor data was built into this copy.	В това копие няма вградени данни за сътрудниците.
+No data source	Няма източник на данни
+No document open	Няма отворен документ
+No document.	Няма документ.
+No errors	Няма грешки
+No fonts match	Няма съвпадащи шрифтове
+No hyperlinks. Select text or a frame, type a URL and click New.	Няма хипервръзки. Изберете текст или фрейм, въведете URL и щракнете върху „Нова“.
+No library open.	Няма отворена библиотека.
+No matches	Няма съвпадения
+No matching commands	Няма съвпадащи команди
+No model credits were built into this copy.	В това копие не са вградени данни за моделите.
+No notes in this document.	Няма бележки в този документ.
+No placed graphics.	Няма поставени графики.
+No scripts. Add one below.	Няма скриптове. Добавете един по-долу.
+No spot inks	Без плоскости на спотови мастила
+No style named {name}	Няма стил с име {name}
+No text anchors in this document.	Няма текстови котви в този документ.
+No text selected	Няма избран текст
+Nodalia App Page	Страница на приложението Nodalia
+Nodalia App Page…	Страница на приложението Nodalia…
+Nodalia Website	Уебсайт на Nodalia
+Nodalia Website…	Уебсайт на Nodalia…
+Nonbreaking Hyphen	Непрекъсваемо тире
+Nonbreaking Space	Неделим интервал
+None	Няма
+None (keep transparency)	Няма (запазване на прозрачността)
+Nonprinting	Непечатаем
+Normal	Нормално
+Normal (W)	Нормално (W)
+Norwegian: Bokmål	Норвежки: букмол
+Not a button	Не е бутон
+Not a form field	Не е поле на формуляр
+Not assigned	Не е назначено
+Not changed	Не е променено
+Not matched	Не съвпада
+Note Tool	Инструмент Бележка
+Note text	Текст на бележката
+Notes	Бележки
+Nothing uses this key	Нищо не използва този клавиш
+Now used by {label}	Сега се използва от {label}
+Number	Число
+Number of Columns	Брой колони
+Number of Pages	Брой страници
+Number of Pages:	Брой страници:
+Number of Recent Items to Display:	Брой скорошни елементи за показване:
+Number of Sides:	Брой страни:
+Number of columns	Брой колони
+Number:	Брой:
+Numbered List	Номериран списък
+Numbering	Номериране
+Numbering & Section Options	Опции за номериране и раздели
+Numbering & Section Options…	Опции за номериране и раздели…
+Numbering and Formatting	Номериране и форматиране
+Numbers	Числа
+OBJECT	ОБЕКТ
+OK	OK
+OK changes all: text and paragraph/character styles.	„OK“ променя всичко: текст и стилове на абзаци/знаци.
+OVERSET	ПРЕПЪЛНЕНО
+Object	Обект
+Object & Layout	Обект и оформление
+Object Constraints:	Ограничения на обекта:
+Object Export Options	Опции за експортиране на обект
+Object Export Options…	Опции за експортиране на обект…
+Object Layer Options	Опции за слоя на обекта
+Object Layer Options…	Опции за слоя на обекта…
+Object Layers	Слоеве на обекта
+Object Liquid Settings	Течни настройки на обекта
+Object States	Състояния на обекти
+Object Style	Стил на обекта
+Object Style Options…	Опции за стила на обекта…
+Object Styles	Стилове на обекти
+Object is pinned relative to the page edge. Click to release.	Обектът е закрепен спрямо ръба на страницата. Щракнете, за да го освободите.
+Object point	Точка на обекта
+Object-Based	По обект
+Object-based	По обект
+Object/Anchored Object	Обект/Свързан обект
+Object/Arrange	Обект/Подреждане
+Object/Captions	Обект/Надписи
+Object/Clipping Path	Обект/Път за изрязване
+Object/Content	Обект/Съдържание
+Object/Convert Point	Обект/Преобразуване на точка
+Object/Convert Shape	Обект/Преобразуване на форма
+Object/Effects	Обект/Ефекти
+Object/Fitting	Обект/Побиране
+Object/Pathfinder	Обект/Pathfinder
+Object/Paths	Обект/Пътища
+Object/Select	Обект/Избиране
+Object/Transform	Обект/Трансформиране
+Object/Transform Again	Обект/Повтаряне на трансформацията
+Object:	Обект:
+Odd Page Break	Прекъсване на нечетната страница
+Off	Изключено
+Offset	Отстъп
+Offset from Parent	Отместване от родителя
+Offset:	Отместване:
+Offsets	Отмествания
+On	Вкл.
+On Next Even Page	На следващата четна страница
+On Next Odd Page	На следващата нечетна страница
+On Next Page	На следващата страница
+On Release	При освобождаване
+On Release Action	Действие при освобождаване
+On Screen:	На екрана:
+On your computer	На вашия компютър
+One record	Един запис
+Only Align First Line to Grid	Подравняване към мрежата само на първия ред
+Opacity	Непрозрачност
+Opacity:	Непрозрачност:
+Open	Отваряне
+Open Book	Отваряне на книга
+Open Bytes	Отваряне на байтове
+Open IDML	Отваряне на IDML
+Open Library	Отваряне на библиотека
+Open Path	Отворен път
+Open Recent	Отваряне на скорошните
+Open Recent File	Отваряне на скорошен файл
+Open source. No telemetry.	Отворен код. Без телеметрия.
+OpenType	OpenType
+OpenType All Small Caps	OpenType всички малки капители
+OpenType Denominator	OpenType знаменател
+OpenType Features	Функции на OpenType
+OpenType Numerator	OpenType числител
+OpenType Subscript	OpenType долен индекс
+OpenType Superscript	Горен индекс OpenType
+OpenType font	OpenType шрифт
+Open…	Отваряне…
+Optical	Оптично
+Optical Margin Alignment	Подравняване по оптично поле
+Optical Margin Size	Размер на оптичното поле
+Option	Опция
+Options	Опции
+Options for Black on RGB and Grayscale Devices	Опции за черното при устройства RGB и сиво
+Orange	Оранжев
+Ordinal	Поредни числа
+Org	Орг.
+Organization:	Организация:
+Orientation	Ориентация
+Orientation:	Ориентация:
+Origin:	Начало:
+Orthogonal Line	Ортогонална линия
+Other	Друго
+Other Styles:	Други стилове:
+Outer Glow	Външно сияние
+Output	Изход
+Output All Blacks Accurately	Прецизен изход на черно
+Output All Blacks as Rich Black	Изход на чисто черно като наситено черно
+Outside	От външната страна
+Outside Gutter:	Външен кант:
+Outside:	Отвън:
+Overprint	Надпечатване
+Overprint Fill	Напечатване на запълването върху друго
+Overprint Gap	Празнина при надпечатване
+Overprint Preview	Преглед на напечатването върху друго
+Overprint Stroke	Надпечат на щрих
+Overprint [Black] Swatch at 100%	Надпечатване на образеца [Черно] при 100%
+Override All Parent Page Items	Замяна на всички елементи от родителската страница
+PDF Preset:	PDF предварителна настройка:
+PDF import cancelled: the originating document has closed	Импортирането на PDF е отказано: изходният документ е затворен
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR
+Package	Пакет
+Packaged {count} files into {dir}	Опаковани {count} файла в {dir}
+Package…	Пакет…
+Page	Страница
+Page (1–{count}):	Страница (1–{count}):
+Page Break	Нова страница
+Page Information	Информация за страницата
+Page Number:	Номер на страница:
+Page Numbering	Номериране на страниците
+Page Options	Опции за страницата
+Page Range	Диапазон страници
+Page Range:	Диапазон страници:
+Page Size	Размер на страницата
+Page Size:	Размер на страницата:
+Page Tool	Инструмент Страница
+Page Transition	Преход на страницата
+Page Transitions	Преходи на страниците
+Page break before	Нова страница преди
+Page layout	Оформление на страница
+Page layout for print and screen — fast, open and scriptable.	Оформление на страници за печат и екран — бързо, отворено и с възможност за скриптове.
+Page · PPI	Страница · PPI
+Page:	Страница:
+Pages	Страници
+Pages Fixed	Страниците са фиксирани
+Pages on Top	Страниците отгоре
+Pages:	Страници:
+Panel Layout	Оформление на панелите
+Panel Locations	Местоположение на панелите
+Panel Options	Опции за панела
+Panel Options…	Опции на панела…
+Panel or context	Панел или контекст
+Panels	Панели
+Para style	Стил на абзац
+Paragraph	Абзац
+Paragraph Border	Рамка на абзаца
+Paragraph Borders and Shading	Рамки и засенчване на абзаца
+Paragraph Borders and Shading…	Рамки и засенчване на абзаца…
+Paragraph Composer	Компоновчик на абзаци
+Paragraph Formatting	Форматиране на абзац
+Paragraph Formatting Controls	Контроли за форматиране на абзаци
+Paragraph Layout:	Оформление на абзаца:
+Paragraph Return	Край на абзац
+Paragraph Rules	Линии на абзаца
+Paragraph Rules…	Линии на абзаца…
+Paragraph Shading	Засенчване на абзаца
+Paragraph Spacing Limit:	Ограничение на разстоянието между абзаците:
+Paragraph Style	Стил на абзац
+Paragraph Style Options	Опции за стил на абзац
+Paragraph Style Options…	Опции за стила на абзац…
+Paragraph Style:	Стил на абзац:
+Paragraph Styles	Стилове на абзац
+Paragraph Styles panel	Панел със стилове на абзаци
+Paragraph Symbol	Символ за абзац
+Paragraph alignment	Подравняване на абзаца
+Paragraphs	Абзаци
+Parent	Родител
+Parent Character Spacing:	Разстояние между знаците на родителя:
+Parent Options	Опции за родител
+Parent Options…	Опции за родител…
+Parent Page Size	Размер на родителската страница
+Parent Pages	Родителски страници
+Parent's Font	Шрифтът на родителя
+Parent:	Родител:
+Parents	Родители
+Parents Fixed	Родителите са фиксирани
+Parents on Top	Родителите отгоре
+Part of the Nodalia suite of open creative tools.	Част от пакета с отворени творчески инструменти на Nodalia.
+Pass csv, rows, or bytes from the control channel.	Подайте csv, редове или байтове от контролния канал.
+Paste	Поставяне
+Paste Into	Поставяне в
+Paste Vector Art	Поставяне на векторна графика
+Paste in Place	Поставяне на място
+Paste without Formatting	Поставяне без форматиране
+Pasteboard Options	Опции за работната площ
+Path	Път
+Pathfinder	Търсач на пътища
+Pathfinder:	Pathfinder:
+Paths	Пътища
+Paths:	Пътища:
+Pattern	Мостра
+Pdf	PDF
+Pdf crop	Изрязване на PDF
+Pdf page	Страница на PDF
+Pen Tool	Инструмент „Перо“
+Pencil Tool	Инструмент „Молив“
+Per-Character Ruby	Ruby за всеки знак
+Perceptual	Перцептивно
+Phone	Телефон
+Phone:	Телефон:
+Picas	Пики
+Pick a file in the folder holding the moved graphics	Изберете файл в папката, в която са преместените графики
+Pin Bar Position	Закачане на позицията на лентата
+Pin bottom	Закрепване отдолу
+Pin left	Закрепване отляво
+Pin right	Закрепване отдясно
+Pin top	Закрепване отгоре
+Pin:	Закрепване:
+Pixels	Пиксели
+Place	Поставяне
+Place Caret	Поставяне на курсора
+Place Item	Поставяне на елемент
+Place Loaded Graphic	Поставяне на зареденото изображение
+Place PDF	Вмъкване на PDF
+Place Snippet	Поставяне на фрагмент
+Place and Link	Поставяне и свързване
+Place the insertion point in a table, or create one.	Поставете курсора в таблица или създайте такава.
+Place with Import Options	Поставяне с опции за импорт
+Place with Import Options…	Поставяне с опции за импорт…
+Place…	Вмъкване…
+Plain	Обикновен
+Plain Text	Обикновен текст
+Play on Page Load	Пускане при зареждане на страницата
+Plays in EPUB export; print and PDF show the poster.	Възпроизвежда се при експорт в EPUB; при печат и PDF се показва плакатът.
+Pliego	Pliego
+Pliego Updates	Актуализации на Pliego
+Pliego Website	Уебсайт на Pliego
+Pliego Website…	Уебсайт на Pliego…
+Pliego on GitHub	Pliego в GitHub
+Pliego on GitHub…	Pliego в GitHub…
+Pliego page	Страница на Pliego
+Points	Точки
+Polish	Полски
+Polygon	Многоъгълник
+Polygon Frame Tool	Инструмент Многоъгълен фрейм
+Polygon Settings	Настройки на многоъгълника
+Polygon Settings…	Настройки на многоъгълника…
+Polygon Tool	Инструмент „Многоъгълник“
+Portrait	Портрет
+Portuguese	Португалски
+Portuguese: Brazilian	Португалски: бразилски
+Pos	Поз.
+Position	Позиция
+Position panel above text frame	Позициониране на панела над текстовия фрейм
+Position:	Позиция:
+Postcard	Пощенска картичка
+Poster	Плакат
+Precise	Точен
+Preferences	Настройки
+Preferences…	Настройки…
+Prefix	Префикс
+Prefix:	Префикс:
+Preflight	Предпечатна проверка
+Preflight Document	Проверка на документа преди печат
+Preflight Panel…	Панел за предпечатна проверка…
+Presentation	Презентация
+Preset	Предварителна настройка
+Preset Details	Подробности за предварителната настройка
+Preset Name	Име на предварителната настройка
+Preset name	Име на предварителната настройка
+Preset saved.	Предварителната настройка е запазена.
+Preset:	Предварителна настройка:
+Press keys…	Натиснете клавиши…
+Preview	Преглед
+Preview (W)	Преглед (W)
+Preview Change	Преглед на промяната
+Preview Record	Преглед на записа
+Previous	Предишен
+Previous Cell	Предишна клетка
+Previous Document	Предишен документ
+Previous Note	Предишна бележка
+Previous Object in Group	Предишният обект в групата
+Previous Page	Предишна страница
+Previous Page Number	Номер на предишната страница
+Previous Spread	Предишна разгъвка
+Primary Text Frame	Основен текстов фрейм
+Primary text frame	Основен текстов фрейм
+Print	Печат
+Print Booklet	Печат на брошура
+Print Booklet…	Печат на брошура…
+Print Layer	Слой за печат
+Print each layout separately	Печат на всяко оформление поотделно
+Print: marks + bleed	Печат: маркировки + излизане извън формата
+Printer	Принтер
+Printer's Marks	Печатни маркировки
+Printer:	Принтер:
+Printers	Принтери
+Printing / Exporting:	Печат/Експортиране:
+Printing Instructions	Инструкции за печат
+Printing and Proofing	Печат и пробно отпечатване
+Print…	Печат…
+Prioritize Adjustment Amount	Приоритет на големината на нагласяне
+Process	Процес
+Process Black	Черно (процес)
+Process Cyan	Циан (процес)
+Process Magenta	Пурпурно (процес)
+Process Yellow	Жълто (процес)
+Projecting	Изпъкнало
+Proof Colors	Цветове за проба
+Proof Setup	Настройка на пробен печат
+Properties	Свойства
+Properties Panel	Панел със свойства
+Proportional	Пропорционално
+Proportional Lining	Пропорционални подравнени цифри
+Proportional Metrics	Пропорционални метрики
+Proportional Oldstyle	Пропорционални стари цифри
+Punctuation Space	Интервал за пунктуация
+Push	Избутване
+Push In First	Първо навътре
+Push Out First	Първо изтласкване
+Push Out Only	Само навън
+Put each version in its own folder	Всяка версия в собствена папка
+Quality\s	Качество
+Quarter Space	Четвъртинка интервал
+Quick Actions	Бързи действия
+Quick Apply	Бързо прилагане
+Quick Apply…	Бързо прилагане…
+Quit Pliego	Изход от Pliego
+Quotation Marks	Кавички
+RGB	RGB
+RGB Color Space View	Изглед на цветовото пространство RGB
+RGB:	RGB:
+Radial	Радиален
+Radio Button	Радио бутон
+Range	Диапазон
+Range:	Диапазон:
+Rasterize	Растеризиране
+Re-center	Центриране отново
+Real name	Истинско име
+Recent	Скорошни
+Recent Files	Скорошни файлове
+Recent files	Скорошни файлове
+Recently Used	Наскоро използвани
+Record	Запис
+Records per page	Записи на страница
+Recover Documents	Възстановяване на документи
+Recovery Data	Данни за възстановяване
+Rect	Правоъг.
+Rectangle	Правоъгълник
+Rectangle Frame Tool	Инструмент Правоъгълен фрейм
+Rectangle Tool	Инструмент „Правоъгълник“
+Red	Червено
+Redefine Character Style	Предефиниране на стил на знаци
+Redefine Document Style	Преопределяне на стила на документа
+Redefine Paragraph Style	Предефиниране на стил на абзац
+Redefine Style	Повторно дефиниране на стила
+Redefine styles	Преопределяне на стиловете
+Redo	Повторение
+Ref	Реф.
+Ref char style	Стил на знаците на препратката
+Ref position	Позиция на препратката
+Reference Point	Референтна точка
+Registered Trademark Symbol	Символ за регистрирана търговска марка
+Reject	Отхвърляне
+Reject All	Отхвърляне на всички
+Reject All Changes	Отхвърляне на всички промени
+Reject Change	Отхвърляне на промяната
+Relative Colorimetric	Относителен колориметричен
+Relative To:	Спрямо:
+Release	Освобождаване
+Release Compound Path	Освобождаване на съставен път
+Release State to Objects	Освобождаване на състоянието към обектите
+Release to Objects	Освобождаване към обектите
+Relink	Свързване наново
+Relink to Folder	Наново свързване с папка
+Relink to Folder…	Свързване наново към папка…
+Relinked {count}	Наново свързани {count}
+Relink…	Свързване наново…
+Reload Fonts	Презареждане на шрифтовете
+Remove	Премахване
+Remove All Local Overrides	Премахване на всички локални промени
+Remove Conditions from Selection	Премахване на условията от избраното
+Remove Data Source	Премахване на източника на данни
+Remove Document	Премахване на документа
+Remove Existing Ruler Guides	Премахване на съществуващите линийни водачи
+Remove Field	Премахване на поле
+Remove Flex Layout	Премахване на гъвкавото оформление
+Remove Frame from Thread	Премахване на фрейма от веригата
+Remove Hyphenation Exception	Премахване на изключение за пренасяне
+Remove Styles and Formatting from Text and Tables	Премахване на стиловете и форматирането от текста и таблиците
+Remove existing	Премахване на съществуващите
+Remove from Article	Премахване от статия
+Remove from Recent	Премахване от скорошните
+Remove version	Премахване на версията
+Remove {chord} from {label}	Премахване на {chord} от {label}
+Remove »	Премахване »
+Rename	Преименуване
+Rename Bookmark	Преименуване на отметка
+Rename…	Преименуване…
+Render	Изобразяване
+Rensuuji	Ренсуджи
+Reorder Objects	Пренареждане на обектите
+Reorder in Flex Layout	Пренареждане в гъвкавото оформление
+Repeat	Повтаряне
+Repeat Header Rows	Повтаряне на заглавните редове
+Repeat Tab	Повтаряне на табулатора
+Replace All	Замяна на всички
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Замяна на всички актуализира този шрифт в целия текст и стиловете. „Готово“ запазва останалите резервни шрифтове.
+Replace Existing Table of Contents	Замяна на съществуващото съдържание
+Replace File?	Да се замени ли файлът?
+Replace With	Заместване с
+Replace with:	Замяна с:
+Report an Issue	Съобщаване за проблем
+Report an Issue…	Докладване на проблем…
+Report an issue	Докладване на проблем
+Required	Задължително
+Reset	Нулиране
+Reset All	Нулиране на всичко
+Reset All to Defaults	Нулиране на всички към стандартните
+Reset All…	Нулиране на всички…
+Reset Bar Position	Нулиране на позицията на лентата
+Reset Indents	Нулиране на отстъпите
+Reset Shortcuts	Възстановяване на клавишните комбинации
+Reset To Base	Възстановяване към основния
+Reset Workspace	Нулиране на работното пространство
+Resize	Преоразмеряване
+Resize Page	Промяна на размера на страницата
+Resize Row or Column	Промяна на размера на ред или колона
+Resize Window	Промяна на размера на прозореца
+Resize height	Промяна на височината
+Resize panel window	Преоразмеряване на прозореца на панела
+Resize panels	Преоразмеряване на панели
+Resize width	Промяна на ширината
+Resize with Page:	Промяна заедно със страницата:
+Resize:	Размер:
+Restart	Рестартиране
+Restart Numbering	Започване на номерацията отначало
+Restart Numbering Every:	Започване на номерацията на всеки:
+Restart Numbers at This Level After:	Започване на номерата на това ниво след:
+Restart/Continue Numbering	Започване/продължаване на номерацията
+Restore	Възстановяване
+Restore Frame Size	Възстановяване на размера на фрейма
+Restore every default shortcut in this set?	Да се възстановят ли всички стандартни клавишни комбинации в този набор?
+Restore the default for {label}	Възстановяване на стандартната стойност за {label}
+Reverse	Обръщане
+Reverse Column	Обръщане на колоната
+Reverse Path	Обръщане на път
+Reverse Row	Обръщане на реда
+Reverse the gradient	Обръщане на преливането
+Reverse the order	Обръщане на реда
+Revert	Връщане към запазеното
+Revert Set	Връщане на набора
+Right	Дясно
+Right Indent	Десен отстъп
+Right Indent Tab	Табулация за десен отстъп
+Right Indent:	Дясна отстъпка:
+Right to Left	Отдясно наляво
+Right-aligned tab	Табулация с дясно подравняване
+Right-click: stroke, groups	Десен бутон: щрих, групи
+Right/Bottom	Дясно/долу
+Right:	Дясно:
+Roman Baseline	Латинска основна линия
+Roman Italics	Римски курсив
+Roman Word Break	Римско прекъсване на думи
+Rotate	Завъртане
+Rotate 180°	Завъртане на 180°
+Rotate 90° Clockwise	Завъртане на 90° по часовниковата стрелка
+Rotate 90° Counterclockwise	Завъртане на 90° обратно на часовниковата стрелка
+Rotate Roman Characters in Vertical Text	Завъртане на римските знаци във вертикалния текст
+Rotate Spread	Завъртане на разгъвката
+Rotate Tool	Инструмент „Завъртане“
+Rotation	Завъртане
+Rotation Angle	Ъгъл на завъртане
+Round	Закръглено
+Rounded	Закръглен
+Rounded Rectangle	Правоъгълник със закръглени ъгли
+Row	Ред
+Row Height	Височина на реда
+Row Separator	Разделител на редове
+Row gutter	Междуредов кант
+Row spacing	Разстояние между редовете
+Row ↑	Ред ↑
+Row ↓	Ред ↓
+Rows	Редове
+Rows first	Първо редовете
+Rows:	Ленти:
+Ruby	Ruby
+Ruby Color	Цвят на ruby
+Ruby Font and Size	Шрифт и размер на ruby
+Ruby Overhang:	Надвисване на ruby:
+Ruby Placement and Spacing	Позициониране и разстояние на ruby
+Ruby Type:	Вид на ruby:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Линия
+Rule Above	Линия над
+Rule Below	Линия под
+Rule On	Линия включена
+Ruler Guide	Линейков водач
+Ruler Units	Единици на линийката
+Ruler Zero Point	Нулева точка на линийката
+Rulers	Линийки
+Rulers & Grids	Линийки и мрежи
+Run	Изпълнение
+Run Script	Изпълнение на скрипт
+Run in	Вграден
+Russian	Руски
+Same as Previous Document in the Book	Както предишният документ в книгата
+Sample	Образец
+Sample Color (Eyedropper)	Вземане на цвят (пипетка)
+Sample Document	Примерен документ
+Sample Magazine	Примерно списание
+Sans Serif	Без засечки
+Satin	Сатен
+Saturation	Насищане
+Save	Запазване
+Save As	Запазване като
+Save As…	Запази като…
+Save Document Preset	Запази предварителна настройка на документа
+Save Document Preset As:	Запазване на предварителната настройка на документа като:
+Save Export Preset	Запазване на набор за експортиране
+Save Preset	Запазване на предварителната настройка
+Save Recovery Data	Запази данни за възстановяване
+Save Swatches for Exchange	Запазване на образците за обмен
+Save Swatches for Exchange…	Запазване на образците за обмен…
+Save a Copy	Запазване на копие
+Save a Copy…	Запазване на копие…
+Save changes to “{set}”?	Да се запазят ли промените в „{set}“?
+Save recovery data every:	Запазване на данните за възстановяване на всеки:
+Saved	Запазено
+Saved Presets	Запазени предварителни настройки
+Saved to {path}	Запазено в {path}
+Saves which bars show and where the panels are.	Запазва кои ленти са видими и къде са панелите.
+Scale	Мащаб
+Scale Tool	Инструмент „Мащабиране“
+Scale X Percentage	Процент на мащаба по X
+Scale Y Percentage	Процент на мащаба по Y
+Scale for Descenders	Мащаб за низходящите
+Scissors Tool	Инструмент „Ножица“
+Scope	Обхват
+Scope:	Обхват:
+Screen	Екран
+Screen Mode	Режим на екрана
+Screen and Email	Екран и имейл
+Script	Скрипт
+Script Label	Етикет на скрипт
+Scripts	Скриптове
+Search	Търсене
+Search by key	Търсене по клавиш
+Search commands	Търсене на команди
+Search fonts	Търсене на шрифтове
+Search styles and commands…	Търсене на стилове и команди…
+Search:	Търсене:
+Search: character or U+code	Търсене: знак или U+код
+Section	Раздел
+Section Marker	Маркер за раздел
+Section Marker:	Маркер на раздела:
+Section Prefix:	Префикс на раздела:
+Section Symbol	Символ за раздел
+Section headings	Заглавия на раздели
+Select	Избор
+Select All	Избиране на всичко
+Select All Guides	Избиране на всички водачи
+Select All on Layer	Избиране на всичко в слоя
+Select Cells	Избиране на клетки
+Select Column	Избор на колона
+Select Data Source…	Избиране на източник на данни…
+Select Frame	Избиране на фрейм
+Select Guide	Избиране на водач
+Select Page	Избиране на страница
+Select Paragraph	Избиране на абзац
+Select Parent Page	Избиране на родителска страница
+Select Row	Избиране на ред от таблицата
+Select Sentence	Избиране на изречение
+Select Story	Избиране на история
+Select Table	Избиране на таблица
+Select Text	Избиране на текст
+Select Text Unit	Избиране на текстова единица
+Select Tool	Избиране на инструмент
+Select Word	Избиране на дума
+Select a command first	Първо изберете команда
+Select a command to see and change its shortcuts	Изберете команда, за да видите и промените клавишните ѝ комбинации
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Изберете вграден видеоклип или звук (Файл › Поставяне на .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Изберете обект или текст, за да оцветите запълването или щриха му.
+Select an object to color its fill or stroke.	Изберете обект, за да оцветите запълването или щриха му.
+Select an object to give its fill a gradient.	Изберете обект, за да му дадете преливане на запълването.
+Select an object to make it a button.	Изберете обект, за да го направите бутон.
+Select an object.	Изберете обект.
+Select text or a text frame.	Изберете текст или текстов фрейм.
+Select text to apply a condition	Изберете текст, за да приложите условие
+Select two or more objects (or a group) to make a multi-state object.	Изберете два или повече обекта (или група), за да създадете обект с няколко състояния.
+Select; drag to move the selection to another layer	Избиране; плъзнете, за да преместите избраното в друг слой
+Selected Text	Избран текст
+Selection	Избрано
+Selection Attributes	Атрибути на избраното
+Selection Tool	Инструмент „Селекция“
+Send Backward	Преместване назад
+Send to Back	Преместване най-отзад
+Sent {count} page(s) to {printer}	Изпратени {count} страници към {printer}
+Sentence case	Изявление с главна буква
+Separated by commas	Разделени със запетаи
+Separating…	Разделяне…
+Separations Preview	Преглед на цветоотделяне
+Separator	Разделител
+Separator:	Разделител:
+Serialize	Сериализиране
+Serif	С засечки
+Sesame Dot	Сезамова точка
+Set	Задаване
+Set Active Layer	Задаване на активния слой
+Set Anchor	Задаване на котва
+Set Composite Font	Задаване на съставен шрифт
+Set Cross-Reference Format	Задаване на формат за кръстосана препратка
+Set Footnote Text	Задаване на текст на бележка под линия
+Set OpenType Features	Задаване на OpenType функции
+Set Shortcut	Задаване на клавишна комбинация
+Set Story Text	Задаване на текст на история
+Set Visibility / Lock	Задаване на видимост / заключване
+Set name:	Име на набора:
+Set over the selected text; empty removes it.	Задава се над избрания текст; празно го премахва.
+Set:	Задаване:
+Settings for:	Настройки за:
+Settings…	Настройки…
+Shading	Засенчване
+Shadow:	Сянка:
+Shape	Фигура
+Share	Споделяне
+Sharp	Остър
+Shatai	Шатай
+Shear	Изкривяване
+Shear Tool	Инструмент „Срязване“
+Shear X Angle	Ъгъл на наклона по X
+Shift	Shift
+Shortcut	Пряк път
+Shortcut Sets	Набори клавишни комбинации
+Show	Показване
+Show / hide text with this condition	Показване/скриване на текста с това условие
+Show All Layers	Показване на всички слоеве
+Show All Menu Items	Показване на всички елементи от менюто
+Show All on Spread	Показване на всичко в разгъвката
+Show Baseline Grid	Показване на базовата мрежа
+Show CJK Features	Показване на CJK функции
+Show Controls	Показване на контролите
+Show Document Grid	Показване на мрежата на документа
+Show Favorites Only	Показване само на любимите
+Show Flex Controls	Показване на контролите на гъвкавото оформление
+Show Font Names in English	Показване на имената на шрифтовете на английски
+Show Guides	Показване на водачите
+Show Hidden Characters	Показване на скрити знаци
+Show Layer	Показване на слоя
+Show Note Anchors in Layout View	Показване на котвите на бележките в изгледа на оформлението
+Show Panel	Показване на панел
+Show Parent Page Overlay	Показване на наслагването на родителската страница
+Show Prefix/Suffix in:	Показване на префикс/суфикс в:
+Show Problems Only	Показване само на проблемите
+Show Recently Added	Показване на наскоро добавените
+Show Rulers	Показване на линийките
+Show Similar Fonts	Показване на подобни шрифтове
+Show State	Показване на състоянието
+Show Styles	Показване на стиловете
+Show Tag Markers	Показване на маркерите на етикетите
+Show Thumbnails	Показване на миниатюри
+Show Vertically	Показване вертикално
+Show in the text	Показване в текста
+Show the Loading Banner	Показване на банера за зареждане
+Show the Typography panel	Показване на панела „Типография“
+Show/Hide Baseline Grid	Показване/скриване на базовата мрежа
+Show/Hide Depth Ruler	Показване/скриване на линийката за дълбочина
+Show/Hide Document Grid	Показване/скриване на мрежата на документа
+Show/Hide Frame Edges	Показване/скриване на краищата на фреймовете
+Show/Hide Guides	Показване/скриване на водачите
+Show/Hide Hidden Characters	Показване/скриване на невидимите знаци
+Show/Hide Panels	Показване/скриване на панели
+Show/Hide Panels Except Tools	Показване/скриване на панелите без инструментите
+Show/Hide Rulers	Показване/скриване на линийките
+Show/Hide Tagged Frames	Показване/скриване на фреймовете с етикети
+Show/Hide Text Threads	Показване/скриване на текстовите вериги
+Show:	Показване:
+Shows the plates the exported PDF prints.	Показва плочите, които експортираният PDF печата.
+Shrink Ruby Width Automatically	Автоматично свиване на ширината на ruby
+Signature	Подпис
+Signature Field	Поле за подпис
+Similar to {family}	Подобен на {family}
+Simple	Прост
+Simple - Wide	Просто – широко
+Simplified Chinese Kinsoku	Kinsoku за опростен китайски
+Simulate Paper Color	Симулиране на цвета на хартията
+Single Column	Една колона
+Single Left Quotation Mark	Лява единична кавичка
+Single Paragraph Style	Единичен стил на абзац
+Single Right Quotation Mark	Дясна единична кавичка
+Single record	Единичен запис
+Single-line	Едноредов
+Single-line Composer	Ред по ред композитор
+Sixth Space	Шесто разстояние
+Size	Размер
+Size:	Размер:
+Skew (False Italic)	Наклон (фалшив курсив)
+Skew:	Изкривяване:
+Skipped	Пропуснато
+Slab Serif	Плочест с засечки
+Slashed Zero	Нула със забележка
+Slug	Резерв
+Slug:	Резерв:
+Small	Малък
+Small Black Circle	Малък черен кръг
+Small Caps	Малки капители
+Small Sample Text Size	Малък размер на примерния текст
+Small White Circle	Малък бял кръг
+Smart Dimensions	Интелигентни размери
+Smart Guide Options	Опции за умните водачи
+Smart Guides	Интелигентни водачи
+Smart Spacing	Интелигентно разстояние
+Smart Text Reflow	Интелигентно преподреждане на текста
+Smooth	Изглаждане
+Smooth Tool	Инструмент „Гладкост“
+Snap to Document Grid	Привързване към мрежата на документа
+Snap to Guides	Привързване към водачи
+Snap to Zone	Привързване към зона
+Soft Kinsoku	Мек Kinsoku
+Softer	По-меко
+Solid	Плътна
+Sort	Сортиране
+Sort Entries in Alphabetical Order	Подреждане на записите по азбучен ред
+Source	Източник
+Source:	Източник:
+Space	Интервал
+Space After	Разстояние след
+Space After Span:	Разстояние след обхвата:
+Space After Split:	Разстояние след разделянето:
+Space After:	Разстояние след:
+Space Around	Разстояние около
+Space Before	Разстояние преди
+Space Before Span:	Разстояние преди обхвата:
+Space Before Split:	Разстояние преди разделянето:
+Space Before:	Разстояние преди:
+Space Between	Разстояние между
+Space Between Footnotes:	Разстояние между бележките под линия:
+Space Between Paragraphs Using Same Style	Разстояние между абзаци със същия стил
+Space Evenly	Равномерно разстояние
+Space after	Разстояние след
+Space before	Разстояние преди
+Space between	Разстояние между
+Spacing	Разстояние
+Spacing Options	Опции за разстояние
+Span Columns	Обхващане на колони
+Span Columns…	Обхващане на колони…
+Span Footnotes Across Columns	Бележките под линия обхващат колоните
+Span columns	Обхващане на колони
+Spanish	Испански
+Specify attributes to change	Посочете атрибутите за промяна
+Specify attributes to find	Посочете атрибутите за търсене
+Speed	Скорост
+Spelling	Правопис
+Spine	Гръб
+Split	Разделяне
+Split Cell Horizontally	Разделяне на клетката хоризонтално
+Split Cell Vertically	Разделяне на клетката вертикално
+Split Column	Разделяне на колона
+Split Document	Разделяне на документа
+Split Document (EPUB only)	Разделяне на документа (само EPUB)
+Split Note	Разделяне на бележка
+Split Path	Разделяне на път
+Split Window	Разделен прозорец
+Spot	Спот
+Spread	Разгъвка
+Spread:	Разпространение:
+Spreads	Разгъвки
+Spreads of up to 10 pages	Разгъвки до 10 страници
+Square	Квадрат
+Square - Solid	Квадрат – плътен
+Standard	Стандартен
+Standard:	Стандартно:
+Star Inset:	Вътрешно отместване на звездата:
+Start	Начало
+Start #	Начало №
+Start At	Начало от
+Start Chapter Numbering at:	Започване на номерацията на глави от:
+Start Opacity:	Начална непрозрачност:
+Start Page #	Начална страница №
+Start Page #:	Начална страница №:
+Start Page Numbering at:	Започване на номерацията на страниците от:
+Start Paragraph:	Начало на абзаца:
+Start Section	Начало на раздел
+Start a new document	Започнете нов документ
+Start at	Начало от
+Start at:	Начало от:
+Start number	Начален номер
+Start page	Начална страница
+Start/End:	Начало/край:
+Start:	Начало:
+Starting…	Стартира…
+State Options	Опции за състоянието
+Status	Състояние
+Step and Repeat	Стъпка и повторение
+Step and Repeat…	Стъпка и повторение…
+Stop Color:	Цвят на спирането:
+Stop Preview	Спиране на прегледа
+Story	Текст
+Story Column Direction	Посока на колоните в историята
+Story Direction	Посока на текста
+Story Editor	Редактор на история
+Story Editor Display	Показване на редактора на история
+Story Editor — {count} words	Редактор на история — {count} думи
+Story Options	Опции за историята
+Story {story} ← story {parent}	История {story} ← история {parent}
+Straight Double Quotation Marks	Прави двойни кавички
+Straight Hash	Права штриховка
+Straight Single Quotation Mark (Apostrophe)	Права единична кавичка (апостроф)
+Strikethrough	Зачертаване
+Strikethrough On	Зачертаване включено
+Strikethrough Options	Опции за зачертаване
+Stripes	Райета
+Stroke	Щрих
+Stroke (X)	Щрих (X)
+Stroke Behind Fill	Щрих зад запълването
+Stroke Styles	Стилове на щрихи
+Stroke Type	Тип на щриха
+Stroke Weight	Дебелина на щриха
+Strokes and Fills…	Щрихи и запълвания…
+Structure	Структура
+Style	Стил
+Style Mapping	Съпоставяне на стиловете
+Style Name	Име на стила
+Style Name Conflicts	Конфликти в имената на стиловете
+Style Name:	Име на стил:
+Style Options	Опции на стила
+Style Settings:	Настройки на стила:
+Style Source	Източник на стила
+Style source	Източник на стила
+Style:	Стил:
+Styles	Стилове
+Styles in Table of Contents	Стилове в съдържанието
+Styles panel	Панел със стилове
+Stylistic Alternates	Стилистични алтернативи
+Stylistic Set	Стилистичен набор
+Stylistic Sets	Стилистични набори
+Subdivisions:	Подразделения:
+Subject	Тема
+Subject:	Тема:
+Subpath	Подпът
+Subscript	Долен индекс
+Subscript:	Долен индекс:
+Substituted	Заместен
+Substituted Fonts	Заместени шрифтове
+Subtract	Изваждане
+Suffix	Суфикс
+Suffix:	Суфикс:
+Suggestions	Предложения
+Suggestions ({n})	Предложения ({n})
+Summarize…	Резюме…
+Summary	Обобщение
+Super	Горен
+Superscript	Горен индекс
+Superscript:	Горен индекс:
+Suppress Text Wrap When Layer is Hidden	Потискане на обтичането на текста, когато слоят е скрит
+Swap Fill and Stroke	Размяна на запълването и щриха
+Swap Fill and Stroke (Shift+X)	Размяна на запълването и щриха (Shift+X)
+Swap Text Fill and Stroke	Размяна на запълването и щриха на текста
+Swash	Свашова буква
+Swatch Name	Име на образеца
+Swatch Name:	Име на образец:
+Swatch Options	Опции на образец
+Swatch Options…	Опции на образец…
+Swatches	Образци
+Swedish	Шведски
+Symbol	Символ
+Symbols	Символи
+Symmetrical	Симетрично
+Synchronize	Синхронизиране
+Synchronize Book	Синхронизиране на книгата
+System default	Системно по подразбиране
+Tab	Табулация
+Tab Character	Знак за табулация
+Tab Position:	Позиция на табулацията:
+Tab aligned on a character	Табулация, подравнена по знак
+Table	Таблица
+Table Dimensions	Размери на таблицата
+Table Options	Опции за таблица
+Table Panel	Панел на таблицата
+Table Style	Стил на таблица
+Table Style Options…	Опции за стила на таблица…
+Table of Contents	Съдържание
+Table of Contents Entries	Записи в съдържанието
+Table of Contents…	Съдържание…
+Table/Convert Cell Type	Таблица/Преобразуване на типа клетка
+Table/Delete	Таблица/Изтриване
+Table/Insert	Таблица/Вмъкване
+Table/Select	Таблица/Избиране
+Tablet 1024 × 1366	Таблет 1024 × 1366
+Tabloid	Таблоид
+Tabs	Табулатори
+Tabular Lining	Таблични подравнени цифри
+Tabular Oldstyle	Таблични стари цифри
+Tag Frame	Етикетиране на фрейм
+Tag Text	Етикетиране на текст
+Tag the selection	Етикетиране на избраното
+Tag:	Етикет:
+Tagged	С етикети
+Tagged PDF	Маркиран PDF
+Tags	Тагове
+Take It	Приемане
+Take It and Go to Conflict	Приемане и преход към конфликта
+Taken from other commands	Заето от други команди
+Takes effect the next time Pliego starts.	Влиза в сила при следващото стартиране на Pliego.
+Tan	Таупе
+Target	Цел
+Tate-Chu-Yoko	Tate-Chu-Yoko
+Tate-chu-yoko Digits:	Цифри за Tate-chu-yoko:
+Tate-chu-yoko Settings	Настройки на Тате-чу-йоко
+Teal	Тюркоаз
+Technique:	Техника:
+Text	Текст
+Text After:	Текст след:
+Text Anchor	Текстова котва
+Text Anchors	Текстови котви
+Text Color	Цвят на текста
+Text Display Options	Опции за показване на текста
+Text Field	Текстово поле
+Text Frame	Текстов фрейм
+Text Frame Options	Опции за текстов фрейм
+Text Frame Options…	Опции за текстов фрейм…
+Text Message	Текстово съобщение
+Text Style	Текстов стил
+Text Variables	Текстови променливи
+Text Wrap	Обтичане на текст
+Text:	Текст:
+The affected page contains objects. Delete the page anyway?	Засегнатата страница съдържа обекти. Да се изтрие ли страницата въпреки това?
+The affected pages contain objects. Delete the pages anyway?	Засегнатите страници съдържат обекти. Да се изтрият ли страниците въпреки това?
+The document has one layout: all its pages are exported.	Документът има едно оформление: експортират се всичките му страници.
+The file is too large	Файлът е твърде голям
+The fill isn't a gradient.	Запълването не е преливане.
+The library is empty. Select objects and Add Selection.	Библиотеката е празна. Изберете обекти и натиснете „Добавяне на избраното“.
+The name is empty, too long or has control characters	Името е празно, твърде дълго или съдържа управляващи знаци
+The object changes height as the page changes height. Click to lock the object height.	Обектът променя височината си, когато страницата променя височината си. Щракнете, за да заключите височината на обекта.
+The object changes width as the page changes width. Click to lock the object width.	Обектът променя ширината си, когато страницата променя ширината си. Щракнете, за да заключите ширината на обекта.
+The object's height is locked. Click to let the object change height as the page changes height.	Височината на обекта е заключена. Щракнете, за да може обектът да променя височината си, когато страницата променя височината си.
+The object's width is locked. Click to let the object change width as the page changes width.	Ширината на обекта е заключена. Щракнете, за да може обектът да променя ширината си, когато страницата променя ширината си.
+The scope {scope} is unknown	Обхватът {scope} е непознат
+The selected fonts have no OpenType features.	Избраните шрифтове нямат OpenType функции.
+The set was not found	Наборът не е намерен
+The stroke isn't a gradient.	Щрихът не е преливане.
+The structure is valid.	Структурата е валидна.
+There are too many sets	Има твърде много набори
+Thick - Thick	Дебела – дебела
+Thick - Thin	Дебела – тънка
+Thick - Thin - Thick	Дебела – тънка – дебела
+Thin - Thick	Тънка – дебела
+Thin - Thick - Thin	Тънка – дебела – тънка
+Thin - Thin	Тънка – тънка
+Thin Space	Тънък интервал
+Third Space	Една трета интервал
+This PDF has no layers.	Този PDF няма слоеве.
+This command is unknown	Тази команда е непозната
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Документът използва недостъпни шрифтове. Изберете замествания или „Готово“, за да продължите с резервните шрифтове.
+This file is from a newer version (format {n})	Този файл е от по-нова версия (формат {n})
+This is not a nodalia-keymap file	Това не е файл nodalia-keymap
+This is not a shortcut set file	Това не е файл с набор клавишни комбинации
+This page	Тази страница
+This page is	Тази страница е
+This story was edited in the layout: you'll be asked before those edits are replaced	Тази история е редактирана в оформлението: ще бъдете попитани, преди тези промени да бъдат заменени
+This style is in use. Text using it will be reassigned to:	Този стил се използва. Текстът, който го ползва, ще бъде пренасочен към:
+This swatch can't be edited.	Този образец не може да се редактира.
+Thread Text Frames	Свързване на текстовите фреймове
+Threshold	Праг
+Tint	Оттенък
+Tint %	Наситеност %
+Tint:	Наситеност:
+Title	Заглавие
+Title Case	Заглавни букви
+Title:	Заглавие:
+Titling Alternates	Алтернативи за заглавия
+To Body	Към тялото
+To Footer	Към долния колонтитул
+To Header	Към горния колонтитул
+To Text:	Към текст:
+To family	Към семейство
+To spread	Към разгъвка
+To style	Към стил
+Toc title	Заглавие на съдържанието
+Toggle Fill and Stroke	Превключване на запълването и щриха
+Toggle Normal/Preview	Превключване между нормален и преглед
+Toggle Presentation	Превключване на презентацията
+Toggle Selection	Превключване на селекцията
+Toggle Text and Cell Selection	Превключване на избора на текст и клетки
+Toggle double column	Превключване на двойната колона
+Tolerance	Толеранс
+Too many shortcuts are assigned	Назначени са твърде много клавишни комбинации
+Tools	Инструменти
+Tools Panel:	Панел с инструменти:
+Tools: Double Column	Инструменти: двойна колона
+Top	Горе
+Top Edge:	Горен край:
+Top Inset	Горен вътрешен отстъп
+Top Left Corner	Горен ляв ъгъл
+Top Left:	Горно ляво:
+Top Margin	Горно поле
+Top Right Corner	Горен десен ъгъл
+Top Right:	Горно дясно:
+Top of Page	Горна част на страницата
+Top:	Горе:
+Topics	Теми
+Track Changes	Проследяване на промените
+Track Changes in All Stories	Проследяване на промените във всички истории
+Tracking	Разредка
+Tracking:	Проследяване:
+Trademark Symbol	Символ за търговска марка
+Traditional Chinese Kinsoku	Kinsoku за традиционен китайски
+Transform	Трансформиране
+Transform Again	Трансформиране отново
+Transform Again Individually	Повтаряне на трансформацията поотделно
+Transform Panel	Панел „Трансформиране“
+Transform Sequence Again	Повтаряне на последователността на трансформацията
+Transform Sequence Again Individually	Повтаряне на последователността поотделно
+Transform Values	Стойности на трансформацията
+Transformations are Totals	Трансформациите са общи
+Transition	Преход
+Transitions play in interactive PDF (full-screen mode).	Преходите се възпроизвеждат в интерактивния PDF (режим на цял екран).
+Transparency	Прозрачност
+Transparency Blend Space	Пространство за смесване на прозрачността
+Transparency Flattener	Изравнител на прозрачността
+Transparency Flattener Presets	Предварителни настройки за сплескване на прозрачността
+Transparency…	Прозрачност…
+Triangle	Триъгълник
+Triangle - Wide	Триъгълник – широко
+Trim	Изрязване
+TrueType font	TrueType шрифт
+Turkish	Турски
+Type	Тип
+Type & Tables	Шрифтове и таблици
+Type Options	Опции за шрифта
+Type Tool	Инструмент „Текст“
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Напишете дума със знак ~ на всяко допустимо място за пренасяне (при~мер); без ~ думата никога не се пренася.
+Type on a Path	Текст по пътя
+Type on a Path Options	Опции за текст по пътя
+Type on a Path Options…	Опции за текст по път…
+Type on a Path Tool	Инструмент „Текст по път“
+Type/Bulleted and Numbered Lists	Текст/Списъци с точки и номерация
+Type/Change Case	Текст/Промяна на регистъра
+Type/Hyperlinks & Cross-References	Текст/Хипервръзки и кръстосани препратки
+Type/Insert Break Character	Текст/Вмъкване на знак за прекъсване
+Type/Insert Special Character/Hyphens and Dashes	Текст/Вмъкване на специален знак/Чертички и тирета
+Type/Insert Special Character/Markers	Текст/Вмъкване на специален знак/Маркери
+Type/Insert Special Character/Other	Текст/Вмъкване на специален знак/Други
+Type/Insert Special Character/Quotation Marks	Текст/Вмъкване на специален знак/Кавички
+Type/Insert Special Character/Symbols	Текст/Вмъкване на специален знак/Символи
+Type/Insert White Space	Текст/Вмъкване на бяло пространство
+Type/Proof Setup	Текст/Настройка на коригирането
+Type/Rotate Spread	Текст/Завъртане на разгъвката
+Type/Separations Preview	Текст/Преглед на разделянията
+Type/Story Direction	Текст/Посока на текста
+Type/Text Variables	Текст/Текстови променливи
+Type/Track Changes	Текст/Проследяване на промените
+Type/Type on a Path	Текст/Текст по път
+Type:	Тип:
+Type…	Писане…
+Typical	Типичен
+Typical Display	Типичен изглед
+Typography	Типография
+UI Scaling	Мащабиране на потребителския интерфейс
+UI Size:	Размер на интерфейса:
+UPPERCASE	ГЛАВНИ БУКВИ
+URL:	URL адрес:
+US Business Card	Американска визитка
+Ukrainian	Украински
+Unassigned	Неназначен
+Uncover	Разкриване
+Underline	Подчертаване
+Underline On	Подчертаване включено
+Underline Options	Опции за подчертаване
+Undo	Отмени
+Ungroup	Разгрупиране
+Ungroup Color Group	Разгрупиране на цветова група
+Units	Мерни единици
+Units & Increments	Единици и стъпки
+Unlimited	Неограничено
+Unlink	Разкачане
+Unlock	Отключване
+Unlock All Layers	Отключване на всички слоеве
+Unlock All on Spread	Отключване на всичко в разгъвката
+Unlock Zero Point	Отключване на нулевата точка
+Unmerge	Разделяне
+Unmerge Cells	Разделяне на клетки
+Unreadable	Нечетим
+Unsaved Changes	Незапазени промени
+Untag Selection	Премахване на етикета от избраното
+Until the app is ready	Докато приложението е готово
+Up/Down Position:	Позиция горе/долу:
+Update	Актуализиране
+Update Data Source	Актуализиране на източника на данни
+Update Index	Актуализиране на индекса
+Update Link	Актуализиране на връзката
+Update Numbering	Актуализиране на номерацията
+Update Table of Contents	Актуализиране на съдържанието
+Update check is not supported in the web browser.	Проверката за актуализации не се поддържа в уеб браузъра.
+Url	URL
+Use	Използване
+Use Black Point Compensation	Използване на компенсация на черната точка
+Use Custom Baseline Grid	Използване на персонализирана базова мрежа
+Use Default	Използване по подразбиране
+Use Document Style Definition	Използване на дефиницията на стила на документа
+Use File Defaults	Използване на стандартните настройки на файла
+Use Global Light	Използване на глобално осветление
+Use OpenType Pro Ruby Glyphs	Използване на OpenType Pro глифовете за ruby
+Use Paragraph Gyoudori	Използване на Gyoudori за абзаца
+Use Typographer's Quotes	Използване на типографски кавички
+Use minimum height	Използване на минималната височина
+Use minimum width	Използване на минималната ширина
+Use the Desktop's Title Bar	Използване на заглавната лента на работния плот
+User Dictionary	Потребителски речник
+User Dictionary (this document)	Потребителски речник (този документ)
+User Dictionary Words	Думи в потребителския речник
+User Dictionary…	Потребителски речник…
+Username	Потребителско име
+Utilities	Помощни програми
+VA	VA
+Validate	Проверка
+Validate from Root Element	Проверка от коренния елемент
+Value	Стойност
+Variable Font	Променлив шрифт
+Variable font	Променлив шрифт
+Version	Версия
+Versions	Версии
+Vertical	Вертикално
+Vertical Gridline Every:	Вертикална линия на мрежата през:
+Vertical Justification	Вертикално подравняване
+Vertical Margins:	Вертикални полета:
+Vertical Scale	Вертикален мащаб
+Vertical Scale:	Вертикален мащаб:
+Vertical Spacing	Вертикално разстояние
+Vertical Type Tool	Инструмент „Вертикален текст“
+Vertical Type on a Path Tool	Инструмент „Вертикален текст по път“
+Vertical justification	Вертикално подравняване
+Vertical:	Вертикално:
+View	Изглед
+View Options	Опции на изгледа
+View Threshold:	Праг на изгледа:
+View/Display Performance	Изглед/Производителност на показа
+View/Extras	Изглед/Допълнително
+View/Grids & Guides	Изглед/Мрежи и водачи
+View/Proof Setup	Изглед/Настройка на коригирането
+View/Rotate Spread	Изглед/Завъртане на разгъвката
+View/Screen Mode	Изглед/Режим на екрана
+View/Separations Preview	Изглед/Преглед на разделянията
+View/Structure	Изглед/Структура
+Violet	Виолетов
+Visible	Видим
+W:	Ш:
+Warichu	Warichu
+Warichu Settings	Настройки на Варичу
+Warichu Size:	Размер на Warichu:
+Warning	Предупреждение
+Wavy	Вълнообразна
+Web	Уеб
+Web 1024 × 768	Уеб 1024 × 768
+Web 1366 × 768	Уеб 1366 × 768
+Web 1920 × 1080	Уеб 1920 × 1080
+Web Hyperlink	Уеб хипервръзка
+Website	Уебсайт
+Weight	Дебелина
+Weight:	Тегло:
+Welcome to Pliego	Добре дошли в Pliego
+When Scaling	При мащабиране
+White Circle	Бял кръг
+White Sesame Dot	Бяла сезамова точка
+White Triangle	Бял триъгълник
+Whole word	Цяла дума
+Width	Ширина
+Width Only	Само ширина
+Width only	Само ширина
+Width:	Ширина:
+Will change	Ще се промени
+Win	Win
+Window	Прозорец
+Window/Arrange	Прозорец/Подреждане
+Window/Interactive	Прозорец/Интерактивно
+Window/Interface Color Theme	Прозорец/Цветова тема на интерфейса
+Window/Output	Прозорец/Изход
+Window/Panels	Прозорец/Панели
+Window/Type & Tables	Прозорец/Типография и таблици
+Window/Utilities	Прозорец/Помощни програми
+Wipe	Изтриване
+With Shortcut	С клавишна комбинация
+With a Change Format and nothing in Change to, the found text stays and is only formatted	С формат за промяна и празно поле „Промяна на“ намереният текст остава и само се форматира
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	С формат за търсене се намира само текстът, който го има; ако полето „Търсене на“ е празно, се намира целият текст с този формат
+Word	Дума
+Word Spacing:	Разстояние между думите:
+Words with at Least:	Думи с поне:
+Words, one per line:	Думи, по една на ред:
+Working CMYK	Работен CMYK
+Workspace	Работно пространство
+Wrap Around Bounding Box	Обтичане около ограничаващата кутия
+Wrap Around Object Shape	Обтичане около формата на обекта
+Wrap Content	Съдържание с обтичане
+X Offset:	Отместване по X:
+X offset	Отместване по X
+X relative	Относително по X
+X:	X:
+Y Offset:	Отместване по Y:
+Y offset	Отместване по Y
+Y:	Y:
+Yellow	Жълто
+Your Recent Items	Вашите скорошни елементи
+Zoom In	Увеличаване
+Zoom Out	Намаляване
+Zoom To	Мащабиране до
+Zoom Tool	Инструмент „Мащаб“
+[Any Style]	[Всеки стил]
+[Automatic]	[Автоматично]
+[Basic Paragraph]	[Основен абзац]
+[Basic] (working) ▾	[Основен] (работен) ▾
+[Black] Overprint	[Черно] Надпечатване
+[Custom]	[Персонализиран]
+[Default]	[По подразбиране]
+[No Group]	[Без група]
+[No Language]	[Без език]
+[No Paragraph Style]	[Без стил на абзац]
+[None]	[Няма]
+[None] — choose a colour on the ramp.	[Няма] — изберете цвят от скалата.
+[Same style]	[Същият стил]
+a, b, c, d...	а, б, в, г...
+bottom	долу
+center	център
+characters	знака
+chars	знака
+digits	цифри
+document	документа
+dropcap	инициал
+emSpace	em интервал
+empty shortcut	празна клавишна комбинация
+enSpace	en интервал
+error	грешка
+errors	грешки
+for	за
+forcedLineBreak	принудителен прекъсване на ред
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — помощ, обратна връзка и показване на творби
+graphic	графика
+hyphens	тирета
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	редактиране на изображения
+in a context that is not imported	в контекст, който не е импортиран
+interface design and prototyping	проектиране на интерфейс и прототипиране
+items	елемента
+justify	двустранно
+key sequences are not supported	последователности от клавиши не се поддържат
+layer	слой
+layers	слоя
+letters	букви
+line	ред
+line {n}	ред {n}
+lines	реда
+lowercase	малки букви
+modifier {key} given twice	модификаторът {key} е зададен два пъти
+more than one command fits	подхождат повече от една команда
+motion graphics and visual effects	моушън графика и визуални ефекти
+no command has this name	никоя команда няма това име
+not separated	не е разделено
+numeric keypad key read as main key	клавиш от цифровата клавиатура е прочетен като основен клавиш
+objects	обекта
+only a command of the other kind fits (tool or menu command)	подхожда само команда от другия вид (инструмент или команда от менюто)
+page {n}	страница {n}
+pages	страници
+photo library and raw development	фотобиблиотека и разработка на суров формат
+press keys	натиснете клавишите
+reading, organizing and protecting PDFs	четене, организиране и защита на PDF файлове
+reserved by the system	запазено от системата
+selection	избора
+sentences	изречения
+stories	истории
+story	историята
+tab	табулация
+taken by a later entry	заето от по-късен запис
+taken by {label}	заето от {label}
+text	текст
+the default printer	принтера по подразбиране
+the scope is unknown	обхватът е непознат
+the scope name is not valid	името на обхвата не е валидно
+the set's shortcuts could not be added	клавишните комбинации на набора не могат да бъдат добавени
+the shortcut has no key	клавишната комбинация няма клавиш
+the shortcut is too long	клавишната комбинация е твърде дълга
+the shortcuts could not be removed	клавишните комбинации не могат да бъдат премахнати
+through	до
+top	горе
+unassigned	неназначен
+unknown key {key}	непознат клавиш {key}
+unknown modifier {key}	непознат модификатор {key}
+unsupported modifier {key}	неподдържан модификатор {key}
+unused	неизползван
+up to	до
+vector illustration	векторна илюстрация
+video editing, color and sound	видеомонтаж, цвят и звук
+warnings	предупреждения
+words	думи
+x Height	Височина на x
+{chord} (Default)	{chord} (по подразбиране)
+{chord} (press again for a double press)	{chord} (натиснете отново за двойно натискане)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} е запазено от системата
+{chord} was removed from {label}	{chord} е премахнато от {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	Сътрудници: {contributors} · Къмити: {commits}
+{count} characters don't fit	{count} знака не се събират
+{count} conflict(s): {names}	{count} конфликт(а): {names}
+{count} glyphs — click to insert at the text cursor	{count} глифа — щракнете, за да вмъкнете при курсора на текста
+{count} match(es)	{count} съвпадение(я)
+{count} replacement(s) made	Направени са {count} замяна(и)
+{count} shortcuts are reserved by the system and were left out.	{count} клавишни комбинации са запазени от системата и са пропуснати.
+{key}: listed more than once	{key}: изброено повече от веднъж
+{key}: no command has this name	{key}: никоя команда няма това име
+{key}: part of the entry was dropped	{key}: част от записа е изхвърлена
+{key}: the scope in “{text}” is unknown	{key}: обхватът в „{text}“ е непознат
+{key}: {text} is reserved by the system	{key}: {text} е запазено от системата
+{key}: “{text}” is not a shortcut ({error})	{key}: „{text}“ не е клавишна комбинация ({error})
+{label} (Changed)	{label} (променено)
+{label} (cycles)	{label} (цикли)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, работят и двете)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} запазва клавишните си комбинации (съвпада по име в менюто на панел)
+{label}: press keys	{label}: натиснете клавишите
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (сега се използва от {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (двойно щракване: палитра с цвят)
+{menu} Menu	Меню {menu}
+{name} → process	{name} → процесен
+{name}: import cancelled while a dialog is open; choose the file again	{name}: импортирането е отказано, докато е отворен диалогов прозорец; изберете файла отново
+{name}: {count} step(s) done	{name}: изпълнени {count} стъпка(и)
+{n} command changed	{n} команда е променена
+{n} command will change	{n} команда ще се промени
+{n} commands changed	{n} команди са променени
+{n} commands will change	{n} команди ще се променят
+{n} entries cut at a limit	{n} записа са съкратени до лимита
+{n} entries were ignored: too many commands	{n} записа са игнорирани: твърде много команди
+{n} entry cut at a limit	{n} запис е съкратен до лимита
+{n} entry was ignored: too many commands	{n} запис е игнориран: твърде много команди
+{n} item could not be read	{n} елемент не може да бъде прочетен
+{n} item not matched	{n} елемент не съвпада
+{n} item without a shortcut	{n} елемент без клавишна комбинация
+{n} items could not be read	{n} елемента не могат да бъдат прочетени
+{n} items not matched	{n} елемента не съвпадат
+{n} items without a shortcut	{n} елемента без клавишна комбинация
+{n} key read approximately	{n} клавиш е прочетен приблизително
+{n} keys read approximately	{n} клавиша са прочетени приблизително
+{n} saved shortcut could not be used	{n} запазена клавишна комбинация не може да се използва
+{n} saved shortcuts could not be used	{n} запазени клавишни комбинации не могат да се използват
+{n} shortcut also works in another scope	{n} клавишна комбинация работи и в друг обхват
+{n} shortcut is assigned more than once	{n} клавишна комбинация е назначена повече от веднъж
+{n} shortcuts also work in another scope	{n} клавишни комбинации работят и в друг обхват
+{n} shortcuts are assigned more than once	{n} клавишни комбинации са назначени повече от веднъж
+{pages} Pages in {spreads} Spreads	{pages} страници в {spreads} разгъвки
+{panel} Panel	Панел {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Добавяне
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	Файлът „{file}“ вече съществува. Искате ли да го замените?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	„{}“ е редактиран в това оформление. Актуализирането заменя тези промени с текста от файла.
+“{}” has changes that are not saved. Save them before closing?	„{}“ има незапазени промени. Да ги запазя ли, преди да затворя?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-щракване изчиства промените
+▲ Modified	▲ Променен
+⚠ Missing	⚠ Липсва
+⚠ out of date	⚠ остарял
+⚠ {chord} is used by {label}	⚠ {chord} се използва от {label}
+Opening {name}…	Отваряне на {name}…
