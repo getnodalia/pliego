@@ -97,7 +97,7 @@ impl<'a> Ex<'a> {
                 el.set(&format!("{n}CornerRadius"), num(c.size));
             }
         }
-        let mut props = Vec::new();
+        let mut props: Vec<El> = script_label(it).into_iter().collect();
         if tag != "Group" && !it.path.is_empty() {
             props.push(path_geometry(&it.path));
         }
@@ -124,6 +124,7 @@ impl<'a> Ex<'a> {
             }
         }
         el.push(text_wrap_pref(&it.wrap));
+        el.children.extend(object_export_option(it).map(Node::El));
         match &it.content {
             Content::Group { items } => {
                 for c in items {
@@ -309,6 +310,12 @@ impl<'a> Ex<'a> {
                 .attr("ImportPolicy", "NoAutoImport")
                 .attr("ExportPolicy", "NoAutoExport"),
         );
+        // Only an EPS carries a QR code's content.
+        if let Some(qr) = asset.qr.as_ref().filter(|_| is_eps) {
+            let color = qr.swatch.trim_start_matches('[').trim_end_matches(']');
+            let code = El::new("PlainTextQRCode").attr("Self", self.fresh()).attr("PlainText", &qr.text);
+            el.push(with_props(code, vec![p("QrCodeSwatch", "string", color)]));
+        }
         if is_pdf {
             // `GraphicBounds` span the chosen box, as graphic space does. Without `PDFAttribute`
             // the page would be cropped to its visible content, which changes the graphic's size
@@ -322,6 +329,54 @@ impl<'a> Ex<'a> {
         }
         el
     }
+}
+
+/// The Script Label and the values scripts keep on the object, when it has any.
+fn script_label(it: &Item) -> Option<El> {
+    let mut l = El::new("Label");
+    if !it.label.is_empty() {
+        l.push(El::new("KeyValuePair").attr("Key", "Label").attr("Value", &it.label));
+    }
+    for (k, v) in &it.script_data {
+        l.push(El::new("KeyValuePair").attr("Key", k).attr("Value", v));
+    }
+    (!l.children.is_empty()).then_some(l)
+}
+
+/// Object Export Options, when the object has any.
+fn object_export_option(it: &Item) -> Option<El> {
+    let x = &it.export_options;
+    if it.alt_text.is_empty() && x.is_default() {
+        return None;
+    }
+    let mut o = El::new("ObjectExportOption");
+    if !it.alt_text.is_empty() {
+        o.set("AltTextSourceType", "SourceCustom");
+        o.set("CustomAltText", &it.alt_text);
+    }
+    if x.artifact {
+        o.set("ApplyTagType", "TagArtifact");
+    }
+    if x.rasterize {
+        o.set("PreserveAppearanceFromLayout", "PreserveAppearanceRasterizeContainer");
+    }
+    if !x.align.is_empty() {
+        o.set("CustomLayout", "true");
+        o.set("CustomLayoutType", "AlignmentAndSpacing");
+        o.set(
+            "ImageAlignment",
+            match x.align.as_str() {
+                "center" => "AlignCenter",
+                "right" => "AlignRight",
+                _ => "AlignLeft",
+            },
+        );
+    }
+    if x.page_break_before {
+        o.set("UseImagePageBreak", "true");
+        o.set("ImagePageBreak", "PageBreakBefore");
+    }
+    Some(o)
 }
 
 /// Style folder tree (names `A/B/C` → groups A, B).
