@@ -2,7 +2,7 @@ use super::common::{anchor_self, bool_s, change_type, topic_self, uid, with_prop
 use super::graphics::graphic_layer_attribute_name;
 use super::{
     BTreeMap, CHAR_BUILTINS, CharFormat, El, Ex, ListType, NO_CHAR_ID, Node, PARA_BUILTINS, ParaAttrs, ParaFormat, Story, TOC_STYLE_ID, names, num,
-    st,
+    st, xml_structure::Piece,
 };
 
 impl<'a> Ex<'a> {
@@ -138,7 +138,9 @@ impl<'a> Ex<'a> {
     /// and the separator (as InDesign stores them).
     fn footnote_el(&mut self, note: &Story) -> El {
         let mut el = El::new("Footnote");
+        let xml = std::mem::replace(&mut self.xml_off, true);
         let mut paras = self.story_paras(note);
+        self.xml_off = xml;
         let lead = vec![Node::Pi("ACE".into(), "4".into()), Node::Text(self.d.footnote_options.separator.clone())];
         if let Some(Node::El(csr)) =
             paras.first_mut().and_then(|p| p.children.iter_mut().find(|n| matches!(n, Node::El(e) if e.name == "CharacterStyleRange")))
@@ -186,7 +188,8 @@ impl<'a> Ex<'a> {
                     if s.direction == pliego_doc::TextDirection::RightToLeft { "RightToLeftDirection" } else { "LeftToRightDirection" },
                 ),
         );
-        for psr in self.story_paras(s) {
+        let paras = self.story_blocks(s);
+        for psr in paras {
             el.push(psr);
         }
         el
@@ -303,11 +306,17 @@ impl<'a> Ex<'a> {
         }
     }
 
-    /// `ParagraphStyleRange`s of a story (or a table cell's story).
+    /// `ParagraphStyleRange`s of a story (or a table cell's story), inside the `XMLElement`s
+    /// their text is tagged with.
     pub(super) fn story_paras(&mut self, s: &Story) -> Vec<El> {
         let ranges = s.para_ranges();
         let n = ranges.len();
-        ranges.into_iter().enumerate().map(|(pi, r)| self.story_para(s, pi, r, pi + 1 == n)).collect()
+        let mut shells = Vec::with_capacity(n);
+        let mut pieces = Vec::new();
+        for (pi, r) in ranges.into_iter().enumerate() {
+            shells.push(self.story_para(s, pi, r, pi + 1 == n, &mut pieces));
+        }
+        self.xml_blocks(&shells, pieces, 0, "")
     }
 
     fn paragraph_runs(s: &Story, r: &std::ops::Range<usize>) -> Vec<(std::ops::Range<usize>, CharFormat)> {
@@ -354,20 +363,23 @@ impl<'a> Ex<'a> {
         }
     }
 
-    fn story_para(&mut self, s: &Story, pi: usize, r: std::ops::Range<usize>, last: bool) -> El {
+    /// The paragraph's empty `ParagraphStyleRange`; what goes in it is added to `pieces`.
+    fn story_para(&mut self, s: &Story, pi: usize, r: std::ops::Range<usize>, last: bool, pieces: &mut Vec<Piece>) -> El {
         let pf = s.paras.get(pi).cloned().unwrap_or_default();
-        let mut psr = self.psr_el(&pf);
+        let psr = self.psr_el(&pf);
         let ends_with_break = s.text.get(r.clone()).and_then(|t| t.chars().next_back()).is_some_and(st::is_break_char);
         let segs = Self::paragraph_runs(s, &r);
         // A hyperlink on a run of text is written as a `HyperlinkTextSource` around the
         // ranges it covers, so the runs are cut at its edges first (#1446).
         let (links, segs) = self.cut_runs_at_links(s, &r, segs);
         let nseg = segs.len();
-        // Each segment's ranges, with the link they belong to; wrapped once the paragraph is
-        // built so that consecutive ranges of one link share a single source element.
-        let mut psr_csrs: Vec<(Option<usize>, El)> = Vec::new();
+        // The return at the paragraph's end can be outside the element its last text is in.
+        let end_format = (!last && !ends_with_break).then(|| s.char_format_of(r.end).clone());
+        let end_chain = end_format.as_ref().map(|e| self.xml_chain(e));
         for (k, (rr, f)) in segs.into_iter().enumerate() {
             let seg_start = rr.start;
+            let chain = self.xml_chain(&f);
+            let outer = self.xml_enter(&chain);
             let text = &s.text[rr];
             // Split at break characters.
             let mut cur = String::new();
@@ -519,7 +531,9 @@ impl<'a> Ex<'a> {
             flush_content(&mut pending, &mut out);
             let is_last_seg = k + 1 == nseg;
             // A break character that ends the paragraph was written as its `Br`.
-            let para_br = is_last_seg && !last && !ends_with_break;
+            let ends_para = is_last_seg && !last && !ends_with_break;
+            let own_br = end_chain.as_ref().zip(end_format.as_ref()).filter(|(c, _)| ends_para && **c != chain);
+            let para_br = ends_para && own_br.is_none();
             if !out.is_empty() || csrs.is_empty() || para_br {
                 let mut c = self.csr_el(&f);
                 c.children.extend(out);
@@ -527,11 +541,16 @@ impl<'a> Ex<'a> {
             }
             self.apply_tracked_changes(s, &f, &mut csrs, para_br, r.end);
             let link = links.iter().find(|(_, l)| l.contains(&seg_start) || (l.start == seg_start && l.start == l.end)).map(|(i, _)| *i);
-            for c in csrs {
-                psr_csrs.push((link, c));
+            for el in csrs {
+                pieces.push(Piece { para: pi, chain: chain.clone(), link, el });
+            }
+            self.xml_leave(outer);
+            if let Some((chain, e)) = own_br {
+                let mut csrs = [self.csr_el(e)];
+                self.apply_tracked_changes(s, e, &mut csrs, true, r.end);
+                pieces.extend(csrs.map(|el| Piece { para: pi, chain: chain.clone(), link: None, el }));
             }
         }
-        self.wrap_link_sources(&mut psr, psr_csrs);
         psr
     }
 
@@ -574,7 +593,7 @@ impl<'a> Ex<'a> {
 
     /// Push the paragraph's character ranges into `psr`, with each run of consecutive ranges of
     /// one link inside a single `HyperlinkTextSource` (#1446).
-    fn wrap_link_sources(&mut self, psr: &mut El, psr_csrs: Vec<(Option<usize>, El)>) {
+    pub(super) fn wrap_link_sources(&mut self, psr: &mut El, psr_csrs: Vec<(Option<usize>, El)>) {
         let mut groups: Vec<(Option<usize>, Vec<El>)> = Vec::new();
         for (link, c) in psr_csrs {
             match groups.last_mut() {

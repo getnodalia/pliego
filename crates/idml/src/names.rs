@@ -686,6 +686,40 @@ pub fn layer_color_in(s: &str) -> Option<[u8; 3]> {
     pliego_doc::LAYER_COLORS.iter().find(|(n, _)| n.replace(' ', "") == s).map(|(_, v)| *v)
 }
 
+/// The interface colours InDesign names that a layer can't take here. A tag can have any of them;
+/// the values are ours.
+const MORE_UI_COLORS: &[(&str, [u8; 3])] = &[
+    ("DarkBlue", [0, 0, 128]),
+    ("Pink", [255, 153, 204]),
+    ("Lavender", [153, 153, 255]),
+    ("BrickRed", [153, 0, 0]),
+    ("OliveGreen", [102, 102, 0]),
+    ("Peach", [255, 153, 153]),
+    ("Burgundy", [153, 0, 51]),
+    ("GrassGreen", [153, 204, 0]),
+    ("Ochre", [153, 102, 0]),
+    ("Purple", [102, 0, 153]),
+    ("LightGray", [187, 187, 187]),
+    ("Charcoal", [102, 102, 102]),
+    ("GridBlue", [123, 187, 255]),
+    ("GridOrange", [255, 187, 119]),
+    ("Fiesta", [240, 90, 90]),
+    ("LightOlive", [160, 160, 80]),
+    ("Lipstick", [200, 60, 120]),
+    ("CuteTeal", [90, 190, 190]),
+    ("Sulphur", [225, 225, 100]),
+    ("GridGreen", [155, 225, 155]),
+    ("White", [255, 255, 255]),
+];
+
+/// A tag's colour as InDesign names it, if it is one of its interface colours.
+pub fn tag_color_out(c: [u8; 3]) -> Option<String> {
+    layer_color_out(c).or_else(|| MORE_UI_COLORS.iter().find(|(_, v)| *v == c).map(|(n, _)| n.to_string()))
+}
+pub fn tag_color_in(s: &str) -> Option<[u8; 3]> {
+    layer_color_in(s).or_else(|| MORE_UI_COLORS.iter().find(|(n, _)| *n == s).map(|(_, v)| *v))
+}
+
 /// Format a number compactly (no trailing zeros, no `-0`).
 pub fn num(v: f64) -> String {
     if !v.is_finite() {

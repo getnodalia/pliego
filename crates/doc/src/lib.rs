@@ -277,9 +277,20 @@ impl InkManager {
 #[serde(rename_all = "camelCase", default)]
 pub struct XmlSettings {
     pub root: String,
+    /// The root element's attributes (name, value).
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub root_attributes: Vec<(String, String)>,
     pub tags: Vec<XmlTag>,
     /// Paragraph style → tag: tagged frames' paragraphs become elements of that name.
     pub style_map: Vec<(String, String)>,
+    /// Character style → tag, as an InDesign file maps them. Kept and written back to IDML.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub char_style_map: Vec<(String, String)>,
+    /// The elements under the root with their nesting and attributes, each after its parent.
+    /// A tagged frame or run needs no entry: without one it is an element straight under the
+    /// root (a frame) or its story's element (a run), with no attributes.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub elements: Vec<XmlElement>,
     /// The loaded Document Type Definition (its text), for validation.
     #[serde(skip_serializing_if = "String::is_empty")]
     pub dtd: String,
@@ -287,8 +298,50 @@ pub struct XmlSettings {
 
 impl XmlSettings {
     pub fn is_empty(&self) -> bool {
-        self.tags.is_empty() && self.style_map.is_empty() && self.root.is_empty() && self.dtd.is_empty()
+        self.tags.is_empty()
+            && self.style_map.is_empty()
+            && self.char_style_map.is_empty()
+            && self.root.is_empty()
+            && self.root_attributes.is_empty()
+            && self.elements.is_empty()
+            && self.dtd.is_empty()
     }
+}
+
+/// An element of the XML structure. Runs of text name theirs with [`CharAttrs::xml_element`].
+#[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase", default)]
+pub struct XmlElement {
+    /// Its number in the document, from 1 (0 is no element).
+    pub id: u64,
+    /// The tag. A tagged frame's [`Item::xml_tag`] and a run's [`CharAttrs::xml_tag`] win over it.
+    pub tag: String,
+    /// The element it is inside; 0 is the root.
+    #[serde(skip_serializing_if = "is_no_element")]
+    pub parent: u64,
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub attributes: Vec<(String, String)>,
+    /// The story or object it stands for. None: a run of text, or an empty element.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub content: Option<XmlContent>,
+    /// It comes after its parent's own text rather than before it.
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub after_text: bool,
+}
+
+/// What an [`XmlElement`] stands for.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum XmlContent {
+    Story(StoryId),
+    /// A frame or shape.
+    Item(ItemId),
+    /// The graphic inside a frame.
+    Graphic(ItemId),
+}
+
+fn is_no_element(id: &u64) -> bool {
+    *id == 0
 }
 
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
