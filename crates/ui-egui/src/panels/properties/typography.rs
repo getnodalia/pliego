@@ -454,8 +454,9 @@ fn variable_font_axes(app: &mut DesignApp, ui: &mut egui::Ui, family: &str, styl
             ui.spacing_mut().slider_width = (ui.available_width() - PANEL_FIELD_W - ui.spacing().item_spacing.x * 2.0).max(40.0);
             let (step, decimals) = axis_step(*min, *max);
             // The field beside the slider takes typed values, so the slider's own is hidden.
-            let slider =
-                ui.add(egui::Slider::new(&mut value.1, *min..=*max).step_by(f64::from(step)).show_value(false)).accessible_name((*name).to_owned());
+            let slider = ui
+                .add(nodalia_theme::slider::Slider::new(&mut value.1, *min..=*max).step_by(f64::from(step)).show_value(false))
+                .accessible_name((*name).to_owned());
             // Only the user's own change counts: the slider also reports one when it snaps a value
             // that is off its steps, which it would then do on every frame.
             let pressed = slider.is_pointer_button_down_on() || slider.dragged();
