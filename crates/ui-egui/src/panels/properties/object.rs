@@ -266,7 +266,9 @@ fn stroke_type_shapes(r: Rect, kind: &str) -> Vec<Vec<egui::Pos2>> {
     let mut line = pliego_geom::BezPath::new();
     line.move_to((f64::from(r.min.x + 5.0), f64::from(r.center().y)));
     line.line_to((f64::from(r.max.x - 5.0), f64::from(r.center().y)));
-    let Some(outline) = kind.outline(&line, 5.0, 0.1) else { return Vec::new() };
+    // Dashes and dots are measured in weights: thinner, so more than one fits the box.
+    let weight = if matches!(kind, StrokeType::JapaneseDots | StrokeType::Dashed3And2 | StrokeType::Dashed4And4) { 5.0 } else { 9.0 };
+    let Some(outline) = kind.outline(&line, weight, 0.1) else { return Vec::new() };
     let mut shapes: Vec<Vec<egui::Pos2>> = Vec::new();
     pliego_geom::kurbo::flatten(outline, 0.1, |el| match el {
         pliego_geom::PathEl::MoveTo(p) => shapes.push(vec![pos2(p.x as f32, p.y as f32)]),
