@@ -1,6 +1,7 @@
 //! Swatches and Color panels.
 
 use egui::{Sense, vec2};
+use nodalia_theme::slider::Capsule;
 use pliego_color::{ColorType, SwatchValue};
 use serde_json::json;
 
@@ -682,7 +683,7 @@ pub fn color_panel(app: &mut DesignApp, ui: &mut egui::Ui) {
             ui.spacing_mut().slider_width = (ui.available_width() - 60.0).max(60.0);
             // The painted "T" caption is not a text node next to the slider, so name it here.
             let slider = ui
-                .add(egui::Slider::new(&mut tint, 0.0..=100.0).integer().show_value(false))
+                .add(nodalia_theme::slider::Slider::new(&mut tint, 0.0..=100.0).integer().show_value(false))
                 .accessible_name(crate::i18n::tr(&app.ui.language, "Tint"));
             if slider.drag_stopped() {
                 commit = Some(tint);
@@ -759,6 +760,9 @@ pub(crate) fn picker_fields(color: Option<pliego_color::Color>, stroke: bool) ->
     f
 }
 
+/// The height of a channel's slider.
+const CAPSULE: f32 = 18.0;
+
 /// One slider with a gradient track of the channel and a value field. True when it was changed
 /// (on release, or when a typed value is committed by Enter or leaving the field).
 fn channel(ui: &mut egui::Ui, label: &str, v: &mut f32, scale: f32, suffix: &str, ramp: impl Fn(f32) -> egui::Color32) -> bool {
@@ -766,24 +770,13 @@ fn channel(ui: &mut egui::Ui, label: &str, v: &mut f32, scale: f32, suffix: &str
     ui.horizontal(|ui| {
         ui.label(egui::RichText::new(label).monospace());
         let w = (ui.available_width() - 60.0).max(60.0);
-        let (track, resp) = ui.allocate_exact_size(vec2(w, 14.0), Sense::click_and_drag());
-        // Gradient track.
-        let n = 24;
-        for i in 0..n {
-            let x0 = track.min.x + track.width() * i as f32 / n as f32;
-            let x1 = track.min.x + track.width() * (i + 1) as f32 / n as f32;
-            let r = egui::Rect::from_min_max(egui::pos2(x0, track.min.y + 2.0), egui::pos2(x1 + 0.5, track.max.y - 2.0));
-            ui.painter().rect_filled(r, 0.0, ramp((i as f32 + 0.5) / n as f32));
-        }
-        let x = track.min.x + track.width() * v.clamp(0.0, 1.0);
-        ui.painter().add(egui::Shape::convex_polygon(
-            vec![egui::pos2(x, track.max.y - 3.0), egui::pos2(x - 4.0, track.max.y + 3.0), egui::pos2(x + 4.0, track.max.y + 3.0)],
-            ui.visuals().text_color(),
-            egui::Stroke::NONE,
-        ));
+        let (row, resp) = ui.allocate_exact_size(vec2(w, CAPSULE), Sense::click_and_drag());
+        let track = row.shrink2(vec2(Capsule::overhang(CAPSULE), 0.0));
+        let colors: Vec<egui::Color32> = (0..24).map(|i| ramp(i as f32 / 23.0)).collect();
         if let Some(p) = resp.interact_pointer_pos() {
             *v = ((p.x - track.min.x) / track.width()).clamp(0.0, 1.0);
         }
+        Capsule::new(track, v.clamp(0.0, 1.0)).height(CAPSULE).gradient(&colors).paint(ui, &resp);
         changed |= resp.drag_stopped() || resp.clicked();
         // The value is applied when typing ends or a drag stops; until then the field's number
         // lives here, because `v` is read back from the document every frame.

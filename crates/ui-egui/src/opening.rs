@@ -57,7 +57,9 @@ impl DesignApp {
         }
         let Some(rx) = read_apart(path) else { return self.open_named_file("file.open", json!({"path": path}), file) };
         let opening = Opening { path: path.to_string(), file, started_ms: crate::now_ms(), rx };
-        match opening.rx.recv_timeout(self.open_patience) {
+        // With no patience at all, not even a file read by now is taken.
+        let read = if self.open_patience.is_zero() { Err(RecvTimeoutError::Timeout) } else { opening.rx.recv_timeout(self.open_patience) };
+        match read {
             Ok(read) => self.finish_opening(&opening, read),
             Err(RecvTimeoutError::Timeout) => {
                 self.opening = Some(opening);
@@ -109,7 +111,8 @@ impl DesignApp {
         let title = crate::i18n::tr(lang, "Opening {name}…").replace("{name}", &o.file);
         let seconds = ((crate::now_ms() - o.started_ms) / 1000.0).max(0.0);
         let mut cancel = false;
-        egui::Modal::new(egui::Id::unique("opening")).show(ctx, |ui| {
+        let frame = egui::Frame::popup(&ctx.global_style()).inner_margin(20.0);
+        egui::Modal::new(egui::Id::unique("opening")).frame(frame).show(ctx, |ui| {
             ui.set_width(340.0);
             ui.horizontal(|ui| {
                 ui.add(egui::Spinner::new().size(18.0));
