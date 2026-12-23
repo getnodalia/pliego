@@ -102,8 +102,36 @@ pub(super) fn file_open(s: &mut Session, p: &Value) -> Result<Value> {
     Ok(r)
 }
 
+/// A document read by [`read_document`], ready for the session it opens in.
+pub struct OpenedFile {
+    path: String,
+    state: DocState,
+    reply: Value,
+}
+
+/// Add an opened document to `s` → what the open command answers.
+pub(crate) fn add_opened(s: &mut Session, state: DocState, mut reply: Value) -> Value {
+    let index = s.add_document(state);
+    if let Some(o) = reply.as_object_mut() {
+        o.insert("index".into(), json!(index));
+    }
+    reply
+}
+
 fn open_path(s: &mut Session, p: &Value) -> Result<Value> {
     let path = str_param(p, "path").ok_or_else(|| bad("file.open", "missing `path`"))?;
+    // Read on another thread already ([`Session::stage_opened`])?
+    let opened = match s.opened.take().filter(|f| f.path == path) {
+        Some(f) => f,
+        None => read_document(path)?,
+    };
+    Ok(add_opened(s, opened.state, opened.reply))
+}
+
+/// Read the document at `path` as `file.open` does. This is nearly all the time opening takes and
+/// needs no session, so a window can do it on another thread, hand the result to
+/// [`Session::stage_opened`] and run `file.open`.
+pub fn read_document(path: &str) -> Result<OpenedFile> {
     #[cfg(not(target_arch = "wasm32"))]
     {
         let bytes = crate::io::read_file(path).map_err(EngineError::Other)?;
@@ -112,7 +140,8 @@ fn open_path(s: &mut Session, p: &Value) -> Result<Value> {
         let ext = std::path::Path::new(path).extension().and_then(std::ffi::OsStr::to_str).unwrap_or_default().to_ascii_lowercase();
         let native = pliego_format::is_pliego(&bytes) || bytes.trim_ascii_start().starts_with(b"{");
         if pliego_idml::is_idml(&bytes) || (!native && (crate::cmd::interchange::is_indd(path, &bytes) || ext == "idml")) {
-            return crate::cmd::interchange::open_idml(s, p);
+            let (state, reply) = crate::cmd::interchange::read_idml(&json!({"path": path}))?;
+            return Ok(OpenedFile { path: path.to_string(), state, reply });
         }
         if !native && !pliego_format::is_extension(&ext) {
             return Err(bad("file.open", format!("{path}: not a Pliego or IDML file")));
@@ -123,14 +152,13 @@ fn open_path(s: &mut Session, p: &Value) -> Result<Value> {
         let (fonts, faces, font_warnings) = load_document_fonts(&mut d, path);
         warnings.extend(font_warnings);
         warnings.extend(crate::cmd::style::grep_style_warnings(&d));
-        let mut st = DocState::new(d, Some(path.to_string()));
-        st.fonts = fonts;
-        let i = s.add_document(st);
-        Ok(json!({"index": i, "documentFonts": faces, "warnings": warnings}))
+        let mut state = DocState::new(d, Some(path.to_string()));
+        state.fonts = fonts;
+        Ok(OpenedFile { path: path.to_string(), state, reply: json!({"documentFonts": faces, "warnings": warnings}) })
     }
     #[cfg(target_arch = "wasm32")]
     {
-        let _ = (s, path);
+        let _ = path;
         Err(EngineError::Other("use file.openBytes on the web".into()))
     }
 }

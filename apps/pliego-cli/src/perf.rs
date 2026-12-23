@@ -181,11 +181,7 @@ fn measure(doc: &Document, runs: usize) -> Result<Vec<Row>, String> {
                 let st = Arc::make_mut(st);
                 let at = (st.text.len() / 2 + k).min(st.text.len());
                 let at = (0..=at).rev().find(|i| st.text.is_char_boundary(*i)).unwrap_or(0);
-                st.text.insert(at, 'x');
-                if let Some(run) = st.chars.iter_mut().find(|r| r.len > 0) {
-                    run.len += 1;
-                }
-                st.rev += 1;
+                st.insert(at, "x");
                 k += 1;
             }
             drop(r.render(&d, &cache, &all, (W, H), v, &greek(HIDPI)));
@@ -198,11 +194,7 @@ fn measure(doc: &Document, runs: usize) -> Result<Vec<Row>, String> {
                 let st = Arc::make_mut(st);
                 let at = (st.text.len() / 2 + k).min(st.text.len());
                 let at = (0..=at).rev().find(|i| st.text.is_char_boundary(*i)).unwrap_or(0);
-                st.text.insert(at, 'x');
-                if let Some(run) = st.chars.iter_mut().find(|r| r.len > 0) {
-                    run.len += 1;
-                }
-                st.rev += 1;
+                st.insert(at, "x");
                 k += 1;
             }
             let screen = pliego_geom::Rect::new(0.0, 0.0, W as f64, H as f64);

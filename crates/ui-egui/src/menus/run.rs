@@ -122,17 +122,18 @@ fn run_ui_part1(app: &mut DesignApp, id: &str, p: &Value) -> Option<Result<Value
             Ok(Value::Null)
         }
         "app.openDialog" => match p.get("path").and_then(Value::as_str) {
-            Some(path) => app.open_picked("open", path.to_string()),
+            // A script's path opens before the answer, however long the file takes.
+            Some(path) => app.open_named_file("file.open", json!({"path": path}), recent_label(path)),
             None => app.pick_and_open("open"),
         },
         "app.openRecent" => {
             let index = p.get("index").cloned().unwrap_or(Value::Null);
-            let name = index
-                .as_u64()
-                .and_then(|i| usize::try_from(i).ok())
-                .and_then(|i| app.session.prefs.recent_files.get(i))
-                .map(|path| recent_label(path))
-                .unwrap_or_default();
+            let path = index.as_u64().and_then(|i| usize::try_from(i).ok()).and_then(|i| app.session.prefs.recent_files.get(i)).cloned();
+            let name = path.as_deref().map(recent_label).unwrap_or_default();
+            // A file that is gone is left to the command, which says so.
+            if let Some(path) = path.filter(|p| pliego_engine::io::is_file(p)) {
+                return Some(app.open_document(&path, name));
+            }
             app.open_named_file("file.openRecent", json!({"index": index}), name)
         }
         "app.placeDialog" => match p.get("path").and_then(Value::as_str) {

@@ -1081,6 +1081,7 @@ pub(super) const TABLE: &[(&str, [&str; 5])] = &[
             "无法置入文件",
         ],
     ),
+    ("Opening {name}…", ["{name} wird geöffnet …", "Ouverture de {name}…", "Abriendo {name}…", "{name} を開いています…", "正在打开 {name}…"]),
     ("Center Content", ["Center Content", "Centrer le contenu", "Centrar contenido", "Center Content", "内容居中"]),
     ("Change All", ["Change All", "Tout remplacer", "Cambiar todo", "Change All", "全部更改"]),
     ("Change to:", ["Change to:", "Remplacer par :", "Cambiar por:", "Change to:", "更改为："]),

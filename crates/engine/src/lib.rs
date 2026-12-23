@@ -403,6 +403,8 @@ pub struct Session {
     pub(crate) last_selection_tool: &'static str,
     pub journal: Vec<(String, Value)>,
     pub(crate) find_context: Option<cmd::find::FindContext>,
+    /// A document read on another thread, for the `file.open` of its path that follows.
+    pub(crate) opened: Option<cmd::OpenedFile>,
     pub clipboard: Option<Arc<Document>>,
     /// The x the clipboard's objects are measured from on their spread: its spine, or the left edge of
     /// single-sided pages. Paste keeps their distance from it.
@@ -469,6 +471,7 @@ impl Session {
             last_selection_tool: "selection",
             journal: vec![],
             find_context: None,
+            opened: None,
             clipboard: None,
             clipboard_origin: 0.0,
             recovery_dir: None,
@@ -554,6 +557,11 @@ impl Session {
             self.stop_data_preview();
             self.active = Some(i);
         }
+    }
+    /// Hand over a document read on another thread ([`cmd::read_document`]): the next
+    /// `file.open` of its path takes it instead of reading the file.
+    pub fn stage_opened(&mut self, f: cmd::OpenedFile) {
+        self.opened = Some(f);
     }
     pub fn add_document(&mut self, d: DocState) -> usize {
         if let Err(e) = self.end_composition() {

@@ -354,7 +354,8 @@ pub fn file_from(b: &[u8]) -> Result<pliego_doc::Document> {
 pub(crate) use datamerge::sync_placeholders;
 pub(crate) use file::load_document_fonts;
 pub use file::{
-    DOCUMENT_SNIFF_BYTES, RecentPreview, base64_decode, base64_encode, from_bytes, is_document, recent_preview, to_bytes, with_document_extension,
+    DOCUMENT_SNIFF_BYTES, OpenedFile, RecentPreview, base64_decode, base64_encode, from_bytes, is_document, read_document, recent_preview, to_bytes,
+    with_document_extension,
 };
 pub use layout::chapter_numbering;
 pub use paste_svg::is_svg_markup;
