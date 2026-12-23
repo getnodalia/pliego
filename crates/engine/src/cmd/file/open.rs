@@ -1,3 +1,5 @@
+#[cfg(not(target_arch = "wasm32"))]
+use super::bytes::first_page_png;
 #[cfg(test)]
 use super::bytes::{PREVIEW_PX, to_bytes};
 use super::bytes::{base64_decode, load_bytes, without_native_extension};
@@ -18,13 +20,36 @@ pub struct RecentPreview {
 /// `pliego_format::MAX_PREVIEW_BYTES`, but a small PNG can claim a huge picture).
 const MAX_PREVIEW_PIXELS: u64 = 1 << 24;
 
-/// The picture a `.pliego` file saved of its first page; None when the file is gone, isn't
-/// ours, or was saved before files had one (it gets one when saved again).
+/// An IDML package larger than this gets no picture: importing it to draw one costs too much.
+#[cfg(not(target_arch = "wasm32"))]
+const MAX_IDML_PREVIEW_BYTES: u64 = 32 << 20;
+
+/// The first page of an IDML package, which saves no picture of its own: imported and drawn.
+#[cfg(not(target_arch = "wasm32"))]
+fn idml_preview(path: &str) -> Option<Vec<u8>> {
+    use std::io::Read;
+    let mut bytes = Vec::new();
+    crate::io::open(path).ok()?.take(MAX_IDML_PREVIEW_BYTES + 1).read_to_end(&mut bytes).ok()?;
+    if u64::try_from(bytes.len()).ok()? > MAX_IDML_PREVIEW_BYTES || !pliego_idml::is_idml(&bytes) {
+        return None;
+    }
+    // A package from anywhere: one that breaks the importer or the renderer just has no picture.
+    std::panic::catch_unwind(|| {
+        let d = crate::cmd::interchange::import_idml_confined(&bytes, Some(std::path::Path::new(path))).ok()?;
+        first_page_png(&d, &crate::Cache::default())
+    })
+    .ok()
+    .flatten()
+}
+
+/// The picture of a recent file's first page: the one a `.pliego` file saved, or an IDML
+/// package's page, drawn here (so call it off the UI thread). None when the file is gone, can't
+/// be read, or is a `.pliego` saved before files had a picture (it gets one when saved again).
 pub fn recent_preview(path: &str) -> Option<RecentPreview> {
     #[cfg(not(target_arch = "wasm32"))]
     {
         // Only the zip directory and the preview entry are read, not the whole document.
-        let png = pliego_format::read_preview(std::io::BufReader::new(crate::io::open(path).ok()?))?;
+        let png = pliego_format::read_preview(std::io::BufReader::new(crate::io::open(path).ok()?)).or_else(|| idml_preview(path))?;
         // A preview is a small picture: one whose header claims more pixels than that isn't
         // decoded (a decode is bounded, but not at thumbnail size).
         let (w, h) = pliego_images::pixel_size(&png)?;
@@ -635,6 +660,23 @@ mod recent_tests {
         for path in [old, dir.join("gone.pliego"), dir.clone()] {
             assert!(super::recent_preview(&path.to_string_lossy()).is_none(), "{path:?}");
         }
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// An IDML package saves no picture of its own, so its first page is drawn.
+    #[test]
+    fn idml_packages_get_a_first_page_preview() {
+        let dir = temp_dir("idml-preview");
+        let mut s = Session::new();
+        saved(&mut s, &dir.join("a.pliego"));
+        let idml = dir.join("a.idml");
+        std::fs::write(&idml, pliego_idml::export_idml(&s.doc().unwrap().doc)).unwrap();
+        let p = super::recent_preview(&idml.to_string_lossy()).expect("a preview");
+        assert_eq!(p.width.max(p.height), super::PREVIEW_PX as u32);
+        // A damaged package has none.
+        let bytes = std::fs::read(&idml).unwrap();
+        std::fs::write(&idml, &bytes[..bytes.len() / 2]).unwrap();
+        assert!(super::recent_preview(&idml.to_string_lossy()).is_none());
         let _ = std::fs::remove_dir_all(&dir);
     }
 

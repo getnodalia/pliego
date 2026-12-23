@@ -53,14 +53,16 @@ pub(super) const PREVIEW_PX: f64 = 320.0;
 /// [`to_bytes`] with a picture of the first page, which the start screen shows next to the file
 /// in its recent files. A page that can't be drawn just leaves the picture out.
 pub(super) fn to_bytes_with_preview(d: &Document, cache: &crate::Cache) -> Result<Vec<u8>> {
-    let preview = d.page_loc(0).and_then(|(si, pi)| {
-        let b = d.spreads.get(si)?.pages.get(pi)?.bounds();
-        let side = b.width().max(b.height());
-        (side.is_finite() && side > 0.0).then_some(PREVIEW_PX / side)
-    });
-    let png =
-        preview.and_then(|scale| pliego_render::Renderer::new().render_page(d, cache, 0, scale, false, &Default::default())).map(|r| r.to_png());
-    save_bytes(d, png.as_deref())
+    save_bytes(d, first_page_png(d, cache).as_deref())
+}
+
+/// The first page as a small PNG, [`PREVIEW_PX`] on its longer side.
+pub(super) fn first_page_png(d: &Document, cache: &crate::Cache) -> Option<Vec<u8>> {
+    let (si, pi) = d.page_loc(0)?;
+    let b = d.spreads.get(si)?.pages.get(pi)?.bounds();
+    let side = b.width().max(b.height());
+    let scale = (side.is_finite() && side > 0.0).then_some(PREVIEW_PX / side)?;
+    pliego_render::Renderer::new().render_page(d, cache, 0, scale, false, &Default::default()).map(|r| r.to_png())
 }
 
 pub fn from_bytes(b: &[u8]) -> Result<Document> {
