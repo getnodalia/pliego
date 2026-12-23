@@ -23,6 +23,7 @@ graphics driver loses the user entirely. Overall numbers: [target-app-parity.md]
 | Printing | system print with PPDs, PostScript, separations | PDF to CUPS (`nodalia-print`) | Windows PDF raster spooler (`nodalia-print`) | PDF to CUPS (`nodalia-print`) | browser download |
 | Colour-managed display (monitor profile) | ✓ | ✗ (working CMYK profile simulated; monitor profile not applied) | ✗ | ✗ | ✗ |
 | Touch / pen | Touch workspace (Windows), gestures | trackpad pinch/scroll | ~ | ~ | ~ |
+| Pen tablet | freehand drawing with a pen | the Pencil, Smooth and Erase follow every point reported between two frames (Nodalia UI 0.3.0; simulated pen, not tried on real hardware) | ~ | ~ | ~ |
 | Multi-core composition | single-threaded composer per story (documented by Adobe as mostly single-threaded) | parallel story composition (rayon), 6.7× on the sample | ✓ | ✓ | single-threaded |
 
 ## Platforms
