@@ -2448,6 +2448,29 @@ fn dialog_title_and_actions_fit_scaled_viewports() {
     }
 }
 
+/// The texts an open drop-down list shows while it is scrolled to the end and back: a list longer
+/// than its popup paints only the rows in view.
+fn scrolled_list_texts(app: &mut DesignApp, ctx: &egui::Context, screen: egui::Rect, over: egui::Pos2) -> std::collections::HashSet<String> {
+    let mut texts = std::collections::HashSet::new();
+    for delta in [-80.0, 80.0] {
+        for _ in 0..30 {
+            let wheel = egui::Event::MouseWheel {
+                unit: egui::MouseWheelUnit::Point,
+                delta: egui::vec2(0.0, delta),
+                phase: egui::TouchPhase::Move,
+                source: egui::MouseWheelSource::Unknown,
+                modifiers: egui::Modifiers::NONE,
+            };
+            let labels = dialog_frame(app, ctx, screen, vec![egui::Event::PointerMoved(over), wheel]);
+            texts.extend(labels.into_iter().map(|(text, _, _)| text));
+        }
+    }
+    for _ in 0..30 {
+        dialog_frame(app, ctx, screen, vec![]);
+    }
+    texts
+}
+
 #[test]
 fn preferences_first_setting_switches_interface_language() {
     let mut app = DesignApp::new(pliego_engine::Session::new(), crate::Services::default());
@@ -2467,10 +2490,11 @@ fn preferences_first_setting_switches_interface_language() {
 
     // Choosing a language applies it at once; the dialog stays open.
     click_dialog(&mut app, &ctx, screen, combo.center());
-    let labels = dialog_frame(&mut app, &ctx, screen, vec![]);
+    let listed = scrolled_list_texts(&mut app, &ctx, screen, combo.center() + egui::vec2(0.0, 80.0));
     for (_, name) in crate::i18n::LANGUAGES {
-        assert!(labels.iter().any(|(text, _, _)| text == name), "{name} is listed by its own name");
+        assert!(listed.contains(*name), "{name} is listed by its own name");
     }
+    let labels = dialog_frame(&mut app, &ctx, screen, vec![]);
     let deutsch = visible_label(&labels, screen, "Deutsch").center();
     click_dialog(&mut app, &ctx, screen, deutsch);
     assert_eq!(app.ui.language, "de");
@@ -2481,9 +2505,9 @@ fn preferences_first_setting_switches_interface_language() {
 
     // The names stay endonyms in the German interface.
     click_dialog(&mut app, &ctx, screen, combo.center());
-    let labels = dialog_frame(&mut app, &ctx, screen, vec![]);
+    let listed = scrolled_list_texts(&mut app, &ctx, screen, combo.center() + egui::vec2(0.0, 80.0));
     for name in ["English", "Français", "日本語", "Українська"] {
-        assert!(labels.iter().any(|(text, _, _)| text == name), "{name}");
+        assert!(listed.contains(name), "{name}");
     }
     click_dialog(&mut app, &ctx, screen, heading.center());
     let labels = dialog_frame(&mut app, &ctx, screen, vec![]);

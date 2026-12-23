@@ -1,0 +1,3040 @@
+# Pliego interface strings (ro): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Închidere
+  New file \s	  Fișier nou
+  OK \s	  OK
+  Open \s	  Deschidere
+  Open sample magazine \s	  Deschidere revistă exemplu
+  Save \s	  Salvare
+  Update \s	  Actualizare
+ (auto)	 (automat)
+% of all commits	% din toate commit-urile
+(Paragraph Font)	(Font paragraf)
+(Text Color)	(Culoare text)
+(Top Level)	(Nivel superior)
+(any)	(oricare)
+(cycles)	(cicluri)
+(import)	(import)
+(modified)	(modificat)
+(no effects)	(fără efecte)
+(unchanged)	(neschimbat)
++ Add Version	+ Adăugare versiune
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 caracter părinte
+1 Ruby Character	1 caracter ruby
+1 Ruby Character Aki	1 caracter ruby, spațiu aki
+1-2-1 (JIS) Rule	Regula 1-2-1 (JIS)
+1-2-1 Aki	1-2-1 aki
+1/2 Parent Character	1/2 caracter părinte
+1/2 Ruby Character	1/2 caracter ruby
+180°	180°
+90° CCW	90° antiorar
+90° CW	90° orar
+A PNG or JPEG file; left empty, the first page is the cover.	Un fișier PNG sau JPEG; dacă este lăsat gol, prima pagină este coperta.
+A command can have at most {n} shortcuts	O comandă poate avea cel mult {n} scurtături
+A file per layout	Un fișier per aspect
+A set with this name exists	Există deja un set cu acest nume
+A, B, C, D...	A, B, C, D...
+About	Despre
+About Pliego	Despre Pliego
+Above/Right	Deasupra/Dreapta
+Absolute Colorimetric	Colorimetric absolut
+Absolute Numbering (instead of Section Numbering)	Numerotare absolută (în loc de numerotarea secțiunii)
+Absorb Ideographic Space at Line End	Absorbire spațiu ideografic la sfârșitul rândului
+Accept	Acceptă
+Accept All	Acceptare tot
+Accept All Changes	Acceptă toate modificările
+Accept Change	Acceptare modificare
+Across the Line:	Pe linie:
+Action	Acțiune
+Activate Document	Activare document
+Activate Panel	Activare panou
+Actual Size	Dimensiune reală
+Add	Adăugare
+Add Anchor	Adăugare ancoră
+Add Anchor Point	Adăugare punct de ancoră
+Add Anchor Point Tool	Instrument Adăugare punct de ancoră
+Add CMYK Swatch	Adăugare mostră CMYK
+Add Document	Adăugare document
+Add Document…	Adăugare document…
+Add Hyphenation Exception	Adăugare excepție de silabisire
+Add Item	Adăugare element
+Add Page to Spread	Adăugare pagină la pagina dublă
+Add Selection	Adăugare selecție
+Add Selection to Article	Adăugare selecție la articol
+Add Tab	Adăugare tab
+Add Unnamed Colors	Adăugare culori fără nume
+Add a shortcut to {label}	Adăugare o scurtătură pentru {label}
+Add an object effect to the selected target	Adăugare efect de obiect la ținta selectată
+Add and remove pages as the primary text frame's story grows and shrinks	Adăugare și eliminare de pagini pe măsură ce textul cadrului principal crește sau scade
+Add at least one version.	Adăugați cel puțin o versiune.
+Add the selection	Adăugare selecție
+Add to Dictionary	Adăugare în dicționar
+Add to Flex Layout	Adăugare la aspect flexibil
+Add to Previous Spread	Adăugare la pagina dublă anterioară
+Add to Swatches	Adăugare la mostre
+Add to the name	Adăugare la nume
+Added	Adăugat
+Added Text (highlighted)	Text adăugat (evidențiat)
+Added swatch	Mostră adăugată
+Address:	Adresă:
+Adjust Layout	Ajustare aspect
+Adjust Layout (objects follow the new page size)	Ajustare aspect (obiectele urmează noua dimensiune a paginii)
+Adjust Rotation	Ajustare rotație
+Adjust Tsume	Ajustare tsume
+Adjust layout	Ajustare aspect
+Adjust page elements to document changes	Ajustare elemente de pagină la modificările documentului
+Adjustment When Ruby Is Longer Than Parent	Ajustare când ruby este mai lung decât părintele
+Advance seconds	Secunde de avans
+Advanced	Avansat
+Advanced Character Formats	Formate de caractere avansate
+Advanced Type	Text avansat
+Affix in	Atașare în
+After	După
+After First:	După primele:
+After Page	După pagină
+Agates	Agate
+Align	Aliniere
+Align Center	Aliniere la centru
+Align From:	Aliniere de la:
+Align Left	Aliniere la stânga
+Align Left Edge	Aliniere la marginea stângă
+Align On:	Aliniere la:
+Align Only First Line to Grid	Aliniere doar a primei linii la grilă
+Align Right	Aliniere la dreapta
+Align Stroke:	Aliniere contur:
+Align To	Aliniere la
+Align away from spine	Aliniere dinspre dos
+Align bottom edges	Aliniază marginile de jos
+Align center	Aliniere la centru
+Align horizontal centers	Aliniere centre orizontale
+Align left	Aliniere la stânga
+Align left edges	Aliniere margini din stânga
+Align right	Aliniere la dreapta
+Align right edges	Aliniere margini din dreapta
+Align to Baseline Grid	Aliniere la grila liniei de bază
+Align to Grid:	Aliniere la grilă:
+Align to Key Object	Aliniere la obiectul cheie
+Align to Margins	Aliniere la margini
+Align to Object Centers	Aliniere la centrele obiectelor
+Align to Object Edges	Aliniere la marginile obiectelor
+Align to Page	Aliniere la pagină
+Align to Selection	Aliniere la selecție
+Align to Spread	Aliniere la pagina dublă
+Align to baseline grid	Aliniere la grila liniei de bază
+Align top edges	Aliniază marginile de sus
+Align towards spine	Aliniere spre dos
+Align vertical centers	Aliniază centrele verticale
+Align:	Aliniere:
+Alignment	Aliniere
+Alignment:	Aliniere:
+All	Toate
+All Caps	Majuscule
+All Classes	Toate clasele
+All Commands	Toate comenzile
+All Documents	Toate documentele
+All Inks	Toate cernelurile
+All Lines in Paragraph	Toate rândurile din paragraf
+All Spots to Process	Toate culorile speciale în proces
+All layouts in one PDF	Toate aspectele într-un PDF
+All pages	Toate paginile
+All records	Toate înregistrările
+Allow	Permitere
+Allow Selected Spread to Shuffle	Permite amestecarea paginii duble selectate
+Allow Spread to Shuffle	Permite amestecarea paginilor duble
+Along the Line:	De-a lungul liniei:
+Alpha Channel	Canal alfa
+Also used by {label}	Folosit și de {label}
+Alt	Alt
+Alt-click clears overrides	Alt-clic golește suprascrierile
+Alternate Layout Options…	Opțiuni aspect alternativ…
+Alternate layout	Aspect alternativ
+Alternating Row Fills	Umpleri alternante ale rândurilor
+Anchor	Ancoră
+Anchor Point(s)	Punct(e) de ancorare
+Anchored Object	Obiect ancorat
+Anchored Object Options	Opțiuni obiect ancorat
+Anchored Object Options…	Opțiuni obiect ancorat…
+Anchored Objects	Obiecte ancorate
+Angle	Unghi
+Angle:	Unghi:
+Any Previous Level	Orice nivel anterior
+Anywhere	Oriunde
+Appearance	Aspect
+Appearance of Black	Aspectul negrului
+Application	Aplicație
+Applies to fill	Se aplică umplerii
+Applies to text	Se aplică textului
+Apply	Aplicare
+Apply "{name}", Clear Overrides	Aplicare „{name}”, golire suprascrieri
+Apply Attributes (Eyedropper	Aplicare atribute (pipetă
+Apply Attributes (Eyedropper)	Aplicare atribute (pipetă)
+Apply Bullets	Aplicare marcatori
+Apply Cell Style	Aplicare stil celulă
+Apply Character Style	Aplicare stil de caracter
+Apply Color	Aplicare culoare
+Apply Color (,)	Aplicare culoare (,)
+Apply Condition	Aplicare condiție
+Apply Gradient	Aplicare gradient
+Apply Gradient (.)	Aplicare gradient (.)
+Apply None	Aplicare niciuna
+Apply None (/)	Aplicare niciuna (/)
+Apply Normal	Aplicare normal
+Apply Numbering & Section Options	Aplicare opțiuni de numerotare și secțiune
+Apply Numbers	Aplicare numere
+Apply Object Style	Aplicare stil obiect
+Apply Paragraph Style	Aplicare stil de paragraf
+Apply Parent	Aplicare părinte
+Apply Parent to Pages	Aplicare părinte la pagini
+Apply Parent to Pages…	Aplicare părinte la pagini…
+Apply Style to Selection	Aplicare stil la selecție
+Apply Style:	Aplicare stil:
+Apply Subscript	Aplicare indice
+Apply Superscript	Aplicare exponent
+Apply Table Style	Aplicare stil tabel
+Apply Text Attributes (Eyedropper)	Aplicare atribute de text (pipetă)
+Apply To:	Aplicare la:
+Apply the changes; objects follow the new page size and margins	Aplicați modificările; obiectele urmează noua dimensiune și noile margini ale paginii
+Apply to All Spreads	Aplicare la toate paginile duble
+Apply to Stroke	Aplicare la contur
+Apply to:	Aplicare la:
+Approximated	Aproximat
+Arabic	Arabă
+Arrange	Aranjare
+Arrangement	Aranjare
+Art	Artă
+Article Options	Opțiuni articol
+Articles	Articole
+Artifact	Artefact
+Ascent	Ascendent
+Asset	Resursă
+Assets	Resurse
+Assign	Atribuire
+Assign to Selected	Atribuire la selecție
+Assign {chord} to {label}	Atribuire {chord} la {label}
+At End of Document	La sfârșitul documentului
+At Least	Cel puțin
+At Start of Document	La începutul documentului
+At Start/End of Paragraph	La începutul/sfârșitul paragrafului
+At end	La sfârșit
+At least 1 s	Cel puțin 1 s
+At least 2 s	Cel puțin 2 s
+At least 3 s	Cel puțin 3 s
+At least 5 s	Cel puțin 5 s
+Attributes	Atribute
+Attrs	Atribute
+Author	Autor
+Auto	Automat
+Auto Align at Line Start/End	Aliniere automată la începutul/sfârșitul rândului
+Auto Rename	Redenumire automată
+Auto Size	Dimensiune automată
+Auto Tate-Chu-Yoko	Tate-chu-yoko automat
+Auto Tate-chu-yoko Settings	Setări tate-chu-yoko automat
+Auto fit	Potrivire automată
+Auto size	Dimensiune automată
+Auto size reference	Referință dimensiune automată
+Auto-Collapse Iconic Panels	Restrângere automată a panourilor iconice
+Auto-Fit	Potrivire automată
+Auto-Size	Dimensiune automată
+Auto-Sizing	Redimensionare automată
+Autocorrect	Autocorecție
+Automatic Chapter Numbering	Numerotare automată a capitolelor
+Automatic Page Numbering	Numerotare automată a paginilor
+Axis	Axă
+Back	Înapoi
+Balance Columns	Echilibrare coloane
+Balance Ragged Lines	Echilibrare linii neregulate
+Bands	Benzi
+Bar	Bară
+Barbed	Zimțat
+Base Color:	Culoare de bază:
+Based On	Bazat pe
+Based On:	Bazat pe:
+Based on Paragraph Style Export Tags	Bazat pe etichetele de export ale stilului de paragraf
+Based on Parent:	Bazat pe părinte:
+Based on:	Bazat pe:
+Baseline	Linia de bază
+Baseline Grid	Grila liniei de bază
+Baseline Options	Opțiuni linie de bază
+Baseline Shift	Deplasare linie de bază
+Baseline Shift:	Deplasare linie de bază:
+Basic Blending	Amestecare de bază
+Basic Character Formats	Formate de caractere de bază
+Basic Feather	Estompare simplă
+Before	Înainte
+Before Last:	Înainte de ultimele:
+Before Page	Înainte de pagină
+Below/Left	Dedesubt/Stânga
+Better Spacing	Spațiere mai bună
+Between Entry and Number:	Între intrare și număr:
+Between syllables (not only at spaces)	Între silabe (nu doar la spații)
+Bevel	Teșit
+Bevel and Emboss	Teșire și relief
+Beveled Rectangle	Dreptunghi cu colțuri teșite
+Binary assets added	Resurse binare adăugate
+Binary assets removed	Resurse binare eliminate
+Bind to frame	Legare la cadru
+Binding	Legare
+Binding:	Legare:
+Black	Negru
+Black Circle	Cerc negru
+Black Triangle	Triunghi negru
+Blank Document Presets	Presetări document gol
+Bleed	Fond perdut
+Bleed Marks	Marcaje de fond perdut
+Bleed and Slug	Fond perdut și marcaj
+Bleed, no marks	Fond perdut, fără marcaje
+Bleed:	Fond perdut:
+Blending	Amestecare
+Blinds	Jaluzele
+Blue	Albastru
+Body Rows	Rânduri de corp
+Bold	Aldin
+Book	Carte
+Book Name:	Nume carte:
+Bookmarks	Marcaje
+Bookmarks panel	Panou semne de carte
+Border	Chenar
+Both	Ambele
+Both Sides	Ambele fețe
+Both pages of the parent spread	Ambele pagini ale paginii duble părinte
+Both pages of the spread	Ambele pagini ale paginii duble
+Bottom	Jos
+Bottom Edge:	Margine inferioară:
+Bottom Inset	Indentare inferioară
+Bottom Left Corner	Colțul stânga jos
+Bottom Left:	Stânga jos:
+Bottom Right Corner	Colțul dreapta jos
+Bottom Right:	Dreapta jos:
+Bottom:	Jos:
+Bounding Box (All Layers)	Casetă de încadrare (toate straturile)
+Bounding Box (Visible Layers Only)	Casetă de încadrare (doar straturile vizibile)
+Box	Casetă
+Break Link to Style	Ruperea legăturii cu stilul
+Break Thread	Întrerupere legătură
+Bring Forward	Aducere în față
+Bring to Front	Aducere în față
+Brown	Maro
+Built-in sets cannot be changed	Seturile integrate nu pot fi modificate
+Bullet Character	Caracter marcator
+Bullet Character:	Caracter marcator:
+Bulleted & Numbered Lists	Liste cu marcatori și numerotate
+Bulleted List	Listă cu marcatori
+Bulleted and Numbered Lists	Liste cu marcatori și numerotate
+Bullets	Marcatori
+Bullets and Numbering	Marcatori și numerotare
+Bullets and Numbering…	Marcatori și numerotare…
+Bullseye	Țintă
+Bundled	Inclus
+Bunri-Kinshi	Bunri-kinshi
+Business Card	Carte de vizită
+Butt	Capăt drept
+Buttons	Butoane
+Buttons act in interactive PDF export.	Butoanele acționează la exportul PDF interactiv.
+Buttons and Forms	Butoane și formulare
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Fișierul nu poate fi deschis
+Can't Place the File	Fișierul nu poate fi plasat
+Cancel	Anulare
+Cancel Import	Anulare import
+Cancel Preview	Anulare previzualizare
+Cancel the new shortcut	Anulați noua scurtătură
+Cancelled: the document the dialog was for has closed	Anulat: documentul pentru care era dialogul s-a închis
+Cannot be edited	Nu poate fi editat
+Cap Height	Înălțimea majusculelor
+Cap:	Capăt:
+Caps Lock	Caps Lock
+Captions	Legende
+Capture	Captură
+Case	Majuscule
+Case sensitive	Ține cont de majuscule
+Case:	Majuscule:
+Cell Fill	Umplere celulă
+Cell Number:	Număr celulă:
+Cell Options	Opțiuni celulă
+Cell Stroke	Contur celulă
+Cell Style	Stil celulă
+Cell Style Options…	Opțiuni stil celulă…
+Cell Text	Text celulă
+Cell Type	Tip celulă
+Cell edges	Margini celulă
+Center	Centru
+Center Content	Conținut centrat
+Center in frame	Centrare în cadru
+Centered	Centrat
+Centered tab	Tab centrat
+Centimeters	Centimetri
+Change	Modificare
+Change All	Modificare toate
+Change All (Object	Modificare tot (obiect
+Change All (Object)	Modificare tot (obiect)
+Change Case	Schimbare majuscule/minuscule
+Change Format Settings	Setări format de modificat
+Change Format:	Format de modificat:
+Change Panel Layout	Modificare aranjament panouri
+Change Tab	Modificare tab
+Change To	Modifică în
+Change fill to:	Modificare umplere în:
+Change to:	Modificare în:
+Change/Find	Modificare/Găsire
+Changed	Modificat
+Changes	Modificări
+Character	Caracter
+Character Color	Culoarea caracterelor
+Character Formatting	Formatare caracter
+Character Formatting Controls	Comenzi de formatare caracter
+Character Settings	Setări caracter
+Character Style	Stil de caracter
+Character Style Options	Opțiuni stil de caracter
+Character Style Options…	Opțiuni stil caracter…
+Character Style:	Stil caracter:
+Character Styles	Stiluri de caracter
+Character Styles panel	Panou stiluri de caracter
+Character:	Caracter:
+Characters	Caractere
+Characters After Break:	Caractere după rupere:
+Characters Before Break:	Caractere înainte de rupere:
+Characters:	Caractere:
+Check Box	Casetă de validare
+Check Spelling	Verificare ortografică
+Check Spelling…	Verificare ortografică…
+Check for Updates…	Căutare actualizări…
+Checked by default	Bifat implicit
+Chinese	Chineză
+Chinese: Simplified	Chineză: simplificată
+Chinese: Traditional	Chineză: tradițională
+Choices	Opțiuni
+Choke:	Contractare:
+Choose Image…	Alegere imagine…
+Choose a command…	Alegeți o comandă…
+Choose a link.	Alegeți un link.
+Choose at least one layout.	Alegeți cel puțin un aspect.
+Choose…	Alegere…
+Ciceros	Cicero
+Circle	Cerc
+Circle - Solid	Cerc - continuu
+Class:	Clasă:
+Clear	Golire
+Clear All	Golire tot
+Clear All Tabs	Ștergere toate tabulatoarele
+Clear Conveyor	Golire transportor
+Clear Frame Fitting Options	Golire opțiuni de potrivire cadru
+Clear Object Style Overrides	Golire suprascrieri ale stilului obiectului
+Clear Recent Files	Golire fișiere recente
+Clear Rotation	Golire rotație
+Clear Transformations	Golire transformări
+Clear overrides	Golire suprascrieri
+Clear specified attributes	Golire atribute specificate
+Click a key to see its shortcuts	Faceți clic pe o tastă pentru a vedea scurtăturile
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Faceți clic pe o linie pentru a o include sau exclude. Dublu clic selectează toate liniile exterioare sau interioare; triplu clic selectează sau golește tot.
+Click to pin the object relative to the page edge.	Faceți clic pentru a fixa obiectul față de marginea paginii.
+Clip to Frame	Decupare la cadru
+Clipping Path	Traseu de tăiere
+Clipping Path Options…	Opțiuni traseu de decupare…
+Clipping Path…	Traseu de tăiere…
+Close	Închidere
+Close Book	Închidere carte
+Close Library	Închidere bibliotecă
+Close Other Panels in Group	Închidere celelalte panouri din grup
+Close Panel	Închidere panou
+Close Path	Închidere traseu
+Close Tab Group	Închidere grup de file
+Close Window	Închidere fereastră
+Close panel window	Închidere fereastră panou
+Closed Path	Traseu închis
+Col ←	Col ←
+Col →	Col →
+Collapse to Icons	Restrângere la pictograme
+Collect	Colectare
+Collect objects with the Content Collector (B); place them with the Content Placer.	Colectați obiectele cu Colectorul de conținut (B); plasați-le cu Plasatorul de conținut.
+Color	Culoare
+Color Blindness – Deuteranopia	Daltonism – deuteranopie
+Color Blindness – Protanopia	Daltonism – protanopie
+Color Group Options	Opțiuni grup de culori
+Color Group Options…	Opțiuni grup de culori…
+Color Mode	Mod de culoare
+Color Mode:	Mod de culoare:
+Color Picker	Selector de culoare
+Color Settings	Setări de culoare
+Color Settings…	Setări de culoare…
+Color Theme	Tema de culoare
+Color Theme Tool	Instrument Tema de culoare
+Color Theme:	Tema de culoare:
+Color Theme…	Tema de culoare…
+Color Type	Tip de culoare
+Color Type:	Tip de culoare:
+Color font	Font colorat
+Color spectrum	Spectru de culori
+Color:	Culoare:
+Colors and Inks	Culori și cerneluri
+Colors and Inks: {process} process, {spot} spot	Culori și cerneluri: {process} proces, {spot} speciale
+Colour	Culoare
+Colour Picker	Selector de culoare
+Column	Coloană
+Column Break	Salt la coloană nouă
+Column Gutter	Canal de coloană
+Column Rules	Linii de coloană
+Column Separator	Separator de coloană
+Column Width	Lățime coloană
+Column gutter	Canal de coloană
+Column spacing	Spațiere între coloane
+Column width	Lățime coloană
+Columns	Coloane
+Columns first	Întâi coloanele
+Columns kind	Tip coloane
+Columns:	Coloane:
+Comb	Pieptene
+Combo Box	Casetă combinată
+Comma	Virgulă
+Command	Comandă
+Command for {item}	Comandă pentru {item}
+Commands	Comenzi
+Commercial Printing	Tipar comercial
+Commit Preview	Aplicare previzualizare
+Commits	Commit-uri
+Community	Comunitate
+Community & Project Links	Linkuri comunitate și proiect
+Company	Companie
+Company:	Companie:
+Composer	Compozitor
+Composer:	Compozitor:
+Composition	Compunere
+Compress Images	Comprimare imagini
+Compress images	Comprimare imagini
+Compression	Compresie
+Condition Options…	Opțiuni condiție…
+Conditional Text	Text condiționat
+Conditions	Condiții
+Conflicts	Conflicte
+Constrain proportions	Restricționare proporții
+Constrain proportions for width and height	Menținere proporții pentru lățime și înălțime
+Contact:	Contact:
+Container	Container
+Content	Conținut
+Content Collector Tool	Instrument Colector de conținut
+Content Fitting	Potrivire conținut
+Content Placer Tool	Instrumentul Plasator de conținut
+Content:	Conținut:
+Context:	Context:
+Contextual Alternates	Alternative contextuale
+Contextual Task Bar	Bară de activități contextuală
+Continue	Continuare
+Continue Numbering	Continuare numerotare
+Continue across stories	Continuare între fluxurile de text
+Continue from Previous Number	Continuare de la numărul anterior
+Contributors	Contribuitori
+Control	Control
+Controlled by Parent	Controlat de părinte
+Convert Bullets and Numbering to Text	Conversie marcatori și numerotare în text
+Convert Cell Type	Conversie tip celulă
+Convert Cell to Graphic Cell	Conversie celulă în celulă grafică
+Convert Cell to Graphic Cell…	Conversie celulă în celulă grafică…
+Convert Cell to Text Cell	Conversie celulă în celulă text
+Convert Color	Conversie culoare
+Convert Direction Point	Conversie punct de direcție
+Convert Direction Point Tool	Instrumentul Conversie punct de direcție
+Convert Note to Text	Conversie notă în text
+Convert Point	Conversie punct
+Convert Point:	Conversie punct:
+Convert Points	Conversie puncte
+Convert Rows	Conversie rânduri
+Convert Selection to Multi-State Object	Conversie selecție în obiect cu mai multe stări
+Convert Shape	Conversie formă
+Convert Shape:	Conversie formă:
+Convert Table to Text	Conversie tabel în text
+Convert Table to Text…	Conversie tabel în text…
+Convert Text to Table	Conversie text în tabel
+Convert Text to Table…	Conversie text în tabel…
+Convert Variable to Text	Conversie variabilă în text
+Convert to Button	Conversie în buton
+Convert to Flex Layout	Conversie în aspect flexibil
+Convert to Form Field	Conversie în câmp de formular
+Convert to Liquid Guide	Conversie în ghid fluid
+Convert to Note	Conversie în notă
+Convert to Object	Conversie în obiect
+Convert to Text	Conversie în text
+Conveyor	Transportor
+Copies	Copii
+Copies:	Copii:
+Copy	Copiere
+Copy Link(s	Copiere link(s
+Copy Link(s) To…	Copiere linkuri în…
+Copy Report	Copiere raport
+Copyright Symbol	Simbol drepturi de autor
+Corner	Colț
+Corner Options	Opțiuni colț
+Corner Options…	Opțiuni colț…
+Corner Shape	Formă colț
+Corner Size	Dimensiune colț
+Corner Size and Shape	Dimensiune și formă colț
+Corner Size and Shape:	Dimensiune și formă colț:
+Corners	Colțuri
+Corners:	Colțuri:
+Couldn't write recovery data: {error}	Nu s-au putut scrie datele de recuperare: {error}
+Count	Număr
+Count:	Număr:
+Cover	Acoperire
+Cover Image:	Imagine copertă:
+Cover image	Imagine copertă
+Create	Creare
+Create Alternate Layout	Creare aspect alternativ
+Create Alternate Layout…	Creare aspect alternativ…
+Create Flex Layout	Creare aspect flexibil
+Create Frame	Creare cadru
+Create Guides	Creare ghiduri
+Create Guides…	Creare ghiduri…
+Create Line	Creare linie
+Create Links When Placing Text Files	Creare linkuri la plasarea fișierelor text
+Create Merged Document…	Creare document îmbinat…
+Create New Layer	Creare strat nou
+Create New Style from Selection	Creare stil nou din selecție
+Create Outlines	Creare contururi
+Create PDF Bookmarks	Creare marcaje PDF
+Create Path	Creare traseu
+Create Printing Instructions	Creare instrucțiuni de tipar
+Create Table	Creare tabel
+Create Table…	Creare tabel…
+Create as a grid	Creare ca grilă
+Create new page	Creare pagină nouă
+Create new style	Creare stil nou
+Crop	Decupare
+Crop Amount	Cantitate decupare
+Crop Marks	Marcaje de decupare
+Crop to:	Decupare la:
+Cross-Reference Format	Format referință încrucișată
+Cross-Reference Formats	Formate referințe încrucișate
+Cross-References	Referințe încrucișate
+Ctrl	Ctrl
+Current Page Number	Număr pagină curentă
+Current shortcuts	Scurtături curente
+Current shortcuts:	Scurtături curente:
+Currently Rendered With	Redat în prezent cu
+Currently assigned to:	Atribuit în prezent la:
+Cursor Key:	Tasta cursorului:
+Curved	Curbat
+Custom	Personalizat
+Custom Page Size…	Dimensiune pagină personalizată…
+Custom Tracking/Kerning	Spațiere/kerning personalizat
+Cut	Decupare
+Cyan	Cian
+Czech	Cehă
+Danish	Daneză
+Dark	Întunecat
+Dark Green	Verde închis
+Dashed	Întrerupt
+Data Fields	Câmpuri de date
+Data Merge	Îmbinare date
+Data Merge Fields	Câmpuri de îmbinare date
+Data Merge Options	Opțiuni de îmbinare date
+Decorative	Decorativ
+Decrease Point Size	Micșorare dimensiune punct
+Default	Implicit
+Default Figure Style	Stil implicit al cifrelor
+Default Fill and Stroke	Umplere și trasou implicite
+Default Fill and Stroke (D)	Umplere și trasou implicite (D)
+Default Rules	Reguli implicite
+Default View:	Vizualizare implicită:
+Default: {chord}	Implicit: {chord}
+Define Cross-Reference Format	Definire format referință încrucișată
+Define Cross-Reference Format…	Definire format referință încrucișată…
+Define Lists	Definire liste
+Define Lists…	Definire liste…
+Define Text Variable	Definire variabilă de text
+Define Text Variable…	Definire variabilă de text…
+Definition	Definiție
+Delete	Ștergere
+Delete All Guides on Spread	Ștergere toate ghidajele din pagina dublă
+Delete Alternate Layout	Ștergere aspect alternativ
+Delete Anchor Point	Ștergere punct de ancoră
+Delete Anchor Point Tool	Instrument Ștergere punct de ancoră
+Delete Article	Ștergere articol
+Delete Bookmark	Ștergere marcaj
+Delete Character Style	Ștergere stil de caracter
+Delete Character Style…	Ștergere stil caracter…
+Delete Column	Ștergere coloană
+Delete Condition	Ștergere condiție
+Delete DTD	Ștergere DTD
+Delete Document Preset	Ștergere presetare document
+Delete Endnote	Ștergere notă finală
+Delete Export Preset	Ștergere presetare de export
+Delete Footnote	Ștergere notă de subsol
+Delete Guide	Ștergere ghid
+Delete Hyperlink	Ștergere hyperlink
+Delete Item	Ștergere element
+Delete Layer	Ștergere strat
+Delete List	Ștergere listă
+Delete Note	Ștergere notă
+Delete Page	Ștergere pagină
+Delete Pages	Ștergere pagini
+Delete Paragraph Style	Ștergere stil de paragraf
+Delete Paragraph Style…	Ștergere stil paragraf…
+Delete Parent	Ștergere părinte
+Delete Point(s)	Ștergere punct(e)
+Delete Points	Ștergere puncte
+Delete Preset	Ștergere presetare
+Delete Row	Ștergere rând
+Delete Spread	Ștergere pagină dublă
+Delete Stroke Style	Ștergere stil de contur
+Delete Surrounding Text	Ștergere text înconjurător
+Delete Swatch	Ștergere mostră
+Delete Tab	Ștergere tab
+Delete Table	Ștergere tabel
+Delete Tag	Ștergere etichetă
+Delete Text	Ștergere text
+Delete Text Variable	Ștergere variabilă de text
+Delete Type from Path	Ștergere text de pe traseu
+Delete Unused Layers	Ștergere straturi nefolosite
+Delete Workspace	Ștergere spațiu de lucru
+Delete Workspace…	Ștergere spațiu de lucru…
+Delete selected pages	Ștergere pagini selectate
+Delete the character style "{name}"?	Ștergeți stilul de caracter „{name}”?
+Delete the paragraph style "{name}"?	Ștergeți stilul de paragraf „{name}”?
+Delete the set “{set}”?	Ștergeți setul „{set}”?
+Deleted	Șters
+Depth:	Adâncime:
+Descent	Descendent
+Deselect All	Deselectare tot
+Deselect Guides	Deselectare ghiduri
+Desired	Dorit
+Desktop Printing	Tipărire desktop
+Detach All Objects from Parent	Detașare toate obiectele de la părinte
+Detail pane size	Dimensiune panou de detalii
+Detect Edges	Detectare margini
+Dialog	Dialog
+Dictionary	Dicționar
+Differs from this document	Diferă de acest document
+Diffused	Difuz
+Digital Publishing	Publicare digitală
+Digits	Cifre
+Digits:	Cifre:
+Dimensions Include Stroke Weight	Dimensiunile includ grosimea conturului
+Dir	Dir
+Direct Selection Tool	Instrument Selecție directă
+Direction	Direcție
+Directional Feather	Estompare direcțională
+Discretionary Hyphen	Cratimă opțională
+Discretionary Ligatures	Ligaturi discreționare
+Dismiss	Închidere
+Display All Blacks Accurately	Afișare precisă a tuturor negrurilor
+Display All Blacks as Rich Black	Afișare toate negrurile ca negru intens
+Display Border if Paragraph Splits Across Frames/Columns	Afișare chenar dacă paragraful se împarte între cadre/coloane
+Display Performance	Performanță afișare
+Display name	Nume afișat
+Dissolve	Dizolvare
+Distance	Distanță
+Distance from Parent:	Distanță de la părinte:
+Distance:	Distanță:
+Distribute	Distribuire
+Distribute Columns Evenly	Distribuire uniformă a coloanelor
+Distribute Rows Evenly	Distribuire uniformă a rândurilor
+Distribute ↔	Distribuire ↔
+Distribute ↕	Distribuire ↕
+Do Not Align to Baseline Grid	Fără aliniere la grila liniei de bază
+Do not Print or Export	Neimprimare și neexportare
+Dock Panel	Andocare panou
+Dock panel	Andocare panou
+Document	Document
+Document CMYK	Document CMYK
+Document Chapter Numbering	Numerotarea capitolelor documentului
+Document Endnote Options	Opțiuni note finale ale documentului
+Document Endnote Options…	Opțiuni note finale ale documentului…
+Document Footnote Options	Opțiuni note de subsol ale documentului
+Document Footnote Options...	Opțiuni note de subsol ale documentului...
+Document Footnote Options…	Opțiuni note de subsol ale documentului…
+Document Grid	Grila documentului
+Document Name	Nume document
+Document Preferences	Preferințe document
+Document Presets	Presetări document
+Document RGB	Document RGB
+Document Recovery Data	Date de recuperare document
+Document Setup	Configurare document
+Document Setup…	Configurare document…
+Document…	Document…
+Don't Save	Nu salva
+Don't show again	Nu mai afișa
+Done	Gata
+Dotted	Punctat
+Double Circle	Cerc dublu
+Double Column	Coloană dublă
+Double Left Quotation Marks	Ghilimele duble stânga
+Double Right Quotation Marks	Ghilimele duble dreapta
+Drag Rows or Columns	Trageți rânduri sau coloane
+Draw Missing Glyphs from Fallback Fonts	Desenare glife lipsă din fonturile de rezervă
+Drop Cap Number of Lines	Număr de rânduri pentru inițială
+Drop Cap One or More Characters	Inițială de unul sau mai multe caractere
+Drop Caps	Inițiale
+Drop Caps and Nested Styles	Inițiale și stiluri imbricate
+Drop Caps and Nested Styles…	Inițiale și stiluri imbricate…
+Drop Chars	Caractere inițială
+Drop Lines	Rânduri inițială
+Drop Shadow	Umbră proiectată
+Drop a Pliego, IDML or PDF file anywhere to open it.	Trageți un fișier Pliego, IDML sau PDF oriunde pentru a-l deschide.
+Dry run	Simulare
+Duplicate	Duplicare
+Duplicate Alternate Layout	Duplicare aspect alternativ
+Duplicate Parent Spread	Duplicare pagină dublă părinte
+Duplicate Spread	Duplicare pagină dublă
+Duplicate Spread at End of Document	Duplicare pagină dublă la sfârșitul documentului
+Duplicate version	Duplicare versiune
+Dutch: 2005 Reform	Neerlandeză: reforma din 2005
+Dynamic Spelling	Verificare ortografică dinamică
+EPUB Export Options	Opțiuni export EPUB
+EPUB Split Document	Document EPUB divizat
+EPUB and HTML	EPUB și HTML
+Edge	Margine
+Edit	Editare
+Edit "{name}"…	Editare „{name}”…
+Edit Endnote	Editare notă finală
+Edit Note	Editare notă
+Edit Page	Editare pagină
+Edit Parents	Editare părinți
+Edit Story	Editare flux de text
+Edit in Story Editor	Editare în editorul de text
+Edit page size	Editare dimensiune pagină
+Edit the gradient's stops in the Gradient panel.	Editați opririle gradientului în panoul Gradient.
+Edit/Interface Language	Editare/Limba interfeței
+Edit/Spelling	Editare/Ortografie
+Edit/Transparency Blend Space	Editare/Spațiu de amestec al transparenței
+Edit/Transparency Flattener Presets	Editare/Presetări ale aplatizatorului de transparență
+Editorial	Editorial
+Effects	Efecte
+Effects: Drop Shadow	Efecte: umbră proiectată
+Effects…	Efecte…
+Ellipse	Elipsă
+Ellipse Frame Tool	Instrumentul Cadru elipsă
+Ellipse Tool	Instrument Elipsă
+Ellipsis	Puncte de suspensie
+Em Box Bottom	Jos casetă em
+Em Box Bottom/Left	Casetă em jos/stânga
+Em Box Center	Centrul casetei em
+Em Box Center (Down)	Centru casetă em (jos)
+Em Box Height	Înălțime casetă em
+Em Box Top	Sus casetă em
+Em Box Top/Right	Casetă em sus/dreapta
+Em Dash	Liniuță em
+Em Space	Spațiu em
+Email	E-mail
+Email Address:	Adresă e-mail:
+Email:	E-mail:
+Embed	Încorporare
+Embed Link	Încorporare link
+Embed fonts	Încorporare fonturi
+Embedded	Încorporat
+Embedded images: {embedded}	Imagini încorporate: {embedded}
+En Dash	Liniuță en
+En Space	Spațiu en
+Enable Autocorrect	Activare autocorecție
+Enable Dynamic Spelling (underline misspelled words)	Activare verificare ortografică dinamică (subliniază cuvintele greșite)
+End	Sfârșit
+End Opacity:	Opacitate finală:
+End:	Sfârșit:
+Endnotes	Note de final
+English: Canadian	Engleză: canadiană
+English: UK	Engleză: britanică
+English: USA	Engleză: americană
+Entire Pasteboard	Întreaga zonă de lucru
+Entire Publication	Întreaga publicație
+Entry Style:	Stil intrare:
+Equal Aki	Aki egal
+Equal fixed heights for the selected rows; cell text may become overset.	Înălțimi fixe egale pentru rândurile selectate; textul din celule poate deveni depășit.
+Erase	Ștergere
+Erase Tool	Instrumentul Ștergere
+Esperanto	esperanto
+Essentials	Esențiale
+Essentials Classic	Essentials Classic
+Even Page Break	Întrerupere pe pagină pară
+Exactly	Exact
+Exclude Overlap	Excludere suprapunere
+Expand	Extindere
+Expand Panels	Extindere panouri
+Export	Export
+Export Book to PDF…	Export carte în PDF…
+Export EPUB	Export EPUB
+Export EPUB (Fixed Layout	Export EPUB (aspect fix
+Export EPUB (Fixed Layout)	Export EPUB (aspect fix)
+Export EPUB (Fixed Layout)…	Export EPUB (aspect fix)…
+Export EPUB (Reflowable	Export EPUB (aspect fluid
+Export EPUB (Reflowable)	Export EPUB (aspect fluid)
+Export EPUB (Reflowable)…	Export EPUB (aspect fluid)…
+Export EPUB…	Export EPUB…
+Export HTML	Export HTML
+Export HTML…	Export HTML…
+Export IDML	Export IDML
+Export IDML…	Export IDML…
+Export Layouts and Versions	Export aspecte și versiuni
+Export Layouts and Versions…	Export aspecte și versiuni…
+Export Layout…	Export aspect…
+Export PDF	Export PDF
+Export PDF (Interactive)	Export PDF (interactiv)
+Export PDF (Interactive)…	Export PDF (interactiv)…
+Export PDF…	Export PDF…
+Export Page as PNG	Export pagină ca PNG
+Export Page as PNG…	Export pagină ca PNG…
+Export PowerPoint…	Export PowerPoint…
+Export Presets	Export presetări
+Export Selection as Snippet	Export selecție ca fragment
+Export Tagging	Export etichetare
+Export Text	Export text
+Export Text…	Export text…
+Export XML	Export XML
+Export XML…	Export XML…
+Export a PDF, IDML or package to share — no cloud account needed.	Exportați un PDF, IDML sau un pachet pentru a le partaja — nu este nevoie de cont în cloud.
+Export to Folder	Export în dosar
+Exported {n} files	{n} fișiere exportate
+Export…	Export…
+Extend Text Selection	Extindere selecție de text
+Extension	Extensie
+Extra Large	Foarte mare
+Extra Small	Foarte mic
+Extract Color Theme	Extragere temă de culoare
+Extras	Elemente suplimentare
+Eyedropper Tool	Instrument Pipetă
+Eyedropper: drag it onto the page	Pipetă: trageți-o pe pagină
+Facing Pages	Pagini față în față
+Facing pages	Pagini față în față
+Fade	Estompare
+Family	Familie
+Fancy	Ornat
+Farsi	Persană
+Fast	Rapid
+Fast Display	Afișare rapidă
+Favorites	Favorite
+Fax:	Fax:
+Feather Width:	Lățime estompare:
+Feather Widths	Lățimi de estompare
+Fewer Hyphens	Mai puține cratime
+Fewer Options	Mai puține opțiuni
+Figure Space	Spațiu de cifre
+Figure Style:	Stil cifre:
+File	Fișier
+File Handling	Gestionare fișiere
+File Info	Informații fișier
+File Info…	Informații fișier…
+File/Export	Fișier/Export
+Files to export: {n}	Fișiere de exportat: {n}
+Fill	Umplere
+Fill (X)	Umplere (X)
+Fill Frame Proportionally	Umplere cadru proporțional
+Fill proportionally	Umplere proporțională
+Fill with Placeholder Text	Umplere cu text substituent
+Filter:	Filtru:
+Filters:	Filtre:
+Find	Găsire
+Find All	Găsire tot
+Find Format Settings	Setări format de găsit
+Find Format:	Format de găsit:
+Find Next	Găsire următorul
+Find Object	Găsire obiect
+Find What	Găsește ce
+Find by Script Label	Găsire după etichetă de script
+Find fill:	Găsire umplere:
+Find what:	Găsește ce:
+Find/Change	Găsire/Modificare
+Find/Change…	Găsire/Modificare…
+Find/Replace Font	Găsire/Înlocuire font
+Find/Replace Font…	Găsire/Înlocuire font…
+Finnish	Finlandeză
+First	Primul
+First Baseline	Prima linie de bază
+First Line Indent:	Indentare prima linie:
+First Line Left Indent	Indentare stânga prima linie
+First Object Above	Primul obiect de deasupra
+First Page	Prima pagină
+First Spread	Prima pagină dublă
+First baseline	Prima linie de bază
+First baseline min	Minim prima linie de bază
+First commit	Primul commit
+Fisheye	Ochi de pește
+Fit Content Proportionally	Potrivire conținut proporțional
+Fit Content to Frame	Încadrare conținut în cadru
+Fit Frame to Content	Încadrare cadru la conținut
+Fit Guides to:	Potrivire ghiduri la:
+Fit Page in Window	Potrivire pagină în fereastră
+Fit Selection in Window	Potrivire selecție în fereastră
+Fit Spread in Window	Potrivire pagină dublă în fereastră
+Fit Text	Potrivire text
+Fit content to frame	Potrivire conținut la cadru
+Fit frame height to text	Potrivire înălțime cadru la text
+Fit proportionally	Potrivire proporțională
+Fit to	Potrivire la
+Fit to Width	Potrivire la lățime
+Fitting	Potrivire
+Fitting:	Potrivire:
+Fixed	Fix
+Fixed Keys	Taste fixe
+Fixed Number	Număr fix
+Fixed Width	Lățime fixă
+Fixed layout	Aspect fix
+Flatten	Aplatizare
+Flattener Preview	Previzualizare aplatizare
+Flattener preset	Presetare aplatizator
+Flex End	Sfârșit flex
+Flex Layout	Aspect flexibil
+Flex Layout Options	Opțiuni aspect flexibil
+Flex Start	Început flex
+Flip	Răsturnare
+Flip Horizontal	Răsturnare orizontală
+Flip Vertical	Răsturnare verticală
+Float Panel	Panou flotant
+Float Tab Group	Grup de file flotant
+Float panel	Panou flotant
+Flush Space	Spațiu aliniat
+Folder name	Nume dosar
+Font	Font
+Font Family	Familie de font
+Font Family:	Familie de font:
+Font Size	Dimensiune font
+Font Size:	Dimensiune font:
+Font Style	Stil de font
+Font Style:	Stil de font:
+Font size	Dimensiune font
+Fonts	Fonturi
+Fonts in Document	Fonturi din document
+Fonts in Document: {count}    Missing: {missing}	Fonturi în document: {count}    Lipsă: {missing}
+Fonts: {used} in use, {missing} unavailable	Fonturi: {used} în uz, {missing} indisponibile
+Footer Rows	Rânduri de subsol
+Footnote Formatting	Formatarea notelor de subsol
+Footnote Options	Opțiuni note de subsol
+Footnote Reference	Referință la nota de subsol
+Footnote Reference Number in Text	Număr de referință al notei de subsol în text
+Footnote Text	Textul notei de subsol
+Footnotes	Note de subsol
+Force	Forțat
+Forced Line Break	Întrerupere de linie forțată
+Form Field	Câmp de formular
+Form Field Type	Tip câmp de formular
+Form Fields	Câmpuri de formular
+Format	Format
+Format:	Format:
+Formatting Affects Text	Formatarea afectează textul
+Formatting affects container (J)	Formatarea afectează containerul (J)
+Formatting affects text (J)	Formatarea afectează textul (J)
+Found	Găsite
+Fractions	Fracții
+Frame	Cadru
+Frame Break	Întrerupere cadru
+Frame Edges	Margini cadre
+Frame Fitting	Potrivire cadru
+Frame Fitting Options	Opțiuni de potrivire cadru
+Frame Fitting Options…	Opțiuni de potrivire cadru…
+Free Transform Tool	Instrument Transformare liberă
+French	Franceză
+French: Canadian	Franceză: canadiană
+From	De la
+Full Justify	Justificare completă
+Full screen	Ecran complet
+GREP	GREP
+GREP Style	Stil GREP
+GREP Styles	Stiluri GREP
+GREP Styles…	Stiluri GREP…
+Gap Color:	Culoare spațiu:
+Gap Tint:	Nuanță spațiu:
+Gap Tool	Instrumentul Spațiu
+General	General
+Generate Index	Generare index
+Generate Index…	Generare index…
+Generate Live Caption	Generare legendă dinamică
+Generate QR Code	Generare cod QR
+Generate QR Code…	Generare cod QR…
+Generate Static Caption	Generare legendă statică
+Georgian	georgiană
+German: 2006 Reform	Germană: reforma din 2006
+German: Swiss 2006 Reform	Germană: elvețiană, reforma din 2006
+Get Cell Stroke	Preluare contur celulă
+Get Help and Give Feedback…	Obțineți ajutor și trimiteți feedback…
+Get Story	Preluare flux de text
+Get Table	Preluare tabel
+Get Tabs	Preluare taburi
+Get help, share your layouts and shape what we build next.	Obțineți ajutor, împărtășiți aspectele și ajutați la ce construim în continuare.
+Global Light	Lumină globală
+Global Light…	Lumină globală…
+Glyph Scaling:	Scalare glife:
+Glyphs	Glife
+Glyphs…	Glife…
+Go Back	Înapoi
+Go Forward	Înainte
+Go To	Salt la
+Go To First Page	Mergi la prima pagină
+Go To Last Page	Mergi la ultima pagină
+Go To Link	Mergi la link
+Go To Next Page	Mergi la pagina următoare
+Go To Page	Mergi la pagină
+Go To Previous Page	Mergi la pagina anterioară
+Go To Source	Mergi la sursă
+Go To URL	Mergi la URL
+Go to Conflict	Salt la conflict
+Go to Footnote Reference	Mergi la referința notei de subsol
+Go to Page	Mergi la pagină
+Go to Page…	Mergi la pagină…
+Gold	Auriu
+Grab bag	Colecție rapidă
+Gradient	Gradient
+Gradient Feather	Estompare gradient
+Gradient Feather Tool	Instrumentul Estompare gradient
+Gradient Stops	Opriri gradient
+Gradient Swatch Tool	Instrumentul Mostră de gradient
+Graphic	Grafic
+Graphic…	Grafică…
+Gray	Gri
+Greek	Greacă
+Green	Verde
+Grep	GREP
+Grid Alignment:	Aliniere la grilă:
+Grid Settings	Setări grilă
+Grid view	Vizualizare grilă
+Gridify	Transformare în grilă
+Grids	Grile
+Grids & Guides	Grile și ghiduri
+Grids in Back	Grile în spate
+Group	Grupare
+Group Ruby	Grupare ruby
+Group Tab Group with	Grupare grup de file cu
+Group Transparency	Transparență grup
+Group with	Grupare cu
+Group:	Grup:
+Guide-Based	Pe bază de ghiduri
+Guide-based	Pe bază de ghiduri
+Guides	Ghidaje
+Guides & Pasteboard	Ghiduri și zonă de lucru
+Gutter	Canal median
+Gutter:	Canal median:
+Gyoudori:	Gyoudori:
+H&J Violations	Încălcări H&J
+H:	H:
+Hair Space	Spațiu foarte subțire
+Hand Tool	Instrument Mână
+Hanging Type:	Tip agățare:
+Hard Kinsoku	Kinsoku strict
+Header Rows	Rânduri de antet
+Heading	Titlu
+Heading style	Stil titlu
+Hebrew	Ebraică
+Height	Înălțime
+Height Only	Doar înălțime
+Height and Width	Înălțime și lățime
+Height and width	Înălțime și lățime
+Height only	Doar înălțime
+Height:	Înălțime:
+Help	Ajutor
+Hidden	Ascuns
+Hidden Characters	Caractere ascunse
+Hide	Ascundere
+Hide Bar	Ascundere bară
+Hide Guides	Ascundere ghiduri
+Hide Menu Item	Ascundere element de meniu
+Hide Others	Ascundere celelalte
+Hide Rulers	Ascundere rigle
+Hide Styles	Ascundere stiluri
+Hide/Lock Others	Ascundere/blocare celelalte
+High Contrast	Contrast ridicat
+High Quality	Calitate ridicată
+High Quality Display	Afișare calitate ridicată
+High Resolution	Rezoluție înaltă
+Highlight	Evidențiere
+Highlight:	Evidențiere:
+Hindi	Hindi
+Historical Forms	Forme istorice
+History	Istoric
+Home	Acasă
+Horizontal	Orizontal
+Horizontal Gridline Every:	Linie de grilă orizontală la fiecare:
+Horizontal Kana	Kana orizontal
+Horizontal Margins:	Margini orizontale:
+Horizontal Offset	Decalaj orizontal
+Horizontal Scale	Scalare orizontală
+Horizontal Scale:	Scalare orizontală:
+Horizontal Spacing	Spațiere orizontală
+Horizontal:	Orizontal:
+Hungarian	maghiară
+Hyperlink Options…	Opțiuni hyperlink…
+Hyperlink from the selected text or frames	Hyperlink din textul sau cadrele selectate
+Hyperlinks	Hyperlinkuri
+Hyperlinks & Cross-References	Hyperlinkuri și referințe încrucișate
+Hyperlinks Cross-References	Hyperlinkuri, referințe încrucișate
+Hyphen Limit:	Limită cratime:
+Hyphenate	Silabisire
+Hyphenate Across Column	Silabisire peste coloană
+Hyphenate Capitalized Words	Despărțire în silabe a cuvintelor cu majuscule
+Hyphenate Last Word	Silabisire ultimul cuvânt
+Hyphenation	Silabisire
+Hyphenation Exceptions	Excepții de silabisire
+Hyphenation Settings	Setări silabisire
+Hyphenation Zone:	Zonă de despărțire în silabe:
+Hyphenation…	Silabisire…
+Hyphens and Dashes	Cratime și liniuțe
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF jos
+ICF Top	ICF sus
+IT	IT
+Identifier	Identificator
+Idml	IDML
+Ids	Id-uri
+Ignore	Ignorare
+Ignore Optical Margin	Ignorare margine optică
+Ignore Text Wrap	Ignorare încadrare text
+Image	Imagine
+Import	Import
+Import File	Import fișier
+Import InDesign Shortcut Set	Import set de scurtături InDesign
+Import Options	Opțiuni import
+Import Options: Styles	Opțiuni import: stiluri
+Import Warnings	Avertismente de import
+Import XML	Import XML
+Import XML…	Import XML…
+Import as New Set	Import ca set nou
+Import cancelled: the originating document has closed	Import anulat: documentul de origine s-a închis
+Import “{set}”	Import „{set}”
+Imported	Importat
+Imported as “{set}”	Importat ca „{set}”
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	{count} scurtături importate din „{set}”; {unmatched} elemente nepotrivite, {unreadable} ilizibile.
+Import…	Import…
+In Next Column	În coloana următoare
+In Next Frame	În cadrul următor
+In justified Arabic text	În text arab justificat
+Inches	Inchi
+Inches Decimal	Inch zecimal
+Include Bleed	Includere fond perdut
+Include IDML	Includere IDML
+Include PDF (Print)	Includere PDF (tipar)
+Include Paragraph Styles:	Includere stiluri de paragraf:
+Include Prefix when Numbering Pages	Includere prefix la numerotarea paginilor
+Include Roman Characters	Includere caractere latine
+Include Stroke Weight	Includere grosime contur
+Include document bleed	Includere fond perdut al documentului
+Include inside edges	Includere margini interioare
+Include prefix	Includere prefix
+Include when exporting	Includere la export
+Includes work by other open-source authors (see NOTICE).	Include lucrări ale altor autori open source (vezi NOTICE).
+Increase Point Size	Mărire dimensiune punct
+Increment Every:	Incrementare la fiecare:
+Indent	Indentare
+Indent to Here	Indentare până aici
+Indents and Spacing	Indenturi și spațiere
+Index	Index
+Index Page References	Referințe de pagină în index
+Info	Informații
+Ink Limit	Limită cerneală
+Ink Limit 300%	Limită cerneală 300%
+Ink Manager	Manager cerneluri
+Inner Glow	Strălucire interioară
+Inner Shadow	Umbră interioară
+Insert	Inserare
+Insert Anchored Object	Inserare obiect ancorat
+Insert Anchored Object…	Inserare obiect ancorat…
+Insert Break Character	Inserare caracter de întrerupere
+Insert Column	Inserare coloană
+Insert Column Left	Inserare coloană la stânga
+Insert Column Right	Inserare coloană la dreapta
+Insert Column Rule	Inserare linie de coloană
+Insert Cross-Reference	Inserare referință încrucișată
+Insert Cross-Reference…	Inserare referință încrucișată…
+Insert Endnote	Inserare notă de final
+Insert Field	Inserare câmp
+Insert Footnote	Inserare notă de subsol
+Insert Kashidas:	Inserare kashida:
+Insert Math Expression	Inserare expresie matematică
+Insert Math Expression…	Inserare expresie matematică…
+Insert Page	Inserare pagină
+Insert Page After	Inserare pagină după
+Insert Pages	Inserare pagini
+Insert Pages…	Inserare pagini…
+Insert Row	Inserare rând
+Insert Row Above	Inserare rând deasupra
+Insert Row Below	Inserare rând dedesubt
+Insert Special Character	Inserare caracter special
+Insert Table…	Inserare tabel…
+Insert Variable	Inserare variabilă
+Insert White Space	Inserare spațiu alb
+Insert field	Inserare câmp
+Insert:	Inserare:
+Inset	Indentare interioară
+Inset Spacing	Spațiere interioară
+Inset spacing	Spațiere interioară
+Inside	Interior
+Inside Gutter:	Canal interior:
+Inside:	Interior:
+Inspect Document	Inspectare document
+Installed	Instalat
+Instructions	Instrucțiuni
+Instructions:	Instrucțiuni:
+Intent	Intenție
+Intent:	Intenție:
+Interactive	Interactiv
+Interactive for PDF	Interactiv pentru PDF
+Interface	Interfață
+Interface Color Theme	Tema de culoare a interfeței
+Interface Language	Limba interfeței
+Internet Standard RGB (sRGB)	RGB standard pentru internet (sRGB)
+Intersect	Intersectare
+Invalid panel layout; restored the default dock	Aranjament de panouri nevalid; s-a restaurat acoplarea implicită
+Invalid value	Valoare nevalidă
+Inverse Rounded	Rotunjit inversat
+Inverse Rounded Rectangle	Dreptunghi rotunjit inversat
+Invert	Inversare
+Inward	Spre interior
+Isolate Blending	Amestecare izolată
+Italian	Italiană
+Italic	Cursiv
+Japanese	Japoneză
+Japanese Composition Settings	Setări de compunere japoneză
+Join	Îmbinare
+Join Path	Unire traseu
+Join our Discord	Intrați pe Discord-ul nostru
+Join the Nodalia Discord	Alăturați-vă serverului Nodalia de pe Discord
+Join the Nodalia Discord…	Alăturați-vă serverului Nodalia de pe Discord…
+Join the Nodalia community	Alăturați-vă comunității Nodalia
+Join the community	Alăturați-vă comunității
+Join:	Îmbinare:
+Jumbo	Jumbo
+Jump Object	Obiect de salt
+Jump to Next Column	Salt la coloana următoare
+Justification	Justificare
+Justification Alternates	Alternative de justificare
+Justification…	Aliniere justificată…
+Justify	Justificare
+Justify Left	Justificare la stânga
+Justify all lines	Justificare toate liniile
+Justify with last line aligned center	Justificare cu ultima linie centrată
+Justify with last line aligned left	Justificare cu ultima linie aliniată la stânga
+Justify with last line aligned right	Justificare cu ultima linie aliniată la dreapta
+Kanji	Kanji
+Keep Both	Păstrare ambele
+Keep In Frame	Păstrare în cadru
+Keep Lines Together	Păstrare rânduri împreună
+Keep Options	Opțiuni de păstrare
+Keep Options…	Opțiuni de păstrare…
+Keep Violations	Păstrare încălcări
+Keep the banner on screen	Păstrare banner pe ecran
+Keep with Next:	Păstrare cu următorul:
+Keep within column	Păstrare în coloană
+Kenten	Kenten
+Kenten Color	Culoare kenten
+Kenten Settings	Setări kenten
+Kenten Type:	Tip kenten:
+Kerning	Kerning
+Kerning/Tracking Step	Pas kerning/spațiere
+Kerning/Tracking:	Kerning/spațiere:
+Kerning:	Kerning:
+Key Object	Obiect cheie
+Key: {key}	Tastă: {key}
+Keyboard	Tastatură
+Keyboard Increments	Incremente de la tastatură
+Keyboard Shortcuts	Comenzi rapide de la tastatură
+Keyboard Shortcuts (JSON)	Scurtături de tastatură (JSON)
+Keyboard Shortcuts…	Comenzi rapide de la tastatură…
+Keyboard: US	Tastatură: SUA
+Keyboard: US (macOS)	Tastatură: US (macOS)
+Kind	Tip
+Kind:	Tip:
+Kinsoku Set:	Set kinsoku:
+Kinsoku Type:	Tip kinsoku:
+Knockout Group	Grup cu excludere
+Korean	Coreeană
+Korean Kinsoku	Kinsoku coreean
+Korean Line Breaks:	Întreruperi de rând coreene:
+Lab	Lab
+Lab Color Space View	Vizualizare spațiu de culoare Lab
+Label	Etichetă
+Landscape	Peisaj
+Language	Limbă
+Language:	Limbă:
+Large	Mare
+Large Sample Text Size	Dimensiune mare a textului de exemplu
+Last	Ultimul
+Last Line Right Indent	Indentare dreapta ultima linie
+Last Object Below	Ultimul obiect de dedesubt
+Last Page	Ultima pagină
+Last Spread	Ultima pagină dublă
+Last commit	Ultimul commit
+Latex	LaTeX
+Layer Options	Opțiuni strat
+Layer Options for "{name}"…	Opțiuni strat pentru „{name}”…
+Layer Options…	Opțiuni strat…
+Layers	Straturi
+Layout	Aspect
+Layout Options	Opțiuni aspect
+Layout page	Pagină de aspect
+Layout/Index	Aspect/Index
+Layout/Pages	Aspect/Pagini
+Layouts:	Aspecte:
+Layout…	Aspect…
+Leader:	Linie de conducere:
+Leading	Interlinie
+Leading Model:	Model de interliniere:
+Leading:	Interliniere:
+Learn	Învățare
+Left	Stânga
+Left Indent	Indentare stânga
+Left Indent:	Indentare stânga:
+Left to Right	De la stânga la dreapta
+Left-aligned tab	Tab aliniat la stânga
+Left/Right Position:	Poziție stânga/dreapta:
+Left/Top	Stânga/Sus
+Left:	Stânga:
+Legacy Macintosh RGB	RGB vechi Macintosh
+Legal	Legal
+Letter	Scrisoare
+Letter - Half	Scrisoare - jumătate
+Letter Spacing:	Spațiere între litere:
+Level:	Nivel:
+Library	Bibliotecă
+Library Contents	Conținutul bibliotecii
+Library Items	Elemente de bibliotecă
+Ligatures	Ligaturi
+Light	Luminos
+Light Blue	Albastru deschis
+Limit	Limită
+Line	Linie
+Line Break Options	Opțiuni rupere de rând
+Line Spacing:	Spațiere rânduri:
+Line Tool	Instrument Linie
+Line breaks	Rupere de rânduri
+Line delta	Delta linie
+Linear	Liniar
+Lines +/−	Linii +/−
+Lines added	Linii adăugate
+Lines deleted	Linii șterse
+Lines:	Rânduri:
+Link To:	Legătură la:
+Link images	Legare imagini
+Linked Stories	Fluxuri de text legate
+Links	Linkuri
+Links and Images	Linkuri și imagini
+Links and Images: {found} linked, {modified} changed, {missing} not found	Linkuri și imagini: {found} legate, {modified} modificate, {missing} negăsite
+Liquid Layout	Aspect fluid
+Liquid Page Rule	Regulă de pagină fluidă
+Liquid Page Rule:	Regulă de pagină fluidă:
+Liquid guides	Ghiduri fluide
+List Box	Casetă de listă
+List Composite Fonts	Listare fonturi compuse
+List Documents	Listare documente
+List Styles	Listare stiluri
+List Styles in File	Stiluri de listă din fișier
+List Tools	Listare instrumente
+List Type:	Tip listă:
+List view	Vizualizare listă
+List:	Listă:
+Load All Text Styles…	Încărcare toate stilurile de text…
+Load Character Styles…	Încărcare stiluri de caracter…
+Load DTD	Încărcare DTD
+Load DTD…	Încărcare DTD…
+Load Paragraph Styles…	Încărcare stiluri de paragraf…
+Load Place Cursor	Încărcare cursor de plasare
+Load Profile…	Încărcare profil…
+Load Styles	Încărcare stiluri
+Load Styles…	Încărcare stiluri…
+Load Swatches	Încărcare mostre
+Load Swatches…	Încărcare mostre…
+Load cursor	Cursor de încărcare
+Loading fonts…	Se încarcă fonturile…
+Load…	Încărcare…
+Localized Forms	Forme localizate
+Location:	Locație:
+Lock	Blocare
+Lock Column Guides	Blocare ghiduri de coloană
+Lock Guides	Blocare ghidaje
+Lock Layer	Blocare strat
+Lock Others	Blocare celelalte
+Lock Workspace	Blocare spațiu de lucru
+Lock Zero Point	Blocare punct zero
+Loop	Buclă
+Low Resolution	Rezoluție scăzută
+Magenta	Magenta
+Magnification:	Mărire:
+Main Menu	Meniu principal
+Make Compound	Creare compus
+Make Compound Path	Creare traseu compus
+Make all settings the same	Facere toate setările identice
+Map Styles to Tags	Mapare stiluri la etichete
+Margins	Margini
+Margins and Columns	Margini și coloane
+Margins and Columns…	Margini și coloane…
+Margins:	Margini:
+Mark Positioning	Poziționare marcaje
+Marker	Marcator
+Markers	Marcatori
+Marks	Marcaje
+Marks and Bleeds	Marcaje și fund pierdut
+Matched without change	Potrivit fără modificare
+Math Expression SVG	SVG expresie matematică
+Maximize	Maximizare
+Maximize Frame	Maximizează cadrul
+Maximize/Restore Window	Maximizare/Restaurare fereastră
+Maximum	Maxim
+Maximum:	Maxim:
+Measure Tool	Instrumentul Măsurare
+Media	Media
+Media Options	Opțiuni media
+Medium	Mediu
+Medium Dark	Medie întunecat
+Medium Light	Medie luminos
+Medium Resolution	Rezoluție medie
+Medium Sample Text Size	Dimensiune medie a textului de exemplu
+Menu Customization	Personalizare meniu
+Menus	Meniuri
+Menus…	Meniuri…
+Merge Cells	Îmbinare celule
+Merge Consecutive Borders and Shading	Îmbinare chenare și umbrire consecutive
+Merge Layers	Îmbinare straturi
+Merge into Active Layer	Îmbinare în stratul activ
+Merge options	Opțiuni de îmbinare
+Merged PRs	PR-uri îmbinate
+Message	Mesaj
+Message:	Mesaj:
+Metrics	Metrici
+Millimeters	Milimetri
+Min:	Min:
+Minimize	Minimizare
+Minimize Window	Minimizare fereastră
+Minimum	Minim
+Minimum Height	Înălțime minimă
+Minimum Scale:	Scalare minimă:
+Minimum Space Before First Footnote:	Spațiu minim înainte de prima notă de subsol:
+Minimum Width	Lățime minimă
+Minimum height	Înălțime minimă
+Minimum width	Lățime minimă
+Minus Back	Scădere din spate
+Missing	Lipsă
+Missing Glyphs	Glife lipsă
+Missing only	Doar lipsă
+Misspelled word → Correction (one per line):	Cuvânt greșit → Corectură (unul pe linie):
+Miter	Îmbinare în unghi
+Miter Limit:	Limită de ascuțire:
+Mobile	Mobil
+Mobile 1080 × 1920	Mobil 1080 × 1920
+Mobile 390 × 844	Mobil 390 × 844
+Mode	Mod
+Mode:	Mod:
+Models	Modele
+Modified	Modificat
+Modifier on	Modificator activat
+Mojikumi Set:	Set mojikumi:
+Monitor RGB	RGB monitor
+Monospaced	Monospațiat
+More	Mai mult
+More Nodalia apps	Mai multe aplicații Nodalia
+More Options	Mai multe opțiuni
+Move	Mutare
+Move Anchors	Mutare ancore
+Move Caret	Mutare cursor
+Move Column	Mutare coloană
+Move Column Guide	Mutare ghid de coloană
+Move Gap	Mutare spațiu
+Move Guide	Mutare ghid
+Move Guides	Mutare ghiduri
+Move Layer	Deplasare strat
+Move Pages	Mutare pagini
+Move Pages…	Mutare pagini…
+Move Panel	Mutare panou
+Move Panel to New Window	Mutare panou în fereastră nouă
+Move Row	Mutare rând
+Move Selection Here	Mutare selecție aici
+Move Tab	Mutare tab
+Move Window	Mutare fereastră
+Move panel column	Mutare coloană de panouri
+Move panel window	Mutare fereastră de panou
+Move tab group	Mutare grup de file
+Move to Color Group	Mutare în grupul de culori
+Move to Group	Mutare în grup
+Move to Layer	Mutare în strat
+Multiline	Multilinie
+Multiple Objects	Obiecte multiple
+Multiple records	Înregistrări multiple
+N/A	N/A
+Name	Nume
+Name (A–Z)	Nume (A–Z)
+Name with Color Value	Nume cu valoare de culoare
+Name:	Nume:
+Native	Nativ
+Nested Line Styles	Stiluri de linie imbricate
+Nested Styles	Stiluri imbricate
+Never (continuous)	Niciodată (continuu)
+New	Nou
+New Article	Articol nou
+New Article from Selection	Articol nou din selecție
+New Book	Carte nouă
+New Bookmark	Marcaj nou
+New Bookmark for This Page	Marcaj nou pentru această pagină
+New Book…	Carte nouă…
+New Cell Style	Stil celulă nou
+New Cell Style…	Stil celulă nou…
+New Character Style	Stil de caracter nou
+New Character Style…	Stil de caracter nou…
+New Color Group	Grup de culori nou
+New Color Group with Swatch	Grup de culori nou cu mostră
+New Color Swatch…	Mostră de culoare nouă…
+New Condition	Condiție nouă
+New Condition…	Condiție nouă…
+New Cross-Reference	Referință încrucișată nouă
+New Document	Document nou
+New Document…	Document nou…
+New GREP Style	Stil GREP nou
+New Guide	Ghidaj nou
+New Hyperlink	Hyperlink nou
+New Hyperlink Destination	Destinație hyperlink nouă
+New Hyperlink Destination…	Destinație hyperlink nouă…
+New Hyperlink…	Hyperlink nou…
+New Layer	Strat nou
+New Layer…	Strat nou…
+New Library	Bibliotecă nouă
+New Library…	Bibliotecă nouă…
+New Line Style	Stil de linie nou
+New Nested Style	Stil imbricat nou
+New Note	Notă nouă
+New Note at Cursor	Notă nouă la cursor
+New Object Style…	Stil obiect nou…
+New Page Reference	Referință de pagină nouă
+New Page Reference…	Referință de pagină nouă…
+New Paragraph Style	Stil de paragraf nou
+New Paragraph Style…	Stil de paragraf nou…
+New Parent	Părinte nou
+New Parent…	Părinte nou…
+New Section	Secțiune nouă
+New Set…	Set nou…
+New Stroke Style	Stil de contur nou
+New Stroke Style…	Stil de contur nou…
+New Swatch	Mostră nouă
+New Table Style	Stil de tabel nou
+New Table Style…	Stil de tabel nou…
+New Tag	Etichetă nouă
+New Window	Fereastră nouă
+New Workspace	Spațiu de lucru nou
+New Workspace…	Spațiu de lucru nou…
+New condition name	Nume condiție nou
+New file	Fișier nou
+New group…	Grup nou…
+New shortcut:	Scurtătură nouă:
+New shortcut: {chord}	Scurtătură nouă: {chord}
+New tag	Etichetă nouă
+Next	Următorul
+Next Cell	Celula următoare
+Next Document	Documentul următor
+Next Note	Nota următoare
+Next Object Above	Obiectul următor de deasupra
+Next Object Below	Obiectul următor de dedesubt
+Next Object in Group	Obiectul următor din grup
+Next Page	Pagina următoare
+Next Page Number	Număr pagină următoare
+Next Spread	Pagina dublă următoare
+Next Style:	Stil următor:
+No Adjustment	Fără ajustare
+No Break	Fără rupere
+No Line Breaks	Fără rupere de rânduri
+No Selection	Nicio selecție
+No Text Wrap	Fără încadrare text
+No articles: exports follow page order.	Niciun articol: exporturile urmează ordinea paginilor.
+No book open.	Nicio carte deschisă.
+No bookmarks. They become the PDF outline.	Niciun marcaj. Acestea devin cuprinsul PDF-ului.
+No changes.	Nicio modificare.
+No conditions. Create one, then select text and click it to apply.	Nicio condiție. Creați una, apoi selectați textul și faceți clic pe ea pentru a o aplica.
+No conflicts	Nicio problemă
+No contributor data was built into this copy.	Această copie nu include date despre contribuitori.
+No data source	Nicio sursă de date
+No document open	Niciun document deschis
+No document.	Niciun document.
+No errors	Nicio eroare
+No fonts match	Niciun font nu se potrivește
+No hyperlinks. Select text or a frame, type a URL and click New.	Niciun hyperlink. Selectați text sau un cadru, scrieți un URL și faceți clic pe Nou.
+No library open.	Nicio bibliotecă deschisă.
+No matches	Nicio potrivire
+No matching commands	Nicio comandă corespunzătoare
+No model credits were built into this copy.	Nu sunt incluse creditele modelelor în această copie.
+No notes in this document.	Nicio notă în acest document.
+No placed graphics.	Nicio grafică plasată.
+No scripts. Add one below.	Niciun script. Adăugați unul mai jos.
+No spot inks	Fără cerneluri speciale
+No style named {name}	Niciun stil numit {name}
+No text anchors in this document.	Nicio ancoră de text în acest document.
+No text selected	Niciun text selectat
+Nodalia App Page	Pagina aplicației Nodalia
+Nodalia App Page…	Pagina aplicației Nodalia…
+Nodalia Website	Site-ul Nodalia
+Nodalia Website…	Site-ul Nodalia…
+Nonbreaking Hyphen	Cratimă fără rupere
+Nonbreaking Space	Spațiu fără rupere
+None	Niciuna
+None (keep transparency)	Fără (păstrare transparență)
+Nonprinting	Neimprimabil
+Normal	Normal
+Normal (W)	Normal (W)
+Norwegian: Bokmål	Norvegiană: Bokmål
+Not a button	Nu este un buton
+Not a form field	Nu este un câmp de formular
+Not assigned	Neatribuit
+Not changed	Nemodificat
+Not matched	Nepotrivit
+Note Tool	Instrument Notă
+Note text	Text notă
+Notes	Note
+Nothing uses this key	Nimic nu folosește această tastă
+Now used by {label}	Acum folosită de {label}
+Number	Număr
+Number of Columns	Număr de coloane
+Number of Pages	Număr de pagini
+Number of Pages:	Număr de pagini:
+Number of Recent Items to Display:	Număr de elemente recente de afișat:
+Number of Sides:	Număr de laturi:
+Number of columns	Număr de coloane
+Number:	Număr:
+Numbered List	Listă numerotată
+Numbering	Numerotare
+Numbering & Section Options	Opțiuni de numerotare și secțiune
+Numbering & Section Options…	Opțiuni de numerotare și secțiune…
+Numbering and Formatting	Numerotare și formatare
+Numbers	Numere
+OBJECT	OBIECT
+OK	OK
+OK changes all: text and paragraph/character styles.	OK modifică tot: text și stiluri de paragraf/caracter.
+OVERSET	DEPĂȘIT
+Object	Obiect
+Object & Layout	Obiect și aspect
+Object Constraints:	Constrângeri obiect:
+Object Export Options	Opțiuni export obiect
+Object Export Options…	Opțiuni export obiect…
+Object Layer Options	Opțiuni strat obiect
+Object Layer Options…	Opțiuni strat obiect…
+Object Layers	Straturi obiect
+Object Liquid Settings	Setări fluide ale obiectului
+Object States	Stări ale obiectului
+Object Style	Stil obiect
+Object Style Options…	Opțiuni stil obiect…
+Object Styles	Stiluri de obiect
+Object is pinned relative to the page edge. Click to release.	Obiectul este fixat față de marginea paginii. Faceți clic pentru a elibera.
+Object point	Punct obiect
+Object-Based	Pe bază de obiecte
+Object-based	Pe bază de obiecte
+Object/Anchored Object	Obiect/Obiect ancorat
+Object/Arrange	Obiect/Aranjare
+Object/Captions	Obiect/Legende
+Object/Clipping Path	Obiect/Traseu de decupare
+Object/Content	Obiect/Conținut
+Object/Convert Point	Obiect/Conversie punct
+Object/Convert Shape	Obiect/Conversie formă
+Object/Effects	Obiect/Efecte
+Object/Fitting	Obiect/Potrivire
+Object/Pathfinder	Obiect/Pathfinder
+Object/Paths	Obiect/Trasee
+Object/Select	Obiect/Selectare
+Object/Transform	Obiect/Transformare
+Object/Transform Again	Obiect/Transformare din nou
+Object:	Obiect:
+Odd Page Break	Întrerupere pe pagină impară
+Off	Dezactivat
+Offset	Decalaj
+Offset from Parent	Decalaj de la părinte
+Offset:	Decalaj:
+Offsets	Decalaje
+On	Activat
+On Next Even Page	Pe pagina pară următoare
+On Next Odd Page	Pe pagina impară următoare
+On Next Page	Pe pagina următoare
+On Release	La eliberare
+On Release Action	Acțiune la eliberare
+On Screen:	Pe ecran:
+On your computer	Pe computerul dvs.
+One record	O înregistrare
+Only Align First Line to Grid	Aliniere doar a primei linii la grilă
+Opacity	Opacitate
+Opacity:	Opacitate:
+Open	Deschidere
+Open Book	Deschidere carte
+Open Bytes	Deschidere octeți
+Open IDML	Deschidere IDML
+Open Library	Deschidere bibliotecă
+Open Path	Traseu deschis
+Open Recent	Deschidere recente
+Open Recent File	Deschidere fișier recent
+Open source. No telemetry.	Cod deschis. Fără telemetrie.
+OpenType	OpenType
+OpenType All Small Caps	Majuscule mici OpenType (toate)
+OpenType Denominator	Numitor OpenType
+OpenType Features	Funcții OpenType
+OpenType Numerator	Numărător OpenType
+OpenType Subscript	Indice OpenType
+OpenType Superscript	Exponent OpenType
+OpenType font	Font OpenType
+Open…	Deschidere…
+Optical	Optic
+Optical Margin Alignment	Aliniere optică a marginilor
+Optical Margin Size	Dimensiune margine optică
+Option	Opțiune
+Options	Opțiuni
+Options for Black on RGB and Grayscale Devices	Opțiuni pentru negru pe dispozitive RGB și în tonuri de gri
+Orange	Portocaliu
+Ordinal	Ordinal
+Org	Org.
+Organization:	Organizație:
+Orientation	Orientare
+Orientation:	Orientare:
+Origin:	Origine:
+Orthogonal Line	Linie ortogonală
+Other	Altele
+Other Styles:	Alte stiluri:
+Outer Glow	Strălucire exterioară
+Output	Ieșire
+Output All Blacks Accurately	Ieșire exactă pentru toate negrele
+Output All Blacks as Rich Black	Ieșire toate negrele ca negru intens
+Outside	Exterior
+Outside Gutter:	Canal exterior:
+Outside:	Exterior:
+Overprint	Suprimprimare
+Overprint Fill	Suprimprimare umplere
+Overprint Gap	Suprapunere spațiu
+Overprint Preview	Previzualizare suprimprimare
+Overprint Stroke	Suprimprimare trasou
+Overprint [Black] Swatch at 100%	Suprapunere mostră [Negru] la 100%
+Override All Parent Page Items	Suprascriere toate elementele paginii părinte
+PDF Preset:	Presetare PDF:
+PDF import cancelled: the originating document has closed	Import PDF anulat: documentul de origine s-a închis
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR-uri
+Package	Pachet
+Packaged {count} files into {dir}	{count} fișiere împachetate în {dir}
+Package…	Împachetare…
+Page	Pagină
+Page (1–{count}):	Pagina (1–{count}):
+Page Break	Salt la pagină nouă
+Page Information	Informații pagină
+Page Number:	Număr pagină:
+Page Numbering	Numerotarea paginilor
+Page Options	Opțiuni pagină
+Page Range	Interval de pagini
+Page Range:	Interval de pagini:
+Page Size	Dimensiune pagină
+Page Size:	Dimensiune pagină:
+Page Tool	Instrumentul Pagină
+Page Transition	Tranziție pagină
+Page Transitions	Tranziții pagină
+Page break before	Salt la pagină nouă înainte
+Page layout	Aspect de pagină
+Page layout for print and screen — fast, open and scriptable.	Aspect de pagină pentru tipar și ecran — rapid, deschis și scriptabil.
+Page · PPI	Pagină · PPI
+Page:	Pagină:
+Pages	Pagini
+Pages Fixed	Pagini fixe
+Pages on Top	Pagini deasupra
+Pages:	Pagini:
+Panel Layout	Aspect panouri
+Panel Locations	Locații panouri
+Panel Options	Opțiuni panou
+Panel Options…	Opțiuni panou…
+Panel or context	Panou sau context
+Panels	Panouri
+Para style	Stil paragraf
+Paragraph	Paragraf
+Paragraph Border	Chenar paragraf
+Paragraph Borders and Shading	Chenare și umbrire paragraf
+Paragraph Borders and Shading…	Chenare și umbrire paragraf…
+Paragraph Composer	Compozitor de paragrafe
+Paragraph Formatting	Formatare paragraf
+Paragraph Formatting Controls	Comenzi de formatare paragraf
+Paragraph Layout:	Aspect paragraf:
+Paragraph Return	Retur de paragraf
+Paragraph Rules	Linii de paragraf
+Paragraph Rules…	Linii de paragraf…
+Paragraph Shading	Umbrire paragraf
+Paragraph Spacing Limit:	Limită spațiere paragrafe:
+Paragraph Style	Stil de paragraf
+Paragraph Style Options	Opțiuni stil de paragraf
+Paragraph Style Options…	Opțiuni stil paragraf…
+Paragraph Style:	Stil paragraf:
+Paragraph Styles	Stiluri de paragraf
+Paragraph Styles panel	Panou stiluri de paragraf
+Paragraph Symbol	Simbol paragraf
+Paragraph alignment	Aliniere paragraf
+Paragraphs	Paragrafe
+Parent	Părinte
+Parent Character Spacing:	Spațiere caractere părinte:
+Parent Options	Opțiuni părinte
+Parent Options…	Opțiuni părinte…
+Parent Page Size	Dimensiune pagină părinte
+Parent Pages	Pagini părinte
+Parent's Font	Fontul părintelui
+Parent:	Părinte:
+Parents	Părinți
+Parents Fixed	Părinți fixi
+Parents on Top	Părinți deasupra
+Part of the Nodalia suite of open creative tools.	Parte din suita Nodalia de instrumente creative deschise.
+Pass csv, rows, or bytes from the control channel.	Transmiteți csv, rânduri sau octeți prin canalul de control.
+Paste	Lipire
+Paste Into	Inserare în interior
+Paste Vector Art	Lipire grafică vectorială
+Paste in Place	Inserare pe loc
+Paste without Formatting	Inserare fără formatare
+Pasteboard Options	Opțiuni zonă de lucru
+Path	Traseu
+Pathfinder	Pathfinder
+Pathfinder:	Pathfinder:
+Paths	Trasee
+Paths:	Trasee:
+Pattern	Model
+Pdf	PDF
+Pdf crop	Decupare PDF
+Pdf page	Pagină PDF
+Pen Tool	Instrumentul Stilou
+Pencil Tool	Instrument Creion
+Per-Character Ruby	Ruby per caracter
+Perceptual	Perceptual
+Phone	Telefon
+Phone:	Telefon:
+Picas	Pica
+Pick a file in the folder holding the moved graphics	Alegeți un fișier din dosarul cu grafica mutată
+Pin Bar Position	Fixare poziție bară
+Pin bottom	Fixare jos
+Pin left	Fixare stânga
+Pin right	Fixare dreapta
+Pin top	Fixare sus
+Pin:	Fixare:
+Pixels	Pixeli
+Place	Plasare
+Place Caret	Plasare cursor
+Place Item	Plasare element
+Place Loaded Graphic	Plasare grafică încărcată
+Place PDF	Plasare PDF
+Place Snippet	Plasare fragment
+Place and Link	Plasare și legare
+Place the insertion point in a table, or create one.	Plasați punctul de inserare într-un tabel sau creați unul.
+Place with Import Options	Plasare cu opțiuni de import
+Place with Import Options…	Plasare cu opțiuni de import…
+Place…	Plasare…
+Plain	Simplu
+Plain Text	Text simplu
+Play on Page Load	Redare la încărcarea paginii
+Plays in EPUB export; print and PDF show the poster.	Se redă la exportul EPUB; la tipar și în PDF se afișează imaginea de previzualizare.
+Pliego	Pliego
+Pliego Updates	Actualizări Pliego
+Pliego Website	Site-ul Pliego
+Pliego Website…	Site-ul Pliego…
+Pliego on GitHub	Pliego pe GitHub
+Pliego on GitHub…	Pliego pe GitHub…
+Pliego page	Pagină Pliego
+Points	Puncte
+Polish	Poloneză
+Polygon	Poligon
+Polygon Frame Tool	Instrumentul Cadru poligon
+Polygon Settings	Setări poligon
+Polygon Settings…	Setări poligon…
+Polygon Tool	Instrument Poligon
+Portrait	Portret
+Portuguese	Portugheză
+Portuguese: Brazilian	Portugheză: braziliană
+Pos	Poz.
+Position	Poziție
+Position panel above text frame	Poziționare panou deasupra cadrului de text
+Position:	Poziție:
+Postcard	Carte poștală
+Poster	Poster
+Precise	Precis
+Preferences	Preferințe
+Preferences…	Preferințe…
+Prefix	Prefix
+Prefix:	Prefix:
+Preflight	Verificare preliminară
+Preflight Document	Verificare preliminară document
+Preflight Panel…	Panou verificare preliminară…
+Presentation	Prezentare
+Preset	Presetare
+Preset Details	Detalii presetare
+Preset Name	Nume presetare
+Preset name	Nume presetare
+Preset saved.	Presetare salvată.
+Preset:	Presetare:
+Press keys…	Apăsați tastele…
+Preview	Previzualizare
+Preview (W)	Previzualizare (W)
+Preview Change	Previzualizare modificare
+Preview Record	Previzualizare înregistrare
+Previous	Anterior
+Previous Cell	Celula anterioară
+Previous Document	Documentul anterior
+Previous Note	Nota anterioară
+Previous Object in Group	Obiectul anterior din grup
+Previous Page	Pagina anterioară
+Previous Page Number	Număr pagină anterioară
+Previous Spread	Pagina dublă anterioară
+Primary Text Frame	Cadru de text principal
+Primary text frame	Cadru de text principal
+Print	Imprimare
+Print Booklet	Tipărire broșură
+Print Booklet…	Tipărire broșură…
+Print Layer	Strat de tipar
+Print each layout separately	Tipărire fiecare aspect separat
+Print: marks + bleed	Tipar: marcaje + fond perdut
+Printer	Imprimantă
+Printer's Marks	Marcaje de tipar
+Printer:	Imprimantă:
+Printers	Imprimante
+Printing / Exporting:	Tipar / Export:
+Printing Instructions	Instrucțiuni de tipar
+Printing and Proofing	Tipar și probă
+Print…	Imprimare…
+Prioritize Adjustment Amount	Prioritizare cantitate de ajustare
+Process	Proces
+Process Black	Negru proces
+Process Cyan	Cyan proces
+Process Magenta	Magenta proces
+Process Yellow	Galben proces
+Projecting	Proiectat
+Proof Colors	Culori de probă
+Proof Setup	Configurare probă
+Properties	Proprietăți
+Properties Panel	Panou proprietăți
+Proportional	Proporționale
+Proportional Lining	Proporționale aliniate
+Proportional Metrics	Metrici proporționale
+Proportional Oldstyle	Proporționale stil vechi
+Punctuation Space	Spațiu de punctuație
+Push	Împingere
+Push In First	Împingere în interior mai întâi
+Push Out First	Împingere în exterior mai întâi
+Push Out Only	Doar împingere în exterior
+Put each version in its own folder	Fiecare versiune într-un dosar propriu
+Quality\s	Calitate
+Quarter Space	Spațiu un sfert
+Quick Actions	Acțiuni rapide
+Quick Apply	Aplicare rapidă
+Quick Apply…	Aplicare rapidă…
+Quit Pliego	Închidere Pliego
+Quotation Marks	Ghilimele
+RGB	RGB
+RGB Color Space View	Vizualizare spațiu de culoare RGB
+RGB:	RGB:
+Radial	Radial
+Radio Button	Buton radio
+Range	Interval
+Range:	Interval:
+Rasterize	Rasterizare
+Re-center	Recentrare
+Real name	Nume real
+Recent	Recente
+Recent Files	Fișiere recente
+Recent files	Fișiere recente
+Recently Used	Utilizate recent
+Record	Înregistrare
+Records per page	Înregistrări pe pagină
+Recover Documents	Recuperare documente
+Recovery Data	Date de recuperare
+Rect	Dreptunghi
+Rectangle	Dreptunghi
+Rectangle Frame Tool	Instrumentul Cadru dreptunghi
+Rectangle Tool	Instrument Rectangul
+Red	Roșu
+Redefine Character Style	Redefinire stil de caracter
+Redefine Document Style	Redefinire stil document
+Redefine Paragraph Style	Redefinire stil de paragraf
+Redefine Style	Redefinire stil
+Redefine styles	Redefinire stiluri
+Redo	Refacere
+Ref	Ref.
+Ref char style	Stil caracter ref.
+Ref position	Poziție ref.
+Reference Point	Punct de referință
+Registered Trademark Symbol	Simbol marcă înregistrată
+Reject	Respingere
+Reject All	Respingere tot
+Reject All Changes	Respingere toate modificările
+Reject Change	Respingere modificare
+Relative Colorimetric	Colorimetric relativ
+Relative To:	Relativ la:
+Release	Eliberare
+Release Compound Path	Eliberare traseu compus
+Release State to Objects	Eliberare stare către obiecte
+Release to Objects	Eliberare către obiecte
+Relink	Relegare
+Relink to Folder	Relegare la dosar
+Relink to Folder…	Relegare la dosar…
+Relinked {count}	{count} relegate
+Relink…	Relegare…
+Reload Fonts	Reîncărcare fonturi
+Remove	Eliminare
+Remove All Local Overrides	Eliminare toate suprascrierile locale
+Remove Conditions from Selection	Eliminare condiții din selecție
+Remove Data Source	Eliminare sursă de date
+Remove Document	Eliminare document
+Remove Existing Ruler Guides	Eliminare ghiduri de riglă existente
+Remove Field	Eliminare câmp
+Remove Flex Layout	Eliminare aspect flexibil
+Remove Frame from Thread	Eliminare cadru din legătură
+Remove Hyphenation Exception	Eliminare excepție de silabisire
+Remove Styles and Formatting from Text and Tables	Eliminare stiluri și formatare din text și tabele
+Remove existing	Eliminare existente
+Remove from Article	Eliminare din articol
+Remove from Recent	Eliminare din recente
+Remove version	Eliminare versiune
+Remove {chord} from {label}	Eliminare {chord} din {label}
+Remove »	Eliminare »
+Rename	Redenumire
+Rename Bookmark	Redenumire marcaj
+Rename…	Redenumire…
+Render	Randare
+Rensuuji	Rensuuji
+Reorder Objects	Reordonare obiecte
+Reorder in Flex Layout	Reordonare în aspect flexibil
+Repeat	Repetare
+Repeat Header Rows	Repetare rânduri de antet
+Repeat Tab	Repetare tab
+Replace All	Înlocuire totală
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Înlocuire tot actualizează acest font în tot textul și stilurile. Gata păstrează fonturile de rezervă rămase.
+Replace Existing Table of Contents	Înlocuire cuprins existent
+Replace File?	Înlocuiți fișierul?
+Replace With	Înlocuire cu
+Replace with:	Înlocuire cu:
+Report an Issue	Raportare problemă
+Report an Issue…	Raportare problemă…
+Report an issue	Raportați o problemă
+Required	Obligatoriu
+Reset	Resetare
+Reset All	Resetare tot
+Reset All to Defaults	Resetare tot la valorile implicite
+Reset All…	Resetare totală…
+Reset Bar Position	Resetare poziție bară
+Reset Indents	Resetare indentări
+Reset Shortcuts	Resetare scurtături
+Reset To Base	Resetare la bază
+Reset Workspace	Resetare spațiu de lucru
+Resize	Redimensionare
+Resize Page	Redimensionare pagină
+Resize Row or Column	Redimensionare rând sau coloană
+Resize Window	Redimensionare fereastră
+Resize height	Redimensionare înălțime
+Resize panel window	Redimensionare fereastră panou
+Resize panels	Redimensionare panouri
+Resize width	Redimensionare lățime
+Resize with Page:	Redimensionare odată cu pagina:
+Resize:	Redimensionare:
+Restart	Repornire
+Restart Numbering	Repornire numerotare
+Restart Numbering Every:	Repornire numerotare la fiecare:
+Restart Numbers at This Level After:	Repornire numere la acest nivel după:
+Restart/Continue Numbering	Repornire/continuare numerotare
+Restore	Restaurare
+Restore Frame Size	Restaurare dimensiune cadru
+Restore every default shortcut in this set?	Restaurați fiecare scurtătură implicită din acest set?
+Restore the default for {label}	Restaurare implicit pentru {label}
+Reverse	Inversare
+Reverse Column	Inversare coloană
+Reverse Path	Inversare traseu
+Reverse Row	Inversare rând
+Reverse the gradient	Inversare gradient
+Reverse the order	Inversare ordine
+Revert	Revenire
+Revert Set	Revenire set
+Right	Dreapta
+Right Indent	Indentare dreapta
+Right Indent Tab	Tab indentare dreapta
+Right Indent:	Indentare dreapta:
+Right to Left	De la dreapta la stânga
+Right-aligned tab	Tab aliniat la dreapta
+Right-click: stroke, groups	Clic dreapta: contur, grupuri
+Right/Bottom	Dreapta/Jos
+Right:	Dreapta:
+Roman Baseline	Linie de bază romană
+Roman Italics	Cursiv latin
+Roman Word Break	Rupere de cuvânt latin
+Rotate	Rotire
+Rotate 180°	Rotire 180°
+Rotate 90° Clockwise	Rotire 90° în sensul acelor de ceasornic
+Rotate 90° Counterclockwise	Rotire 90° în sens invers acelor de ceasornic
+Rotate Roman Characters in Vertical Text	Rotire caractere latine în text vertical
+Rotate Spread	Rotire pagină dublă
+Rotate Tool	Instrumentul Rotire
+Rotation	Rotație
+Rotation Angle	Unghi de rotație
+Round	Rotund
+Rounded	Rotunjit
+Rounded Rectangle	Dreptunghi rotunjit
+Row	Rând
+Row Height	Înălțime rând
+Row Separator	Separator de rând
+Row gutter	Canal de rând
+Row spacing	Spațiere rânduri
+Row ↑	Rând ↑
+Row ↓	Rând ↓
+Rows	Rânduri
+Rows first	Întâi rândurile
+Rows:	Rânduri:
+Ruby	Ruby
+Ruby Color	Culoare ruby
+Ruby Font and Size	Font și dimensiune ruby
+Ruby Overhang:	Depășire ruby:
+Ruby Placement and Spacing	Plasare și spațiere ruby
+Ruby Type:	Tip ruby:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Linie
+Rule Above	Linie deasupra
+Rule Below	Linie dedesubt
+Rule On	Linie activată
+Ruler Guide	Ghid de riglă
+Ruler Units	Unități riglă
+Ruler Zero Point	Punct zero al riglei
+Rulers	Rigle
+Rulers & Grids	Rigle și grile
+Run	Rulare
+Run Script	Rulare script
+Run in	Încadrare în paragraf
+Russian	Rusă
+Same as Previous Document in the Book	Ca documentul anterior din carte
+Sample	Exemplu
+Sample Color (Eyedropper)	Culoare eșantion (pipetă)
+Sample Document	Document exemplu
+Sample Magazine	Revistă exemplu
+Sans Serif	Sans serif
+Satin	Satin
+Saturation	Saturație
+Save	Salvare
+Save As	Salvare ca
+Save As…	Salvare ca…
+Save Document Preset	Salvare presetare document
+Save Document Preset As:	Salvare presetare document ca:
+Save Export Preset	Salvare presetare de export
+Save Preset	Salvare presetare
+Save Recovery Data	Salvare date de recuperare
+Save Swatches for Exchange	Salvare mostre pentru schimb
+Save Swatches for Exchange…	Salvare mostre pentru schimb…
+Save a Copy	Salvare copie
+Save a Copy…	Salvare copie…
+Save changes to “{set}”?	Salvați modificările în „{set}”?
+Save recovery data every:	Salvare date de recuperare la fiecare:
+Saved	Salvat
+Saved Presets	Presetări salvate
+Saved to {path}	Salvat în {path}
+Saves which bars show and where the panels are.	Salvează ce bare sunt afișate și unde sunt panourile.
+Scale	Scalare
+Scale Tool	Instrumentul Scalare
+Scale X Percentage	Procent scalare X
+Scale Y Percentage	Procent scalare Y
+Scale for Descenders	Scalare pentru descendenți
+Scissors Tool	Instrumentul Foarfece
+Scope	Domeniu
+Scope:	Domeniu:
+Screen	Ecran
+Screen Mode	Mod ecran
+Screen and Email	Ecran și e-mail
+Script	Script
+Script Label	Etichetă script
+Scripts	Scripturi
+Search	Căutare
+Search by key	Căutare după tastă
+Search commands	Căutare comenzi
+Search fonts	Căutare fonturi
+Search styles and commands…	Căutare stiluri și comenzi…
+Search:	Căutare:
+Search: character or U+code	Căutare: caracter sau cod U+
+Section	Secțiune
+Section Marker	Marcaj secțiune
+Section Marker:	Marcaj secțiune:
+Section Prefix:	Prefix secțiune:
+Section Symbol	Simbol secțiune
+Section headings	Titluri de secțiune
+Select	Selectare
+Select All	Selectare tot
+Select All Guides	Selectare toate ghidajele
+Select All on Layer	Selectare tot pe strat
+Select Cells	Selectare celule
+Select Column	Selectare coloană
+Select Data Source…	Selectare sursă de date…
+Select Frame	Selectare cadru
+Select Guide	Selectare ghid
+Select Page	Selectare pagină
+Select Paragraph	Selectare paragraf
+Select Parent Page	Selectare pagină părinte
+Select Row	Selectare rând
+Select Sentence	Selectare propoziție
+Select Story	Selectare flux de text
+Select Table	Selectare tabel
+Select Text	Selectare text
+Select Text Unit	Selectare unitate de text
+Select Tool	Selectare instrument
+Select Word	Selectare cuvânt
+Select a command first	Selectați mai întâi o comandă
+Select a command to see and change its shortcuts	Selectați o comandă pentru a vedea și modifica scurtăturile
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Selectați un videoclip sau un sunet plasat (Fișier › Plasare a unui .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Selectați un obiect sau text pentru a-i colora umplerea sau conturul.
+Select an object to color its fill or stroke.	Selectați un obiect pentru a-i colora umplerea sau conturul.
+Select an object to give its fill a gradient.	Selectați un obiect pentru a-i aplica un gradient de umplere.
+Select an object to make it a button.	Selectați un obiect pentru a-l transforma în buton.
+Select an object.	Selectați un obiect.
+Select text or a text frame.	Selectați text sau un cadru de text.
+Select text to apply a condition	Selectați text pentru a aplica o condiție
+Select two or more objects (or a group) to make a multi-state object.	Selectați două sau mai multe obiecte (sau un grup) pentru a crea un obiect cu mai multe stări.
+Select; drag to move the selection to another layer	Selectare; trageți pentru a muta selecția pe alt strat
+Selected Text	Text selectat
+Selection	Selecție
+Selection Attributes	Atribute ale selecției
+Selection Tool	Instrumentul Selecție
+Send Backward	Trimitere în spate
+Send to Back	Trimitere în spate
+Sent {count} page(s) to {printer}	{count} pagină(i) trimisă(e) la {printer}
+Sentence case	Majuscule la prima literă
+Separated by commas	Separate prin virgule
+Separating…	Separare…
+Separations Preview	Previzualizare separații
+Separator	Separator
+Separator:	Separator:
+Serialize	Serializare
+Serif	Serif
+Sesame Dot	Punct sezam
+Set	Setare
+Set Active Layer	Setare strat activ
+Set Anchor	Setare ancoră
+Set Composite Font	Setare font compus
+Set Cross-Reference Format	Setare format referință încrucișată
+Set Footnote Text	Setare text notă de subsol
+Set OpenType Features	Setare funcții OpenType
+Set Shortcut	Setare scurtătură
+Set Story Text	Setare text flux
+Set Visibility / Lock	Setare vizibilitate / blocare
+Set name:	Nume set:
+Set over the selected text; empty removes it.	Se setează peste textul selectat; golirea o elimină.
+Set:	Set:
+Settings for:	Setări pentru:
+Settings…	Setări…
+Shading	Umbrire
+Shadow:	Umbră:
+Shape	Formă
+Share	Partajare
+Sharp	Ascuțit
+Shatai	Shatai
+Shear	Înclinare
+Shear Tool	Instrumentul Înclinare
+Shear X Angle	Unghi înclinare X
+Shift	Shift
+Shortcut	Comandă rapidă
+Shortcut Sets	Seturi de scurtături
+Show	Afișare
+Show / hide text with this condition	Afișare / ascundere text cu această condiție
+Show All Layers	Afișare toate straturile
+Show All Menu Items	Afișare toate elementele de meniu
+Show All on Spread	Afișare tot pe pagina dublă
+Show Baseline Grid	Afișare grila liniei de bază
+Show CJK Features	Afișare funcții CJK
+Show Controls	Afișare comenzi
+Show Document Grid	Afișare grila documentului
+Show Favorites Only	Afișare doar favorite
+Show Flex Controls	Afișare comenzi flexibile
+Show Font Names in English	Afișare nume de fonturi în engleză
+Show Guides	Afișare ghidaje
+Show Hidden Characters	Afișare caractere ascunse
+Show Layer	Afișare strat
+Show Note Anchors in Layout View	Afișare ancore de note în vizualizarea aspectului
+Show Panel	Afișare panou
+Show Parent Page Overlay	Afișare suprapunere pagină părinte
+Show Prefix/Suffix in:	Afișare prefix/sufix în:
+Show Problems Only	Afișare doar probleme
+Show Recently Added	Afișare adăugate recent
+Show Rulers	Afișare rigle
+Show Similar Fonts	Afișare fonturi similare
+Show State	Afișare stare
+Show Styles	Afișare stiluri
+Show Tag Markers	Afișare marcaje de etichetă
+Show Thumbnails	Afișare miniaturi
+Show Vertically	Afișare vertical
+Show in the text	Afișare în text
+Show the Loading Banner	Afișare banner de încărcare
+Show the Typography panel	Afișare panou tipografie
+Show/Hide Baseline Grid	Afișare/ascundere grila liniei de bază
+Show/Hide Depth Ruler	Afișare/ascundere rigla de adâncime
+Show/Hide Document Grid	Afișare/ascundere grila documentului
+Show/Hide Frame Edges	Afișare/ascundere margini cadre
+Show/Hide Guides	Afișare/ascundere ghiduri
+Show/Hide Hidden Characters	Afișare/ascundere caractere ascunse
+Show/Hide Panels	Afișare/ascundere panouri
+Show/Hide Panels Except Tools	Afișare/ascundere panouri, cu excepția instrumentelor
+Show/Hide Rulers	Afișare/ascundere rigle
+Show/Hide Tagged Frames	Afișare/ascundere cadre etichetate
+Show/Hide Text Threads	Afișare/ascundere legături de text
+Show:	Afișare:
+Shows the plates the exported PDF prints.	Afișează plăcile pe care le tipărește PDF-ul exportat.
+Shrink Ruby Width Automatically	Micșorare automată a lățimii ruby
+Signature	Semnătură
+Signature Field	Câmp semnătură
+Similar to {family}	Similar cu {family}
+Simple	Simplu
+Simple - Wide	Simplu - lat
+Simplified Chinese Kinsoku	Kinsoku chinez simplificat
+Simulate Paper Color	Simulare culoare hârtie
+Single Column	Coloană simplă
+Single Left Quotation Mark	Ghilimea simplă stânga
+Single Paragraph Style	Stil de paragraf unic
+Single Right Quotation Mark	Ghilimea simplă dreapta
+Single record	Înregistrare unică
+Single-line	Monolinie
+Single-line Composer	Compozitor monolinie
+Sixth Space	Spațiu o șesime
+Size	Dimensiune
+Size:	Dimensiune:
+Skew (False Italic)	Înclinare (cursiv fals)
+Skew:	Înclinare:
+Skipped	Omis
+Slab Serif	Serif egipteană
+Slashed Zero	Zero tăiat
+Slug	Spațiu de marcaj
+Slug:	Spațiu de marcaj:
+Small	Mic
+Small Black Circle	Cerc negru mic
+Small Caps	Majuscule mici
+Small Sample Text Size	Dimensiune mică a textului de exemplu
+Small White Circle	Cerc alb mic
+Smart Dimensions	Dimensiuni inteligente
+Smart Guide Options	Opțiuni ghiduri inteligente
+Smart Guides	Ghidaje inteligente
+Smart Spacing	Spațiere inteligentă
+Smart Text Reflow	Reflux inteligent al textului
+Smooth	Netezire
+Smooth Tool	Instrumentul Netezire
+Snap to Document Grid	Aliniere la grila documentului
+Snap to Guides	Aliniere la ghiduri
+Snap to Zone	Aliniere la zonă
+Soft Kinsoku	Kinsoku moale
+Softer	Mai moale
+Solid	Continuu
+Sort	Sortare
+Sort Entries in Alphabetical Order	Sortare intrări în ordine alfabetică
+Source	Sursă
+Source:	Sursă:
+Space	Spațiu
+Space After	Spațiu după
+Space After Span:	Spațiu după deschidere:
+Space After Split:	Spațiu după împărțire:
+Space After:	Spațiu după:
+Space Around	Spațiu în jur
+Space Before	Spațiu înainte
+Space Before Span:	Spațiu înainte de deschidere:
+Space Before Split:	Spațiu înainte de împărțire:
+Space Before:	Spațiu înainte:
+Space Between	Spațiu între
+Space Between Footnotes:	Spațiu între notele de subsol:
+Space Between Paragraphs Using Same Style	Spațiu între paragrafe cu același stil
+Space Evenly	Spațiere uniformă
+Space after	Spațiu după
+Space before	Spațiu înainte
+Space between	Spațiu între
+Spacing	Spațiere
+Spacing Options	Opțiuni de spațiere
+Span Columns	Întindere pe coloane
+Span Columns…	Întindere pe coloane…
+Span Footnotes Across Columns	Note de subsol pe mai multe coloane
+Span columns	Întindere pe coloane
+Spanish	Spaniolă
+Specify attributes to change	Specificare atribute de modificat
+Specify attributes to find	Specificare atribute de găsit
+Speed	Viteză
+Spelling	Ortografie
+Spine	Dosul
+Split	Împărțire
+Split Cell Horizontally	Divizare celulă orizontal
+Split Cell Vertically	Divizare celulă vertical
+Split Column	Divizare coloană
+Split Document	Document divizat
+Split Document (EPUB only)	Document divizat (doar EPUB)
+Split Note	Divizare notă
+Split Path	Divizare traseu
+Split Window	Fereastră divizată
+Spot	Spot
+Spread	Pagină dublă
+Spread:	Pagină dublă:
+Spreads	Pagini duble
+Spreads of up to 10 pages	Pagini duble de până la 10 pagini
+Square	Pătrat
+Square - Solid	Pătrat - continuu
+Standard	Standard
+Standard:	Standard:
+Star Inset:	Indentare stea:
+Start	Început
+Start #	Start #
+Start At	Începe la
+Start Chapter Numbering at:	Începe numerotarea capitolelor de la:
+Start Opacity:	Opacitate inițială:
+Start Page #	Pagina de start #
+Start Page #:	Pagina de start #:
+Start Page Numbering at:	Începe numerotarea paginilor de la:
+Start Paragraph:	Paragraf de început:
+Start Section	Începere secțiune
+Start a new document	Creare document nou
+Start at	Începe de la
+Start at:	Începe de la:
+Start number	Număr de start
+Start page	Pagină de start
+Start/End:	Început/Sfârșit:
+Start:	Început:
+Starting…	Pornire…
+State Options	Opțiuni stare
+Status	Stare
+Step and Repeat	Pas și repetare
+Step and Repeat…	Pas și repetare…
+Stop Color:	Culoare de oprire:
+Stop Preview	Oprire previzualizare
+Story	Flux de text
+Story Column Direction	Direcția coloanei de text
+Story Direction	Direcția textului
+Story Editor	Editor de text
+Story Editor Display	Afișare editor de text
+Story Editor — {count} words	Editor de text — {count} cuvinte
+Story Options	Opțiuni flux de text
+Story {story} ← story {parent}	Flux {story} ← flux {parent}
+Straight Double Quotation Marks	Ghilimele drepte duble
+Straight Hash	Diagonală dreaptă
+Straight Single Quotation Mark (Apostrophe)	Ghilimea dreaptă simplă (apostrof)
+Strikethrough	Tăiere (barat)
+Strikethrough On	Tăiere activată
+Strikethrough Options	Opțiuni tăiere
+Stripes	Dungi
+Stroke	Contur
+Stroke (X)	Contur (X)
+Stroke Behind Fill	Contur în spatele umplerii
+Stroke Styles	Stiluri de contur
+Stroke Type	Tip contur
+Stroke Weight	Grosime contur
+Strokes and Fills…	Contururi și umpleri…
+Structure	Structură
+Style	Stil
+Style Mapping	Mapare stiluri
+Style Name	Nume stil
+Style Name Conflicts	Conflicte de nume de stil
+Style Name:	Nume stil:
+Style Options	Opțiuni de stil
+Style Settings:	Setări stil:
+Style Source	Sursa stilului
+Style source	Sursa stilului
+Style:	Stil:
+Styles	Stiluri
+Styles in Table of Contents	Stiluri în cuprins
+Styles panel	Panou stiluri
+Stylistic Alternates	Alternative stilistice
+Stylistic Set	Set stilistic
+Stylistic Sets	Seturi stilistice
+Subdivisions:	Subdiviziuni:
+Subject	Subiect
+Subject:	Subiect:
+Subpath	Subtraseu
+Subscript	Indice
+Subscript:	Indice:
+Substituted	Înlocuit
+Substituted Fonts	Fonturi înlocuite
+Subtract	Scădere
+Suffix	Sufix
+Suffix:	Sufix:
+Suggestions	Sugestii
+Suggestions ({n})	Sugestii ({n})
+Summarize…	Rezumare…
+Summary	Rezumat
+Super	Exponent
+Superscript	Exponent
+Superscript:	Exponent:
+Suppress Text Wrap When Layer is Hidden	Suprimare încadrare text când stratul este ascuns
+Swap Fill and Stroke	Inversare umplere și trasou
+Swap Fill and Stroke (Shift+X)	Inversare umplere și trasou (Shift+X)
+Swap Text Fill and Stroke	Inversare umplere și contur text
+Swash	Swash
+Swatch Name	Nume mostră
+Swatch Name:	Nume mostră:
+Swatch Options	Opțiuni mostră
+Swatch Options…	Opțiuni mostră…
+Swatches	Mostre
+Swedish	Suedeză
+Symbol	Simbol
+Symbols	Simboluri
+Symmetrical	Simetric
+Synchronize	Sincronizare
+Synchronize Book	Sincronizare carte
+System default	Implicit sistem
+Tab	Tab
+Tab Character	Caracter de tabulare
+Tab Position:	Poziție tab:
+Tab aligned on a character	Tab aliniat pe un caracter
+Table	Tabel
+Table Dimensions	Dimensiuni tabel
+Table Options	Opțiuni tabel
+Table Panel	Panou tabel
+Table Style	Stil tabel
+Table Style Options…	Opțiuni stil tabel…
+Table of Contents	Cuprins
+Table of Contents Entries	Intrări cuprins
+Table of Contents…	Cuprins…
+Table/Convert Cell Type	Tabel/Conversie tip celulă
+Table/Delete	Tabel/Ștergere
+Table/Insert	Tabel/Inserare
+Table/Select	Tabel/Selectare
+Tablet 1024 × 1366	Tabletă 1024 × 1366
+Tabloid	Tabloid
+Tabs	Tabulatori
+Tabular Lining	Tabelare aliniate
+Tabular Oldstyle	Tabelare stil vechi
+Tag Frame	Etichetare cadru
+Tag Text	Etichetare text
+Tag the selection	Etichetare selecție
+Tag:	Etichetă:
+Tagged	Etichetat
+Tagged PDF	PDF etichetat
+Tags	Etichete
+Take It	Acceptă
+Take It and Go to Conflict	Acceptă și mergi la conflict
+Taken from other commands	Preluat din alte comenzi
+Takes effect the next time Pliego starts.	Se aplică la următoarea pornire a Pliego.
+Tan	Maro deschis
+Target	Țintă
+Tate-Chu-Yoko	Tate-chu-yoko
+Tate-chu-yoko Digits:	Cifre tate-chu-yoko:
+Tate-chu-yoko Settings	Setări Tate-chu-yoko
+Teal	Turcoaz
+Technique:	Tehnică:
+Text	Text
+Text After:	Text după:
+Text Anchor	Ancoră de text
+Text Anchors	Ancore de text
+Text Color	Culoare text
+Text Display Options	Opțiuni de afișare a textului
+Text Field	Câmp text
+Text Frame	Cadru de text
+Text Frame Options	Opțiuni cadru de text
+Text Frame Options…	Opțiuni cadru de text…
+Text Message	Mesaj text
+Text Style	Stil text
+Text Variables	Variabile de text
+Text Wrap	Încadrare text
+Text:	Text:
+The affected page contains objects. Delete the page anyway?	Pagina afectată conține obiecte. Ștergeți pagina oricum?
+The affected pages contain objects. Delete the pages anyway?	Paginile afectate conțin obiecte. Ștergeți paginile oricum?
+The document has one layout: all its pages are exported.	Documentul are un singur aspect: toate paginile sale sunt exportate.
+The file is too large	Fișierul este prea mare
+The fill isn't a gradient.	Umplerea nu este un gradient.
+The library is empty. Select objects and Add Selection.	Biblioteca este goală. Selectați obiecte și faceți clic pe Adăugare selecție.
+The name is empty, too long or has control characters	Numele este gol, prea lung sau are caractere de control
+The object changes height as the page changes height. Click to lock the object height.	Obiectul își schimbă înălțimea odată cu pagina. Faceți clic pentru a bloca înălțimea obiectului.
+The object changes width as the page changes width. Click to lock the object width.	Obiectul își schimbă lățimea odată cu pagina. Faceți clic pentru a bloca lățimea obiectului.
+The object's height is locked. Click to let the object change height as the page changes height.	Înălțimea obiectului este blocată. Faceți clic pentru a permite obiectului să își schimbe înălțimea odată cu pagina.
+The object's width is locked. Click to let the object change width as the page changes width.	Lățimea obiectului este blocată. Faceți clic pentru a permite obiectului să își schimbe lățimea odată cu pagina.
+The scope {scope} is unknown	Domeniul {scope} este necunoscut
+The selected fonts have no OpenType features.	Fonturile selectate nu au funcții OpenType.
+The set was not found	Setul nu a fost găsit
+The stroke isn't a gradient.	Conturul nu este un gradient.
+The structure is valid.	Structura este validă.
+There are too many sets	Sunt prea multe seturi
+Thick - Thick	Gros - gros
+Thick - Thin	Gros - subțire
+Thick - Thin - Thick	Gros - subțire - gros
+Thin - Thick	Subțire - gros
+Thin - Thick - Thin	Subțire - gros - subțire
+Thin - Thin	Subțire - subțire
+Thin Space	Spațiu subțire
+Third Space	Spațiu o treime
+This PDF has no layers.	Acest PDF nu are straturi.
+This command is unknown	Această comandă este necunoscută
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Documentul folosește fonturi indisponibile. Alegeți înlocuiri sau selectați Gata pentru a continua cu fonturile de rezervă.
+This file is from a newer version (format {n})	Acest fișier provine dintr-o versiune mai nouă (format {n})
+This is not a nodalia-keymap file	Acesta nu este un fișier nodalia-keymap
+This is not a shortcut set file	Acesta nu este un fișier de set de scurtături
+This page	Această pagină
+This page is	Această pagină este
+This story was edited in the layout: you'll be asked before those edits are replaced	Acest flux de text a fost editat în aspect: vi se va cere confirmare înainte de înlocuirea acestor modificări
+This style is in use. Text using it will be reassigned to:	Acest stil este folosit. Textul care îl folosește va fi reatribuit la:
+This swatch can't be edited.	Această mostră nu poate fi editată.
+Thread Text Frames	Cadre de text înlănțuite
+Threshold	Prag
+Tint	Nuanță
+Tint %	Nuanță %
+Tint:	Nuanță:
+Title	Titlu
+Title Case	Majuscule la fiecare cuvânt
+Title:	Titlu:
+Titling Alternates	Alternative pentru titluri
+To Body	În corp
+To Footer	În subsol
+To Header	În antet
+To Text:	În text:
+To family	La familie
+To spread	La pagina dublă
+To style	La stil
+Toc title	Titlu cuprins
+Toggle Fill and Stroke	Comutare umplere și contur
+Toggle Normal/Preview	Comutare normal/previzualizare
+Toggle Presentation	Comutare prezentare
+Toggle Selection	Comutare selecție
+Toggle Text and Cell Selection	Comutare selecție text și celulă
+Toggle double column	Comutare coloană dublă
+Tolerance	Toleranță
+Too many shortcuts are assigned	Sunt atribuite prea multe scurtături
+Tools	Instrumente
+Tools Panel:	Panou instrumente:
+Tools: Double Column	Instrumente: coloană dublă
+Top	Sus
+Top Edge:	Margine superioară:
+Top Inset	Indentare superioară
+Top Left Corner	Colțul stânga sus
+Top Left:	Stânga sus:
+Top Margin	Margine sus
+Top Right Corner	Colțul dreapta sus
+Top Right:	Dreapta sus:
+Top of Page	Începutul paginii
+Top:	Sus:
+Topics	Subiecte
+Track Changes	Urmărire modificări
+Track Changes in All Stories	Urmărire modificări în toate fluxurile de text
+Tracking	Spațiere
+Tracking:	Spațiere:
+Trademark Symbol	Simbol de marcă comercială
+Traditional Chinese Kinsoku	Kinsoku chinez tradițional
+Transform	Transformare
+Transform Again	Transformare repetată
+Transform Again Individually	Transformare din nou individual
+Transform Panel	Panou Transformare
+Transform Sequence Again	Repetare secvență de transformare
+Transform Sequence Again Individually	Repetare secvență de transformare individual
+Transform Values	Valori de transformare
+Transformations are Totals	Transformările sunt cumulative
+Transition	Tranziție
+Transitions play in interactive PDF (full-screen mode).	Tranzițiile se redau în PDF interactiv (mod ecran complet).
+Transparency	Transparență
+Transparency Blend Space	Spațiu de amestec al transparenței
+Transparency Flattener	Aplatizator de transparență
+Transparency Flattener Presets	Presetări de aplatizare a transparenței
+Transparency…	Transparență…
+Triangle	Triunghi
+Triangle - Wide	Triunghi - lat
+Trim	Tăiere
+TrueType font	Font TrueType
+Turkish	Turcă
+Type	Text
+Type & Tables	Text și tabele
+Type Options	Opțiuni text
+Type Tool	Instrumentul Text
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Scrieți un cuvânt cu ~ la fiecare punct de rupere permis (ex~am~ple); fără ~, cuvântul nu se silabisește niciodată.
+Type on a Path	Text pe traseu
+Type on a Path Options	Opțiuni text pe traseu
+Type on a Path Options…	Opțiuni text pe traseu…
+Type on a Path Tool	Instrumentul Text pe traseu
+Type/Bulleted and Numbered Lists	Text/Liste cu marcatori și numerotate
+Type/Change Case	Text/Modificare majuscule
+Type/Hyperlinks & Cross-References	Text/Hyperlinkuri și referințe încrucișate
+Type/Insert Break Character	Text/Inserare caracter de întrerupere
+Type/Insert Special Character/Hyphens and Dashes	Text/Inserare caracter special/Cratime și liniuțe
+Type/Insert Special Character/Markers	Text/Inserare caracter special/Marcatori
+Type/Insert Special Character/Other	Text/Inserare caracter special/Altele
+Type/Insert Special Character/Quotation Marks	Text/Inserare caracter special/Ghilimele
+Type/Insert Special Character/Symbols	Text/Inserare caracter special/Simboluri
+Type/Insert White Space	Text/Inserare spațiu alb
+Type/Proof Setup	Text/Configurare verificare
+Type/Rotate Spread	Text/Rotire pagină dublă
+Type/Separations Preview	Text/Previzualizare separații
+Type/Story Direction	Text/Direcția textului
+Type/Text Variables	Text/Variabile de text
+Type/Track Changes	Text/Modificări urmărite
+Type/Type on a Path	Text/Text pe traseu
+Type:	Tip:
+Type…	Text…
+Typical	Tipic
+Typical Display	Afișare tipică
+Typography	Tipografie
+UI Scaling	Scalare interfață
+UI Size:	Dimensiune interfață:
+UPPERCASE	MAJUSCULE
+URL:	URL:
+US Business Card	Carte de vizită SUA
+Ukrainian	Ucraineană
+Unassigned	Neatribuit
+Uncover	Descoperire
+Underline	Subliniere
+Underline On	Subliniere activată
+Underline Options	Opțiuni subliniere
+Undo	Anulare
+Ungroup	Degrupare
+Ungroup Color Group	Anulare grupare de culori
+Units	Unități
+Units & Increments	Unități și incremente
+Unlimited	Nelimitat
+Unlink	Dezlegare
+Unlock	Deblocare
+Unlock All Layers	Deblocare toate straturile
+Unlock All on Spread	Deblocare tot pe pagina dublă
+Unlock Zero Point	Deblocare punct zero
+Unmerge	Anulare îmbinare
+Unmerge Cells	Anulare îmbinare celule
+Unreadable	Ilizibil
+Unsaved Changes	Modificări nesalvate
+Untag Selection	Eliminare etichetă din selecție
+Until the app is ready	Până când aplicația este gata
+Up/Down Position:	Poziție sus/jos:
+Update	Actualizare
+Update Data Source	Actualizare sursă de date
+Update Index	Actualizare index
+Update Link	Actualizare link
+Update Numbering	Actualizare numerotare
+Update Table of Contents	Actualizare cuprins
+Update check is not supported in the web browser.	Verificarea actualizărilor nu este acceptată în browserul web.
+Url	URL
+Use	Utilizare
+Use Black Point Compensation	Utilizare compensare punct negru
+Use Custom Baseline Grid	Utilizare grilă personalizată a liniei de bază
+Use Default	Utilizare valoare implicită
+Use Document Style Definition	Utilizare definiție stil document
+Use File Defaults	Utilizare valori implicite ale fișierului
+Use Global Light	Utilizare lumină globală
+Use OpenType Pro Ruby Glyphs	Utilizare glife ruby OpenType Pro
+Use Paragraph Gyoudori	Utilizare gyoudori de paragraf
+Use Typographer's Quotes	Utilizare ghilimele tipografice
+Use minimum height	Utilizare înălțime minimă
+Use minimum width	Utilizare lățime minimă
+Use the Desktop's Title Bar	Utilizare bara de titlu a desktopului
+User Dictionary	Dicționar utilizator
+User Dictionary (this document)	Dicționar utilizator (acest document)
+User Dictionary Words	Cuvinte din dicționarul utilizator
+User Dictionary…	Dicționar utilizator…
+Username	Nume utilizator
+Utilities	Utilitare
+VA	VA
+Validate	Validare
+Validate from Root Element	Validare de la elementul rădăcină
+Value	Valoare
+Variable Font	Font variabil
+Variable font	Font variabil
+Version	Versiune
+Versions	Versiuni
+Vertical	Vertical
+Vertical Gridline Every:	Linie de grilă verticală la fiecare:
+Vertical Justification	Justificare verticală
+Vertical Margins:	Margini verticale:
+Vertical Scale	Scalare verticală
+Vertical Scale:	Scalare verticală:
+Vertical Spacing	Spațiere verticală
+Vertical Type Tool	Instrument Text vertical
+Vertical Type on a Path Tool	Instrumentul Text vertical pe traseu
+Vertical justification	Justificare verticală
+Vertical:	Vertical:
+View	Vizualizare
+View Options	Opțiuni de vizualizare
+View Threshold:	Prag de vizualizare:
+View/Display Performance	Vizualizare/Performanță afișare
+View/Extras	Vizualizare/Extra
+View/Grids & Guides	Vizualizare/Grile și ghiduri
+View/Proof Setup	Vizualizare/Configurare verificare
+View/Rotate Spread	Vizualizare/Rotire pagină dublă
+View/Screen Mode	Vizualizare/Mod ecran
+View/Separations Preview	Vizualizare/Previzualizare separații
+View/Structure	Vizualizare/Structură
+Violet	Violet
+Visible	Vizibil
+W:	L:
+Warichu	Warichu
+Warichu Settings	Setări Warichu
+Warichu Size:	Dimensiune warichu:
+Warning	Avertisment
+Wavy	Ondulat
+Web	Web
+Web 1024 × 768	Web 1024 × 768
+Web 1366 × 768	Web 1366 × 768
+Web 1920 × 1080	Web 1920 × 1080
+Web Hyperlink	Hyperlink web
+Website	Site web
+Weight	Grosime
+Weight:	Grosime:
+Welcome to Pliego	Bun venit la Pliego
+When Scaling	La scalare
+White Circle	Cerc alb
+White Sesame Dot	Punct sezam alb
+White Triangle	Triunghi alb
+Whole word	Cuvânt întreg
+Width	Lățime
+Width Only	Doar lățime
+Width only	Doar lățime
+Width:	Lățime:
+Will change	Se va modifica
+Win	Win
+Window	Fereastră
+Window/Arrange	Fereastră/Aranjare
+Window/Interactive	Fereastră/Interactiv
+Window/Interface Color Theme	Fereastră/Tema de culoare a interfeței
+Window/Output	Fereastră/Ieșire
+Window/Panels	Fereastră/Panouri
+Window/Type & Tables	Fereastră/Text și tabele
+Window/Utilities	Fereastră/Utilitare
+Wipe	Ștergere
+With Shortcut	Cu scurtătură
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Cu un format de modificat și nimic în Modifică în, textul găsit rămâne și este doar formatat
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Cu un format de găsit, se găsește doar textul care îl are; fără nimic în Găsește ce, tot textul care îl are
+Word	Cuvânt
+Word Spacing:	Spațiere cuvinte:
+Words with at Least:	Cuvinte cu cel puțin:
+Words, one per line:	Cuvinte, unul pe linie:
+Working CMYK	CMYK de lucru
+Workspace	Spațiu de lucru
+Wrap Around Bounding Box	Încadrare în jurul casetei de încadrare
+Wrap Around Object Shape	Încadrare în jurul formei obiectului
+Wrap Content	Încadrare conținut
+X Offset:	Decalaj X:
+X offset	Decalaj X
+X relative	X relativ
+X:	X:
+Y Offset:	Decalaj Y:
+Y offset	Decalaj Y
+Y:	Y:
+Yellow	Galben
+Your Recent Items	Elementele dvs. recente
+Zoom In	Mărire
+Zoom Out	Micșorare
+Zoom To	Zoom la
+Zoom Tool	Instrumentul Zoom
+[Any Style]	[Orice stil]
+[Automatic]	[Automat]
+[Basic Paragraph]	[Paragraf de bază]
+[Basic] (working) ▾	[De bază] (de lucru) ▾
+[Black] Overprint	[Negru] Suprapunere
+[Custom]	[Personalizat]
+[Default]	[Implicit]
+[No Group]	[Fără grup]
+[No Language]	[Fără limbă]
+[No Paragraph Style]	[Fără stil de paragraf]
+[None]	[Niciuna]
+[None] — choose a colour on the ramp.	[Niciuna] — alegeți o culoare din gradație.
+[Same style]	[Același stil]
+a, b, c, d...	a, b, c, d...
+bottom	jos
+center	centru
+characters	caractere
+chars	caractere
+digits	cifre
+document	document
+dropcap	dropcap
+emSpace	emSpace
+empty shortcut	scurtătură goală
+enSpace	enSpace
+error	eroare
+errors	erori
+for	pentru
+forcedLineBreak	forcedLineBreak
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — ajutor, feedback și prezentări
+graphic	grafică
+hyphens	cratime
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	editare imagini
+in a context that is not imported	într-un context care nu este importat
+interface design and prototyping	design de interfață și prototipare
+items	elemente
+justify	justificare
+key sequences are not supported	secvențele de taste nu sunt acceptate
+layer	strat
+layers	straturi
+letters	litere
+line	rând
+line {n}	rândul {n}
+lines	rânduri
+lowercase	minuscule
+modifier {key} given twice	modificatorul {key} este dat de două ori
+more than one command fits	mai multe comenzi se potrivesc
+motion graphics and visual effects	grafică în mișcare și efecte vizuale
+no command has this name	nicio comandă nu are acest nume
+not separated	nesepărat
+numeric keypad key read as main key	tasta de pe tastatura numerică citită ca tastă principală
+objects	obiecte
+only a command of the other kind fits (tool or menu command)	se potrivește doar o comandă de alt tip (instrument sau comandă de meniu)
+page {n}	pagina {n}
+pages	pagini
+photo library and raw development	bibliotecă foto și dezvoltare RAW
+press keys	apăsați tastele
+reading, organizing and protecting PDFs	citire, organizare și protejare a PDF-urilor
+reserved by the system	rezervată de sistem
+selection	selecție
+sentences	propoziții
+stories	fluxuri de text
+story	flux de text
+tab	tab
+taken by a later entry	ocupată de o intrare ulterioară
+taken by {label}	ocupată de {label}
+text	text
+the default printer	imprimanta implicită
+the scope is unknown	domeniul este necunoscut
+the scope name is not valid	numele domeniului nu este valid
+the set's shortcuts could not be added	scurtăturile setului nu au putut fi adăugate
+the shortcut has no key	scurtătura nu are nicio tastă
+the shortcut is too long	scurtătura este prea lungă
+the shortcuts could not be removed	scurtăturile nu au putut fi eliminate
+through	prin
+top	sus
+unassigned	neatribuit
+unknown key {key}	tastă necunoscută {key}
+unknown modifier {key}	modificator necunoscut {key}
+unsupported modifier {key}	modificator nesuportat {key}
+unused	nefolosite
+up to	până la
+vector illustration	ilustrație vectorială
+video editing, color and sound	editare video, culoare și sunet
+warnings	avertismente
+words	cuvinte
+x Height	Înălțimea x
+{chord} (Default)	{chord} (implicit)
+{chord} (press again for a double press)	{chord} (apăsați din nou pentru apăsare dublă)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} este rezervată de sistem
+{chord} was removed from {label}	{chord} a fost eliminată din {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	{contributors} contribuitori · {commits} commituri
+{count} characters don't fit	{count} caractere nu încap
+{count} conflict(s): {names}	{count} conflict(e): {names}
+{count} glyphs — click to insert at the text cursor	{count} glife — faceți clic pentru inserare la cursorul de text
+{count} match(es)	{count} potrivire(i)
+{count} replacement(s) made	{count} înlocuire(i) efectuată(e)
+{count} shortcuts are reserved by the system and were left out.	{count} scurtături sunt rezervate de sistem și au fost omise.
+{key}: listed more than once	{key}: listată de mai multe ori
+{key}: no command has this name	{key}: nicio comandă nu are acest nume
+{key}: part of the entry was dropped	{key}: o parte din intrare a fost eliminată
+{key}: the scope in “{text}” is unknown	{key}: domeniul din „{text}” este necunoscut
+{key}: {text} is reserved by the system	{key}: {text} este rezervată de sistem
+{key}: “{text}” is not a shortcut ({error})	{key}: „{text}” nu este o scurtătură ({error})
+{label} (Changed)	{label} (modificat)
+{label} (cycles)	{label} (cicluri)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, funcționează ambele)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} își păstrează scurtăturile (potrivită după numele unui meniu de panou)
+{label}: press keys	{label}: apăsați tastele
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (folosită acum de {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (dublu clic: Selector de culoare)
+{menu} Menu	Meniul {menu}
+{name} → process	{name} → proces
+{name}: import cancelled while a dialog is open; choose the file again	{name}: import anulat cât timp era deschis un dialog; alegeți din nou fișierul
+{name}: {count} step(s) done	{name}: {count} pas(uri) efectuat(e)
+{n} command changed	{n} comandă modificată
+{n} command will change	{n} comandă se va modifica
+{n} commands changed	{n} comenzi modificate
+{n} commands will change	{n} comenzi se vor modifica
+{n} entries cut at a limit	{n} intrări tăiate la o limită
+{n} entries were ignored: too many commands	{n} intrări au fost ignorate: prea multe comenzi
+{n} entry cut at a limit	{n} intrare tăiată la o limită
+{n} entry was ignored: too many commands	{n} intrare a fost ignorată: prea multe comenzi
+{n} item could not be read	{n} element nu a putut fi citit
+{n} item not matched	{n} element nepotrivit
+{n} item without a shortcut	{n} element fără scurtătură
+{n} items could not be read	{n} elemente nu au putut fi citite
+{n} items not matched	{n} elemente nepotrivite
+{n} items without a shortcut	{n} elemente fără scurtătură
+{n} key read approximately	{n} tastă citită aproximativ
+{n} keys read approximately	{n} taste citite aproximativ
+{n} saved shortcut could not be used	{n} scurtătură salvată nu a putut fi folosită
+{n} saved shortcuts could not be used	{n} scurtături salvate nu au putut fi folosite
+{n} shortcut also works in another scope	{n} scurtătură funcționează și într-un alt domeniu
+{n} shortcut is assigned more than once	{n} scurtătură este atribuită de mai multe ori
+{n} shortcuts also work in another scope	{n} scurtături funcționează și într-un alt domeniu
+{n} shortcuts are assigned more than once	{n} scurtături sunt atribuite de mai multe ori
+{pages} Pages in {spreads} Spreads	{pages} pagini în {spreads} pagini duble
+{panel} Panel	Panou {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Adăugare
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	„{file}” există deja. Doriți să îl înlocuiți?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	„{}” a fost editat în acest aspect. Actualizarea înlocuiește aceste modificări cu textul din fișier.
+“{}” has changes that are not saved. Save them before closing?	„{}” are modificări nesalvate. Salvați-le înainte de închidere?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-clic golește suprascrierile
+▲ Modified	▲ Modificat
+⚠ Missing	⚠ Lipsă
+⚠ out of date	⚠ învechit
+⚠ {chord} is used by {label}	⚠ {chord} este folosită de {label}

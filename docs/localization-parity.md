@@ -1,6 +1,6 @@
 # Localization parity
 
-> **Last reviewed:** 2026-10-11 · **Last updated:** 2026-11-04 · **Change:** minor (pt-BR catalog filled; Russian listed; Esperanto text language; Hungarian interface catalog, bundled-font coverage and flyout regression checks; Swedish interface) · **Target:** Adobe InDesign 2026 (21.6)
+> **Last reviewed:** 2026-10-11 · **Last updated:** 2026-12-23 · **Change:** minor (pt-BR catalog filled; Russian listed; Esperanto text language; Hungarian interface catalog, bundled-font coverage and flyout regression checks; Swedish interface) · **Target:** Adobe InDesign 2026 (21.6)
 
 Per-language status of the Pliego interface and of document typesetting in each script.
 Script-specific typesetting detail: [cjk.md](cjk.md), [cjk-typography.md](cjk-typography.md),
@@ -96,7 +96,8 @@ for a story.
 | Georgian | ka | 1,724 (~100%: every catalog key plus the command labels the others lack), count captions as `noun: n` | partial (reviewed by a native speaker) |
 | Swedish | sv | 2,857 of 2,891 (99%, 2026-11-01 missing-translations report): menus, panels, dialogs and messages; singular for a count of one; AI-drafted with Claude Code from the English source, spot-checked by a native speaker (not every string) | partial |
 
-Pliego ships **8** interface languages beyond the twelve; InDesign ships 17 beyond its
+| Bulgarian, Bosnian, Danish, Finnish, Hebrew, Indonesian, Korean, Norwegian, Dutch, Romanian, Serbian (Cyrillic), Turkish, Vietnamese, Traditional Chinese | bg, bs, da, fi, he, id, ko, nb, nl, ro, sr, tr, vi, zh-tw | every key of the Rust catalogs (3,039, 2026-12-23), as TSV catalogs; Hebrew lays out right to left; AI-drafted, no native review | partial |
+Pliego ships **22** interface languages beyond the twelve; InDesign ships 17 beyond its
 eight of the twelve (cs, da, el, en_GB, fi, hu, it, nb, nl, pl, ro, ru, sq, sv, tr, uk, zh_TW).
 
 ## Document languages
@@ -128,6 +129,7 @@ German variants have no automatic hyphenation; their German shaping and quotes a
 | Date | Change | Summary |
 |---|---|---|
 | 2026-12-22 | minor | Three strings that skipped the catalogs (missing style message, preflight page number, process ink checkbox) added to every interface catalog; AI-assisted, not yet native-speaker proofread |
+| 2026-12-23 | minor | 14 interface languages added (29 plus English in the picker) |
 | 2026-11-04 | minor | pt-BR catalog filled (996 strings and the unit names; path is "demarcador"): 2,936 of 2,939 strings by `i18n-report`, pt-BR to full 8–12 → 1–2 h; Russian (1,855) listed, eight languages beyond the twelve |
 | 2026-11-01 | minor | Initial Hungarian interface: 1,906 entries, four context captions, native review, bundled-font glyph coverage and wide/narrow flyout regressions |
 | 2026-10-11 | minor | Localized Japanese print, import and table controls; checked Japanese and English renders |

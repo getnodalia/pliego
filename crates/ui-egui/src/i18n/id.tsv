@@ -1,0 +1,3040 @@
+# Pliego interface strings (id): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Tutup
+  New file \s	  Berkas baru
+  OK \s	  OK
+  Open \s	  Buka
+  Open sample magazine \s	  Buka majalah contoh
+  Save \s	  Simpan
+  Update \s	  Perbarui
+ (auto)	 (otomatis)
+% of all commits	% dari semua komit
+(Paragraph Font)	(Font paragraf)
+(Text Color)	(Warna Teks)
+(Top Level)	(Level teratas)
+(any)	(apa saja)
+(cycles)	(siklus)
+(import)	(impor)
+(modified)	(diubah)
+(no effects)	(tanpa efek)
+(unchanged)	(tidak berubah)
++ Add Version	+ Tambahkan versi
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 karakter induk
+1 Ruby Character	1 karakter ruby
+1 Ruby Character Aki	1 karakter ruby Aki
+1-2-1 (JIS) Rule	Aturan 1-2-1 (JIS)
+1-2-1 Aki	1-2-1 Aki
+1/2 Parent Character	1/2 karakter induk
+1/2 Ruby Character	1/2 karakter ruby
+180°	180°
+90° CCW	90° CCW
+90° CW	90° CW
+A PNG or JPEG file; left empty, the first page is the cover.	Berkas PNG atau JPEG; jika kosong, halaman pertama menjadi sampul.
+A command can have at most {n} shortcuts	Sebuah perintah maksimal dapat memiliki {n} pintasan
+A file per layout	Satu berkas per tata letak
+A set with this name exists	Set dengan nama ini sudah ada
+A, B, C, D...	A, B, C, D...
+About	Tentang
+About Pliego	Tentang Pliego
+Above/Right	Atas/Kanan
+Absolute Colorimetric	Kolorimetrik absolut
+Absolute Numbering (instead of Section Numbering)	Penomoran absolut (bukan penomoran bagian)
+Absorb Ideographic Space at Line End	Serap spasi ideografis di akhir baris
+Accept	Terima
+Accept All	Terima semua
+Accept All Changes	Terima Semua Perubahan
+Accept Change	Terima perubahan
+Across the Line:	Melintasi baris:
+Action	Tindakan
+Activate Document	Aktifkan dokumen
+Activate Panel	Aktifkan panel
+Actual Size	Ukuran sebenarnya
+Add	Tambah
+Add Anchor	Tambahkan jangkar
+Add Anchor Point	Tambahkan titik jangkar
+Add Anchor Point Tool	Alat tambah titik jangkar
+Add CMYK Swatch	Tambahkan swatch CMYK
+Add Document	Tambahkan dokumen
+Add Document…	Tambahkan dokumen…
+Add Hyphenation Exception	Tambahkan pengecualian pemenggalan kata
+Add Item	Tambahkan item
+Add Page to Spread	Tambahkan halaman ke sebaran
+Add Selection	Tambahkan pilihan
+Add Selection to Article	Tambahkan pilihan ke artikel
+Add Tab	Tambahkan tab
+Add Unnamed Colors	Tambahkan warna tanpa nama
+Add a shortcut to {label}	Tambahkan pintasan ke {label}
+Add an object effect to the selected target	Tambahkan efek objek ke target yang dipilih
+Add and remove pages as the primary text frame's story grows and shrinks	Tambahkan dan hapus halaman saat cerita bingkai teks utama bertambah dan berkurang
+Add at least one version.	Tambahkan setidaknya satu versi.
+Add the selection	Tambahkan pilihan
+Add to Dictionary	Tambahkan ke Kamus
+Add to Flex Layout	Tambahkan ke tata letak fleksibel
+Add to Previous Spread	Tambahkan ke sebaran sebelumnya
+Add to Swatches	Tambahkan ke swatch
+Add to the name	Tambahkan ke nama
+Added	Ditambahkan
+Added Text (highlighted)	Teks yang ditambahkan (disorot)
+Added swatch	Swatch ditambahkan
+Address:	Alamat:
+Adjust Layout	Sesuaikan tata letak
+Adjust Layout (objects follow the new page size)	Sesuaikan tata letak (objek mengikuti ukuran halaman baru)
+Adjust Rotation	Sesuaikan rotasi
+Adjust Tsume	Sesuaikan tsume
+Adjust layout	Sesuaikan tata letak
+Adjust page elements to document changes	Sesuaikan elemen halaman dengan perubahan dokumen
+Adjustment When Ruby Is Longer Than Parent	Penyesuaian saat ruby lebih panjang dari induk
+Advance seconds	Detik maju
+Advanced	Lanjutan
+Advanced Character Formats	Format Karakter Lanjutan
+Advanced Type	Tipografi lanjutan
+Affix in	Tempel di
+After	Sesudah
+After First:	Setelah awal:
+After Page	Setelah halaman
+Agates	Agate
+Align	Rata
+Align Center	Rata tengah
+Align From:	Rata dari:
+Align Left	Ratakan Kiri
+Align Left Edge	Rata tepi kiri
+Align On:	Ratakan pada:
+Align Only First Line to Grid	Rata hanya baris pertama ke grid
+Align Right	Ratakan Kanan
+Align Stroke:	Ratakan stroke:
+Align To	Rata ke
+Align away from spine	Rata menjauhi punggung
+Align bottom edges	Ratakan tepi bawah
+Align center	Rata tengah
+Align horizontal centers	Ratakan tengah horizontal
+Align left	Rata kiri
+Align left edges	Ratakan tepi kiri
+Align right	Rata kanan
+Align right edges	Ratakan tepi kanan
+Align to Baseline Grid	Rata dengan grid baseline
+Align to Grid:	Rata ke grid:
+Align to Key Object	Ratakan ke objek kunci
+Align to Margins	Rata ke margin
+Align to Object Centers	Rata ke pusat objek
+Align to Object Edges	Rata ke tepi objek
+Align to Page	Ratakan ke halaman
+Align to Selection	Rata ke pilihan
+Align to Spread	Rata ke sebaran
+Align to baseline grid	Rata dengan grid baseline
+Align top edges	Ratakan tepi atas
+Align towards spine	Rata ke arah punggung
+Align vertical centers	Rata pusat vertikal
+Align:	Ratakan:
+Alignment	Perataan
+Alignment:	Perataan:
+All	Semua
+All Caps	Semua huruf kapital
+All Classes	Semua Kelas
+All Commands	Semua Perintah
+All Documents	Semua dokumen
+All Inks	Semua tinta
+All Lines in Paragraph	Semua baris dalam paragraf
+All Spots to Process	Semua spot ke proses
+All layouts in one PDF	Semua tata letak dalam satu PDF
+All pages	Semua halaman
+All records	Semua rekaman
+Allow	Izinkan
+Allow Selected Spread to Shuffle	Izinkan sebaran yang dipilih diacak
+Allow Spread to Shuffle	Izinkan sebaran diacak
+Along the Line:	Sepanjang baris:
+Alpha Channel	Kanal Alfa
+Also used by {label}	Juga digunakan oleh {label}
+Alt	Alt
+Alt-click clears overrides	Alt-klik menghapus penimpaan
+Alternate Layout Options…	Opsi tata letak alternatif…
+Alternate layout	Tata letak alternatif
+Alternating Row Fills	Isi baris berselang-seling
+Anchor	Jangkar
+Anchor Point(s)	Titik jangkar
+Anchored Object	Objek berjangkar
+Anchored Object Options	Opsi objek berjangkar
+Anchored Object Options…	Opsi objek jangkar…
+Anchored Objects	Objek berjangkar
+Angle	Sudut
+Angle:	Sudut:
+Any Previous Level	Level sebelumnya mana pun
+Anywhere	Di mana saja
+Appearance	Tampilan
+Appearance of Black	Tampilan hitam
+Application	Aplikasi
+Applies to fill	Berlaku untuk isi
+Applies to text	Berlaku untuk teks
+Apply	Terapkan
+Apply "{name}", Clear Overrides	Terapkan "{name}", Hapus Penimpaan
+Apply Attributes (Eyedropper	Terapkan atribut (eyedropper
+Apply Attributes (Eyedropper)	Terapkan atribut (eyedropper)
+Apply Bullets	Terapkan poin
+Apply Cell Style	Terapkan gaya sel
+Apply Character Style	Terapkan gaya karakter
+Apply Color	Terapkan warna
+Apply Color (,)	Terapkan warna (,)
+Apply Condition	Terapkan kondisi
+Apply Gradient	Terapkan gradasi
+Apply Gradient (.)	Terapkan gradasi (.)
+Apply None	Terapkan tidak ada
+Apply None (/)	Terapkan tanpa (/)
+Apply Normal	Terapkan normal
+Apply Numbering & Section Options	Terapkan opsi penomoran & bagian
+Apply Numbers	Terapkan angka
+Apply Object Style	Terapkan gaya objek
+Apply Paragraph Style	Terapkan gaya paragraf
+Apply Parent	Terapkan induk
+Apply Parent to Pages	Terapkan induk ke halaman
+Apply Parent to Pages…	Terapkan induk ke halaman…
+Apply Style to Selection	Terapkan gaya ke pilihan
+Apply Style:	Terapkan gaya:
+Apply Subscript	Terapkan subskrip
+Apply Superscript	Terapkan superskrip
+Apply Table Style	Terapkan gaya tabel
+Apply Text Attributes (Eyedropper)	Terapkan atribut teks (eyedropper)
+Apply To:	Terapkan ke:
+Apply the changes; objects follow the new page size and margins	Terapkan perubahan; objek mengikuti ukuran halaman dan margin baru
+Apply to All Spreads	Terapkan ke semua sebaran
+Apply to Stroke	Terapkan ke goresan
+Apply to:	Terapkan ke:
+Approximated	Perkiraan
+Arabic	Arab
+Arrange	Susun
+Arrangement	Susunan
+Art	Seni
+Article Options	Opsi artikel
+Articles	Artikel
+Artifact	Artefak
+Ascent	Ascent
+Asset	Aset
+Assets	Aset
+Assign	Tetapkan
+Assign to Selected	Tetapkan ke yang dipilih
+Assign {chord} to {label}	Tetapkan {chord} ke {label}
+At End of Document	Di akhir dokumen
+At Least	Minimal
+At Start of Document	Di awal dokumen
+At Start/End of Paragraph	Di awal/akhir paragraf
+At end	Di akhir
+At least 1 s	Minimal 1 dtk
+At least 2 s	Minimal 2 dtk
+At least 3 s	Minimal 3 dtk
+At least 5 s	Minimal 5 dtk
+Attributes	Atribut
+Attrs	Atribut
+Author	Penulis
+Auto	Otomatis
+Auto Align at Line Start/End	Rata otomatis di awal/akhir baris
+Auto Rename	Ganti nama otomatis
+Auto Size	Ukuran otomatis
+Auto Tate-Chu-Yoko	Tate-Chu-Yoko otomatis
+Auto Tate-chu-yoko Settings	Pengaturan Tate-chu-yoko otomatis
+Auto fit	Sesuaikan otomatis
+Auto size	Ukuran otomatis
+Auto size reference	Referensi ukuran otomatis
+Auto-Collapse Iconic Panels	Ciutkan panel ikon otomatis
+Auto-Fit	Pas otomatis
+Auto-Size	Ukuran otomatis
+Auto-Sizing	Ukuran otomatis
+Autocorrect	Koreksi otomatis
+Automatic Chapter Numbering	Penomoran bab otomatis
+Automatic Page Numbering	Penomoran halaman otomatis
+Axis	Sumbu
+Back	Kembali
+Balance Columns	Seimbangkan kolom
+Balance Ragged Lines	Seimbangkan baris tidak rata
+Bands	Pita
+Bar	Batang
+Barbed	Berduri
+Base Color:	Warna dasar:
+Based On	Berdasarkan
+Based On:	Berdasarkan:
+Based on Paragraph Style Export Tags	Berdasarkan tag ekspor gaya paragraf
+Based on Parent:	Berdasarkan induk:
+Based on:	Berdasarkan:
+Baseline	Baseline
+Baseline Grid	Grid baseline
+Baseline Options	Opsi baseline
+Baseline Shift	Pergeseran baseline
+Baseline Shift:	Pergeseran baseline:
+Basic Blending	Pencampuran dasar
+Basic Character Formats	Format Karakter Dasar
+Basic Feather	Bulu dasar
+Before	Sebelum
+Before Last:	Sebelum akhir:
+Before Page	Sebelum halaman
+Below/Left	Bawah/Kiri
+Better Spacing	Spasi lebih baik
+Between Entry and Number:	Antara entri dan nomor:
+Between syllables (not only at spaces)	Di antara suku kata (tidak hanya di spasi)
+Bevel	Bevel
+Bevel and Emboss	Bevel dan emboss
+Beveled Rectangle	Persegi panjang bersudut miring
+Binary assets added	Aset biner ditambahkan
+Binary assets removed	Aset biner dihapus
+Bind to frame	Ikat ke bingkai
+Binding	Penjilidan
+Binding:	Penjilidan:
+Black	Hitam
+Black Circle	Lingkaran hitam
+Black Triangle	Segitiga hitam
+Blank Document Presets	Preset dokumen kosong
+Bleed	Bleed
+Bleed Marks	Tanda bleed
+Bleed and Slug	Bleed dan slug
+Bleed, no marks	Bleed, tanpa tanda
+Bleed:	Bleed:
+Blending	Pencampuran
+Blinds	Tirai
+Blue	Biru
+Body Rows	Baris isi
+Bold	Tebal
+Book	Buku
+Book Name:	Nama buku:
+Bookmarks	Bookmark
+Bookmarks panel	Panel markah
+Border	Batas
+Both	Keduanya
+Both Sides	Kedua Sisi
+Both pages of the parent spread	Kedua halaman sebaran induk
+Both pages of the spread	Kedua halaman sebaran
+Bottom	Bawah
+Bottom Edge:	Tepi bawah:
+Bottom Inset	Sisip bawah
+Bottom Left Corner	Sudut kiri bawah
+Bottom Left:	Kiri bawah:
+Bottom Right Corner	Sudut kanan bawah
+Bottom Right:	Kanan bawah:
+Bottom:	Bawah:
+Bounding Box (All Layers)	Kotak pembatas (semua lapisan)
+Bounding Box (Visible Layers Only)	Kotak pembatas (hanya lapisan terlihat)
+Box	Kotak
+Break Link to Style	Putus tautan ke gaya
+Break Thread	Putus untaian
+Bring Forward	Bawa ke depan
+Bring to Front	Bawa ke paling depan
+Brown	Cokelat
+Built-in sets cannot be changed	Set bawaan tidak dapat diubah
+Bullet Character	Karakter bullet
+Bullet Character:	Karakter poin:
+Bulleted & Numbered Lists	Daftar berpoin & bernomor
+Bulleted List	Daftar berpoin
+Bulleted and Numbered Lists	Daftar berpoin dan bernomor
+Bullets	Poin
+Bullets and Numbering	Poin dan penomoran
+Bullets and Numbering…	Poin dan penomoran…
+Bullseye	Bullseye
+Bundled	Disertakan
+Bunri-Kinshi	Bunri-Kinshi
+Business Card	Kartu nama
+Butt	Butt
+Buttons	Tombol
+Buttons act in interactive PDF export.	Tombol berfungsi dalam ekspor PDF interaktif.
+Buttons and Forms	Tombol dan formulir
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Tidak dapat membuka berkas
+Can't Place the File	Tidak dapat menempatkan berkas
+Cancel	Batal
+Cancel Import	Batalkan impor
+Cancel Preview	Batalkan pratinjau
+Cancel the new shortcut	Batalkan pintasan baru
+Cancelled: the document the dialog was for has closed	Dibatalkan: dokumen yang dimaksud kotak dialog sudah ditutup
+Cannot be edited	Tidak dapat diedit
+Cap Height	Tinggi kapital
+Cap:	Ujung:
+Caps Lock	Caps Lock
+Captions	Keterangan
+Capture	Tangkap
+Case	Huruf
+Case sensitive	Peka huruf besar/kecil
+Case:	Huruf:
+Cell Fill	Isi sel
+Cell Number:	Nomor sel:
+Cell Options	Opsi sel
+Cell Stroke	Goresan sel
+Cell Style	Gaya sel
+Cell Style Options…	Opsi gaya sel…
+Cell Text	Teks sel
+Cell Type	Jenis sel
+Cell edges	Tepi sel
+Center	Tengah
+Center Content	Pusatkan konten
+Center in frame	Tengah di bingkai
+Centered	Rata tengah
+Centered tab	Tab rata tengah
+Centimeters	Sentimeter
+Change	Ubah
+Change All	Ubah semua
+Change All (Object	Ubah semua (objek
+Change All (Object)	Ubah semua (objek)
+Change Case	Ubah huruf besar-kecil
+Change Format Settings	Pengaturan format perubahan
+Change Format:	Format perubahan:
+Change Panel Layout	Ubah tata letak panel
+Change Tab	Ubah tab
+Change To	Ubah ke
+Change fill to:	Ubah isi menjadi:
+Change to:	Ubah ke:
+Change/Find	Ubah/Temukan
+Changed	Diubah
+Changes	Perubahan
+Character	Karakter
+Character Color	Warna Karakter
+Character Formatting	Format karakter
+Character Formatting Controls	Kontrol format karakter
+Character Settings	Pengaturan karakter
+Character Style	Gaya karakter
+Character Style Options	Opsi gaya karakter
+Character Style Options…	Opsi gaya karakter…
+Character Style:	Gaya karakter:
+Character Styles	Gaya karakter
+Character Styles panel	Panel gaya karakter
+Character:	Karakter:
+Characters	Karakter
+Characters After Break:	Karakter setelah jeda:
+Characters Before Break:	Karakter sebelum jeda:
+Characters:	Karakter:
+Check Box	Kotak centang
+Check Spelling	Periksa Ejaan
+Check Spelling…	Periksa ejaan…
+Check for Updates…	Periksa Pembaruan…
+Checked by default	Dicentang secara default
+Chinese	Tionghoa
+Chinese: Simplified	Tionghoa: Sederhana
+Chinese: Traditional	Tionghoa: Tradisional
+Choices	Pilihan
+Choke:	Choke:
+Choose Image…	Pilih gambar…
+Choose a command…	Pilih perintah…
+Choose a link.	Pilih tautan.
+Choose at least one layout.	Pilih setidaknya satu tata letak.
+Choose…	Pilih…
+Ciceros	Cicero
+Circle	Lingkaran
+Circle - Solid	Lingkaran - Padat
+Class:	Kelas:
+Clear	Hapus
+Clear All	Hapus semua
+Clear All Tabs	Hapus semua tab
+Clear Conveyor	Bersihkan conveyor
+Clear Frame Fitting Options	Hapus opsi penyesuaian bingkai
+Clear Object Style Overrides	Hapus penimpaan gaya objek
+Clear Recent Files	Hapus berkas terbaru
+Clear Rotation	Hapus rotasi
+Clear Transformations	Hapus transformasi
+Clear overrides	Hapus penimpaan
+Clear specified attributes	Hapus atribut yang ditentukan
+Click a key to see its shortcuts	Klik tombol untuk melihat pintasannya
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Klik baris untuk menyertakan atau mengecualikannya. Klik dua kali memilih semua baris luar atau semua baris dalam; klik tiga kali memilih atau menghapus semua baris.
+Click to pin the object relative to the page edge.	Klik untuk menyematkan objek relatif terhadap tepi halaman.
+Clip to Frame	Klip ke bingkai
+Clipping Path	Clipping Path
+Clipping Path Options…	Opsi jalur klip…
+Clipping Path…	Clipping Path…
+Close	Tutup
+Close Book	Tutup buku
+Close Library	Tutup pustaka
+Close Other Panels in Group	Tutup panel lain dalam grup
+Close Panel	Tutup panel
+Close Path	Tutup jalur
+Close Tab Group	Tutup Grup Tab
+Close Window	Tutup jendela
+Close panel window	Tutup jendela panel
+Closed Path	Jalur tertutup
+Col ←	Kol ←
+Col →	Kol →
+Collapse to Icons	Ciutkan ke ikon
+Collect	Kumpulkan
+Collect objects with the Content Collector (B); place them with the Content Placer.	Kumpulkan objek dengan Content Collector (B); tempatkan dengan Content Placer.
+Color	Warna
+Color Blindness – Deuteranopia	Buta warna – Deuteranopia
+Color Blindness – Protanopia	Buta warna – Protanopia
+Color Group Options	Opsi grup warna
+Color Group Options…	Opsi grup warna…
+Color Mode	Mode warna
+Color Mode:	Mode warna:
+Color Picker	Pemilih warna
+Color Settings	Pengaturan warna
+Color Settings…	Pengaturan warna…
+Color Theme	Tema warna
+Color Theme Tool	Alat tema warna
+Color Theme:	Tema warna:
+Color Theme…	Tema warna…
+Color Type	Tipe warna
+Color Type:	Jenis warna:
+Color font	Warna font
+Color spectrum	Spektrum warna
+Color:	Warna:
+Colors and Inks	Warna dan tinta
+Colors and Inks: {process} process, {spot} spot	Warna dan tinta: proses {process}, spot {spot}
+Colour	Warna
+Colour Picker	Pemilih warna
+Column	Kolom
+Column Break	Pemisah Kolom
+Column Gutter	Gutter kolom
+Column Rules	Garis kolom
+Column Separator	Pemisah kolom
+Column Width	Lebar kolom
+Column gutter	Gutter kolom
+Column spacing	Jarak antarlajur
+Column width	Lebar kolom
+Columns	Kolom
+Columns first	Kolom dulu
+Columns kind	Jenis kolom
+Columns:	Kolom:
+Comb	Sisir
+Combo Box	Kotak kombinasi
+Comma	Koma
+Command	Perintah
+Command for {item}	Perintah untuk {item}
+Commands	Perintah
+Commercial Printing	Pencetakan komersial
+Commit Preview	Komit pratinjau
+Commits	Commit
+Community	Komunitas
+Community & Project Links	Tautan komunitas & proyek
+Company	Perusahaan
+Company:	Perusahaan:
+Composer	Penyusun
+Composer:	Penyusun:
+Composition	Komposisi
+Compress Images	Kompres gambar
+Compress images	Kompres gambar
+Compression	Kompresi
+Condition Options…	Opsi kondisi…
+Conditional Text	Teks bersyarat
+Conditions	Kondisi
+Conflicts	Konflik
+Constrain proportions	Kunci proporsi
+Constrain proportions for width and height	Batasi proporsi lebar dan tinggi
+Contact:	Kontak:
+Container	Wadah
+Content	Konten
+Content Collector Tool	Alat Content Collector
+Content Fitting	Penyesuaian konten
+Content Placer Tool	Alat Content Placer
+Content:	Konten:
+Context:	Konteks:
+Contextual Alternates	Alternatif kontekstual
+Contextual Task Bar	Bilah tugas kontekstual
+Continue	Lanjutkan
+Continue Numbering	Lanjutkan penomoran
+Continue across stories	Lanjutkan antar cerita
+Continue from Previous Number	Lanjutkan dari nomor sebelumnya
+Contributors	Kontributor
+Control	Kontrol
+Controlled by Parent	Dikontrol oleh induk
+Convert Bullets and Numbering to Text	Ubah poin dan penomoran menjadi teks
+Convert Cell Type	Ubah jenis sel
+Convert Cell to Graphic Cell	Ubah sel menjadi sel grafik
+Convert Cell to Graphic Cell…	Ubah sel menjadi sel grafik…
+Convert Cell to Text Cell	Ubah sel menjadi sel teks
+Convert Color	Konversi warna
+Convert Direction Point	Ubah titik arah
+Convert Direction Point Tool	Alat ubah titik arah
+Convert Note to Text	Ubah catatan menjadi teks
+Convert Point	Ubah titik
+Convert Point:	Ubah titik:
+Convert Points	Ubah titik
+Convert Rows	Ubah baris
+Convert Selection to Multi-State Object	Ubah pilihan menjadi objek multi-status
+Convert Shape	Ubah bentuk
+Convert Shape:	Ubah bentuk:
+Convert Table to Text	Ubah tabel menjadi teks
+Convert Table to Text…	Ubah tabel menjadi teks…
+Convert Text to Table	Konversikan Teks ke Tabel
+Convert Text to Table…	Konversikan Teks ke Tabel…
+Convert Variable to Text	Ubah variabel menjadi teks
+Convert to Button	Ubah menjadi tombol
+Convert to Flex Layout	Ubah ke tata letak fleksibel
+Convert to Form Field	Ubah menjadi kolom formulir
+Convert to Liquid Guide	Ubah menjadi panduan cair
+Convert to Note	Ubah menjadi catatan
+Convert to Object	Ubah menjadi objek
+Convert to Text	Ubah menjadi teks
+Conveyor	Conveyor
+Copies	Salinan
+Copies:	Salinan:
+Copy	Salin
+Copy Link(s	Salin tautan(s
+Copy Link(s) To…	Salin tautan ke…
+Copy Report	Salin laporan
+Copyright Symbol	Simbol hak cipta
+Corner	Sudut
+Corner Options	Opsi sudut
+Corner Options…	Opsi sudut…
+Corner Shape	Bentuk sudut
+Corner Size	Ukuran sudut
+Corner Size and Shape	Ukuran dan bentuk sudut
+Corner Size and Shape:	Ukuran dan bentuk sudut:
+Corners	Sudut
+Corners:	Sudut:
+Couldn't write recovery data: {error}	Tidak dapat menulis data pemulihan: {error}
+Count	Jumlah
+Count:	Jumlah:
+Cover	Tutup
+Cover Image:	Gambar sampul:
+Cover image	Gambar sampul
+Create	Buat
+Create Alternate Layout	Buat tata letak alternatif
+Create Alternate Layout…	Buat tata letak alternatif…
+Create Flex Layout	Buat tata letak fleksibel
+Create Frame	Buat bingkai
+Create Guides	Buat panduan
+Create Guides…	Buat panduan…
+Create Line	Buat garis
+Create Links When Placing Text Files	Buat tautan saat menempatkan berkas teks
+Create Merged Document…	Buat dokumen gabungan…
+Create New Layer	Buat lapisan baru
+Create New Style from Selection	Buat gaya baru dari pilihan
+Create Outlines	Buat garis luar
+Create PDF Bookmarks	Buat bookmark PDF
+Create Path	Buat jalur
+Create Printing Instructions	Buat instruksi cetak
+Create Table	Buat tabel
+Create Table…	Buat tabel…
+Create as a grid	Buat sebagai kisi
+Create new page	Buat halaman baru
+Create new style	Buat gaya baru
+Crop	Potong
+Crop Amount	Jumlah pemotongan
+Crop Marks	Tanda potong
+Crop to:	Potong ke:
+Cross-Reference Format	Format referensi silang
+Cross-Reference Formats	Format referensi silang
+Cross-References	Referensi silang
+Ctrl	Ctrl
+Current Page Number	Nomor halaman saat ini
+Current shortcuts	Pintasan saat ini
+Current shortcuts:	Pintasan saat ini:
+Currently Rendered With	Saat ini dirender dengan
+Currently assigned to:	Saat ini ditetapkan ke:
+Cursor Key:	Tombol kursor:
+Curved	Lengkung
+Custom	Kustom
+Custom Page Size…	Ukuran halaman kustom…
+Custom Tracking/Kerning	Tracking/kerning kustom
+Cut	Potong
+Cyan	Cyan
+Czech	Ceko
+Danish	Denmark
+Dark	Gelap
+Dark Green	Hijau tua
+Dashed	Putus-putus
+Data Fields	Kolom data
+Data Merge	Penggabungan data
+Data Merge Fields	Kolom penggabungan data
+Data Merge Options	Opsi penggabungan data
+Decorative	Dekoratif
+Decrease Point Size	Kecilkan ukuran poin
+Default	Default
+Default Figure Style	Gaya angka default
+Default Fill and Stroke	Isian dan guratan standar
+Default Fill and Stroke (D)	Isi dan goresan default (D)
+Default Rules	Aturan default
+Default View:	Tampilan default:
+Default: {chord}	Default: {chord}
+Define Cross-Reference Format	Definisikan format referensi silang
+Define Cross-Reference Format…	Definisikan format referensi silang…
+Define Lists	Definisikan daftar
+Define Lists…	Definisikan daftar…
+Define Text Variable	Definisikan variabel teks
+Define Text Variable…	Definisikan variabel teks…
+Definition	Definisi
+Delete	Hapus
+Delete All Guides on Spread	Hapus semua panduan di sebaran
+Delete Alternate Layout	Hapus tata letak alternatif
+Delete Anchor Point	Hapus titik jangkar
+Delete Anchor Point Tool	Alat hapus titik jangkar
+Delete Article	Hapus artikel
+Delete Bookmark	Hapus Penanda
+Delete Character Style	Hapus gaya karakter
+Delete Character Style…	Hapus gaya karakter…
+Delete Column	Hapus kolom
+Delete Condition	Hapus kondisi
+Delete DTD	Hapus DTD
+Delete Document Preset	Hapus preset dokumen
+Delete Endnote	Hapus catatan akhir
+Delete Export Preset	Hapus preset ekspor
+Delete Footnote	Hapus catatan kaki
+Delete Guide	Hapus panduan
+Delete Hyperlink	Hapus hyperlink
+Delete Item	Hapus item
+Delete Layer	Hapus lapisan
+Delete List	Hapus daftar
+Delete Note	Hapus catatan
+Delete Page	Hapus halaman
+Delete Pages	Hapus halaman
+Delete Paragraph Style	Hapus gaya paragraf
+Delete Paragraph Style…	Hapus gaya paragraf…
+Delete Parent	Hapus induk
+Delete Point(s)	Hapus titik
+Delete Points	Hapus titik
+Delete Preset	Hapus preset
+Delete Row	Hapus baris
+Delete Spread	Hapus sebaran
+Delete Stroke Style	Hapus gaya goresan
+Delete Surrounding Text	Hapus teks di sekitar
+Delete Swatch	Hapus sampel
+Delete Tab	Hapus tab
+Delete Table	Hapus Tabel
+Delete Tag	Hapus tag
+Delete Text	Hapus teks
+Delete Text Variable	Hapus variabel teks
+Delete Type from Path	Hapus tipe dari jalur
+Delete Unused Layers	Hapus lapisan yang tidak digunakan
+Delete Workspace	Hapus ruang kerja
+Delete Workspace…	Hapus Ruang Kerja…
+Delete selected pages	Hapus halaman yang dipilih
+Delete the character style "{name}"?	Hapus gaya karakter "{name}"?
+Delete the paragraph style "{name}"?	Hapus gaya paragraf "{name}"?
+Delete the set “{set}”?	Hapus set “{set}”?
+Deleted	Dihapus
+Depth:	Kedalaman:
+Descent	Descent
+Deselect All	Batalkan semua pilihan
+Deselect Guides	Batalkan pilihan panduan
+Desired	Diinginkan
+Desktop Printing	Pencetakan desktop
+Detach All Objects from Parent	Lepaskan semua objek dari induk
+Detail pane size	Ukuran panel detail
+Detect Edges	Deteksi tepi
+Dialog	Dialog
+Dictionary	Kamus
+Differs from this document	Berbeda dengan dokumen ini
+Diffused	Difus
+Digital Publishing	Penerbitan digital
+Digits	Digit
+Digits:	Digit:
+Dimensions Include Stroke Weight	Dimensi menyertakan ketebalan goresan
+Dir	Dir
+Direct Selection Tool	Alat seleksi langsung
+Direction	Arah
+Directional Feather	Bulu arah
+Discretionary Hyphen	Tanda hubung diskresioner
+Discretionary Ligatures	Ligatur diskresioner
+Dismiss	Tutup
+Display All Blacks Accurately	Tampilkan semua warna hitam secara akurat
+Display All Blacks as Rich Black	Tampilkan semua warna hitam sebagai rich black
+Display Border if Paragraph Splits Across Frames/Columns	Tampilkan batas jika paragraf terpisah antarbingkai/kolom
+Display Performance	Performa tampilan
+Display name	Nama tampilan
+Dissolve	Larut
+Distance	Jarak
+Distance from Parent:	Jarak dari induk:
+Distance:	Jarak:
+Distribute	Distribusikan
+Distribute Columns Evenly	Distribusikan kolom secara merata
+Distribute Rows Evenly	Distribusikan baris secara merata
+Distribute ↔	Distribusikan ↔
+Distribute ↕	Distribusikan ↕
+Do Not Align to Baseline Grid	Jangan rata dengan grid baseline
+Do not Print or Export	Jangan cetak atau ekspor
+Dock Panel	Panel dok
+Dock panel	Dok panel
+Document	Dokumen
+Document CMYK	CMYK dokumen
+Document Chapter Numbering	Penomoran bab dokumen
+Document Endnote Options	Opsi catatan akhir dokumen
+Document Endnote Options…	Opsi catatan akhir dokumen…
+Document Footnote Options	Opsi catatan kaki dokumen
+Document Footnote Options...	Opsi catatan kaki dokumen...
+Document Footnote Options…	Opsi catatan kaki dokumen…
+Document Grid	Kisi Dokumen
+Document Name	Nama dokumen
+Document Preferences	Preferensi dokumen
+Document Presets	Preset dokumen
+Document RGB	RGB dokumen
+Document Recovery Data	Data pemulihan dokumen
+Document Setup	Pengaturan dokumen
+Document Setup…	Pengaturan dokumen…
+Document…	Dokumen…
+Don't Save	Jangan Simpan
+Don't show again	Jangan tampilkan lagi
+Done	Selesai
+Dotted	Titik-titik
+Double Circle	Lingkaran ganda
+Double Column	Kolom ganda
+Double Left Quotation Marks	Tanda kutip ganda kiri
+Double Right Quotation Marks	Tanda kutip ganda kanan
+Drag Rows or Columns	Seret baris atau kolom
+Draw Missing Glyphs from Fallback Fonts	Gambar glyph yang hilang dari font cadangan
+Drop Cap Number of Lines	Jumlah baris huruf awal
+Drop Cap One or More Characters	Huruf awal satu atau lebih karakter
+Drop Caps	Huruf awal
+Drop Caps and Nested Styles	Huruf awal dan gaya bersarang
+Drop Caps and Nested Styles…	Huruf awal dan gaya bersarang…
+Drop Chars	Karakter huruf awal
+Drop Lines	Baris huruf awal
+Drop Shadow	Bayangan jatuh
+Drop a Pliego, IDML or PDF file anywhere to open it.	Seret berkas Pliego, IDML, atau PDF ke mana saja untuk membukanya.
+Dry run	Uji coba
+Duplicate	Duplikat
+Duplicate Alternate Layout	Duplikat tata letak alternatif
+Duplicate Parent Spread	Duplikat sebaran induk
+Duplicate Spread	Duplikat sebaran
+Duplicate Spread at End of Document	Duplikat sebaran di akhir dokumen
+Duplicate version	Duplikat versi
+Dutch: 2005 Reform	Belanda: Reformasi 2005
+Dynamic Spelling	Ejaan dinamis
+EPUB Export Options	Opsi ekspor EPUB
+EPUB Split Document	Pemisahan dokumen EPUB
+EPUB and HTML	EPUB dan HTML
+Edge	Tepi
+Edit	Edit
+Edit "{name}"…	Edit "{name}"…
+Edit Endnote	Edit catatan akhir
+Edit Note	Edit catatan
+Edit Page	Edit halaman
+Edit Parents	Edit induk
+Edit Story	Edit cerita
+Edit in Story Editor	Edit di editor cerita
+Edit page size	Edit ukuran halaman
+Edit the gradient's stops in the Gradient panel.	Edit stop gradasi di panel Gradasi.
+Edit/Interface Language	Edit/Bahasa antarmuka
+Edit/Spelling	Edit/Ejaan
+Edit/Transparency Blend Space	Edit/Ruang campuran transparansi
+Edit/Transparency Flattener Presets	Edit/Preset flattener transparansi
+Editorial	Editorial
+Effects	Efek
+Effects: Drop Shadow	Efek: Bayangan jatuh
+Effects…	Efek…
+Ellipse	Elips
+Ellipse Frame Tool	Alat bingkai elips
+Ellipse Tool	Alat elips
+Ellipsis	Elipsis
+Em Box Bottom	Bawah kotak Em
+Em Box Bottom/Left	Em Box bawah/kiri
+Em Box Center	Em Box tengah
+Em Box Center (Down)	Pusat kotak Em (bawah)
+Em Box Height	Tinggi kotak Em
+Em Box Top	Atas kotak Em
+Em Box Top/Right	Em Box atas/kanan
+Em Dash	Tanda pisah em
+Em Space	Spasi em
+Email	Email
+Email Address:	Alamat email:
+Email:	Email:
+Embed	Sematkan
+Embed Link	Tanamkan tautan
+Embed fonts	Tanamkan font
+Embedded	Tersemat
+Embedded images: {embedded}	Gambar tertanam: {embedded}
+En Dash	Tanda pisah en
+En Space	Spasi en
+Enable Autocorrect	Aktifkan koreksi otomatis
+Enable Dynamic Spelling (underline misspelled words)	Aktifkan ejaan dinamis (garis bawahi kata yang salah eja)
+End	Akhir
+End Opacity:	Opasitas akhir:
+End:	Akhir:
+Endnotes	Catatan Akhir
+English: Canadian	Inggris: Kanada
+English: UK	Inggris: UK
+English: USA	Inggris: USA
+Entire Pasteboard	Seluruh papan tempel
+Entire Publication	Seluruh publikasi
+Entry Style:	Gaya entri:
+Equal Aki	Equal Aki
+Equal fixed heights for the selected rows; cell text may become overset.	Tinggi tetap sama untuk baris yang dipilih; teks sel mungkin meluap.
+Erase	Hapus
+Erase Tool	Alat penghapus
+Esperanto	Esperanto
+Essentials	Dasar
+Essentials Classic	Essentials Classic
+Even Page Break	Pemisah halaman genap
+Exactly	Tepat
+Exclude Overlap	Kecualikan tumpang tindih
+Expand	Perluas
+Expand Panels	Perluas panel
+Export	Ekspor
+Export Book to PDF…	Ekspor buku ke PDF…
+Export EPUB	Ekspor EPUB
+Export EPUB (Fixed Layout	Ekspor EPUB (tata letak tetap
+Export EPUB (Fixed Layout)	Ekspor EPUB (tata letak tetap)
+Export EPUB (Fixed Layout)…	Ekspor EPUB (tata letak tetap)…
+Export EPUB (Reflowable	Ekspor EPUB (reflowable
+Export EPUB (Reflowable)	Ekspor EPUB (reflowable)
+Export EPUB (Reflowable)…	Ekspor EPUB (reflowable)…
+Export EPUB…	Ekspor EPUB…
+Export HTML	Ekspor HTML
+Export HTML…	Ekspor HTML…
+Export IDML	Ekspor IDML
+Export IDML…	Ekspor IDML…
+Export Layouts and Versions	Ekspor tata letak dan versi
+Export Layouts and Versions…	Ekspor tata letak dan versi…
+Export Layout…	Ekspor tata letak…
+Export PDF	Ekspor PDF
+Export PDF (Interactive)	Ekspor PDF (interaktif)
+Export PDF (Interactive)…	Ekspor PDF (interaktif)…
+Export PDF…	Ekspor PDF…
+Export Page as PNG	Ekspor Halaman sebagai PNG
+Export Page as PNG…	Ekspor halaman sebagai PNG…
+Export PowerPoint…	Ekspor PowerPoint…
+Export Presets	Ekspor preset
+Export Selection as Snippet	Ekspor pilihan sebagai cuplikan
+Export Tagging	Ekspor tagging
+Export Text	Ekspor teks
+Export Text…	Ekspor teks…
+Export XML	Ekspor XML
+Export XML…	Ekspor XML…
+Export a PDF, IDML or package to share — no cloud account needed.	Ekspor PDF, IDML, atau paket untuk dibagikan — tidak perlu akun cloud.
+Export to Folder	Ekspor ke folder
+Exported {n} files	{n} berkas diekspor
+Export…	Ekspor…
+Extend Text Selection	Perluas pilihan teks
+Extension	Ekstensi
+Extra Large	Sangat Besar
+Extra Small	Sangat kecil
+Extract Color Theme	Ekstrak tema warna
+Extras	Ekstra
+Eyedropper Tool	Alat eyedropper
+Eyedropper: drag it onto the page	Eyedropper: seret ke halaman
+Facing Pages	Halaman berhadapan
+Facing pages	Halaman berhadapan
+Fade	Pudar
+Family	Keluarga
+Fancy	Fancy
+Farsi	Farsi
+Fast	Cepat
+Fast Display	Tampilan cepat
+Favorites	Favorit
+Fax:	Faks:
+Feather Width:	Lebar bulu:
+Feather Widths	Lebar bulu
+Fewer Hyphens	Pemenggalan lebih sedikit
+Fewer Options	Opsi lebih sedikit
+Figure Space	Spasi angka
+Figure Style:	Gaya angka:
+File	Berkas
+File Handling	Penanganan berkas
+File Info	Info berkas
+File Info…	Info berkas…
+File/Export	Berkas/Ekspor
+Files to export: {n}	Berkas untuk diekspor: {n}
+Fill	Isi
+Fill (X)	Isi (X)
+Fill Frame Proportionally	Isi bingkai secara proporsional
+Fill proportionally	Isi secara proporsional
+Fill with Placeholder Text	Isi dengan teks placeholder
+Filter:	Filter:
+Filters:	Filter:
+Find	Temukan
+Find All	Temukan semua
+Find Format Settings	Pengaturan format pencarian
+Find Format:	Format pencarian:
+Find Next	Temukan berikutnya
+Find Object	Temukan objek
+Find What	Temukan apa
+Find by Script Label	Temukan berdasarkan label skrip
+Find fill:	Isi temuan:
+Find what:	Temukan:
+Find/Change	Temukan/Ubah
+Find/Change…	Temukan/Ubah…
+Find/Replace Font	Temukan/Ganti font
+Find/Replace Font…	Temukan/Ganti font…
+Finnish	Finlandia
+First	Pertama
+First Baseline	Baseline pertama
+First Line Indent:	Indentasi baris pertama:
+First Line Left Indent	Indent kiri baris pertama
+First Object Above	Objek pertama di atas
+First Page	Halaman pertama
+First Spread	Sebaran pertama
+First baseline	Baseline pertama
+First baseline min	Minimum baseline pertama
+First commit	Komit pertama
+Fisheye	Fisheye
+Fit Content Proportionally	Sesuaikan konten secara proporsional
+Fit Content to Frame	Sesuaikan Konten ke Bingkai
+Fit Frame to Content	Sesuaikan Bingkai ke Konten
+Fit Guides to:	Sesuaikan panduan ke:
+Fit Page in Window	Sesuaikan halaman dengan jendela
+Fit Selection in Window	Sesuaikan pilihan dengan jendela
+Fit Spread in Window	Sesuaikan sebaran dengan jendela
+Fit Text	Sesuaikan teks
+Fit content to frame	Sesuaikan konten ke bingkai
+Fit frame height to text	Sesuaikan tinggi bingkai dengan teks
+Fit proportionally	Sesuaikan secara proporsional
+Fit to	Sesuaikan ke
+Fit to Width	Sesuaikan ke lebar
+Fitting	Penyesuaian
+Fitting:	Penyesuaian:
+Fixed	Tetap
+Fixed Keys	Tombol tetap
+Fixed Number	Nomor tetap
+Fixed Width	Lebar tetap
+Fixed layout	Tata letak tetap
+Flatten	Ratakan
+Flattener Preview	Pratinjau perata
+Flattener preset	Preset flattener
+Flex End	Flex akhir
+Flex Layout	Tata letak fleksibel
+Flex Layout Options	Opsi tata letak fleksibel
+Flex Start	Flex awal
+Flip	Balik
+Flip Horizontal	Balik horizontal
+Flip Vertical	Balik vertikal
+Float Panel	Panel mengambang
+Float Tab Group	Grup tab mengambang
+Float panel	Jadikan panel mengambang
+Flush Space	Spasi rata
+Folder name	Nama folder
+Font	Font
+Font Family	Keluarga font
+Font Family:	Keluarga font:
+Font Size	Ukuran font
+Font Size:	Ukuran Font:
+Font Style	Gaya Font
+Font Style:	Gaya font:
+Font size	Ukuran font
+Fonts	Font
+Fonts in Document	Font dalam dokumen
+Fonts in Document: {count}    Missing: {missing}	Font dalam dokumen: {count}    Hilang: {missing}
+Fonts: {used} in use, {missing} unavailable	Font: {used} digunakan, {missing} tidak tersedia
+Footer Rows	Baris footer
+Footnote Formatting	Format catatan kaki
+Footnote Options	Opsi catatan kaki
+Footnote Reference	Referensi Catatan Kaki
+Footnote Reference Number in Text	Nomor referensi catatan kaki dalam teks
+Footnote Text	Teks Catatan Kaki
+Footnotes	Catatan Kaki
+Force	Paksa
+Forced Line Break	Putus baris paksa
+Form Field	Kolom formulir
+Form Field Type	Jenis kolom formulir
+Form Fields	Kolom formulir
+Format	Format
+Format:	Format:
+Formatting Affects Text	Pemformatan memengaruhi teks
+Formatting affects container (J)	Pemformatan memengaruhi wadah (J)
+Formatting affects text (J)	Pemformatan memengaruhi teks (J)
+Found	Ditemukan
+Fractions	Pecahan
+Frame	Bingkai
+Frame Break	Pemisah bingkai
+Frame Edges	Tepi bingkai
+Frame Fitting	Penyesuaian bingkai
+Frame Fitting Options	Opsi penyesuaian bingkai
+Frame Fitting Options…	Opsi penyesuaian bingkai…
+Free Transform Tool	Alat transformasi bebas
+French	Prancis
+French: Canadian	Prancis: Kanada
+From	Dari
+Full Justify	Rata Penuh
+Full screen	Layar penuh
+GREP	GREP
+GREP Style	Gaya GREP
+GREP Styles	Gaya GREP
+GREP Styles…	Gaya GREP…
+Gap Color:	Warna celah:
+Gap Tint:	Tint celah:
+Gap Tool	Alat celah
+General	Umum
+Generate Index	Buat indeks
+Generate Index…	Buat indeks…
+Generate Live Caption	Buat keterangan langsung
+Generate QR Code	Buat kode QR
+Generate QR Code…	Buat kode QR…
+Generate Static Caption	Buat keterangan statis
+Georgian	Georgia
+German: 2006 Reform	Jerman: Reformasi 2006
+German: Swiss 2006 Reform	Jerman: Swiss, Reformasi 2006
+Get Cell Stroke	Dapatkan goresan sel
+Get Help and Give Feedback…	Dapatkan bantuan dan beri umpan balik…
+Get Story	Ambil cerita
+Get Table	Ambil tabel
+Get Tabs	Dapatkan tab
+Get help, share your layouts and shape what we build next.	Dapatkan bantuan, bagikan tata letak Anda, dan bantu tentukan apa yang kami bangun berikutnya.
+Global Light	Cahaya global
+Global Light…	Cahaya Global…
+Glyph Scaling:	Penskalaan Glif:
+Glyphs	Glif
+Glyphs…	Glyph…
+Go Back	Kembali
+Go Forward	Maju
+Go To	Pergi ke
+Go To First Page	Buka halaman pertama
+Go To Last Page	Buka halaman terakhir
+Go To Link	Buka tautan
+Go To Next Page	Buka halaman berikutnya
+Go To Page	Buka halaman
+Go To Previous Page	Buka halaman sebelumnya
+Go To Source	Buka sumber
+Go To URL	Buka URL
+Go to Conflict	Buka konflik
+Go to Footnote Reference	Buka referensi catatan kaki
+Go to Page	Buka halaman
+Go to Page…	Buka halaman…
+Gold	Emas
+Grab bag	Kantong campuran
+Gradient	Gradien
+Gradient Feather	Bulu gradasi
+Gradient Feather Tool	Alat bulu gradasi
+Gradient Stops	Stop gradasi
+Gradient Swatch Tool	Alat swatch gradasi
+Graphic	Grafis
+Graphic…	Grafik…
+Gray	Abu-abu
+Greek	Yunani
+Green	Hijau
+Grep	Grep
+Grid Alignment:	Rata ke grid:
+Grid Settings	Pengaturan grid
+Grid view	Tampilan kisi
+Gridify	Jadikan grid
+Grids	Grid
+Grids & Guides	Grid dan panduan
+Grids in Back	Grid di belakang
+Group	Kelompokkan
+Group Ruby	Kelompokkan ruby
+Group Tab Group with	Kelompokkan grup tab dengan
+Group Transparency	Transparansi grup
+Group with	Kelompokkan dengan
+Group:	Grup:
+Guide-Based	Berbasis panduan
+Guide-based	Berbasis panduan
+Guides	Panduan
+Guides & Pasteboard	Panduan & papan tempel
+Gutter	Margin tengah
+Gutter:	Celah:
+Gyoudori:	Gyoudori:
+H&J Violations	Pelanggaran H&J
+H:	T:
+Hair Space	Spasi rambut
+Hand Tool	Alat tangan
+Hanging Type:	Tipe menggantung:
+Hard Kinsoku	Kinsoku keras
+Header Rows	Baris header
+Heading	Judul
+Heading style	Gaya judul
+Hebrew	Ibrani
+Height	Tinggi
+Height Only	Hanya tinggi
+Height and Width	Tinggi dan lebar
+Height and width	Tinggi dan lebar
+Height only	Hanya tinggi
+Height:	Tinggi:
+Help	Bantuan
+Hidden	Tersembunyi
+Hidden Characters	Karakter tersembunyi
+Hide	Sembunyikan
+Hide Bar	Sembunyikan bilah
+Hide Guides	Sembunyikan panduan
+Hide Menu Item	Sembunyikan item menu
+Hide Others	Sembunyikan yang lain
+Hide Rulers	Sembunyikan penggaris
+Hide Styles	Sembunyikan Gaya
+Hide/Lock Others	Sembunyikan/Kunci lainnya
+High Contrast	Kontras tinggi
+High Quality	Kualitas tinggi
+High Quality Display	Tampilan kualitas tinggi
+High Resolution	Resolusi tinggi
+Highlight	Sorotan
+Highlight:	Sorot:
+Hindi	Hindi
+Historical Forms	Bentuk historis
+History	Riwayat
+Home	Beranda
+Horizontal	Horizontal
+Horizontal Gridline Every:	Setiap berapa garis grid horizontal:
+Horizontal Kana	Kana horizontal
+Horizontal Margins:	Margin horizontal:
+Horizontal Offset	Offset horizontal
+Horizontal Scale	Skala Horizontal
+Horizontal Scale:	Skala horizontal:
+Horizontal Spacing	Spasi horizontal
+Horizontal:	Horizontal:
+Hungarian	Hungaria
+Hyperlink Options…	Opsi hyperlink…
+Hyperlink from the selected text or frames	Hyperlink dari teks atau bingkai yang dipilih
+Hyperlinks	Hyperlink
+Hyperlinks & Cross-References	Hyperlink & referensi silang
+Hyperlinks Cross-References	Referensi silang hyperlink
+Hyphen Limit:	Batas tanda hubung:
+Hyphenate	Pemenggalan kata
+Hyphenate Across Column	Penggalan kata lintas kolom
+Hyphenate Capitalized Words	Penggal kata berhuruf kapital
+Hyphenate Last Word	Penggal kata terakhir
+Hyphenation	Pemenggalan kata
+Hyphenation Exceptions	Pengecualian pemenggalan kata
+Hyphenation Settings	Pengaturan pemenggalan kata
+Hyphenation Zone:	Zona pemenggalan:
+Hyphenation…	Pemenggalan kata…
+Hyphens and Dashes	Tanda hubung dan tanda pisah
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF bawah
+ICF Top	ICF atas
+IT	IT
+Identifier	Pengenal
+Idml	Idml
+Ids	Id
+Ignore	Abaikan
+Ignore Optical Margin	Abaikan margin optik
+Ignore Text Wrap	Abaikan pembungkus teks
+Image	Gambar
+Import	Impor
+Import File	Impor berkas
+Import InDesign Shortcut Set	Impor set pintasan InDesign
+Import Options	Opsi impor
+Import Options: Styles	Opsi impor: Gaya
+Import Warnings	Peringatan impor
+Import XML	Impor XML
+Import XML…	Impor XML…
+Import as New Set	Impor sebagai set baru
+Import cancelled: the originating document has closed	Impor dibatalkan: dokumen asal sudah ditutup
+Import “{set}”	Impor “{set}”
+Imported	Diimpor
+Imported as “{set}”	Diimpor sebagai “{set}”
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	Mengimpor {count} pintasan dari “{set}”; {unmatched} item tidak cocok, {unreadable} tidak dapat dibaca.
+Import…	Impor…
+In Next Column	Di kolom berikutnya
+In Next Frame	Di bingkai berikutnya
+In justified Arabic text	Dalam teks Arab yang dirata
+Inches	Inci
+Inches Decimal	Inci desimal
+Include Bleed	Sertakan bleed
+Include IDML	Sertakan IDML
+Include PDF (Print)	Sertakan PDF (Cetak)
+Include Paragraph Styles:	Sertakan gaya paragraf:
+Include Prefix when Numbering Pages	Sertakan awalan saat memberi nomor halaman
+Include Roman Characters	Sertakan karakter romawi
+Include Stroke Weight	Sertakan ketebalan goresan
+Include document bleed	Sertakan bleed dokumen
+Include inside edges	Sertakan tepi dalam
+Include prefix	Sertakan awalan
+Include when exporting	Sertakan saat mengekspor
+Includes work by other open-source authors (see NOTICE).	Mencakup karya penulis open source lainnya (lihat NOTICE).
+Increase Point Size	Besarkan ukuran poin
+Increment Every:	Tambah setiap:
+Indent	Indentasi
+Indent to Here	Indent ke sini
+Indents and Spacing	Indentasi dan Spasi
+Index	Indeks
+Index Page References	Referensi halaman indeks
+Info	Info
+Ink Limit	Batas tinta
+Ink Limit 300%	Batas tinta 300%
+Ink Manager	Pengelola tinta
+Inner Glow	Cahaya Dalam
+Inner Shadow	Bayangan Dalam
+Insert	Sisipkan
+Insert Anchored Object	Sisipkan objek berjangkar
+Insert Anchored Object…	Sisipkan objek berjangkar…
+Insert Break Character	Sisipkan karakter putus
+Insert Column	Sisipkan kolom
+Insert Column Left	Sisipkan kolom di kiri
+Insert Column Right	Sisipkan kolom di kanan
+Insert Column Rule	Sisipkan garis kolom
+Insert Cross-Reference	Sisipkan referensi silang
+Insert Cross-Reference…	Sisipkan referensi silang…
+Insert Endnote	Sisipkan Catatan Akhir
+Insert Field	Sisipkan kolom
+Insert Footnote	Sisipkan Catatan Kaki
+Insert Kashidas:	Sisipkan kashida:
+Insert Math Expression	Sisipkan ekspresi matematika
+Insert Math Expression…	Sisipkan ekspresi matematika…
+Insert Page	Sisipkan halaman
+Insert Page After	Sisipkan halaman setelah
+Insert Pages	Sisipkan halaman
+Insert Pages…	Sisipkan halaman…
+Insert Row	Sisipkan baris
+Insert Row Above	Sisipkan baris di atas
+Insert Row Below	Sisipkan baris di bawah
+Insert Special Character	Sisipkan karakter khusus
+Insert Table…	Sisipkan Tabel…
+Insert Variable	Sisipkan variabel
+Insert White Space	Sisipkan spasi putih
+Insert field	Sisipkan kolom
+Insert:	Sisipkan:
+Inset	Inset
+Inset Spacing	Spasi sisip
+Inset spacing	Spasi sisip
+Inside	Dalam
+Inside Gutter:	Gutter dalam:
+Inside:	Dalam:
+Inspect Document	Periksa dokumen
+Installed	Terpasang
+Instructions	Instruksi
+Instructions:	Instruksi:
+Intent	Tujuan
+Intent:	Tujuan:
+Interactive	Interaktif
+Interactive for PDF	Interaktif untuk PDF
+Interface	Antarmuka
+Interface Color Theme	Tema warna antarmuka
+Interface Language	Bahasa antarmuka
+Internet Standard RGB (sRGB)	RGB standar internet (sRGB)
+Intersect	Irisan
+Invalid panel layout; restored the default dock	Tata letak panel tidak valid; dok default dipulihkan
+Invalid value	Nilai tidak valid
+Inverse Rounded	Membulat terbalik
+Inverse Rounded Rectangle	Persegi panjang membulat terbalik
+Invert	Balikkan
+Inward	Ke dalam
+Isolate Blending	Isolasi campuran
+Italian	Italia
+Italic	Miring
+Japanese	Jepang
+Japanese Composition Settings	Pengaturan komposisi Jepang
+Join	Sambungan
+Join Path	Gabungkan jalur
+Join our Discord	Gabung ke Discord kami
+Join the Nodalia Discord	Gabung ke Discord Nodalia
+Join the Nodalia Discord…	Gabung ke Discord Nodalia…
+Join the Nodalia community	Bergabunglah dengan komunitas Nodalia
+Join the community	Bergabunglah dengan komunitas
+Join:	Sambungan:
+Jumbo	Jumbo
+Jump Object	Objek lompat
+Jump to Next Column	Lompat ke kolom berikutnya
+Justification	Justifikasi
+Justification Alternates	Alternatif justifikasi
+Justification…	Justifikasi…
+Justify	Rata kanan kiri
+Justify Left	Rata kiri
+Justify all lines	Ratakan semua baris
+Justify with last line aligned center	Ratakan dengan baris terakhir rata tengah
+Justify with last line aligned left	Ratakan dengan baris terakhir rata kiri
+Justify with last line aligned right	Ratakan dengan baris terakhir rata kanan
+Kanji	Kanji
+Keep Both	Simpan keduanya
+Keep In Frame	Simpan dalam bingkai
+Keep Lines Together	Pertahankan Baris Bersama
+Keep Options	Opsi simpan
+Keep Options…	Opsi penyimpanan…
+Keep Violations	Pertahankan pelanggaran
+Keep the banner on screen	Biarkan banner tetap di layar
+Keep with Next:	Simpan dengan berikutnya:
+Keep within column	Simpan dalam kolom
+Kenten	Kenten
+Kenten Color	Warna Kenten
+Kenten Settings	Pengaturan Kenten
+Kenten Type:	Tipe Kenten:
+Kerning	Kerning
+Kerning/Tracking Step	Langkah kerning/tracking
+Kerning/Tracking:	Kerning/Tracking:
+Kerning:	Kerning:
+Key Object	Objek kunci
+Key: {key}	Kunci: {key}
+Keyboard	Keyboard
+Keyboard Increments	Penambahan keyboard
+Keyboard Shortcuts	Pintasan keyboard
+Keyboard Shortcuts (JSON)	Pintasan keyboard (JSON)
+Keyboard Shortcuts…	Pintasan keyboard…
+Keyboard: US	Keyboard: US
+Keyboard: US (macOS)	Keyboard: US (macOS)
+Kind	Jenis
+Kind:	Jenis:
+Kinsoku Set:	Set Kinsoku:
+Kinsoku Type:	Tipe Kinsoku:
+Knockout Group	Grup knockout
+Korean	Korea
+Korean Kinsoku	Kinsoku Korea
+Korean Line Breaks:	Pemenggalan baris Korea:
+Lab	Lab
+Lab Color Space View	Tampilan ruang warna Lab
+Label	Label
+Landscape	Lanskap
+Language	Bahasa
+Language:	Bahasa:
+Large	Besar
+Large Sample Text Size	Ukuran teks contoh besar
+Last	Terakhir
+Last Line Right Indent	Indent kanan baris terakhir
+Last Object Below	Objek terakhir di bawah
+Last Page	Halaman terakhir
+Last Spread	Sebaran terakhir
+Last commit	Komit terakhir
+Latex	Latex
+Layer Options	Opsi lapisan
+Layer Options for "{name}"…	Opsi lapisan untuk "{name}"…
+Layer Options…	Opsi lapisan…
+Layers	Lapisan
+Layout	Tata letak
+Layout Options	Opsi tata letak
+Layout page	Halaman tata letak
+Layout/Index	Tata letak/Indeks
+Layout/Pages	Tata letak/Halaman
+Layouts:	Tata letak:
+Layout…	Tata letak…
+Leader:	Leader:
+Leading	Leading
+Leading Model:	Model leading:
+Leading:	Leading:
+Learn	Pelajari
+Left	Kiri
+Left Indent	Indentasi kiri
+Left Indent:	Indent kiri:
+Left to Right	Kiri ke kanan
+Left-aligned tab	Tab rata kiri
+Left/Right Position:	Posisi kiri/kanan:
+Left/Top	Kiri/Atas
+Left:	Kiri:
+Legacy Macintosh RGB	RGB Macintosh lama
+Legal	Legal
+Letter	Letter
+Letter - Half	Letter - Setengah
+Letter Spacing:	Spasi Huruf:
+Level:	Level:
+Library	Pustaka
+Library Contents	Isi pustaka
+Library Items	Item pustaka
+Ligatures	Ligatur
+Light	Terang
+Light Blue	Biru muda
+Limit	Batas
+Line	Garis
+Line Break Options	Opsi pemisahan baris
+Line Spacing:	Spasi baris:
+Line Tool	Alat Garis
+Line breaks	Pemisahan baris
+Line delta	Selisih baris
+Linear	Linear
+Lines +/−	Baris +/−
+Lines added	Baris ditambahkan
+Lines deleted	Baris dihapus
+Lines:	Baris:
+Link To:	Tautkan ke:
+Link images	Tautkan gambar
+Linked Stories	Cerita tertaut
+Links	Tautan
+Links and Images	Tautan dan gambar
+Links and Images: {found} linked, {modified} changed, {missing} not found	Tautan dan gambar: {found} tertaut, {modified} diubah, {missing} tidak ditemukan
+Liquid Layout	Tata letak cair
+Liquid Page Rule	Aturan halaman cair
+Liquid Page Rule:	Aturan halaman cair:
+Liquid guides	Panduan cair
+List Box	Kotak daftar
+List Composite Fonts	Daftar font komposit
+List Documents	Daftar dokumen
+List Styles	Daftar gaya
+List Styles in File	Gaya daftar dalam berkas
+List Tools	Daftar alat
+List Type:	Jenis daftar:
+List view	Tampilan daftar
+List:	Daftar:
+Load All Text Styles…	Muat semua gaya teks…
+Load Character Styles…	Muat gaya karakter…
+Load DTD	Muat DTD
+Load DTD…	Muat DTD…
+Load Paragraph Styles…	Muat gaya paragraf…
+Load Place Cursor	Muat kursor penempatan
+Load Profile…	Muat profil…
+Load Styles	Muat gaya
+Load Styles…	Muat gaya…
+Load Swatches	Muat swatch
+Load Swatches…	Muat swatch…
+Load cursor	Kursor muat
+Loading fonts…	Memuat font…
+Load…	Muat…
+Localized Forms	Bentuk lokal
+Location:	Lokasi:
+Lock	Kunci
+Lock Column Guides	Kunci panduan kolom
+Lock Guides	Kunci panduan
+Lock Layer	Kunci lapisan
+Lock Others	Kunci lainnya
+Lock Workspace	Kunci Ruang Kerja
+Lock Zero Point	Kunci titik nol
+Loop	Loop
+Low Resolution	Resolusi rendah
+Magenta	Magenta
+Magnification:	Perbesaran:
+Main Menu	Menu Utama
+Make Compound	Buat gabungan
+Make Compound Path	Buat jalur majemuk
+Make all settings the same	Samakan semua pengaturan
+Map Styles to Tags	Petakan gaya ke tag
+Margins	Margin
+Margins and Columns	Margin dan kolom
+Margins and Columns…	Margin dan kolom…
+Margins:	Margin:
+Mark Positioning	Penempatan tanda
+Marker	Penanda
+Markers	Penanda
+Marks	Tanda
+Marks and Bleeds	Tanda dan bleed
+Matched without change	Cocok tanpa perubahan
+Math Expression SVG	Ekspresi matematika SVG
+Maximize	Maksimalkan
+Maximize Frame	Maksimalkan Bingkai
+Maximize/Restore Window	Maksimalkan/Pulihkan jendela
+Maximum	Maksimum
+Maximum:	Maksimum:
+Measure Tool	Alat pengukur
+Media	Media
+Media Options	Opsi media
+Medium	Sedang
+Medium Dark	Agak gelap
+Medium Light	Agak terang
+Medium Resolution	Resolusi sedang
+Medium Sample Text Size	Ukuran teks contoh sedang
+Menu Customization	Kustomisasi menu
+Menus	Menu
+Menus…	Menu…
+Merge Cells	Gabungkan Sel
+Merge Consecutive Borders and Shading	Gabungkan batas dan bayangan yang berurutan
+Merge Layers	Gabungkan lapisan
+Merge into Active Layer	Gabungkan ke lapisan aktif
+Merge options	Opsi penggabungan
+Merged PRs	PR yang digabungkan
+Message	Pesan
+Message:	Pesan:
+Metrics	Metrik
+Millimeters	Milimeter
+Min:	Min:
+Minimize	Minimalkan
+Minimize Window	Perkecil jendela
+Minimum	Minimum
+Minimum Height	Tinggi minimum
+Minimum Scale:	Skala minimum:
+Minimum Space Before First Footnote:	Spasi minimum sebelum catatan kaki pertama:
+Minimum Width	Lebar minimum
+Minimum height	Tinggi minimum
+Minimum width	Lebar minimum
+Minus Back	Kurangi belakang
+Missing	Hilang
+Missing Glyphs	Glyph yang hilang
+Missing only	Hanya yang hilang
+Misspelled word → Correction (one per line):	Kata salah → Koreksi (satu per baris):
+Miter	Miter
+Miter Limit:	Batas miter:
+Mobile	Seluler
+Mobile 1080 × 1920	Ponsel 1080 × 1920
+Mobile 390 × 844	Ponsel 390 × 844
+Mode	Mode
+Mode:	Mode:
+Models	Model
+Modified	Diubah
+Modifier on	Modifier aktif
+Mojikumi Set:	Set Mojikumi:
+Monitor RGB	RGB monitor
+Monospaced	Monospace
+More	Lainnya
+More Nodalia apps	Aplikasi Nodalia lainnya
+More Options	Opsi lainnya
+Move	Pindahkan
+Move Anchors	Pindahkan jangkar
+Move Caret	Pindahkan kursor
+Move Column	Pindahkan kolom
+Move Column Guide	Pindahkan panduan kolom
+Move Gap	Pindahkan celah
+Move Guide	Pindahkan panduan
+Move Guides	Pindahkan panduan
+Move Layer	Pindahkan lapisan
+Move Pages	Pindahkan halaman
+Move Pages…	Pindahkan halaman…
+Move Panel	Pindahkan panel
+Move Panel to New Window	Pindahkan panel ke jendela baru
+Move Row	Pindahkan baris
+Move Selection Here	Pindahkan pilihan ke sini
+Move Tab	Pindahkan tab
+Move Window	Pindahkan jendela
+Move panel column	Pindahkan kolom panel
+Move panel window	Pindahkan jendela panel
+Move tab group	Pindahkan grup tab
+Move to Color Group	Pindahkan ke grup warna
+Move to Group	Pindahkan ke grup
+Move to Layer	Pindahkan ke lapisan
+Multiline	Multibaris
+Multiple Objects	Beberapa objek
+Multiple records	Beberapa rekaman
+N/A	T/A
+Name	Nama
+Name (A–Z)	Nama (A–Z)
+Name with Color Value	Nama dengan nilai warna
+Name:	Nama:
+Native	Asli
+Nested Line Styles	Gaya garis bersarang
+Nested Styles	Gaya bersarang
+Never (continuous)	Tidak pernah (berkelanjutan)
+New	Baru
+New Article	Artikel baru
+New Article from Selection	Artikel baru dari pilihan
+New Book	Buku baru
+New Bookmark	Bookmark baru
+New Bookmark for This Page	Bookmark baru untuk halaman ini
+New Book…	Buku baru…
+New Cell Style	Gaya sel baru
+New Cell Style…	Gaya sel baru…
+New Character Style	Gaya karakter baru
+New Character Style…	Gaya karakter baru…
+New Color Group	Grup warna baru
+New Color Group with Swatch	Grup warna baru dengan swatch
+New Color Swatch…	Swatch warna baru…
+New Condition	Kondisi baru
+New Condition…	Kondisi baru…
+New Cross-Reference	Referensi silang baru
+New Document	Dokumen Baru
+New Document…	Dokumen Baru…
+New GREP Style	Gaya GREP baru
+New Guide	Panduan baru
+New Hyperlink	Hyperlink baru
+New Hyperlink Destination	Tujuan hyperlink baru
+New Hyperlink Destination…	Tujuan hyperlink baru…
+New Hyperlink…	Hyperlink baru…
+New Layer	Lapisan baru
+New Layer…	Lapisan baru…
+New Library	Pustaka baru
+New Library…	Pustaka baru…
+New Line Style	Gaya garis baru
+New Nested Style	Gaya bersarang baru
+New Note	Catatan baru
+New Note at Cursor	Catatan baru di kursor
+New Object Style…	Gaya objek baru…
+New Page Reference	Referensi halaman baru
+New Page Reference…	Referensi halaman baru…
+New Paragraph Style	Gaya paragraf baru
+New Paragraph Style…	Gaya paragraf baru…
+New Parent	Induk baru
+New Parent…	Induk baru…
+New Section	Bagian baru
+New Set…	Set baru…
+New Stroke Style	Gaya goresan baru
+New Stroke Style…	Gaya goresan baru…
+New Swatch	Sampel baru
+New Table Style	Gaya Tabel Baru
+New Table Style…	Gaya Tabel Baru…
+New Tag	Tag baru
+New Window	Jendela baru
+New Workspace	Ruang kerja baru
+New Workspace…	Ruang kerja baru…
+New condition name	Nama kondisi baru
+New file	File baru
+New group…	Grup baru…
+New shortcut:	Pintasan baru:
+New shortcut: {chord}	Pintasan baru: {chord}
+New tag	Tag baru
+Next	Berikutnya
+Next Cell	Sel berikutnya
+Next Document	Dokumen berikutnya
+Next Note	Catatan berikutnya
+Next Object Above	Objek berikutnya di atas
+Next Object Below	Objek berikutnya di bawah
+Next Object in Group	Objek berikutnya dalam grup
+Next Page	Halaman berikutnya
+Next Page Number	Nomor halaman berikutnya
+Next Spread	Sebaran berikutnya
+Next Style:	Gaya berikutnya:
+No Adjustment	Tanpa penyesuaian
+No Break	Tanpa pemenggalan
+No Line Breaks	Tanpa pemisahan baris
+No Selection	Tidak ada seleksi
+No Text Wrap	Tanpa pembungkus teks
+No articles: exports follow page order.	Tidak ada artikel: ekspor mengikuti urutan halaman.
+No book open.	Tidak ada buku yang terbuka.
+No bookmarks. They become the PDF outline.	Tidak ada bookmark. Bookmark akan menjadi daftar isi PDF.
+No changes.	Tidak ada perubahan.
+No conditions. Create one, then select text and click it to apply.	Tidak ada kondisi. Buat satu, lalu pilih teks dan klik untuk menerapkannya.
+No conflicts	Tidak ada konflik
+No contributor data was built into this copy.	Data kontributor tidak disertakan dalam salinan ini.
+No data source	Tidak ada sumber data
+No document open	Tidak ada dokumen yang terbuka
+No document.	Tidak ada dokumen.
+No errors	Tidak ada kesalahan
+No fonts match	Tidak ada font yang cocok
+No hyperlinks. Select text or a frame, type a URL and click New.	Tidak ada hyperlink. Pilih teks atau bingkai, ketik URL, lalu klik Baru.
+No library open.	Tidak ada pustaka yang terbuka.
+No matches	Tidak ada yang cocok
+No matching commands	Tidak ada perintah yang cocok
+No model credits were built into this copy.	Kredit model tidak disertakan dalam salinan ini.
+No notes in this document.	Tidak ada catatan dalam dokumen ini.
+No placed graphics.	Tidak ada grafik yang ditempatkan.
+No scripts. Add one below.	Tidak ada skrip. Tambahkan satu di bawah.
+No spot inks	Tidak ada tinta spot
+No style named {name}	Tidak ada gaya bernama {name}
+No text anchors in this document.	Tidak ada jangkar teks dalam dokumen ini.
+No text selected	Tidak ada teks yang dipilih
+Nodalia App Page	Halaman aplikasi Nodalia
+Nodalia App Page…	Halaman aplikasi Nodalia…
+Nodalia Website	Situs web Nodalia
+Nodalia Website…	Situs web Nodalia…
+Nonbreaking Hyphen	Tanda hubung tidak terputus
+Nonbreaking Space	Spasi tanpa putus
+None	Tidak ada
+None (keep transparency)	Tidak ada (pertahankan transparansi)
+Nonprinting	Tidak dicetak
+Normal	Normal
+Normal (W)	Normal (W)
+Norwegian: Bokmål	Norwegia: Bokmål
+Not a button	Bukan tombol
+Not a form field	Bukan kolom formulir
+Not assigned	Tidak ditetapkan
+Not changed	Tidak diubah
+Not matched	Tidak cocok
+Note Tool	Alat Catatan
+Note text	Teks catatan
+Notes	Catatan
+Nothing uses this key	Tidak ada yang menggunakan tombol ini
+Now used by {label}	Sekarang digunakan oleh {label}
+Number	Nomor
+Number of Columns	Jumlah kolom
+Number of Pages	Jumlah halaman
+Number of Pages:	Jumlah halaman:
+Number of Recent Items to Display:	Jumlah item terbaru untuk ditampilkan:
+Number of Sides:	Jumlah sisi:
+Number of columns	Jumlah kolom
+Number:	Jumlah:
+Numbered List	Daftar bernomor
+Numbering	Penomoran
+Numbering & Section Options	Opsi penomoran dan bagian
+Numbering & Section Options…	Opsi penomoran dan bagian…
+Numbering and Formatting	Penomoran dan format
+Numbers	Angka
+OBJECT	OBJEK
+OK	OK
+OK changes all: text and paragraph/character styles.	OK mengubah semua: teks dan gaya paragraf/karakter.
+OVERSET	Kelebihan teks
+Object	Objek
+Object & Layout	Objek & tata letak
+Object Constraints:	Batasan objek:
+Object Export Options	Opsi ekspor objek
+Object Export Options…	Opsi ekspor objek…
+Object Layer Options	Opsi lapisan objek
+Object Layer Options…	Opsi lapisan objek…
+Object Layers	Lapisan objek
+Object Liquid Settings	Pengaturan cair objek
+Object States	Status objek
+Object Style	Gaya objek
+Object Style Options…	Opsi gaya objek…
+Object Styles	Gaya objek
+Object is pinned relative to the page edge. Click to release.	Objek disematkan relatif terhadap tepi halaman. Klik untuk melepas.
+Object point	Titik objek
+Object-Based	Berbasis objek
+Object-based	Berbasis objek
+Object/Anchored Object	Objek/Objek berjangkar
+Object/Arrange	Objek/Susun
+Object/Captions	Objek/Keterangan
+Object/Clipping Path	Objek/Jalur pemotongan
+Object/Content	Objek/Konten
+Object/Convert Point	Objek/Ubah titik
+Object/Convert Shape	Objek/Ubah bentuk
+Object/Effects	Objek/Efek
+Object/Fitting	Objek/Penyesuaian
+Object/Pathfinder	Objek/Pathfinder
+Object/Paths	Objek/Jalur
+Object/Select	Objek/Pilih
+Object/Transform	Objek/Transformasi
+Object/Transform Again	Objek/Transformasi lagi
+Object:	Objek:
+Odd Page Break	Pemisah halaman ganjil
+Off	Mati
+Offset	Offset
+Offset from Parent	Offset dari induk
+Offset:	Offset:
+Offsets	Offset
+On	Aktif
+On Next Even Page	Pada halaman genap berikutnya
+On Next Odd Page	Pada halaman ganjil berikutnya
+On Next Page	Pada halaman berikutnya
+On Release	Saat dilepas
+On Release Action	Tindakan saat dilepas
+On Screen:	Di layar:
+On your computer	Di komputer Anda
+One record	Satu rekaman
+Only Align First Line to Grid	Rata hanya baris pertama ke grid
+Opacity	Opasitas
+Opacity:	Opasitas:
+Open	Buka
+Open Book	Buka buku
+Open Bytes	Buka Bytes
+Open IDML	Buka IDML
+Open Library	Buka pustaka
+Open Path	Jalur terbuka
+Open Recent	Terakhir Dibuka
+Open Recent File	Buka berkas terbaru
+Open source. No telemetry.	Sumber terbuka. Tanpa telemetri.
+OpenType	OpenType
+OpenType All Small Caps	OpenType semua huruf kapital kecil
+OpenType Denominator	OpenType penyebut
+OpenType Features	Fitur OpenType
+OpenType Numerator	OpenType pembilang
+OpenType Subscript	OpenType subskrip
+OpenType Superscript	Superskrip OpenType
+OpenType font	Font OpenType
+Open…	Buka…
+Optical	Optik
+Optical Margin Alignment	Perataan margin optik
+Optical Margin Size	Ukuran margin optik
+Option	Opsi
+Options	Opsi
+Options for Black on RGB and Grayscale Devices	Opsi untuk hitam pada perangkat RGB dan skala abu-abu
+Orange	Oranye
+Ordinal	Ordinal
+Org	Org
+Organization:	Organisasi:
+Orientation	Orientasi
+Orientation:	Orientasi:
+Origin:	Asal:
+Orthogonal Line	Garis ortogonal
+Other	Lainnya
+Other Styles:	Gaya lainnya:
+Outer Glow	Cahaya Luar
+Output	Output
+Output All Blacks Accurately	Keluarkan semua warna hitam secara akurat
+Output All Blacks as Rich Black	Keluarkan semua warna hitam sebagai rich black
+Outside	Luar
+Outside Gutter:	Gutter luar:
+Outside:	Luar:
+Overprint	Overprint
+Overprint Fill	Overprint isian
+Overprint Gap	Celah overprint
+Overprint Preview	Pratinjau overprint
+Overprint Stroke	Overprint stroke
+Overprint [Black] Swatch at 100%	Overprint swatch [Hitam] pada 100%
+Override All Parent Page Items	Timpa semua item halaman induk
+PDF Preset:	Preset PDF:
+PDF import cancelled: the originating document has closed	Impor PDF dibatalkan: dokumen asal sudah ditutup
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR
+Package	Paket
+Packaged {count} files into {dir}	Mengemas {count} berkas ke {dir}
+Package…	Paketkan…
+Page	Halaman
+Page (1–{count}):	Halaman (1–{count}):
+Page Break	Pemisah Halaman
+Page Information	Informasi halaman
+Page Number:	Nomor halaman:
+Page Numbering	Penomoran halaman
+Page Options	Opsi halaman
+Page Range	Rentang halaman
+Page Range:	Rentang halaman:
+Page Size	Ukuran halaman
+Page Size:	Ukuran halaman:
+Page Tool	Alat halaman
+Page Transition	Transisi halaman
+Page Transitions	Transisi halaman
+Page break before	Pemisah halaman sebelum
+Page layout	Tata letak halaman
+Page layout for print and screen — fast, open and scriptable.	Tata letak halaman untuk cetak dan layar — cepat, terbuka, dan dapat di-skrip.
+Page · PPI	Halaman · PPI
+Page:	Halaman:
+Pages	Halaman
+Pages Fixed	Halaman tetap
+Pages on Top	Halaman di atas
+Pages:	Halaman:
+Panel Layout	Tata letak panel
+Panel Locations	Lokasi panel
+Panel Options	Opsi panel
+Panel Options…	Opsi panel…
+Panel or context	Panel atau konteks
+Panels	Panel
+Para style	Gaya paragraf
+Paragraph	Paragraf
+Paragraph Border	Batas paragraf
+Paragraph Borders and Shading	Batas dan bayangan paragraf
+Paragraph Borders and Shading…	Batas dan bayangan paragraf…
+Paragraph Composer	Penyusun paragraf
+Paragraph Formatting	Format paragraf
+Paragraph Formatting Controls	Kontrol format paragraf
+Paragraph Layout:	Tata letak paragraf:
+Paragraph Return	Pengembalian paragraf
+Paragraph Rules	Aturan paragraf
+Paragraph Rules…	Aturan paragraf…
+Paragraph Shading	Bayangan paragraf
+Paragraph Spacing Limit:	Batas spasi paragraf:
+Paragraph Style	Gaya paragraf
+Paragraph Style Options	Opsi gaya paragraf
+Paragraph Style Options…	Opsi gaya paragraf…
+Paragraph Style:	Gaya paragraf:
+Paragraph Styles	Gaya paragraf
+Paragraph Styles panel	Panel gaya paragraf
+Paragraph Symbol	Simbol paragraf
+Paragraph alignment	Perataan paragraf
+Paragraphs	Paragraf
+Parent	Induk
+Parent Character Spacing:	Spasi karakter induk:
+Parent Options	Opsi induk
+Parent Options…	Opsi induk…
+Parent Page Size	Ukuran halaman induk
+Parent Pages	Halaman induk
+Parent's Font	Font induk
+Parent:	Induk:
+Parents	Induk
+Parents Fixed	Induk tetap
+Parents on Top	Induk di atas
+Part of the Nodalia suite of open creative tools.	Bagian dari rangkaian alat kreatif terbuka Nodalia.
+Pass csv, rows, or bytes from the control channel.	Kirim csv, baris, atau byte dari saluran kontrol.
+Paste	Tempel
+Paste Into	Tempel ke Dalam
+Paste Vector Art	Tempel grafik vektor
+Paste in Place	Tempel di tempat
+Paste without Formatting	Tempel tanpa pemformatan
+Pasteboard Options	Opsi papan tempel
+Path	Jalur
+Pathfinder	Pathfinder
+Pathfinder:	Pathfinder:
+Paths	Jalur
+Paths:	Jalur:
+Pattern	Pola
+Pdf	PDF
+Pdf crop	Potong PDF
+Pdf page	Halaman PDF
+Pen Tool	Alat pena
+Pencil Tool	Alat pensil
+Per-Character Ruby	Ruby per karakter
+Perceptual	Persepsi
+Phone	Telepon
+Phone:	Telepon:
+Picas	Pica
+Pick a file in the folder holding the moved graphics	Pilih berkas di folder yang berisi grafik yang dipindahkan
+Pin Bar Position	Sematkan posisi bilah
+Pin bottom	Sematkan bawah
+Pin left	Sematkan kiri
+Pin right	Sematkan kanan
+Pin top	Sematkan atas
+Pin:	Sematkan:
+Pixels	Piksel
+Place	Tempatkan
+Place Caret	Tempatkan kursor
+Place Item	Tempatkan item
+Place Loaded Graphic	Tempatkan grafik yang dimuat
+Place PDF	Tempatkan PDF
+Place Snippet	Tempatkan cuplikan
+Place and Link	Tempatkan dan tautkan
+Place the insertion point in a table, or create one.	Tempatkan titik sisip dalam tabel, atau buat tabel.
+Place with Import Options	Tempatkan dengan opsi impor
+Place with Import Options…	Tempatkan dengan opsi impor…
+Place…	Tempatkan…
+Plain	Polos
+Plain Text	Teks polos
+Play on Page Load	Putar saat halaman dimuat
+Plays in EPUB export; print and PDF show the poster.	Diputar saat ekspor EPUB; cetak dan PDF menampilkan poster.
+Pliego	Pliego
+Pliego Updates	Pembaruan Pliego
+Pliego Website	Situs web Pliego
+Pliego Website…	Situs web Pliego…
+Pliego on GitHub	Pliego di GitHub
+Pliego on GitHub…	Pliego di GitHub…
+Pliego page	Halaman Pliego
+Points	Poin
+Polish	Polandia
+Polygon	Poligon
+Polygon Frame Tool	Alat bingkai poligon
+Polygon Settings	Pengaturan poligon
+Polygon Settings…	Pengaturan poligon…
+Polygon Tool	Alat poligon
+Portrait	Potret
+Portuguese	Portugis
+Portuguese: Brazilian	Portugis: Brasil
+Pos	Pos
+Position	Posisi
+Position panel above text frame	Posisikan panel di atas bingkai teks
+Position:	Posisi:
+Postcard	Kartu pos
+Poster	Poster
+Precise	Presisi
+Preferences	Preferensi
+Preferences…	Preferensi…
+Prefix	Awalan
+Prefix:	Prefiks:
+Preflight	Pemeriksaan awal
+Preflight Document	Pemeriksaan awal dokumen
+Preflight Panel…	Panel pemeriksaan awal…
+Presentation	Presentasi
+Preset	Preset
+Preset Details	Detail preset
+Preset Name	Nama preset
+Preset name	Nama preset
+Preset saved.	Preset disimpan.
+Preset:	Preset:
+Press keys…	Tekan tombol…
+Preview	Pratinjau
+Preview (W)	Pratinjau (W)
+Preview Change	Pratinjau perubahan
+Preview Record	Rekam pratinjau
+Previous	Sebelumnya
+Previous Cell	Sel sebelumnya
+Previous Document	Dokumen sebelumnya
+Previous Note	Catatan sebelumnya
+Previous Object in Group	Objek sebelumnya dalam grup
+Previous Page	Halaman sebelumnya
+Previous Page Number	Nomor halaman sebelumnya
+Previous Spread	Sebaran sebelumnya
+Primary Text Frame	Bingkai teks utama
+Primary text frame	Bingkai teks utama
+Print	Cetak
+Print Booklet	Cetak buklet
+Print Booklet…	Cetak buklet…
+Print Layer	Lapisan cetak
+Print each layout separately	Cetak setiap tata letak secara terpisah
+Print: marks + bleed	Cetak: tanda + bleed
+Printer	Printer
+Printer's Marks	Tanda printer
+Printer:	Printer:
+Printers	Printer
+Printing / Exporting:	Cetak/Ekspor:
+Printing Instructions	Instruksi cetak
+Printing and Proofing	Printing and Proofing
+Print…	Cetak…
+Prioritize Adjustment Amount	Prioritaskan jumlah penyesuaian
+Process	Proses
+Process Black	Process Black
+Process Cyan	Process Cyan
+Process Magenta	Process Magenta
+Process Yellow	Process Yellow
+Projecting	Menonjol
+Proof Colors	Warna proof
+Proof Setup	Pengaturan proof
+Properties	Properti
+Properties Panel	Panel properti
+Proportional	Proporsional
+Proportional Lining	Angka proporsional lining
+Proportional Metrics	Metrik proporsional
+Proportional Oldstyle	Angka proporsional oldstyle
+Punctuation Space	Spasi tanda baca
+Push	Dorong
+Push In First	Dorong ke dalam dulu
+Push Out First	Dorong keluar dahulu
+Push Out Only	Dorong keluar saja
+Put each version in its own folder	Letakkan setiap versi di foldernya sendiri
+Quality\s	Kualitas
+Quarter Space	Spasi seperempat
+Quick Actions	Tindakan cepat
+Quick Apply	Terapkan cepat
+Quick Apply…	Terapkan cepat…
+Quit Pliego	Keluar dari Pliego
+Quotation Marks	Tanda kutip
+RGB	RGB
+RGB Color Space View	Tampilan ruang warna RGB
+RGB:	RGB:
+Radial	Radial
+Radio Button	Tombol radio
+Range	Rentang
+Range:	Rentang:
+Rasterize	Rasterkan
+Re-center	Pusatkan ulang
+Real name	Nama asli
+Recent	Terbaru
+Recent Files	File terkini
+Recent files	Berkas terbaru
+Recently Used	Baru Dipakai
+Record	Rekam
+Records per page	Rekaman per halaman
+Recover Documents	Pulihkan dokumen
+Recovery Data	Data pemulihan
+Rect	Persegi panjang
+Rectangle	Persegi panjang
+Rectangle Frame Tool	Alat bingkai persegi panjang
+Rectangle Tool	Alat persegi panjang
+Red	Merah
+Redefine Character Style	Definisikan ulang gaya karakter
+Redefine Document Style	Definisikan ulang gaya dokumen
+Redefine Paragraph Style	Definisikan ulang gaya paragraf
+Redefine Style	Definisikan ulang gaya
+Redefine styles	Definisikan ulang gaya
+Redo	Ulangi
+Ref	Ref
+Ref char style	Gaya karakter ref
+Ref position	Posisi ref
+Reference Point	Titik referensi
+Registered Trademark Symbol	Simbol merek terdaftar
+Reject	Tolak
+Reject All	Tolak semua
+Reject All Changes	Tolak Semua Perubahan
+Reject Change	Tolak Perubahan
+Relative Colorimetric	Kolorimetrik relatif
+Relative To:	Relatif terhadap:
+Release	Lepas
+Release Compound Path	Lepaskan jalur majemuk
+Release State to Objects	Lepas status ke objek
+Release to Objects	Lepas ke objek
+Relink	Tautkan ulang
+Relink to Folder	Tautkan ulang ke folder
+Relink to Folder…	Tautkan ulang ke folder…
+Relinked {count}	{count} tertaut ulang
+Relink…	Tautkan ulang…
+Reload Fonts	Muat ulang font
+Remove	Hapus
+Remove All Local Overrides	Hapus semua penimpaan lokal
+Remove Conditions from Selection	Hapus kondisi dari pilihan
+Remove Data Source	Hapus sumber data
+Remove Document	Hapus dokumen
+Remove Existing Ruler Guides	Hapus panduan penggaris yang ada
+Remove Field	Hapus kolom
+Remove Flex Layout	Hapus tata letak fleksibel
+Remove Frame from Thread	Hapus bingkai dari untaian
+Remove Hyphenation Exception	Hapus pengecualian pemenggalan kata
+Remove Styles and Formatting from Text and Tables	Hapus gaya dan format dari teks dan tabel
+Remove existing	Hapus yang ada
+Remove from Article	Hapus dari artikel
+Remove from Recent	Hapus dari terbaru
+Remove version	Hapus versi
+Remove {chord} from {label}	Hapus {chord} dari {label}
+Remove »	Hapus »
+Rename	Ganti nama
+Rename Bookmark	Ganti nama bookmark
+Rename…	Ganti nama…
+Render	Render
+Rensuuji	Rensuuji
+Reorder Objects	Atur ulang urutan objek
+Reorder in Flex Layout	Atur ulang urutan dalam tata letak fleksibel
+Repeat	Ulangi
+Repeat Header Rows	Ulangi Baris Header
+Repeat Tab	Ulangi tab
+Replace All	Ganti Semua
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Ganti Semua memperbarui font ini di seluruh teks dan gaya. Selesai mempertahankan font cadangan yang tersisa.
+Replace Existing Table of Contents	Ganti daftar isi yang ada
+Replace File?	Ganti berkas?
+Replace With	Ganti dengan
+Replace with:	Ganti dengan:
+Report an Issue	Laporkan Masalah
+Report an Issue…	Laporkan Masalah…
+Report an issue	Laporkan masalah
+Required	Wajib
+Reset	Reset
+Reset All	Reset semua
+Reset All to Defaults	Reset Semua ke Default
+Reset All…	Atur Ulang Semua…
+Reset Bar Position	Atur ulang posisi bilah
+Reset Indents	Atur ulang indent
+Reset Shortcuts	Reset pintasan
+Reset To Base	Reset ke dasar
+Reset Workspace	Reset Ruang Kerja
+Resize	Ubah ukuran
+Resize Page	Ubah ukuran halaman
+Resize Row or Column	Ubah ukuran baris atau kolom
+Resize Window	Ubah ukuran jendela
+Resize height	Ubah tinggi
+Resize panel window	Ubah ukuran jendela panel
+Resize panels	Ubah ukuran panel
+Resize width	Ubah lebar
+Resize with Page:	Ubah ukuran mengikuti halaman:
+Resize:	Ubah ukuran:
+Restart	Mulai ulang
+Restart Numbering	Mulai ulang penomoran
+Restart Numbering Every:	Mulai ulang penomoran setiap:
+Restart Numbers at This Level After:	Mulai ulang nomor di level ini setelah:
+Restart/Continue Numbering	Mulai ulang/Lanjutkan penomoran
+Restore	Pulihkan
+Restore Frame Size	Pulihkan ukuran bingkai
+Restore every default shortcut in this set?	Pulihkan setiap pintasan default di set ini?
+Restore the default for {label}	Pulihkan default untuk {label}
+Reverse	Balik
+Reverse Column	Balik kolom
+Reverse Path	Balik jalur
+Reverse Row	Balik baris
+Reverse the gradient	Balik gradasi
+Reverse the order	Balik urutan
+Revert	Kembalikan
+Revert Set	Kembalikan set
+Right	Kanan
+Right Indent	Indentasi kanan
+Right Indent Tab	Tab indent kanan
+Right Indent:	Indent kanan:
+Right to Left	Kanan ke kiri
+Right-aligned tab	Tab rata kanan
+Right-click: stroke, groups	Klik kanan: goresan, grup
+Right/Bottom	Kanan/Bawah
+Right:	Kanan:
+Roman Baseline	Baseline Romawi
+Roman Italics	Italic Romawi
+Roman Word Break	Pemenggalan kata Romawi
+Rotate	Putar
+Rotate 180°	Putar 180°
+Rotate 90° Clockwise	Putar 90° Searah Jarum Jam
+Rotate 90° Counterclockwise	Putar 90° berlawanan arah jarum jam
+Rotate Roman Characters in Vertical Text	Putar karakter Romawi dalam teks vertikal
+Rotate Spread	Putar sebaran
+Rotate Tool	Alat putar
+Rotation	Rotasi
+Rotation Angle	Sudut rotasi
+Round	Bulat
+Rounded	Membulat
+Rounded Rectangle	Persegi panjang bulat
+Row	Baris
+Row Height	Tinggi baris
+Row Separator	Pemisah baris
+Row gutter	Gutter baris
+Row spacing	Spasi baris
+Row ↑	Baris ↑
+Row ↓	Baris ↓
+Rows	Baris
+Rows first	Baris dulu
+Rows:	Baris:
+Ruby	Ruby
+Ruby Color	Warna ruby
+Ruby Font and Size	Font dan ukuran ruby
+Ruby Overhang:	Tonjolan ruby:
+Ruby Placement and Spacing	Penempatan dan spasi ruby
+Ruby Type:	Jenis ruby:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Garis
+Rule Above	Garis di atas
+Rule Below	Garis di bawah
+Rule On	Garis aktif
+Ruler Guide	Panduan penggaris
+Ruler Units	Satuan Penggaris
+Ruler Zero Point	Titik nol penggaris
+Rulers	Penggaris
+Rulers & Grids	Penggaris & grid
+Run	Jalankan
+Run Script	Jalankan skrip
+Run in	Jalankan di
+Russian	Rusia
+Same as Previous Document in the Book	Sama dengan dokumen sebelumnya dalam buku
+Sample	Contoh
+Sample Color (Eyedropper)	Sampel warna (eyedropper)
+Sample Document	Dokumen contoh
+Sample Magazine	Majalah contoh
+Sans Serif	Sans Serif
+Satin	Satin
+Saturation	Saturasi
+Save	Simpan
+Save As	Simpan sebagai
+Save As…	Simpan sebagai…
+Save Document Preset	Simpan preset dokumen
+Save Document Preset As:	Simpan preset dokumen sebagai:
+Save Export Preset	Simpan preset ekspor
+Save Preset	Simpan preset
+Save Recovery Data	Simpan data pemulihan
+Save Swatches for Exchange	Simpan swatch untuk pertukaran
+Save Swatches for Exchange…	Simpan swatch untuk pertukaran…
+Save a Copy	Simpan salinan
+Save a Copy…	Simpan salinan…
+Save changes to “{set}”?	Simpan perubahan ke “{set}”?
+Save recovery data every:	Simpan data pemulihan setiap:
+Saved	Tersimpan
+Saved Presets	Preset tersimpan
+Saved to {path}	Disimpan ke {path}
+Saves which bars show and where the panels are.	Menyimpan bilah yang ditampilkan dan lokasi panel.
+Scale	Skala
+Scale Tool	Alat skala
+Scale X Percentage	Persentase skala X
+Scale Y Percentage	Persentase skala Y
+Scale for Descenders	Skala untuk descender
+Scissors Tool	Alat gunting
+Scope	Cakupan
+Scope:	Cakupan:
+Screen	Layar
+Screen Mode	Mode layar
+Screen and Email	Layar dan email
+Script	Skrip
+Script Label	Label skrip
+Scripts	Skrip
+Search	Cari
+Search by key	Cari berdasarkan tombol
+Search commands	Cari perintah
+Search fonts	Cari font
+Search styles and commands…	Cari gaya dan perintah…
+Search:	Cari:
+Search: character or U+code	Cari: karakter atau kode U+
+Section	Bagian
+Section Marker	Penanda bagian
+Section Marker:	Penanda bagian:
+Section Prefix:	Awalan bagian:
+Section Symbol	Simbol bagian
+Section headings	Judul bagian
+Select	Pilih
+Select All	Pilih semua
+Select All Guides	Pilih semua panduan
+Select All on Layer	Pilih semua di lapisan
+Select Cells	Pilih sel
+Select Column	Pilih Kolom
+Select Data Source…	Pilih sumber data…
+Select Frame	Pilih bingkai
+Select Guide	Pilih panduan
+Select Page	Pilih halaman
+Select Paragraph	Pilih Paragraf
+Select Parent Page	Pilih halaman induk
+Select Row	Pilih Baris
+Select Sentence	Pilih Kalimat
+Select Story	Pilih cerita
+Select Table	Pilih Tabel
+Select Text	Pilih Teks
+Select Text Unit	Pilih unit teks
+Select Tool	Pilih alat
+Select Word	Pilih Kata
+Select a command first	Pilih perintah terlebih dahulu
+Select a command to see and change its shortcuts	Pilih perintah untuk melihat dan mengubah pintasannya
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Pilih video atau suara yang ditempatkan (Berkas › Tempatkan .mp4, .mov, .mp3, .wav …).
+Select an object or text to color its fill or stroke.	Pilih objek atau teks untuk mewarnai isi atau goresannya.
+Select an object to color its fill or stroke.	Pilih objek untuk mewarnai isi atau goresannya.
+Select an object to give its fill a gradient.	Pilih objek untuk memberi isinya gradasi.
+Select an object to make it a button.	Pilih objek untuk menjadikannya tombol.
+Select an object.	Pilih objek.
+Select text or a text frame.	Pilih teks atau bingkai teks.
+Select text to apply a condition	Pilih teks untuk menerapkan kondisi
+Select two or more objects (or a group) to make a multi-state object.	Pilih dua objek atau lebih (atau grup) untuk membuat objek multi-status.
+Select; drag to move the selection to another layer	Pilih; seret untuk memindahkan pilihan ke lapisan lain
+Selected Text	Teks terpilih
+Selection	Pilihan
+Selection Attributes	Atribut pilihan
+Selection Tool	Alat seleksi
+Send Backward	Kirim ke belakang
+Send to Back	Kirim ke paling belakang
+Sent {count} page(s) to {printer}	{count} halaman dikirim ke {printer}
+Sentence case	Huruf besar di awal kalimat
+Separated by commas	Pisahkan dengan koma
+Separating…	Memisahkan…
+Separations Preview	Pratinjau separasi
+Separator	Pemisah
+Separator:	Pemisah:
+Serialize	Serialkan
+Serif	Serif
+Sesame Dot	Titik wijen
+Set	Atur
+Set Active Layer	Atur lapisan aktif
+Set Anchor	Atur jangkar
+Set Composite Font	Atur font komposit
+Set Cross-Reference Format	Atur format referensi silang
+Set Footnote Text	Atur teks catatan kaki
+Set OpenType Features	Atur fitur OpenType
+Set Shortcut	Atur pintasan
+Set Story Text	Atur teks cerita
+Set Visibility / Lock	Atur visibilitas / kunci
+Set name:	Nama set:
+Set over the selected text; empty removes it.	Ditempatkan di atas teks yang dipilih; kosong akan menghapusnya.
+Set:	Set:
+Settings for:	Pengaturan untuk:
+Settings…	Pengaturan…
+Shading	Shading
+Shadow:	Bayangan:
+Shape	Bentuk
+Share	Bagikan
+Sharp	Tajam
+Shatai	Shatai
+Shear	Miringkan
+Shear Tool	Alat kemiringan
+Shear X Angle	Sudut shear X
+Shift	Shift
+Shortcut	Pintasan
+Shortcut Sets	Set pintasan
+Show	Tampilkan
+Show / hide text with this condition	Tampilkan/sembunyikan teks dengan kondisi ini
+Show All Layers	Tampilkan semua lapisan
+Show All Menu Items	Tampilkan Semua Item Menu
+Show All on Spread	Tampilkan semua di sebaran
+Show Baseline Grid	Tampilkan grid baseline
+Show CJK Features	Tampilkan fitur CJK
+Show Controls	Tampilkan kontrol
+Show Document Grid	Tampilkan grid dokumen
+Show Favorites Only	Tampilkan favorit saja
+Show Flex Controls	Tampilkan kontrol fleksibel
+Show Font Names in English	Tampilkan nama font dalam bahasa Inggris
+Show Guides	Tampilkan panduan
+Show Hidden Characters	Tampilkan karakter tersembunyi
+Show Layer	Tampilkan lapisan
+Show Note Anchors in Layout View	Tampilkan jangkar catatan dalam tampilan tata letak
+Show Panel	Tampilkan panel
+Show Parent Page Overlay	Tampilkan overlay halaman induk
+Show Prefix/Suffix in:	Tampilkan awalan/akhiran di:
+Show Problems Only	Tampilkan masalah saja
+Show Recently Added	Tampilkan yang baru ditambahkan
+Show Rulers	Tampilkan penggaris
+Show Similar Fonts	Tampilkan font serupa
+Show State	Tampilkan status
+Show Styles	Tampilkan Gaya
+Show Tag Markers	Tampilkan penanda tag
+Show Thumbnails	Tampilkan miniatur
+Show Vertically	Tampilkan secara vertikal
+Show in the text	Tampilkan di teks
+Show the Loading Banner	Tampilkan banner pemuatan
+Show the Typography panel	Tampilkan panel tipografi
+Show/Hide Baseline Grid	Tampilkan/Sembunyikan grid baseline
+Show/Hide Depth Ruler	Tampilkan/Sembunyikan penggaris kedalaman
+Show/Hide Document Grid	Tampilkan/Sembunyikan grid dokumen
+Show/Hide Frame Edges	Tampilkan/Sembunyikan tepi bingkai
+Show/Hide Guides	Tampilkan/Sembunyikan panduan
+Show/Hide Hidden Characters	Tampilkan/Sembunyikan karakter tersembunyi
+Show/Hide Panels	Tampilkan/Sembunyikan Panel
+Show/Hide Panels Except Tools	Tampilkan/Sembunyikan panel kecuali alat
+Show/Hide Rulers	Tampilkan/Sembunyikan penggaris
+Show/Hide Tagged Frames	Tampilkan/Sembunyikan bingkai ber-tag
+Show/Hide Text Threads	Tampilkan/Sembunyikan untaian teks
+Show:	Tampilkan:
+Shows the plates the exported PDF prints.	Menampilkan pelat yang dicetak oleh PDF yang diekspor.
+Shrink Ruby Width Automatically	Kecilkan lebar ruby secara otomatis
+Signature	Tanda tangan
+Signature Field	Kolom tanda tangan
+Similar to {family}	Mirip dengan {family}
+Simple	Sederhana
+Simple - Wide	Sederhana - Lebar
+Simplified Chinese Kinsoku	Kinsoku Tionghoa sederhana
+Simulate Paper Color	Simulasikan warna kertas
+Single Column	Kolom tunggal
+Single Left Quotation Mark	Tanda kutip tunggal kiri
+Single Paragraph Style	Gaya paragraf tunggal
+Single Right Quotation Mark	Tanda kutip tunggal kanan
+Single record	Satu rekaman
+Single-line	Satu baris
+Single-line Composer	Komposer satu baris
+Sixth Space	Spasi seperenam
+Size	Ukuran
+Size:	Ukuran:
+Skew (False Italic)	Miring (italic semu)
+Skew:	Kemiringan:
+Skipped	Dilewati
+Slab Serif	Slab Serif
+Slashed Zero	Nol bergaris miring
+Slug	Slug
+Slug:	Slug:
+Small	Kecil
+Small Black Circle	Lingkaran hitam kecil
+Small Caps	Huruf kapital kecil
+Small Sample Text Size	Ukuran teks contoh kecil
+Small White Circle	Lingkaran putih kecil
+Smart Dimensions	Dimensi pintar
+Smart Guide Options	Opsi panduan pintar
+Smart Guides	Panduan pintar
+Smart Spacing	Spasi pintar
+Smart Text Reflow	Pengaliran ulang teks cerdas
+Smooth	Haluskan
+Smooth Tool	Alat penghalus
+Snap to Document Grid	Tempel ke grid dokumen
+Snap to Guides	Tempel ke panduan
+Snap to Zone	Tempel ke zona
+Soft Kinsoku	Kinsoku lunak
+Softer	Lebih lembut
+Solid	Padat
+Sort	Urutkan
+Sort Entries in Alphabetical Order	Urutkan entri secara alfabetis
+Source	Sumber
+Source:	Sumber:
+Space	Spasi
+Space After	Spasi Setelah
+Space After Span:	Spasi setelah rentang:
+Space After Split:	Spasi setelah pemisahan:
+Space After:	Spasi sesudah:
+Space Around	Spasi sekitar
+Space Before	Spasi Sebelum
+Space Before Span:	Spasi sebelum rentang:
+Space Before Split:	Spasi sebelum pemisahan:
+Space Before:	Spasi sebelum:
+Space Between	Spasi di antara
+Space Between Footnotes:	Spasi antarcatatan kaki:
+Space Between Paragraphs Using Same Style	Spasi antarparagraf dengan gaya yang sama
+Space Evenly	Spasi merata
+Space after	Spasi sesudah
+Space before	Spasi sebelum
+Space between	Spasi di antara
+Spacing	Spasi
+Spacing Options	Opsi spasi
+Span Columns	Rentangkan kolom
+Span Columns…	Rentangkan kolom…
+Span Footnotes Across Columns	Catatan kaki melintasi kolom
+Span columns	Rentangkan kolom
+Spanish	Spanyol
+Specify attributes to change	Tentukan atribut untuk diubah
+Specify attributes to find	Tentukan atribut untuk dicari
+Speed	Kecepatan
+Spelling	Ejaan
+Spine	Punggung
+Split	Belah
+Split Cell Horizontally	Pisahkan sel secara horizontal
+Split Cell Vertically	Pisahkan sel secara vertikal
+Split Column	Pisahkan kolom
+Split Document	Pisahkan dokumen
+Split Document (EPUB only)	Pisahkan dokumen (khusus EPUB)
+Split Note	Pisahkan catatan
+Split Path	Pisahkan jalur
+Split Window	Pisahkan jendela
+Spot	Spot
+Spread	Sebaran
+Spread:	Sebaran:
+Spreads	Sebaran
+Spreads of up to 10 pages	Sebaran hingga 10 halaman
+Square	Persegi
+Square - Solid	Persegi - Padat
+Standard	Standar
+Standard:	Standar:
+Star Inset:	Inset bintang:
+Start	Mulai
+Start #	Mulai #
+Start At	Mulai di
+Start Chapter Numbering at:	Mulai penomoran bab di:
+Start Opacity:	Opasitas awal:
+Start Page #	Halaman awal #
+Start Page #:	Halaman awal #:
+Start Page Numbering at:	Mulai penomoran halaman di:
+Start Paragraph:	Mulai paragraf:
+Start Section	Mulai bagian
+Start a new document	Mulai dokumen baru
+Start at	Mulai di
+Start at:	Mulai dari:
+Start number	Nomor awal
+Start page	Halaman awal
+Start/End:	Awal/Akhir:
+Start:	Mulai:
+Starting…	Memulai…
+State Options	Opsi status
+Status	Status
+Step and Repeat	Langkah dan ulangi
+Step and Repeat…	Langkah dan ulangi…
+Stop Color:	Warna stop:
+Stop Preview	Hentikan pratinjau
+Story	Cerita
+Story Column Direction	Arah kolom cerita
+Story Direction	Arah cerita
+Story Editor	Editor cerita
+Story Editor Display	Tampilan editor cerita
+Story Editor — {count} words	Editor cerita — {count} kata
+Story Options	Opsi cerita
+Story {story} ← story {parent}	Cerita {story} ← cerita {parent}
+Straight Double Quotation Marks	Tanda kutip ganda lurus
+Straight Hash	Garis diagonal lurus
+Straight Single Quotation Mark (Apostrophe)	Tanda kutip tunggal lurus (apostrof)
+Strikethrough	Coret
+Strikethrough On	Coret aktif
+Strikethrough Options	Opsi coret
+Stripes	Garis-garis
+Stroke	Goresan
+Stroke (X)	Goresan (X)
+Stroke Behind Fill	Goresan di belakang isi
+Stroke Styles	Gaya goresan
+Stroke Type	Jenis Garis Tepi
+Stroke Weight	Ketebalan stroke
+Strokes and Fills…	Goresan dan isi…
+Structure	Struktur
+Style	Gaya
+Style Mapping	Pemetaan gaya
+Style Name	Nama gaya
+Style Name Conflicts	Konflik nama gaya
+Style Name:	Nama gaya:
+Style Options	Opsi Gaya
+Style Settings:	Pengaturan gaya:
+Style Source	Sumber gaya
+Style source	Sumber gaya
+Style:	Gaya:
+Styles	Gaya
+Styles in Table of Contents	Gaya dalam daftar isi
+Styles panel	Panel gaya
+Stylistic Alternates	Alternatif gaya
+Stylistic Set	Set gaya
+Stylistic Sets	Set Stilistik
+Subdivisions:	Subdivisi:
+Subject	Subjek
+Subject:	Subjek:
+Subpath	Subjalur
+Subscript	Subskrip
+Subscript:	Subskrip:
+Substituted	Diganti
+Substituted Fonts	Font yang diganti
+Subtract	Kurangi
+Suffix	Akhiran
+Suffix:	Akhiran:
+Suggestions	Saran
+Suggestions ({n})	Saran ({n})
+Summarize…	Ringkas…
+Summary	Ringkasan
+Super	Superskrip
+Superscript	Superskrip
+Superscript:	Superskrip:
+Suppress Text Wrap When Layer is Hidden	Tekan pembungkus teks saat lapisan disembunyikan
+Swap Fill and Stroke	Tukar isian dan guratan
+Swap Fill and Stroke (Shift+X)	Tukar isi dan goresan (Shift+X)
+Swap Text Fill and Stroke	Tukar isi dan goresan teks
+Swash	Swash
+Swatch Name	Nama swatch
+Swatch Name:	Nama swatch:
+Swatch Options	Opsi sampel
+Swatch Options…	Opsi swatch…
+Swatches	Swatch
+Swedish	Swedia
+Symbol	Simbol
+Symbols	Simbol
+Symmetrical	Simetris
+Synchronize	Sinkronkan
+Synchronize Book	Sinkronkan buku
+System default	Bawaan sistem
+Tab	Tab
+Tab Character	Karakter Tab
+Tab Position:	Posisi tab:
+Tab aligned on a character	Tab rata pada karakter
+Table	Tabel
+Table Dimensions	Dimensi tabel
+Table Options	Opsi tabel
+Table Panel	Panel tabel
+Table Style	Gaya tabel
+Table Style Options…	Opsi gaya tabel…
+Table of Contents	Daftar Isi
+Table of Contents Entries	Entri daftar isi
+Table of Contents…	Daftar isi…
+Table/Convert Cell Type	Tabel/Ubah jenis sel
+Table/Delete	Tabel/Hapus
+Table/Insert	Tabel/Sisipkan
+Table/Select	Tabel/Pilih
+Tablet 1024 × 1366	Tablet 1024 × 1366
+Tabloid	Tabloid
+Tabs	Tab
+Tabular Lining	Angka tabular lining
+Tabular Oldstyle	Angka tabular oldstyle
+Tag Frame	Beri tag bingkai
+Tag Text	Beri tag teks
+Tag the selection	Beri tag pada pilihan
+Tag:	Tag:
+Tagged	Ditandai
+Tagged PDF	PDF bertag
+Tags	Tag
+Take It	Ambil
+Take It and Go to Conflict	Ambil dan buka konflik
+Taken from other commands	Diambil dari perintah lain
+Takes effect the next time Pliego starts.	Berlaku saat Pliego dimulai berikutnya.
+Tan	Tan
+Target	Target
+Tate-Chu-Yoko	Tate-Chu-Yoko
+Tate-chu-yoko Digits:	Digit tate-chu-yoko:
+Tate-chu-yoko Settings	Pengaturan Tate-chu-yoko
+Teal	Teal
+Technique:	Teknik:
+Text	Teks
+Text After:	Teks setelah:
+Text Anchor	Jangkar teks
+Text Anchors	Jangkar teks
+Text Color	Warna Teks
+Text Display Options	Opsi tampilan teks
+Text Field	Kolom teks
+Text Frame	Bingkai teks
+Text Frame Options	Opsi bingkai teks
+Text Frame Options…	Opsi bingkai teks…
+Text Message	Pesan teks
+Text Style	Gaya teks
+Text Variables	Variabel teks
+Text Wrap	Bungkus teks
+Text:	Teks:
+The affected page contains objects. Delete the page anyway?	Halaman yang terpengaruh berisi objek. Tetap hapus halaman?
+The affected pages contain objects. Delete the pages anyway?	Halaman-halaman yang terpengaruh berisi objek. Tetap hapus halaman-halaman tersebut?
+The document has one layout: all its pages are exported.	Dokumen memiliki satu tata letak: semua halamannya diekspor.
+The file is too large	Berkas terlalu besar
+The fill isn't a gradient.	Isinya bukan gradasi.
+The library is empty. Select objects and Add Selection.	Pustaka kosong. Pilih objek lalu Tambahkan pilihan.
+The name is empty, too long or has control characters	Nama kosong, terlalu panjang, atau berisi karakter kontrol
+The object changes height as the page changes height. Click to lock the object height.	Tinggi objek berubah saat tinggi halaman berubah. Klik untuk mengunci tinggi objek.
+The object changes width as the page changes width. Click to lock the object width.	Lebar objek berubah saat lebar halaman berubah. Klik untuk mengunci lebar objek.
+The object's height is locked. Click to let the object change height as the page changes height.	Tinggi objek terkunci. Klik untuk membiarkan objek mengubah tinggi saat tinggi halaman berubah.
+The object's width is locked. Click to let the object change width as the page changes width.	Lebar objek terkunci. Klik untuk membiarkan objek mengubah lebar saat lebar halaman berubah.
+The scope {scope} is unknown	Cakupan {scope} tidak dikenal
+The selected fonts have no OpenType features.	Font yang dipilih tidak memiliki fitur OpenType.
+The set was not found	Set tidak ditemukan
+The stroke isn't a gradient.	Goresan bukan gradasi.
+The structure is valid.	Struktur valid.
+There are too many sets	Terlalu banyak set
+Thick - Thick	Tebal - Tebal
+Thick - Thin	Tebal - Tipis
+Thick - Thin - Thick	Tebal - Tipis - Tebal
+Thin - Thick	Tipis - Tebal
+Thin - Thick - Thin	Tipis - Tebal - Tipis
+Thin - Thin	Tipis - Tipis
+Thin Space	Spasi tipis
+Third Space	Spasi sepertiga
+This PDF has no layers.	PDF ini tidak memiliki lapisan.
+This command is unknown	Perintah ini tidak dikenal
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Dokumen ini menggunakan font yang tidak tersedia. Pilih pengganti, atau pilih Selesai untuk melanjutkan dengan font cadangan.
+This file is from a newer version (format {n})	Berkas ini berasal dari versi yang lebih baru (format {n})
+This is not a nodalia-keymap file	Ini bukan berkas nodalia-keymap
+This is not a shortcut set file	Ini bukan berkas set pintasan
+This page	Halaman ini
+This page is	Halaman ini adalah
+This story was edited in the layout: you'll be asked before those edits are replaced	Cerita ini diedit dalam tata letak: Anda akan ditanya sebelum suntingan tersebut diganti
+This style is in use. Text using it will be reassigned to:	Gaya ini sedang digunakan. Teks yang menggunakannya akan ditetapkan ulang ke:
+This swatch can't be edited.	Swatch ini tidak dapat diedit.
+Thread Text Frames	Untai bingkai teks
+Threshold	Ambang
+Tint	Tint
+Tint %	Tint %
+Tint:	Tint:
+Title	Judul
+Title Case	Huruf besar di awal kata
+Title:	Judul:
+Titling Alternates	Alternatif judul
+To Body	Ke badan
+To Footer	Ke footer
+To Header	Ke header
+To Text:	Ke teks:
+To family	Ke famili
+To spread	Ke sebaran
+To style	Ke gaya
+Toc title	Judul daftar isi
+Toggle Fill and Stroke	Beralih isi dan goresan
+Toggle Normal/Preview	Beralih normal/pratinjau
+Toggle Presentation	Alihkan presentasi
+Toggle Selection	Alihkan seleksi
+Toggle Text and Cell Selection	Alihkan pilihan teks dan sel
+Toggle double column	Alihkan kolom ganda
+Tolerance	Toleransi
+Too many shortcuts are assigned	Terlalu banyak pintasan yang ditetapkan
+Tools	Alat
+Tools Panel:	Panel alat:
+Tools: Double Column	Alat: Kolom ganda
+Top	Atas
+Top Edge:	Tepi atas:
+Top Inset	Sisip atas
+Top Left Corner	Sudut kiri atas
+Top Left:	Kiri atas:
+Top Margin	Margin Atas
+Top Right Corner	Sudut kanan atas
+Top Right:	Kanan atas:
+Top of Page	Atas Halaman
+Top:	Atas:
+Topics	Topik
+Track Changes	Lacak Perubahan
+Track Changes in All Stories	Lacak perubahan di semua cerita
+Tracking	Tracking
+Tracking:	Pelacakan:
+Trademark Symbol	Simbol merek dagang
+Traditional Chinese Kinsoku	Kinsoku Tionghoa tradisional
+Transform	Transformasi
+Transform Again	Ulangi transformasi
+Transform Again Individually	Transformasi lagi secara individual
+Transform Panel	Panel transformasi
+Transform Sequence Again	Urutan transformasi lagi
+Transform Sequence Again Individually	Urutan transformasi lagi secara individual
+Transform Values	Nilai transformasi
+Transformations are Totals	Transformasi adalah total
+Transition	Transisi
+Transitions play in interactive PDF (full-screen mode).	Transisi diputar dalam PDF interaktif (mode layar penuh).
+Transparency	Transparansi
+Transparency Blend Space	Ruang campuran transparansi
+Transparency Flattener	Perata transparansi
+Transparency Flattener Presets	Preset flattener transparansi
+Transparency…	Transparansi…
+Triangle	Segitiga
+Triangle - Wide	Segitiga - Lebar
+Trim	Pangkas
+TrueType font	Font TrueType
+Turkish	Turki
+Type	Teks
+Type & Tables	Teks & tabel
+Type Options	Opsi Teks
+Type Tool	Alat teks
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Ketik kata dengan ~ di setiap titik pemenggalan yang diizinkan (ex~am~ple); tanpa ~ kata tidak akan pernah dipenggal.
+Type on a Path	Teks pada jalur
+Type on a Path Options	Opsi teks pada jalur
+Type on a Path Options…	Opsi teks pada jalur…
+Type on a Path Tool	Alat teks di jalur
+Type/Bulleted and Numbered Lists	Teks/Daftar berpoin dan bernomor
+Type/Change Case	Teks/Ubah huruf
+Type/Hyperlinks & Cross-References	Teks/Hyperlink & referensi silang
+Type/Insert Break Character	Teks/Sisipkan karakter jeda
+Type/Insert Special Character/Hyphens and Dashes	Teks/Sisipkan karakter khusus/Tanda hubung dan tanda pisah
+Type/Insert Special Character/Markers	Teks/Sisipkan karakter khusus/Penanda
+Type/Insert Special Character/Other	Teks/Sisipkan karakter khusus/Lainnya
+Type/Insert Special Character/Quotation Marks	Teks/Sisipkan karakter khusus/Tanda kutip
+Type/Insert Special Character/Symbols	Teks/Sisipkan karakter khusus/Simbol
+Type/Insert White Space	Teks/Sisipkan spasi putih
+Type/Proof Setup	Teks/Pengaturan proof
+Type/Rotate Spread	Teks/Putar sebaran
+Type/Separations Preview	Teks/Pratinjau pemisahan
+Type/Story Direction	Teks/Arah cerita
+Type/Text Variables	Teks/Variabel teks
+Type/Track Changes	Teks/Lacak perubahan
+Type/Type on a Path	Teks/Ketik pada jalur
+Type:	Jenis:
+Type…	Tipe…
+Typical	Tipikal
+Typical Display	Tampilan tipikal
+Typography	Tipografi
+UI Scaling	Penskalaan UI
+UI Size:	Ukuran UI:
+UPPERCASE	HURUF BESAR
+URL:	URL:
+US Business Card	Kartu nama AS
+Ukrainian	Ukraina
+Unassigned	Tidak ditetapkan
+Uncover	Buka tutup
+Underline	Garis bawah
+Underline On	Garis bawah aktif
+Underline Options	Opsi garis bawah
+Undo	Urungkan
+Ungroup	Batalkan pengelompokan
+Ungroup Color Group	Lepaskan grup warna
+Units	Satuan
+Units & Increments	Satuan & penambahan
+Unlimited	Tanpa batas
+Unlink	Putus tautan
+Unlock	Buka kunci
+Unlock All Layers	Buka kunci semua lapisan
+Unlock All on Spread	Buka kunci semua di sebaran
+Unlock Zero Point	Buka kunci titik nol
+Unmerge	Batalkan penggabungan
+Unmerge Cells	Batalkan penggabungan sel
+Unreadable	Tidak terbaca
+Unsaved Changes	Perubahan Belum Disimpan
+Untag Selection	Batalkan tag pilihan
+Until the app is ready	Sampai aplikasi siap
+Up/Down Position:	Posisi atas/bawah:
+Update	Perbarui
+Update Data Source	Perbarui sumber data
+Update Index	Perbarui Indeks
+Update Link	Perbarui tautan
+Update Numbering	Perbarui penomoran
+Update Table of Contents	Perbarui daftar isi
+Update check is not supported in the web browser.	Pemeriksaan pembaruan tidak didukung di browser web.
+Url	Url
+Use	Gunakan
+Use Black Point Compensation	Gunakan kompensasi titik hitam
+Use Custom Baseline Grid	Gunakan grid baseline kustom
+Use Default	Gunakan default
+Use Document Style Definition	Gunakan definisi gaya dokumen
+Use File Defaults	Gunakan default berkas
+Use Global Light	Gunakan Cahaya Global
+Use OpenType Pro Ruby Glyphs	Gunakan glif ruby OpenType Pro
+Use Paragraph Gyoudori	Gunakan Gyoudori paragraf
+Use Typographer's Quotes	Gunakan tanda kutip tipografis
+Use minimum height	Gunakan tinggi minimum
+Use minimum width	Gunakan lebar minimum
+Use the Desktop's Title Bar	Gunakan bilah judul desktop
+User Dictionary	Kamus pengguna
+User Dictionary (this document)	Kamus pengguna (dokumen ini)
+User Dictionary Words	Kata kamus pengguna
+User Dictionary…	Kamus pengguna…
+Username	Nama pengguna
+Utilities	Utilitas
+VA	VA
+Validate	Validasi
+Validate from Root Element	Validasi dari elemen akar
+Value	Nilai
+Variable Font	Font variabel
+Variable font	Font variabel
+Version	Versi
+Versions	Versi
+Vertical	Vertikal
+Vertical Gridline Every:	Setiap berapa garis grid vertikal:
+Vertical Justification	Justifikasi vertikal
+Vertical Margins:	Margin vertikal:
+Vertical Scale	Skala Vertikal
+Vertical Scale:	Skala vertikal:
+Vertical Spacing	Spasi vertikal
+Vertical Type Tool	Alat teks vertikal
+Vertical Type on a Path Tool	Alat teks vertikal di jalur
+Vertical justification	Justifikasi vertikal
+Vertical:	Vertikal:
+View	Tampilan
+View Options	Opsi Tampilan
+View Threshold:	Ambang batas tampilan:
+View/Display Performance	Tampilan/Performa tampilan
+View/Extras	Tampilan/Ekstra
+View/Grids & Guides	Tampilan/Grid & panduan
+View/Proof Setup	Tampilan/Pengaturan proof
+View/Rotate Spread	Tampilan/Putar sebaran
+View/Screen Mode	Tampilan/Mode layar
+View/Separations Preview	Tampilan/Pratinjau pemisahan
+View/Structure	Tampilan/Struktur
+Violet	Ungu
+Visible	Terlihat
+W:	W:
+Warichu	Warichu
+Warichu Settings	Pengaturan Warichu
+Warichu Size:	Ukuran Warichu:
+Warning	Peringatan
+Wavy	Bergelombang
+Web	Web
+Web 1024 × 768	Web 1024 × 768
+Web 1366 × 768	Web 1366 × 768
+Web 1920 × 1080	Web 1920 × 1080
+Web Hyperlink	Hyperlink web
+Website	Situs web
+Weight	Ketebalan
+Weight:	Ketebalan:
+Welcome to Pliego	Selamat datang di Pliego
+When Scaling	Saat penskalaan
+White Circle	Lingkaran putih
+White Sesame Dot	Titik wijen putih
+White Triangle	Segitiga putih
+Whole word	Kata utuh
+Width	Lebar
+Width Only	Hanya lebar
+Width only	Hanya lebar
+Width:	Lebar:
+Will change	Akan berubah
+Win	Win
+Window	Jendela
+Window/Arrange	Jendela/Susun
+Window/Interactive	Jendela/Interaktif
+Window/Interface Color Theme	Jendela/Tema warna antarmuka
+Window/Output	Jendela/Output
+Window/Panels	Jendela/Panel
+Window/Type & Tables	Jendela/Teks & tabel
+Window/Utilities	Jendela/Utilitas
+Wipe	Sapuan
+With Shortcut	Dengan pintasan
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Dengan format perubahan dan kolom Ubah ke kosong, teks yang ditemukan tetap dan hanya diformat ulang
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Dengan format pencarian, hanya teks yang memilikinya yang ditemukan; jika kolom Temukan kosong, semua teks yang memilikinya ditemukan
+Word	Kata
+Word Spacing:	Spasi Kata:
+Words with at Least:	Kata dengan minimal:
+Words, one per line:	Kata, satu per baris:
+Working CMYK	CMYK kerja
+Workspace	Ruang kerja
+Wrap Around Bounding Box	Bungkus di sekeliling kotak pembatas
+Wrap Around Object Shape	Bungkus di sekeliling bentuk objek
+Wrap Content	Bungkus konten
+X Offset:	Offset X:
+X offset	Offset X
+X relative	X relatif
+X:	X:
+Y Offset:	Offset Y:
+Y offset	Offset Y
+Y:	Y:
+Yellow	Kuning
+Your Recent Items	Item terbaru Anda
+Zoom In	Perbesar
+Zoom Out	Perkecil
+Zoom To	Zoom ke
+Zoom Tool	Alat zoom
+[Any Style]	[Gaya apa pun]
+[Automatic]	[Otomatis]
+[Basic Paragraph]	[Paragraf dasar]
+[Basic] (working) ▾	[Dasar] (kerja) ▾
+[Black] Overprint	Overprint [Hitam]
+[Custom]	[Kustom]
+[Default]	[Default]
+[No Group]	[Tanpa grup]
+[No Language]	[Tanpa bahasa]
+[No Paragraph Style]	[Tanpa gaya paragraf]
+[None]	[Tidak ada]
+[None] — choose a colour on the ramp.	[Tidak ada] — pilih warna pada gradasi.
+[Same style]	[Gaya yang sama]
+a, b, c, d...	a, b, c, d...
+bottom	bawah
+center	tengah
+characters	karakter
+chars	karakter
+digits	digit
+document	dokumen
+dropcap	dropcap
+emSpace	spasi em
+empty shortcut	pintasan kosong
+enSpace	spasi en
+error	kesalahan
+errors	kesalahan
+for	untuk
+forcedLineBreak	jeda baris paksa
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — bantuan, umpan balik, dan berbagi karya
+graphic	grafik
+hyphens	tanda hubung
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	pengeditan gambar
+in a context that is not imported	dalam konteks yang tidak diimpor
+interface design and prototyping	desain antarmuka dan prototipe
+items	item
+justify	rata
+key sequences are not supported	urutan tombol tidak didukung
+layer	lapisan
+layers	lapisan
+letters	huruf
+line	baris
+line {n}	baris {n}
+lines	baris
+lowercase	huruf kecil
+modifier {key} given twice	modifier {key} diberikan dua kali
+more than one command fits	lebih dari satu perintah cocok
+motion graphics and visual effects	grafik gerak dan efek visual
+no command has this name	tidak ada perintah dengan nama ini
+not separated	tidak dipisahkan
+numeric keypad key read as main key	tombol keypad numerik dibaca sebagai tombol utama
+objects	objek
+only a command of the other kind fits (tool or menu command)	hanya perintah jenis lain yang cocok (alat atau perintah menu)
+page {n}	halaman {n}
+pages	halaman
+photo library and raw development	pustaka foto dan pengembangan raw
+press keys	tekan tombol
+reading, organizing and protecting PDFs	membaca, mengatur, dan melindungi PDF
+reserved by the system	dicadangkan oleh sistem
+selection	pilihan
+sentences	kalimat
+stories	cerita
+story	cerita
+tab	tab
+taken by a later entry	diambil oleh entri berikutnya
+taken by {label}	diambil oleh {label}
+text	teks
+the default printer	printer default
+the scope is unknown	cakupan tidak dikenal
+the scope name is not valid	nama cakupan tidak valid
+the set's shortcuts could not be added	pintasan set tidak dapat ditambahkan
+the shortcut has no key	pintasan tidak memiliki tombol
+the shortcut is too long	pintasan terlalu panjang
+the shortcuts could not be removed	pintasan tidak dapat dihapus
+through	sampai
+top	atas
+unassigned	tidak ditetapkan
+unknown key {key}	tombol tidak dikenal {key}
+unknown modifier {key}	modifier tidak dikenal {key}
+unsupported modifier {key}	modifier tidak didukung {key}
+unused	tidak digunakan
+up to	hingga
+vector illustration	ilustrasi vektor
+video editing, color and sound	pengeditan video, warna, dan suara
+warnings	peringatan
+words	kata
+x Height	Tinggi x
+{chord} (Default)	{chord} (Default)
+{chord} (press again for a double press)	{chord} (tekan lagi untuk tekan ganda)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} dicadangkan oleh sistem
+{chord} was removed from {label}	{chord} dihapus dari {label}
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	{contributors} kontributor · {commits} komit
+{count} characters don't fit	{count} karakter tidak muat
+{count} conflict(s): {names}	{count} konflik: {names}
+{count} glyphs — click to insert at the text cursor	{count} glyph — klik untuk menyisipkan di kursor teks
+{count} match(es)	{count} kecocokan
+{count} replacement(s) made	{count} penggantian dilakukan
+{count} shortcuts are reserved by the system and were left out.	{count} pintasan dicadangkan oleh sistem dan dikecualikan.
+{key}: listed more than once	{key}: tercantum lebih dari sekali
+{key}: no command has this name	{key}: tidak ada perintah dengan nama ini
+{key}: part of the entry was dropped	{key}: sebagian entri dibuang
+{key}: the scope in “{text}” is unknown	{key}: cakupan di “{text}” tidak dikenal
+{key}: {text} is reserved by the system	{key}: {text} dicadangkan oleh sistem
+{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” bukan pintasan ({error})
+{label} (Changed)	{label} (Diubah)
+{label} (cycles)	{label} (siklus)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, keduanya berfungsi)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} mempertahankan pintasannya (dicocokkan berdasarkan nama menu panel)
+{label}: press keys	{label}: tekan tombol
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (Sekarang digunakan oleh {holder})
+{label}: {name} (double-click: Color Picker)	{label}: {name} (klik ganda: Pemilih warna)
+{menu} Menu	Menu {menu}
+{name} → process	{name} → proses
+{name}: import cancelled while a dialog is open; choose the file again	{name}: impor dibatalkan saat kotak dialog terbuka; pilih berkas lagi
+{name}: {count} step(s) done	{name}: {count} langkah selesai
+{n} command changed	{n} perintah diubah
+{n} command will change	{n} perintah akan berubah
+{n} commands changed	{n} perintah diubah
+{n} commands will change	{n} perintah akan berubah
+{n} entries cut at a limit	{n} entri dipotong pada batas
+{n} entries were ignored: too many commands	{n} entri diabaikan: terlalu banyak perintah
+{n} entry cut at a limit	{n} entri dipotong pada batas
+{n} entry was ignored: too many commands	{n} entri diabaikan: terlalu banyak perintah
+{n} item could not be read	{n} item tidak dapat dibaca
+{n} item not matched	{n} item tidak cocok
+{n} item without a shortcut	{n} item tanpa pintasan
+{n} items could not be read	{n} item tidak dapat dibaca
+{n} items not matched	{n} item tidak cocok
+{n} items without a shortcut	{n} item tanpa pintasan
+{n} key read approximately	{n} tombol dibaca secara perkiraan
+{n} keys read approximately	{n} tombol dibaca secara perkiraan
+{n} saved shortcut could not be used	{n} pintasan tersimpan tidak dapat digunakan
+{n} saved shortcuts could not be used	{n} pintasan tersimpan tidak dapat digunakan
+{n} shortcut also works in another scope	{n} pintasan juga berfungsi dalam cakupan lain
+{n} shortcut is assigned more than once	{n} pintasan ditetapkan lebih dari sekali
+{n} shortcuts also work in another scope	{n} pintasan juga berfungsi dalam cakupan lain
+{n} shortcuts are assigned more than once	{n} pintasan ditetapkan lebih dari sekali
+{pages} Pages in {spreads} Spreads	{pages} Halaman dalam {spreads} Sebaran
+{panel} Panel	Panel {panel}
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Tambahkan
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	“{file}” sudah ada. Apakah Anda ingin menggantinya?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}” telah diedit dalam tata letak ini. Memperbarui akan mengganti suntingan tersebut dengan teks dari berkas.
+“{}” has changes that are not saved. Save them before closing?	“{}” memiliki perubahan yang belum disimpan. Simpan sebelum menutup?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-klik menghapus penimpaan
+▲ Modified	▲ Diubah
+⚠ Missing	⚠ Hilang
+⚠ out of date	⚠ kedaluwarsa
+⚠ {chord} is used by {label}	⚠ {chord} digunakan oleh {label}

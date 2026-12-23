@@ -1,0 +1,3040 @@
+# Pliego interface strings (tr): English<TAB>translation. AI-drafted, not reviewed by a native speaker.
+  Close \s	  Kapat
+  New file \s	  Yeni dosya
+  OK \s	  Tamam \s
+  Open \s	  Aç
+  Open sample magazine \s	  Örnek dergiyi aç
+  Save \s	  Kaydet
+  Update \s	  Güncelle
+ (auto)	 (otomatik)
+% of all commits	Tüm işlemelerin %'si
+(Paragraph Font)	(Paragraf Yazı Tipi)
+(Text Color)	(Metin Rengi)
+(Top Level)	(En Üst Düzey)
+(any)	(herhangi)
+(cycles)	(döngüler)
+(import)	(içe aktarma)
+(modified)	(değiştirilmiş)
+(no effects)	(efekt yok)
+(unchanged)	(değişmedi)
++ Add Version	+ Sürüm Ekle
++Bin	+Bin
++LOC	+LOC
+1 Parent Character	1 Üst Karakter
+1 Ruby Character	1 Ruby Karakteri
+1 Ruby Character Aki	1 Ruby Karakteri Aki
+1-2-1 (JIS) Rule	1-2-1 (JIS) Kuralı
+1-2-1 Aki	1-2-1 Aki
+1/2 Parent Character	1/2 Üst Karakter
+1/2 Ruby Character	1/2 Ruby Karakteri
+180°	180°
+90° CCW	90° SGY
+90° CW	90° SY
+A PNG or JPEG file; left empty, the first page is the cover.	PNG veya JPEG dosyası; boş bırakılırsa ilk sayfa kapak olur.
+A command can have at most {n} shortcuts	Bir komutun en fazla {n} kısayolu olabilir
+A file per layout	Düzen başına bir dosya
+A set with this name exists	Bu adda bir küme var
+A, B, C, D...	A, B, C, D...
+About	Hakkında
+About Pliego	Pliego Hakkında
+Above/Right	Üstte/Sağda
+Absolute Colorimetric	Mutlak Kolorimetrik
+Absolute Numbering (instead of Section Numbering)	Mutlak numaralandırma (bölüm numaralandırması yerine)
+Absorb Ideographic Space at Line End	Satır Sonunda İdeografik Boşluğu Emer
+Accept	Kabul Et
+Accept All	Tümünü Kabul Et
+Accept All Changes	Tüm Değişiklikleri Kabul Et
+Accept Change	Değişikliği Kabul Et
+Across the Line:	Satır boyunca:
+Action	Eylem
+Activate Document	Belgeyi Etkinleştir
+Activate Panel	Paneli Etkinleştir
+Actual Size	Gerçek Boyut
+Add	Ekle
+Add Anchor	Çapa Ekle
+Add Anchor Point	Bağlantı Noktası Ekle
+Add Anchor Point Tool	Çapa Noktası Ekle Aracı
+Add CMYK Swatch	CMYK Örneği Ekle
+Add Document	Belge Ekle
+Add Document…	Belge Ekle…
+Add Hyphenation Exception	Heceleme İstisnası Ekle
+Add Item	Öğe Ekle
+Add Page to Spread	Çift Sayfaya Sayfa Ekle
+Add Selection	Seçimi Ekle
+Add Selection to Article	Seçimi Makaleye Ekle
+Add Tab	Sekme Ekle
+Add Unnamed Colors	Adsız Renkleri Ekle
+Add a shortcut to {label}	{label} için kısayol ekle
+Add an object effect to the selected target	Seçili hedefe bir nesne efekti ekle
+Add and remove pages as the primary text frame's story grows and shrinks	Ana metin çerçevesinin hikâyesi büyüdükçe veya küçüldükçe sayfa ekle ve kaldır
+Add at least one version.	En az bir sürüm ekleyin.
+Add the selection	Seçimi ekle
+Add to Dictionary	Sözlüğe Ekle
+Add to Flex Layout	Esnek Düzene Ekle
+Add to Previous Spread	Önceki Çift Sayfaya Ekle
+Add to Swatches	Renk Örneklerine Ekle
+Add to the name	Adına ekle
+Added	Eklendi
+Added Text (highlighted)	Eklenen metin (vurgulu)
+Added swatch	Örnek eklendi
+Address:	Adres:
+Adjust Layout	Düzeni Ayarla
+Adjust Layout (objects follow the new page size)	Düzeni ayarla (nesneler yeni sayfa boyutunu izler)
+Adjust Rotation	Döndürmeyi Ayarla
+Adjust Tsume	Tsume'yi Ayarla
+Adjust layout	Düzeni ayarla
+Adjust page elements to document changes	Sayfa öğelerini belge değişikliklerine göre ayarla
+Adjustment When Ruby Is Longer Than Parent	Ruby üst karakterden uzun olduğunda ayarlama
+Advance seconds	Saniye ilerlet
+Advanced	Gelişmiş
+Advanced Character Formats	Gelişmiş karakter biçimleri
+Advanced Type	Gelişmiş Yazı
+Affix in	Eklenti konumu
+After	Sonra
+After First:	İlkten Sonra:
+After Page	Sayfadan Sonra
+Agates	Agate
+Align	Hizala
+Align Center	Ortaya Hizala
+Align From:	Şuradan Hizala:
+Align Left	Sola Hizala
+Align Left Edge	Sol Kenarı Hizala
+Align On:	Hizalama Ekseni:
+Align Only First Line to Grid	Yalnızca İlk Satırı Izgaraya Hizala
+Align Right	Sağa Hizala
+Align Stroke:	Çizgiyi Hizala:
+Align To	Hizalama Hedefi
+Align away from spine	Cilt kenarından uzağa hizala
+Align bottom edges	Alt kenarları hizala
+Align center	Ortaya hizala
+Align horizontal centers	Yatay merkezleri hizala
+Align left	Sola hizala
+Align left edges	Sol kenarları hizala
+Align right	Sağa hizala
+Align right edges	Sağ kenarları hizala
+Align to Baseline Grid	Taban Çizgisi Izgarasına Hizala
+Align to Grid:	Izgaraya hizala:
+Align to Key Object	Anahtar Nesneye Hizala
+Align to Margins	Kenar Boşluklarına Hizala
+Align to Object Centers	Nesne Merkezlerine Hizala
+Align to Object Edges	Nesne Kenarlarına Hizala
+Align to Page	Sayfaya Hizala
+Align to Selection	Seçime Hizala
+Align to Spread	Çift Sayfaya Hizala
+Align to baseline grid	Taban çizgisi ızgarasına hizala
+Align top edges	Üst kenarları hizala
+Align towards spine	Cilt kenarına doğru hizala
+Align vertical centers	Dikey merkezleri hizala
+Align:	Hizala:
+Alignment	Hizalama
+Alignment:	Hizalama:
+All	Tümü
+All Caps	Tümü Büyük Harf
+All Classes	Tüm sınıflar
+All Commands	Tüm Komutlar
+All Documents	Tüm Belgeler
+All Inks	Tüm Mürekkepler
+All Lines in Paragraph	Paragraftaki Tüm Satırlar
+All Spots to Process	Tüm Spotları Prosese Dönüştür
+All layouts in one PDF	Tüm düzenler tek PDF'te
+All pages	Tüm sayfalar
+All records	Tüm kayıtlar
+Allow	İzin ver
+Allow Selected Spread to Shuffle	Seçili Çift Sayfanın Karıştırılmasına İzin Ver
+Allow Spread to Shuffle	Çift Sayfanın Karıştırılmasına İzin Ver
+Along the Line:	Satır boyunca:
+Alpha Channel	Alfa Kanalı
+Also used by {label}	{label} tarafından da kullanılıyor
+Alt	Alt
+Alt-click clears overrides	Alt-tıklama geçersiz kılmaları temizler
+Alternate Layout Options…	Alternatif Düzen Seçenekleri…
+Alternate layout	Alternatif düzen
+Alternating Row Fills	Dönüşümlü Satır Dolguları
+Anchor	Çapa
+Anchor Point(s)	Çapa Noktası(ları)
+Anchored Object	Bağlı Nesne
+Anchored Object Options	Bağlı Nesne Seçenekleri
+Anchored Object Options…	Bağlı Nesne Seçenekleri…
+Anchored Objects	Bağlı Nesneler
+Angle	Açı
+Angle:	Açı:
+Any Previous Level	Önceki herhangi bir düzey
+Anywhere	Herhangi bir yerde
+Appearance	Görünüm
+Appearance of Black	Siyahın Görünümü
+Application	Uygulama
+Applies to fill	Dolguya uygulanır
+Applies to text	Metne uygulanır
+Apply	Uygula
+Apply "{name}", Clear Overrides	"{name}" uygula, Geçersiz Kılmaları Temizle
+Apply Attributes (Eyedropper	Öznitelikleri Uygula (Damlalık
+Apply Attributes (Eyedropper)	Öznitelikleri Uygula (Damlalık)
+Apply Bullets	Madde İşaretleri Uygula
+Apply Cell Style	Hücre Stili Uygula
+Apply Character Style	Karakter Stili Uygula
+Apply Color	Renk Uygula
+Apply Color (,)	Renk Uygula (,)
+Apply Condition	Koşul Uygula
+Apply Gradient	Degradeyi Uygula
+Apply Gradient (.)	Gradyan Uygula (.)
+Apply None	Hiçbirini Uygula
+Apply None (/)	Hiçbirini Uygula (/)
+Apply Normal	Normal Uygula
+Apply Numbering & Section Options	Numaralandırma ve Bölüm Seçeneklerini Uygula
+Apply Numbers	Numaralar Uygula
+Apply Object Style	Nesne Stili Uygula
+Apply Paragraph Style	Paragraf Stilini Uygula
+Apply Parent	Üst Sayfayı Uygula
+Apply Parent to Pages	Üst Sayfayı Sayfalara Uygula
+Apply Parent to Pages…	Üst Sayfayı Sayfalara Uygula…
+Apply Style to Selection	Seçime Stil Uygula
+Apply Style:	Stili Uygula:
+Apply Subscript	Alt Simge Uygula
+Apply Superscript	Üst Simge Uygula
+Apply Table Style	Tablo Stili Uygula
+Apply Text Attributes (Eyedropper)	Metin Özniteliklerini Uygula (Damlalık)
+Apply To:	Uygulanacağı yer:
+Apply the changes; objects follow the new page size and margins	Değişiklikleri uygula; nesneler yeni sayfa boyutunu ve kenar boşluklarını izler
+Apply to All Spreads	Tüm Çift Sayfalara Uygula
+Apply to Stroke	Çizgiye Uygula
+Apply to:	Uygulanacağı yer:
+Approximated	Yaklaşık
+Arabic	Arapça
+Arrange	Düzenle
+Arrangement	Düzenleme
+Art	Sanat
+Article Options	Makale Seçenekleri
+Articles	Makaleler
+Artifact	Yapay öğe
+Ascent	Yükselme
+Asset	Varlık
+Assets	Varlıklar
+Assign	Ata
+Assign to Selected	Seçilene Ata
+Assign {chord} to {label}	{chord} kısayolunu {label} için ata
+At End of Document	Belgenin Sonunda
+At Least	En az
+At Start of Document	Belgenin Başında
+At Start/End of Paragraph	Paragrafın Başında/Sonunda
+At end	Sonda
+At least 1 s	En az 1 sn
+At least 2 s	En az 2 sn
+At least 3 s	En az 3 sn
+At least 5 s	En az 5 sn
+Attributes	Öznitelikler
+Attrs	Öznitelikler
+Author	Yazar
+Auto	Otomatik
+Auto Align at Line Start/End	Satır başında/sonunda otomatik hizala
+Auto Rename	Otomatik Yeniden Adlandır
+Auto Size	Otomatik Boyut
+Auto Tate-Chu-Yoko	Otomatik Tate-Chu-Yoko
+Auto Tate-chu-yoko Settings	Otomatik Tate-chu-yoko Ayarları
+Auto fit	Otomatik sığdır
+Auto size	Otomatik boyut
+Auto size reference	Otomatik boyut referansı
+Auto-Collapse Iconic Panels	İkonik Panelleri Otomatik Daralt
+Auto-Fit	Otomatik Sığdır
+Auto-Size	Otomatik Boyut
+Auto-Sizing	Otomatik Boyutlandırma
+Autocorrect	Otomatik düzeltme
+Automatic Chapter Numbering	Otomatik Bölüm Numaralandırma
+Automatic Page Numbering	Otomatik Sayfa Numaralandırma
+Axis	Eksen
+Back	Geri
+Balance Columns	Sütunları Dengele
+Balance Ragged Lines	Düzensiz Satırları Dengele
+Bands	Bantlar
+Bar	Çubuk
+Barbed	Dikenli
+Base Color:	Temel Renk:
+Based On	Temel Alınan
+Based On:	Temel Alınan:
+Based on Paragraph Style Export Tags	Paragraf Stili Dışa Aktarma Etiketlerine Göre
+Based on Parent:	Üst Sayfaya Göre:
+Based on:	Temel alınan:
+Baseline	Taban
+Baseline Grid	Taban Izgarası
+Baseline Options	Taban Çizgisi Seçenekleri
+Baseline Shift	Taban Çizgisi Kayması
+Baseline Shift:	Taban Kayması:
+Basic Blending	Temel Karıştırma
+Basic Character Formats	Temel karakter biçimleri
+Basic Feather	Temel Yumuşatma
+Before	Önce
+Before Last:	Sonundan Önce:
+Before Page	Sayfadan Önce
+Below/Left	Altta/Solda
+Better Spacing	Daha İyi Aralık
+Between Entry and Number:	Giriş ile Numara Arası:
+Between syllables (not only at spaces)	Heceler arasında (yalnızca boşluklarda değil)
+Bevel	Eğim
+Bevel and Emboss	Pah Kır ve Kabart
+Beveled Rectangle	Pahlı Dikdörtgen
+Binary assets added	İkili varlıklar eklendi
+Binary assets removed	İkili varlıklar kaldırıldı
+Bind to frame	Çerçeveye bağla
+Binding	Cilt
+Binding:	Cilt:
+Black	Siyah
+Black Circle	Siyah Daire
+Black Triangle	Siyah Üçgen
+Blank Document Presets	Boş Belge Ön Ayarları
+Bleed	Taşma
+Bleed Marks	Taşma İşaretleri
+Bleed and Slug	Taşma ve Yer Tutucu
+Bleed, no marks	Taşma, işaretsiz
+Bleed:	Taşma:
+Blending	Karıştırma
+Blinds	Panjur
+Blue	Mavi
+Body Rows	Gövde Satırları
+Bold	Kalın
+Book	Kitap
+Book Name:	Kitap Adı:
+Bookmarks	Yer İmleri
+Bookmarks panel	Yer işaretleri paneli
+Border	Kenarlık
+Both	İkisi de
+Both Sides	Her İki Kenar
+Both pages of the parent spread	Üst çift sayfanın iki sayfası
+Both pages of the spread	Çift sayfanın iki sayfası
+Bottom	Alt
+Bottom Edge:	Alt Kenar:
+Bottom Inset	Alt İç Boşluk
+Bottom Left Corner	Sol Alt Köşe
+Bottom Left:	Sol Alt:
+Bottom Right Corner	Sağ Alt Köşe
+Bottom Right:	Sağ Alt:
+Bottom:	Alt:
+Bounding Box (All Layers)	Sınırlayıcı Kutu (Tüm Katmanlar)
+Bounding Box (Visible Layers Only)	Sınırlayıcı Kutu (Yalnızca Görünür Katmanlar)
+Box	Kutu
+Break Link to Style	Stil Bağlantısını Kır
+Break Thread	Ara Vermek
+Bring Forward	Öne Getir
+Bring to Front	En Öne Getir
+Brown	Kahverengi
+Built-in sets cannot be changed	Yerleşik kümeler değiştirilemez
+Bullet Character	Madde İşareti Karakteri
+Bullet Character:	Madde İşareti Karakteri:
+Bulleted & Numbered Lists	Madde İşaretli ve Numaralı Listeler
+Bulleted List	Madde İşaretli Liste
+Bulleted and Numbered Lists	Madde İşaretli ve Numaralı Listeler
+Bullets	Madde İşaretleri
+Bullets and Numbering	Madde İşaretleri ve Numaralandırma
+Bullets and Numbering…	Madde İşaretleri ve Numaralandırma…
+Bullseye	Hedef
+Bundled	Paketli
+Bunri-Kinshi	Bunri-Kinshi
+Business Card	Kartvizit
+Butt	Düz
+Buttons	Düğmeler
+Buttons act in interactive PDF export.	Düğmeler etkileşimli PDF dışa aktarımında çalışır.
+Buttons and Forms	Düğmeler ve Formlar
+CMYK	CMYK
+CMYK:	CMYK:
+Can't Open the File	Dosya Açılamıyor
+Can't Place the File	Dosya Yerleştirilemiyor
+Cancel	İptal
+Cancel Import	İçe Aktarmayı İptal Et
+Cancel Preview	Önizlemeyi İptal Et
+Cancel the new shortcut	Yeni kısayolu iptal et
+Cancelled: the document the dialog was for has closed	İptal edildi: iletişim kutusunun ait olduğu belge kapandı
+Cannot be edited	Düzenlenemez
+Cap Height	Büyük Harf Yüksekliği
+Cap:	Uç:
+Caps Lock	Caps Lock
+Captions	Başlıklar
+Capture	Yakala
+Case	Büyük/Küçük
+Case sensitive	Büyük/küçük harfe duyarlı
+Case:	Büyük/küçük harf:
+Cell Fill	Hücre Dolgusu
+Cell Number:	Hücre Numarası:
+Cell Options	Hücre Seçenekleri
+Cell Stroke	Hücre Çizgisi
+Cell Style	Hücre Stili
+Cell Style Options…	Hücre Stili Seçenekleri…
+Cell Text	Hücre Metni
+Cell Type	Hücre Türü
+Cell edges	Hücre kenarları
+Center	Ortala
+Center Content	İçeriği Ortala
+Center in frame	Çerçevede ortala
+Centered	Ortalanmış
+Centered tab	Ortalanmış sekme
+Centimeters	Santimetre
+Change	Değiştir
+Change All	Tümünü Değiştir
+Change All (Object	Tümünü Değiştir (Nesne
+Change All (Object)	Tümünü Değiştir (Nesne)
+Change Case	Büyük/Küçük Harf Değiştir
+Change Format Settings	Değiştirilecek Biçim Ayarları
+Change Format:	Değiştirilecek Biçim:
+Change Panel Layout	Panel Düzenini Değiştir
+Change Tab	Sekmeyi Değiştir
+Change To	Şuna Değiştir
+Change fill to:	Dolguyu şuna değiştir:
+Change to:	Şuna değiştir:
+Change/Find	Değiştir/Bul
+Changed	Değiştirildi
+Changes	Değişiklikler
+Character	Karakter
+Character Color	Karakter Rengi
+Character Formatting	Karakter Biçimlendirme
+Character Formatting Controls	Karakter Biçimlendirme Denetimleri
+Character Settings	Karakter Ayarları
+Character Style	Karakter Stili
+Character Style Options	Karakter Stili Seçenekleri
+Character Style Options…	Karakter Stili Seçenekleri…
+Character Style:	Karakter Stili:
+Character Styles	Karakter Stilleri
+Character Styles panel	Karakter Stilleri paneli
+Character:	Karakter:
+Characters	Karakterler
+Characters After Break:	Kırımdan Sonraki Karakterler:
+Characters Before Break:	Kırımdan Önceki Karakterler:
+Characters:	Karakterler:
+Check Box	Onay Kutusu
+Check Spelling	Yazımı Denetle
+Check Spelling…	Yazımı Denetle…
+Check for Updates…	Güncellemeleri Denetle…
+Checked by default	Varsayılan olarak işaretli
+Chinese	Çince
+Chinese: Simplified	Çince: Basitleştirilmiş
+Chinese: Traditional	Çince: Geleneksel
+Choices	Seçenekler
+Choke:	Daraltma:
+Choose Image…	Görsel Seç…
+Choose a command…	Bir komut seçin…
+Choose a link.	Bir bağlantı seçin.
+Choose at least one layout.	En az bir düzen seçin.
+Choose…	Seç…
+Ciceros	Cicero
+Circle	Daire
+Circle - Solid	Daire - Dolu
+Class:	Sınıf:
+Clear	Temizle
+Clear All	Tümünü Temizle
+Clear All Tabs	Tüm Sekmeleri Temizle
+Clear Conveyor	Taşıyıcıyı Temizle
+Clear Frame Fitting Options	Çerçeve Sığdırma Seçeneklerini Temizle
+Clear Object Style Overrides	Nesne Stili Geçersiz Kılmalarını Temizle
+Clear Recent Files	Son Dosyaları Temizle
+Clear Rotation	Döndürmeyi Temizle
+Clear Transformations	Dönüşümleri Temizle
+Clear overrides	Geçersiz kılmaları temizle
+Clear specified attributes	Belirtilen öznitelikleri temizle
+Click a key to see its shortcuts	Kısayollarını görmek için bir tuşa tıklayın
+Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Dahil etmek veya hariç tutmak için bir çizgiye tıklayın. Çift tıklama tüm dış veya tüm iç çizgileri seçer; üç kez tıklama tüm çizgileri seçer veya temizler.
+Click to pin the object relative to the page edge.	Nesneyi sayfa kenarına göre sabitlemek için tıklayın.
+Clip to Frame	Çerçeveye Kırp
+Clipping Path	Kırpma Yolu
+Clipping Path Options…	Kırpma Yolu Seçenekleri…
+Clipping Path…	Kırpma Yolu…
+Close	Kapat
+Close Book	Kitabı Kapat
+Close Library	Kitaplığı Kapat
+Close Other Panels in Group	Gruptaki Diğer Panelleri Kapat
+Close Panel	Paneli Kapat
+Close Path	Yolu Kapat
+Close Tab Group	Sekme Grubunu Kapat
+Close Window	Pencereyi Kapat
+Close panel window	Panel penceresini kapat
+Closed Path	Kapalı Yol
+Col ←	Sütun ←
+Col →	Sütun →
+Collapse to Icons	Simgelere Daralt
+Collect	Topla
+Collect objects with the Content Collector (B); place them with the Content Placer.	Nesneleri İçerik Toplayıcı ile (B) toplayın; İçerik Yerleştirici ile yerleştirin.
+Color	Renk
+Color Blindness – Deuteranopia	Renk Körlüğü – Deuteranopi
+Color Blindness – Protanopia	Renk Körlüğü – Protanopi
+Color Group Options	Renk Grubu Seçenekleri
+Color Group Options…	Renk Grubu Seçenekleri…
+Color Mode	Renk Modu
+Color Mode:	Renk Modu:
+Color Picker	Renk Seçici
+Color Settings	Renk Ayarları
+Color Settings…	Renk Ayarları…
+Color Theme	Renk Teması
+Color Theme Tool	Renk Teması Aracı
+Color Theme:	Renk Teması:
+Color Theme…	Renk Teması…
+Color Type	Renk Türü
+Color Type:	Renk Türü:
+Color font	Renkli yazı tipi
+Color spectrum	Renk spektrumu
+Color:	Renk:
+Colors and Inks	Renkler ve Mürekkepler
+Colors and Inks: {process} process, {spot} spot	Renkler ve Mürekkepler: {process} proses, {spot} spot
+Colour	Renk
+Colour Picker	Renk Seçici
+Column	Sütun
+Column Break	Sütun Sonu
+Column Gutter	Sütun Oluğu
+Column Rules	Sütun Çizgileri
+Column Separator	Sütun Ayırıcı
+Column Width	Sütun Genişliği
+Column gutter	Sütun oluğu
+Column spacing	Sütun aralığı
+Column width	Sütun genişliği
+Columns	Sütunlar
+Columns first	Önce sütunlar
+Columns kind	Sütun türü
+Columns:	Sütunlar:
+Comb	Tarak
+Combo Box	Açılır Kutu
+Comma	Virgül
+Command	Komut
+Command for {item}	{item} için komut
+Commands	Komutlar
+Commercial Printing	Ticari Baskı
+Commit Preview	Önizlemeyi Kaydet
+Commits	İşlemeler
+Community	Topluluk
+Community & Project Links	Topluluk ve Proje Bağlantıları
+Company	Şirket
+Company:	Şirket:
+Composer	Derleyici
+Composer:	Yazar:
+Composition	Düzen
+Compress Images	Görselleri Sıkıştır
+Compress images	Görselleri sıkıştır
+Compression	Sıkıştırma
+Condition Options…	Koşul Seçenekleri…
+Conditional Text	Koşullu Metin
+Conditions	Koşullar
+Conflicts	Çakışmalar
+Constrain proportions	Oranları koru
+Constrain proportions for width and height	Genişlik ve yükseklik için oranları koru
+Contact:	Kişi:
+Container	Kapsayıcı
+Content	İçerik
+Content Collector Tool	İçerik Toplayıcı Aracı
+Content Fitting	İçerik Sığdırma
+Content Placer Tool	İçerik Yerleştirici Aracı
+Content:	İçerik:
+Context:	Bağlam:
+Contextual Alternates	Bağlamsal Alternatifler
+Contextual Task Bar	Bağlamsal Görev Çubuğu
+Continue	Devam
+Continue Numbering	Numaralandırmaya Devam Et
+Continue across stories	Hikâyeler arasında devam et
+Continue from Previous Number	Önceki Numaradan Devam Et
+Contributors	Katkıda Bulunanlar
+Control	Denetim
+Controlled by Parent	Üst Tarafından Denetlenir
+Convert Bullets and Numbering to Text	Madde İşaretlerini ve Numaralandırmayı Metne Dönüştür
+Convert Cell Type	Hücre Türünü Dönüştür
+Convert Cell to Graphic Cell	Hücreyi Grafik Hücreye Dönüştür
+Convert Cell to Graphic Cell…	Hücreyi Grafik Hücreye Dönüştür…
+Convert Cell to Text Cell	Hücreyi Metin Hücresine Dönüştür
+Convert Color	Rengi Dönüştür
+Convert Direction Point	Yön Noktasını Dönüştür
+Convert Direction Point Tool	Yön Noktasını Dönüştür Aracı
+Convert Note to Text	Notu Metne Dönüştür
+Convert Point	Noktayı Dönüştür
+Convert Point:	Noktayı Dönüştür:
+Convert Points	Noktaları Dönüştür
+Convert Rows	Satırları Dönüştür
+Convert Selection to Multi-State Object	Seçimi Çok Durumlu Nesneye Dönüştür
+Convert Shape	Şekli Dönüştür
+Convert Shape:	Şekli Dönüştür:
+Convert Table to Text	Tabloyu Metne Dönüştür
+Convert Table to Text…	Tabloyu Metne Dönüştür…
+Convert Text to Table	Metni Tabloya Dönüştür
+Convert Text to Table…	Metni Tabloya Dönüştür…
+Convert Variable to Text	Değişkeni Metne Dönüştür
+Convert to Button	Düğmeye Dönüştür
+Convert to Flex Layout	Esnek Düzene Dönüştür
+Convert to Form Field	Form Alanına Dönüştür
+Convert to Liquid Guide	Akışkan Kılavuza Dönüştür
+Convert to Note	Nota Dönüştür
+Convert to Object	Nesneye Dönüştür
+Convert to Text	Metne Dönüştür
+Conveyor	Taşıyıcı
+Copies	Kopya
+Copies:	Kopya:
+Copy	Kopyala
+Copy Link(s	Bağlantıları Kopyala(
+Copy Link(s) To…	Bağlantıları Kopyala…
+Copy Report	Raporu Kopyala
+Copyright Symbol	Telif Hakkı Sembolü
+Corner	Köşe
+Corner Options	Köşe Seçenekleri
+Corner Options…	Köşe Seçenekleri…
+Corner Shape	Köşe Şekli
+Corner Size	Köşe Boyutu
+Corner Size and Shape	Köşe Boyutu ve Şekli
+Corner Size and Shape:	Köşe Boyutu ve Şekli:
+Corners	Köşeler
+Corners:	Köşeler:
+Couldn't write recovery data: {error}	Kurtarma verileri yazılamadı: {error}
+Count	Sayı
+Count:	Sayı:
+Cover	Örtme
+Cover Image:	Kapak Görseli:
+Cover image	Kapak görseli
+Create	Oluştur
+Create Alternate Layout	Alternatif Düzen Oluştur
+Create Alternate Layout…	Alternatif Düzen Oluştur…
+Create Flex Layout	Esnek Düzen Oluştur
+Create Frame	Çerçeve Oluştur
+Create Guides	Kılavuz Oluştur
+Create Guides…	Kılavuz Oluştur…
+Create Line	Çizgi Oluştur
+Create Links When Placing Text Files	Metin Dosyaları Yerleştirilirken Bağlantı Oluştur
+Create Merged Document…	Birleştirilmiş Belge Oluştur…
+Create New Layer	Yeni Katman Oluştur
+Create New Style from Selection	Seçimden Yeni Stil Oluştur
+Create Outlines	Anahatlar Oluştur
+Create PDF Bookmarks	PDF Yer İmleri Oluştur
+Create Path	Yol Oluştur
+Create Printing Instructions	Baskı Talimatları Oluştur
+Create Table	Tablo Oluştur
+Create Table…	Tablo Oluştur…
+Create as a grid	Izgara olarak oluştur
+Create new page	Yeni sayfa oluştur
+Create new style	Yeni stil oluştur
+Crop	Kırp
+Crop Amount	Kırpma Miktarı
+Crop Marks	Kırpma İşaretleri
+Crop to:	Şuna kırp:
+Cross-Reference Format	Çapraz Başvuru Biçimi
+Cross-Reference Formats	Çapraz Başvuru Biçimleri
+Cross-References	Çapraz Başvurular
+Ctrl	Ctrl
+Current Page Number	Geçerli Sayfa Numarası
+Current shortcuts	Geçerli kısayollar
+Current shortcuts:	Geçerli kısayollar:
+Currently Rendered With	Şu anda şununla işleniyor
+Currently assigned to:	Şu anda atanan:
+Cursor Key:	İmleç Tuşu:
+Curved	Eğri
+Custom	Özel
+Custom Page Size…	Özel Sayfa Boyutu…
+Custom Tracking/Kerning	Özel Izleme/Kerning
+Cut	Kes
+Cyan	Camgöbeği
+Czech	Çekçe
+Danish	Danca
+Dark	Koyu
+Dark Green	Koyu Yeşil
+Dashed	Kesikli
+Data Fields	Veri Alanları
+Data Merge	Veri Birleştirme
+Data Merge Fields	Veri Birleştirme Alanları
+Data Merge Options	Veri Birleştirme Seçenekleri
+Decorative	Dekoratif
+Decrease Point Size	Nokta Boyutunu Küçült
+Default	Varsayılan
+Default Figure Style	Varsayılan Rakam Stili
+Default Fill and Stroke	Varsayılan Dolgu ve Kontur
+Default Fill and Stroke (D)	Varsayılan Dolgu ve Kontur (D)
+Default Rules	Varsayılan Kurallar
+Default View:	Varsayılan Görünüm:
+Default: {chord}	Varsayılan: {chord}
+Define Cross-Reference Format	Çapraz Başvuru Biçimi Tanımla
+Define Cross-Reference Format…	Çapraz Başvuru Biçimi Tanımla…
+Define Lists	Listeleri Tanımla
+Define Lists…	Listeleri Tanımla…
+Define Text Variable	Metin Değişkeni Tanımla
+Define Text Variable…	Metin Değişkeni Tanımla…
+Definition	Tanım
+Delete	Sil
+Delete All Guides on Spread	Sayfadaki Tüm Kılavuzları Sil
+Delete Alternate Layout	Alternatif Düzeni Sil
+Delete Anchor Point	Bağlantı Noktasını Sil
+Delete Anchor Point Tool	Çapa Noktasını Sil Aracı
+Delete Article	Makaleyi Sil
+Delete Bookmark	Yer İşaretini Sil
+Delete Character Style	Karakter Stilini Sil
+Delete Character Style…	Karakter Stilini Sil…
+Delete Column	Sütunu Sil
+Delete Condition	Koşulu Sil
+Delete DTD	DTD'yi Sil
+Delete Document Preset	Belge Ön Ayarını Sil
+Delete Endnote	Son Notu Sil
+Delete Export Preset	Dışa Aktarma Ön Ayarını Sil
+Delete Footnote	Dipnotu Sil
+Delete Guide	Kılavuzu Sil
+Delete Hyperlink	Köprüyü Sil
+Delete Item	Öğeyi Sil
+Delete Layer	Katmanı Sil
+Delete List	Listeyi Sil
+Delete Note	Notu Sil
+Delete Page	Sayfayı Sil
+Delete Pages	Sayfaları Sil
+Delete Paragraph Style	Paragraf Stilini Sil
+Delete Paragraph Style…	Paragraf Stilini Sil…
+Delete Parent	Üst Sayfayı Sil
+Delete Point(s)	Noktayı(ları) Sil
+Delete Points	Noktaları Sil
+Delete Preset	Ön Ayarı Sil
+Delete Row	Satırı Sil
+Delete Spread	Çift Sayfayı Sil
+Delete Stroke Style	Çizgi Stilini Sil
+Delete Surrounding Text	Çevresindeki Metni Sil
+Delete Swatch	Örneği Sil
+Delete Tab	Sekmeyi Sil
+Delete Table	Tabloyu Sil
+Delete Tag	Etiketi Sil
+Delete Text	Metni Sil
+Delete Text Variable	Metin Değişkenini Sil
+Delete Type from Path	Yoldan Yazı Tipini Sil
+Delete Unused Layers	Kullanılmayan Katmanları Sil
+Delete Workspace	Çalışma Alanını Sil
+Delete Workspace…	Çalışma Alanını Sil…
+Delete selected pages	Seçili sayfaları sil
+Delete the character style "{name}"?	"{name}" karakter stili silinsin mi?
+Delete the paragraph style "{name}"?	"{name}" paragraf stili silinsin mi?
+Delete the set “{set}”?	“{set}” kümesi silinsin mi?
+Deleted	Silindi
+Depth:	Derinlik:
+Descent	İnen
+Deselect All	Tümünün Seçimini Kaldır
+Deselect Guides	Kılavuzların Seçimini Kaldır
+Desired	İstenen
+Desktop Printing	Masaüstü Yazdırma
+Detach All Objects from Parent	Tüm Nesneleri Üst Sayfadan Ayır
+Detail pane size	Ayrıntı paneli boyutu
+Detect Edges	Kenarları Algıla
+Dialog	İletişim Kutusu
+Dictionary	Sözlük
+Differs from this document	Bu belgeden farklı
+Diffused	Dağınık
+Digital Publishing	Dijital Yayıncılık
+Digits	Rakamlar
+Digits:	Rakamlar:
+Dimensions Include Stroke Weight	Boyutlar Çizgi Kalınlığını İçerir
+Dir	Yön
+Direct Selection Tool	Doğrudan Seçim Aracı
+Direction	Yön
+Directional Feather	Yönlü Yumuşatma
+Discretionary Hyphen	İsteğe Bağlı Kısa Çizgi
+Discretionary Ligatures	İsteğe Bağlı Bitişik Harfler
+Dismiss	Kapat
+Display All Blacks Accurately	Tüm Siyahları Doğru Şekilde Görüntüleyin
+Display All Blacks as Rich Black	Tüm Siyahları Zengin Siyah Olarak Görüntüle
+Display Border if Paragraph Splits Across Frames/Columns	Paragraf çerçeveler/sütunlar arasında bölünürse kenarlığı göster
+Display Performance	Görüntüleme Performansı
+Display name	Görünen ad
+Dissolve	Eriyerek Geçiş
+Distance	Uzaklık
+Distance from Parent:	Üstten uzaklık:
+Distance:	Uzaklık:
+Distribute	Dağıt
+Distribute Columns Evenly	Sütunları Eşit Dağıt
+Distribute Rows Evenly	Satırları Eşit Dağıt
+Distribute ↔	Dağıt ↔
+Distribute ↕	Dağıt ↕
+Do Not Align to Baseline Grid	Taban Çizgisi Izgarasına Hizalama
+Do not Print or Export	Yazdırma ve Dışa Aktarma
+Dock Panel	Paneli Yerleştir
+Dock panel	Paneli yerleştir
+Document	Belge
+Document CMYK	Belge CMYK
+Document Chapter Numbering	Belge Bölüm Numaralandırması
+Document Endnote Options	Belge Son Not Seçenekleri
+Document Endnote Options…	Belge Son Not Seçenekleri…
+Document Footnote Options	Belge Dipnot Seçenekleri
+Document Footnote Options...	Belge Dipnot Seçenekleri...
+Document Footnote Options…	Belge Dipnot Seçenekleri…
+Document Grid	Belge Kılavuzu
+Document Name	Belge Adı
+Document Preferences	Belge Tercihleri
+Document Presets	Belge Ön Ayarları
+Document RGB	Belge RGB
+Document Recovery Data	Belge Kurtarma Verileri
+Document Setup	Belge Kurulumu
+Document Setup…	Belge Düzeni…
+Document…	Belge…
+Don't Save	Kaydetme
+Don't show again	Bir daha gösterme
+Done	Bitti
+Dotted	Noktalı
+Double Circle	Çift Daire
+Double Column	Çift Sütun
+Double Left Quotation Marks	Çift Sol Tırnak İşaretleri
+Double Right Quotation Marks	Çift Sağ Tırnak İşaretleri
+Drag Rows or Columns	Satırları veya Sütunları Sürükle
+Draw Missing Glyphs from Fallback Fonts	Eksik Glifleri Yedek Yazı Tiplerinden Çiz
+Drop Cap Number of Lines	Büyük Harf Başlangıcı Satır Sayısı
+Drop Cap One or More Characters	Büyük Harf Başlangıcı Karakter Sayısı
+Drop Caps	Büyük Harf Başlangıcı
+Drop Caps and Nested Styles	Büyük Harf Başlangıcı ve İç İçe Stiller
+Drop Caps and Nested Styles…	Büyük Harf Başlangıcı ve İç İçe Stiller…
+Drop Chars	Büyük Harf Karakterleri
+Drop Lines	Büyük Harf Satırları
+Drop Shadow	Alt Gölge
+Drop a Pliego, IDML or PDF file anywhere to open it.	Pliego, IDML veya PDF dosyasını açmak için herhangi bir yere bırakın.
+Dry run	Deneme çalıştırması
+Duplicate	Çoğalt
+Duplicate Alternate Layout	Alternatif Düzeni Çoğalt
+Duplicate Parent Spread	Üst Çift Sayfayı Çoğalt
+Duplicate Spread	Çift Sayfayı Çoğalt
+Duplicate Spread at End of Document	Çift Sayfayı Belge Sonuna Çoğalt
+Duplicate version	Sürümü çoğalt
+Dutch: 2005 Reform	Hollandaca: 2005 Reformu
+Dynamic Spelling	Dinamik Yazım Denetimi
+EPUB Export Options	EPUB Dışa Aktarma Seçenekleri
+EPUB Split Document	EPUB Belgeyi Böl
+EPUB and HTML	EPUB ve HTML
+Edge	Kenar
+Edit	Düzenle
+Edit "{name}"…	"{name}" düzenle…
+Edit Endnote	Son Notu Düzenle
+Edit Note	Notu Düzenle
+Edit Page	Sayfayı Düzenle
+Edit Parents	Üst Sayfaları Düzenle
+Edit Story	Metni Düzenle
+Edit in Story Editor	Metin Düzenleyicide Düzenle
+Edit page size	Sayfa boyutunu düzenle
+Edit the gradient's stops in the Gradient panel.	Gradyanın duraklarını Gradyan panelinde düzenleyin.
+Edit/Interface Language	Düzenle/Arayüz Dili
+Edit/Spelling	Düzenle/Yazım
+Edit/Transparency Blend Space	Düzenle/Saydamlık Karışım Alanı
+Edit/Transparency Flattener Presets	Düzenle/Saydamlık Düzleştirici Ön Ayarları
+Editorial	Editoryal
+Effects	Efektler
+Effects: Drop Shadow	Efektler: Gölge Düşür
+Effects…	Efektler…
+Ellipse	Elips
+Ellipse Frame Tool	Elips Çerçeve Aracı
+Ellipse Tool	Elips Aracı
+Ellipsis	Üç Nokta
+Em Box Bottom	Em Kutusu Alt
+Em Box Bottom/Left	Em Kutusu Alt/Sol
+Em Box Center	Em Kutusu Merkezi
+Em Box Center (Down)	Em Kutusu Merkezi (Aşağı)
+Em Box Height	Em Kutusu Yüksekliği
+Em Box Top	Em Kutusu Üst
+Em Box Top/Right	Em Kutusu Üst/Sağ
+Em Dash	Uzun Tire
+Em Space	Em Boşluk
+Email	E-posta
+Email Address:	E-posta Adresi:
+Email:	E-posta:
+Embed	Göm
+Embed Link	Bağlantıyı Göm
+Embed fonts	Yazı tiplerini göm
+Embedded	Gömülü
+Embedded images: {embedded}	Gömülü görseller: {embedded}
+En Dash	Kısa Tire
+En Space	En Boşluk
+Enable Autocorrect	Otomatik düzeltmeyi etkinleştir
+Enable Dynamic Spelling (underline misspelled words)	Dinamik yazım denetimini etkinleştir (yanlış yazılan sözcükleri altı çizili yap)
+End	Bitiş
+End Opacity:	Bitiş Saydamlığı:
+End:	Bitiş:
+Endnotes	Son notlar
+English: Canadian	İngilizce: Kanada
+English: UK	İngilizce: Birleşik Krallık
+English: USA	İngilizce: ABD
+Entire Pasteboard	Tüm Pasteboard
+Entire Publication	Tüm Yayın
+Entry Style:	Giriş Stili:
+Equal Aki	Eşit Aki
+Equal fixed heights for the selected rows; cell text may become overset.	Seçili satırlar için eşit sabit yükseklikler; hücre metni taşabilir.
+Erase	Sil
+Erase Tool	Silgi Aracı
+Esperanto	Esperanto
+Essentials	Temel Öğeler
+Essentials Classic	Essentials Classic
+Even Page Break	Çift Sayfa Kırımı
+Exactly	Tam
+Exclude Overlap	Çakışmayı Hariç Tut
+Expand	Genişlet
+Expand Panels	Panelleri Genişlet
+Export	Dışa Aktar
+Export Book to PDF…	Kitabı PDF Olarak Dışa Aktar…
+Export EPUB	EPUB Dışa Aktar
+Export EPUB (Fixed Layout	EPUB Olarak Dışa Aktar (Sabit Düzen
+Export EPUB (Fixed Layout)	EPUB Dışa Aktar (Sabit Düzen)
+Export EPUB (Fixed Layout)…	EPUB Olarak Dışa Aktar (Sabit Düzen)…
+Export EPUB (Reflowable	EPUB Olarak Dışa Aktar (Akışkan
+Export EPUB (Reflowable)	EPUB Dışa Aktar (Akışkan)
+Export EPUB (Reflowable)…	EPUB Olarak Dışa Aktar (Akışkan)…
+Export EPUB…	EPUB Olarak Dışa Aktar…
+Export HTML	HTML Dışa Aktar
+Export HTML…	HTML Olarak Dışa Aktar…
+Export IDML	IDML Dışa Aktar
+Export IDML…	IDML Olarak Dışa Aktar…
+Export Layouts and Versions	Düzenleri ve Sürümleri Dışa Aktar
+Export Layouts and Versions…	Düzenleri ve Sürümleri Dışa Aktar…
+Export Layout…	Düzeni Dışa Aktar…
+Export PDF	PDF Olarak Dışa Aktar
+Export PDF (Interactive)	PDF Dışa Aktar (Etkileşimli)
+Export PDF (Interactive)…	PDF Olarak Dışa Aktar (Etkileşimli)…
+Export PDF…	PDF Olarak Dışa Aktar…
+Export Page as PNG	Sayfayı PNG Olarak Dışa Aktar
+Export Page as PNG…	Sayfayı PNG Olarak Dışa Aktar…
+Export PowerPoint…	PowerPoint Dışa Aktar…
+Export Presets	Ön Ayarları Dışa Aktar
+Export Selection as Snippet	Seçimi Parça Olarak Dışa Aktar
+Export Tagging	Etiketlemeyi Dışa Aktar
+Export Text	Metni Dışa Aktar
+Export Text…	Metni Dışa Aktar…
+Export XML	XML Dışa Aktar
+Export XML…	XML'i Dışa Aktar…
+Export a PDF, IDML or package to share — no cloud account needed.	Paylaşmak için PDF, IDML veya paket dışa aktarın — bulut hesabı gerekmez.
+Export to Folder	Klasöre Dışa Aktar
+Exported {n} files	{n} dosya dışa aktarıldı
+Export…	Dışa Aktar…
+Extend Text Selection	Metin Seçimini Genişlet
+Extension	Uzantı
+Extra Large	Ekstra Büyük
+Extra Small	Çok Küçük
+Extract Color Theme	Renk Temasını Çıkar
+Extras	Ekstralar
+Eyedropper Tool	Damlalık Aracı
+Eyedropper: drag it onto the page	Damlalık: sayfaya sürükleyin
+Facing Pages	Karşılıklı Sayfalar
+Facing pages	Karşılıklı sayfalar
+Fade	Solma
+Family	Aile
+Fancy	Süslü
+Farsi	Farsça
+Fast	Hızlı
+Fast Display	Hızlı Görüntüleme
+Favorites	Favoriler
+Fax:	Faks:
+Feather Width:	Yumuşatma Genişliği:
+Feather Widths	Yumuşatma Genişlikleri
+Fewer Hyphens	Daha Az Tire
+Fewer Options	Daha Az Seçenek
+Figure Space	Rakam Boşluğu
+Figure Style:	Rakam Stili:
+File	Dosya
+File Handling	Dosya İşleme
+File Info	Dosya Bilgileri
+File Info…	Dosya Bilgileri…
+File/Export	Dosya/Dışa Aktar
+Files to export: {n}	Dışa aktarılacak dosyalar: {n}
+Fill	Dolgu
+Fill (X)	Dolgu (X)
+Fill Frame Proportionally	Çerçeveyi Oranlı Doldur
+Fill proportionally	Orantılı doldur
+Fill with Placeholder Text	Yer Tutucu Metinle Doldur
+Filter:	Filtre:
+Filters:	Filtreler:
+Find	Bul
+Find All	Tümünü Bul
+Find Format Settings	Bulunacak Biçim Ayarları
+Find Format:	Bulunacak Biçim:
+Find Next	Sonrakini Bul
+Find Object	Nesne Bul
+Find What	Neyi Bul
+Find by Script Label	Betik Etiketiyle Bul
+Find fill:	Dolgu bul:
+Find what:	Bulunacak metin:
+Find/Change	Bul/Değiştir
+Find/Change…	Bul/Değiştir…
+Find/Replace Font	Yazı Tipini Bul/Değiştir
+Find/Replace Font…	Yazı Tipini Bul/Değiştir…
+Finnish	Fince
+First	İlk
+First Baseline	İlk Temel
+First Line Indent:	İlk Satır Girintisi:
+First Line Left Indent	İlk Satır Sol Girintisi
+First Object Above	İlk Üstteki Nesne
+First Page	İlk Sayfa
+First Spread	İlk Çift Sayfa
+First baseline	İlk taban çizgisi
+First baseline min	İlk taban çizgisi min
+First commit	İlk işleme
+Fisheye	Balık Gözü
+Fit Content Proportionally	İçeriği Oranlı Sığdır
+Fit Content to Frame	İçeriği Çerçeveye Sığdır
+Fit Frame to Content	Çerçeveyi İçeriğe Sığdır
+Fit Guides to:	Kılavuzları şuna sığdır:
+Fit Page in Window	Sayfayı Pencereye Sığdır
+Fit Selection in Window	Seçimi Pencereye Sığdır
+Fit Spread in Window	Çift Sayfayı Pencereye Sığdır
+Fit Text	Metne Sığdır
+Fit content to frame	İçeriği çerçeveye sığdır
+Fit frame height to text	Çerçeve yüksekliğini metne sığdır
+Fit proportionally	Orantılı sığdır
+Fit to	Şuna sığdır
+Fit to Width	Genişliğe Sığdır
+Fitting	Sığdırma
+Fitting:	Sığdırma:
+Fixed	Sabit
+Fixed Keys	Sabit Tuşlar
+Fixed Number	Sabit Sayı
+Fixed Width	Sabit Genişlik
+Fixed layout	Sabit düzen
+Flatten	Düzleştir
+Flattener Preview	Düzleştirici Önizlemesi
+Flattener preset	Düzleştirici ön ayarı
+Flex End	Esnek Son
+Flex Layout	Esnek Düzen
+Flex Layout Options	Esnek Düzen Seçenekleri
+Flex Start	Esnek Başlangıç
+Flip	Çevir
+Flip Horizontal	Yatay Çevir
+Flip Vertical	Dikey Çevir
+Float Panel	Paneli Yüzdür
+Float Tab Group	Sekme Grubunu Yüzdür
+Float panel	Paneli yüzdür
+Flush Space	Sağa Yaslı Boşluk
+Folder name	Klasör adı
+Font	Yazı Tipi
+Font Family	Yazı Tipi Ailesi
+Font Family:	Yazı Tipi Ailesi:
+Font Size	Yazı Tipi Boyutu
+Font Size:	Yazı Tipi Boyutu:
+Font Style	Yazı Tipi Stili
+Font Style:	Yazı Tipi Stili:
+Font size	Yazı tipi boyutu
+Fonts	Yazı Tipleri
+Fonts in Document	Belgedeki Yazı Tipleri
+Fonts in Document: {count}    Missing: {missing}	Belgedeki yazı tipleri: {count}    Eksik: {missing}
+Fonts: {used} in use, {missing} unavailable	Yazı tipleri: {used} kullanımda, {missing} kullanılamıyor
+Footer Rows	Alt Bilgi Satırları
+Footnote Formatting	Dipnot Biçimlendirme
+Footnote Options	Dipnot Seçenekleri
+Footnote Reference	Dipnot Başvurusu
+Footnote Reference Number in Text	Metinde Dipnot Başvuru Numarası
+Footnote Text	Dipnot Metni
+Footnotes	Dipnotlar
+Force	Zorla
+Forced Line Break	Zorunlu Satır Sonu
+Form Field	Form Alanı
+Form Field Type	Form Alanı Türü
+Form Fields	Form Alanları
+Format	Biçim
+Format:	Biçim:
+Formatting Affects Text	Biçimlendirme Metni Etkiler
+Formatting affects container (J)	Biçimlendirme kapsayıcıyı etkiler (J)
+Formatting affects text (J)	Biçimlendirme metni etkiler (J)
+Found	Bulundu
+Fractions	Kesirler
+Frame	Çerçeve
+Frame Break	Çerçeve Sonu
+Frame Edges	Çerçeve Kenarları
+Frame Fitting	Çerçeve Sığdırma
+Frame Fitting Options	Çerçeve Sığdırma Seçenekleri
+Frame Fitting Options…	Çerçeve Sığdırma Seçenekleri…
+Free Transform Tool	Serbest Dönüştürme Aracı
+French	Fransızca
+French: Canadian	Fransızca: Kanada
+From	Başlangıç
+Full Justify	Tam Yasla
+Full screen	Tam ekran
+GREP	GREP
+GREP Style	GREP Stili
+GREP Styles	GREP Stilleri
+GREP Styles…	GREP Stilleri…
+Gap Color:	Boşluk Rengi:
+Gap Tint:	Boşluk Tonu:
+Gap Tool	Boşluk Aracı
+General	Genel
+Generate Index	Dizin Oluştur
+Generate Index…	Dizin Oluştur…
+Generate Live Caption	Canlı Başlık Oluştur
+Generate QR Code	QR Kodu Oluştur
+Generate QR Code…	QR Kodu Oluştur…
+Generate Static Caption	Sabit Başlık Oluştur
+Georgian	Gürcüce
+German: 2006 Reform	Almanca: 2006 Reformu
+German: Swiss 2006 Reform	Almanca: İsviçre 2006 Reformu
+Get Cell Stroke	Hücre Çizgisini Al
+Get Help and Give Feedback…	Yardım Al ve Geri Bildirim Ver…
+Get Story	Metni Al
+Get Table	Tabloyu Al
+Get Tabs	Sekmeleri Al
+Get help, share your layouts and shape what we build next.	Yardım alın, düzenlerinizi paylaşın ve bundan sonra neyi geliştireceğimizi belirleyin.
+Global Light	Genel Işık
+Global Light…	Genel Işık…
+Glyph Scaling:	Glif Ölçekleme:
+Glyphs	Glifler
+Glyphs…	Glifler…
+Go Back	Geri Git
+Go Forward	İleri Git
+Go To	Git
+Go To First Page	İlk Sayfaya Git
+Go To Last Page	Son Sayfaya Git
+Go To Link	Bağlantıya Git
+Go To Next Page	Sonraki Sayfaya Git
+Go To Page	Sayfaya Git
+Go To Previous Page	Önceki Sayfaya Git
+Go To Source	Kaynağa Git
+Go To URL	URL'ye Git
+Go to Conflict	Çatışmaya git
+Go to Footnote Reference	Dipnot Başvurusuna Git
+Go to Page	Sayfaya Git
+Go to Page…	Sayfaya Git…
+Gold	Altın
+Grab bag	Karışık torba
+Gradient	Degrade
+Gradient Feather	Degrade Yumuşatma
+Gradient Feather Tool	Gradyan Yumuşatma Aracı
+Gradient Stops	Gradyan Durakları
+Gradient Swatch Tool	Gradyan Örnek Aracı
+Graphic	Grafik
+Graphic…	Grafik…
+Gray	Gri
+Greek	Yunanca
+Green	Yeşil
+Grep	GREP
+Grid Alignment:	Izgara Hizalama:
+Grid Settings	Izgara Ayarları
+Grid view	Izgara görünümü
+Gridify	Izgaraya Dönüştür
+Grids	Izgaralar
+Grids & Guides	Izgara ve Kılavuzlar
+Grids in Back	Izgaralar Arkada
+Group	Grupla
+Group Ruby	Ruby'yi Grupla
+Group Tab Group with	Sekme Grubunu Şununla Grupla
+Group Transparency	Grup Saydamlığı
+Group with	Şununla grupla:
+Group:	Grup:
+Guide-Based	Kılavuz Tabanlı
+Guide-based	Kılavuz tabanlı
+Guides	Kılavuzlar
+Guides & Pasteboard	Kılavuzlar ve Pasteboard
+Gutter	Oluk
+Gutter:	Ciltlik boşluk:
+Gyoudori:	Gyoudori:
+H&J Violations	H&J İhlalleri
+H:	Y:
+Hair Space	Kıl Boşluk
+Hand Tool	El Aracı
+Hanging Type:	Asılı Yazı:
+Hard Kinsoku	Sert Kinsoku
+Header Rows	Üst Bilgi Satırları
+Heading	Başlık
+Heading style	Başlık stili
+Hebrew	İbranice
+Height	Yükseklik
+Height Only	Yalnızca Yükseklik
+Height and Width	Yükseklik ve Genişlik
+Height and width	Yükseklik ve genişlik
+Height only	Yalnızca yükseklik
+Height:	Yükseklik:
+Help	Yardım
+Hidden	Gizli
+Hidden Characters	Gizli Karakterler
+Hide	Gizle
+Hide Bar	Çubuğu Gizle
+Hide Guides	Kılavuzları Gizle
+Hide Menu Item	Menü Öğesini Gizle
+Hide Others	Diğerlerini Gizle
+Hide Rulers	Cetvelleri Gizle
+Hide Styles	Stilleri gizle
+Hide/Lock Others	Diğerlerini Gizle/Kilitle
+High Contrast	Yüksek Kontrast
+High Quality	Yüksek Kalite
+High Quality Display	Yüksek Kalite Görüntüleme
+High Resolution	Yüksek Çözünürlük
+Highlight	Vurgula
+Highlight:	Vurgu:
+Hindi	Hintçe
+Historical Forms	Tarihsel Biçimler
+History	Geçmiş
+Home	Başlangıç
+Horizontal	Yatay
+Horizontal Gridline Every:	Her Yatay Kılavuz Çizgisi:
+Horizontal Kana	Yatay Kana
+Horizontal Margins:	Yatay Kenar Boşlukları:
+Horizontal Offset	Yatay Ofset
+Horizontal Scale	Yatay Ölçek
+Horizontal Scale:	Yatay Ölçek:
+Horizontal Spacing	Yatay Aralık
+Horizontal:	Yatay:
+Hungarian	Macarca
+Hyperlink Options…	Köprü Seçenekleri…
+Hyperlink from the selected text or frames	Seçili metinden veya çerçevelerden köprü oluştur
+Hyperlinks	Köprüler
+Hyperlinks & Cross-References	Köprüler ve Çapraz Başvurular
+Hyperlinks Cross-References	Köprüler ve Çapraz Başvurular
+Hyphen Limit:	Tire Sınırı:
+Hyphenate	Tireleme
+Hyphenate Across Column	Sütun Boyunca Hecele
+Hyphenate Capitalized Words	Büyük Harfli Kelimeleri Tirele
+Hyphenate Last Word	Son Kelimeyi Hecele
+Hyphenation	Heceleme
+Hyphenation Exceptions	Heceleme İstisnaları
+Hyphenation Settings	Heceleme Ayarları
+Hyphenation Zone:	Tireleme Bölgesi:
+Hyphenation…	Heceleme…
+Hyphens and Dashes	Tireler ve Çizgiler
+I, II, III, IV...	I, II, III, IV...
+ICF Bottom	ICF Alt
+ICF Top	ICF Üst
+IT	IT
+Identifier	Tanımlayıcı
+Idml	IDML
+Ids	Kimlikler
+Ignore	Yoksay
+Ignore Optical Margin	Optik Kenar Boşluğunu Yoksay
+Ignore Text Wrap	Metin Kaydırmayı Yoksay
+Image	Görüntü
+Import	İçe Aktar
+Import File	Dosya Ekle
+Import InDesign Shortcut Set	InDesign Kısayol Kümesi İçe Aktar
+Import Options	İçe Aktarma Seçenekleri
+Import Options: Styles	İçe Aktarma Seçenekleri: Stiller
+Import Warnings	İçe Aktarma Uyarıları
+Import XML	XML İçe Aktar
+Import XML…	XML'i İçe Aktar…
+Import as New Set	Yeni Küme Olarak İçe Aktar
+Import cancelled: the originating document has closed	İçe aktarma iptal edildi: kaynak belge kapandı
+Import “{set}”	“{set}” İçe Aktar
+Imported	İçe aktarıldı
+Imported as “{set}”	“{set}” olarak içe aktarıldı
+Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	“{set}” kümesinden {count} kısayol içe aktarıldı; {unmatched} öğe eşleşmedi, {unreadable} okunamadı.
+Import…	İçe Aktar…
+In Next Column	Sonraki Sütunda
+In Next Frame	Sonraki Çerçevede
+In justified Arabic text	Yaslanmış Arapça metinde
+Inches	İnç
+Inches Decimal	İnç Ondalık
+Include Bleed	Taşmayı Dahil Et
+Include IDML	IDML'yi Ekle
+Include PDF (Print)	PDF'yi Ekle (Baskı)
+Include Paragraph Styles:	Paragraf Stillerini Dahil Et:
+Include Prefix when Numbering Pages	Sayfa Numaralandırırken Öneki Dahil Et
+Include Roman Characters	Roma Karakterlerini Dahil Et
+Include Stroke Weight	Çizgi Kalınlığını Dahil Et
+Include document bleed	Belge taşmasını dahil et
+Include inside edges	İç kenarları dahil et
+Include prefix	Öneki dahil et
+Include when exporting	Dışa aktarırken dahil et
+Includes work by other open-source authors (see NOTICE).	Diğer açık kaynak yazarlarının çalışmalarını içerir (bkz. NOTICE).
+Increase Point Size	Nokta Boyutunu Büyüt
+Increment Every:	Her Şu Kadar Artır:
+Indent	Girinti
+Indent to Here	Buraya Gir
+Indents and Spacing	Girintiler ve Aralık
+Index	Dizin
+Index Page References	Sayfa Başvurularını Dizinle
+Info	Bilgi
+Ink Limit	Mürekkep Sınırı
+Ink Limit 300%	Mürekkep Sınırı %300
+Ink Manager	Mürekkep Yöneticisi
+Inner Glow	İç Işıma
+Inner Shadow	İç Gölge
+Insert	Ekle
+Insert Anchored Object	Bağlı Nesne Ekle
+Insert Anchored Object…	Bağlı Nesne Ekle…
+Insert Break Character	Ara Karakteri Ekle
+Insert Column	Sütun Ekle
+Insert Column Left	Soluna Sütun Ekle
+Insert Column Right	Sağına Sütun Ekle
+Insert Column Rule	Sütun Çizgisi Ekle
+Insert Cross-Reference	Çapraz Başvuru Ekle
+Insert Cross-Reference…	Çapraz Başvuru Ekle…
+Insert Endnote	Sonnot Ekle
+Insert Field	Alan Ekle
+Insert Footnote	Dipnot Ekle
+Insert Kashidas:	Kashida Ekle:
+Insert Math Expression	Matematik İfadesi Ekle
+Insert Math Expression…	Matematik İfadesi Ekle…
+Insert Page	Sayfa Ekle
+Insert Page After	Sonrasına Sayfa Ekle
+Insert Pages	Sayfa Ekle
+Insert Pages…	Sayfa Ekle…
+Insert Row	Satır Ekle
+Insert Row Above	Üstüne Satır Ekle
+Insert Row Below	Altına Satır Ekle
+Insert Special Character	Özel Karakter Ekle
+Insert Table…	Tablo Ekle…
+Insert Variable	Değişken Ekle
+Insert White Space	Boşluk Ekle
+Insert field	Alan ekle
+Insert:	Ekle:
+Inset	İç Boşluk
+Inset Spacing	İç Boşluk Aralığı
+Inset spacing	İç boşluk
+Inside	İçeride
+Inside Gutter:	İç Ciltlik Boşluk:
+Inside:	İç:
+Inspect Document	Belgeyi İncele
+Installed	Yüklü
+Instructions	Talimatlar
+Instructions:	Talimatlar:
+Intent	Amaç
+Intent:	Amaç:
+Interactive	Etkileşimli
+Interactive for PDF	PDF için etkileşimli
+Interface	Arayüz
+Interface Color Theme	Arayüz Renk Teması
+Interface Language	Arayüz Dili
+Internet Standard RGB (sRGB)	İnternet Standardı RGB (sRGB)
+Intersect	Kesiştir
+Invalid panel layout; restored the default dock	Panel düzeni geçersiz; varsayılan dok geri yüklendi
+Invalid value	Geçersiz değer
+Inverse Rounded	Ters Yuvarlatılmış
+Inverse Rounded Rectangle	Ters Yuvarlatılmış Dikdörtgen
+Invert	Tersine Çevir
+Inward	İçe doğru
+Isolate Blending	İzole Harmanlama
+Italian	İtalyanca
+Italic	İtalik
+Japanese	Japonca
+Japanese Composition Settings	Japonca Dizgi Ayarları
+Join	Birleştirme
+Join Path	Yolu Birleştir
+Join our Discord	Discord'umuza katılın
+Join the Nodalia Discord	Nodalia Discord'una Katılın
+Join the Nodalia Discord…	Nodalia Discord'una Katıl…
+Join the Nodalia community	Nodalia topluluğuna katılın
+Join the community	Topluluğa katılın
+Join:	Birleştirme:
+Jumbo	Jumbo
+Jump Object	Nesneye Atla
+Jump to Next Column	Sonraki Sütuna Atla
+Justification	Yaslama
+Justification Alternates	Yaslama Alternatifleri
+Justification…	İki Yana Yaslama…
+Justify	Yasla
+Justify Left	Sola Yasla
+Justify all lines	Tüm satırları iki yana yasla
+Justify with last line aligned center	Son satıra hizalanmış merkeze yasla
+Justify with last line aligned left	Son satırı sola hizalanmış şekilde iki yana yasla
+Justify with last line aligned right	Son satırı sağa hizalayarak yasla
+Kanji	Kanji
+Keep Both	İkisini de Tut
+Keep In Frame	Çerçevede Tut
+Keep Lines Together	Satırları Birlikte Tut
+Keep Options	Tutma Seçenekleri
+Keep Options…	Tutma Seçenekleri…
+Keep Violations	İhlalleri Koru
+Keep the banner on screen	Afişi ekranda tut
+Keep with Next:	Sonrakiyle Birlikte Tut:
+Keep within column	Sütun içinde tut
+Kenten	Kenten
+Kenten Color	Kenten Rengi
+Kenten Settings	Kenten Ayarları
+Kenten Type:	Kenten Türü:
+Kerning	Kerning
+Kerning/Tracking Step	Kerning/İzleme Adımı
+Kerning/Tracking:	Kerning/İzleme:
+Kerning:	Kerning:
+Key Object	Anahtar Nesne
+Key: {key}	Tuş: {key}
+Keyboard	Klavye
+Keyboard Increments	Klavye Artışları
+Keyboard Shortcuts	Klavye Kısayolları
+Keyboard Shortcuts (JSON)	Klavye Kısayolları (JSON)
+Keyboard Shortcuts…	Klavye Kısayolları…
+Keyboard: US	Klavye: ABD
+Keyboard: US (macOS)	Klavye: ABD (macOS)
+Kind	Tür
+Kind:	Tür:
+Kinsoku Set:	Kinsoku Kümesi:
+Kinsoku Type:	Kinsoku Türü:
+Knockout Group	Nakavt Grubu
+Korean	Korece
+Korean Kinsoku	Korece Kinsoku
+Korean Line Breaks:	Korece Satır Sonları:
+Lab	Lab
+Lab Color Space View	Lab Renk Alanı Görünümü
+Label	Etiket
+Landscape	Yatay
+Language	Dil
+Language:	Dil:
+Large	Büyük
+Large Sample Text Size	Büyük Örnek Metin Boyutu
+Last	Son
+Last Line Right Indent	Son Satır Sağ Girintisi
+Last Object Below	Son Nesne Altta
+Last Page	Son Sayfa
+Last Spread	Son Çift Sayfa
+Last commit	Son işleme
+Latex	Latex
+Layer Options	Katman Seçenekleri
+Layer Options for "{name}"…	"{name}" için Katman Seçenekleri…
+Layer Options…	Katman Seçenekleri…
+Layers	Katmanlar
+Layout	Düzen
+Layout Options	Düzen Seçenekleri
+Layout page	Düzen sayfası
+Layout/Index	Düzen/Dizin
+Layout/Pages	Düzen/Sayfalar
+Layouts:	Düzenler:
+Layout…	Düzen…
+Leader:	Lider:
+Leading	Satır Aralığı
+Leading Model:	Önde Gelen Model:
+Leading:	Satır Aralığı:
+Learn	Öğren
+Left	Sol
+Left Indent	Sol Girinti
+Left Indent:	Sol Girinti:
+Left to Right	Soldan Sağa
+Left-aligned tab	Sola hizalı sekme
+Left/Right Position:	Sol/Sağ Konum:
+Left/Top	Sol/Üst
+Left:	Sol:
+Legacy Macintosh RGB	Eski Macintosh RGB
+Legal	Yasal
+Letter	Mektup
+Letter - Half	Mektup - Yarım
+Letter Spacing:	Harf Boşluğu:
+Level:	Düzey:
+Library	Kütüphane
+Library Contents	Kitaplık İçeriği
+Library Items	Kitaplık Öğeleri
+Ligatures	Bitişik Harfler
+Light	Açık
+Light Blue	Açık Mavi
+Limit	Sınır
+Line	Çizgi
+Line Break Options	Satır Kırma Seçenekleri
+Line Spacing:	Satır Aralığı:
+Line Tool	Çizgi Aracı
+Line breaks	Satır kırımları
+Line delta	Satır farkı
+Linear	Doğrusal
+Lines +/−	Satırlar +/−
+Lines added	Eklenen satırlar
+Lines deleted	Silinen satırlar
+Lines:	Satırlar:
+Link To:	Bağlantı:
+Link images	Görselleri bağla
+Linked Stories	Bağlı Metinler
+Links	Bağlantılar
+Links and Images	Bağlantılar ve Görseller
+Links and Images: {found} linked, {modified} changed, {missing} not found	Bağlantılar ve Görseller: {found} bağlı, {modified} değişmiş, {missing} bulunamadı
+Liquid Layout	Akışkan Düzen
+Liquid Page Rule	Akışkan Sayfa Kuralı
+Liquid Page Rule:	Akışkan Sayfa Kuralı:
+Liquid guides	Akışkan kılavuzlar
+List Box	Liste Kutusu
+List Composite Fonts	Bileşik Yazı Tiplerini Listele
+List Documents	Belgeleri Listele
+List Styles	Stilleri Listele
+List Styles in File	Dosyadaki Liste Stilleri
+List Tools	Listeleme Araçları
+List Type:	Liste Türü:
+List view	Liste görünümü
+List:	Liste:
+Load All Text Styles…	Tüm Metin Stillerini Yükle…
+Load Character Styles…	Karakter Stillerini Yükle…
+Load DTD	DTD Yükle
+Load DTD…	DTD Yükle…
+Load Paragraph Styles…	Paragraf Stillerini Yükle…
+Load Place Cursor	Yer İmlecini Yükle
+Load Profile…	Profil Yükle…
+Load Styles	Stilleri Yükle
+Load Styles…	Stilleri Yükle…
+Load Swatches	Örnekleri Yükle
+Load Swatches…	Örnekleri Yükle…
+Load cursor	Yükleme imleci
+Loading fonts…	Yazı tipleri yükleniyor…
+Load…	Yükle…
+Localized Forms	Yerelleştirilmiş Biçimler
+Location:	Konum:
+Lock	Kilitle
+Lock Column Guides	Sütun Kılavuzlarını Kilitle
+Lock Guides	Kılavuzları Kilitle
+Lock Layer	Katmanı Kilitle
+Lock Others	Diğerlerini Kilitle
+Lock Workspace	Çalışma Alanını Kilitle
+Lock Zero Point	Sıfır Noktasını Kilitle
+Loop	Döngü
+Low Resolution	Düşük Çözünürlük
+Magenta	Macenta
+Magnification:	Büyütme:
+Main Menu	Ana Menü
+Make Compound	Bileşik Yap
+Make Compound Path	Bileşik Yol Yap
+Make all settings the same	Tüm ayarları aynı yap
+Map Styles to Tags	Stilleri Etiketlere Eşle
+Margins	Kenar Boşlukları
+Margins and Columns	Kenar Boşlukları ve Sütunlar
+Margins and Columns…	Kenar Boşlukları ve Sütunlar…
+Margins:	Kenar Boşlukları:
+Mark Positioning	İşaret Konumlandırma
+Marker	İşaretçi
+Markers	İşaretçiler
+Marks	İşaretler
+Marks and Bleeds	İşaretler ve Kanamalar
+Matched without change	Değişiklik olmadan eşleşti
+Math Expression SVG	Matematik İfadesi SVG
+Maximize	Büyüt
+Maximize Frame	Çerçeveyi Büyüt
+Maximize/Restore Window	Pencereyi Büyüt/Geri Yükle
+Maximum	En Çok
+Maximum:	En çok:
+Measure Tool	Ölçüm Aracı
+Media	Medya
+Media Options	Ortam Seçenekleri
+Medium	Orta
+Medium Dark	Orta Koyu
+Medium Light	Orta Açık
+Medium Resolution	Orta Çözünürlük
+Medium Sample Text Size	Orta Örnek Metin Boyutu
+Menu Customization	Menü Özelleştirme
+Menus	Menüler
+Menus…	Menüler…
+Merge Cells	Hücreleri Birleştir
+Merge Consecutive Borders and Shading	Ardışık Kenarlıkları ve Gölgelemeyi Birleştir
+Merge Layers	Katmanları Birleştir
+Merge into Active Layer	Etkin Katmana Birleştir
+Merge options	Birleştirme seçenekleri
+Merged PRs	Birleştirilen PR'lar
+Message	İleti
+Message:	İleti:
+Metrics	Metrikler
+Millimeters	Milimetre
+Min:	En az:
+Minimize	Küçült
+Minimize Window	Pencereyi Küçült
+Minimum	En Az
+Minimum Height	En Az Yükseklik
+Minimum Scale:	En Küçük Ölçek:
+Minimum Space Before First Footnote:	İlk Dipnottan Önceki En Az Boşluk:
+Minimum Width	En Az Genişlik
+Minimum height	En az yükseklik
+Minimum width	En az genişlik
+Minus Back	Arkaya Çıkar
+Missing	Eksik
+Missing Glyphs	Eksik Glifler
+Missing only	Yalnızca eksik olanlar
+Misspelled word → Correction (one per line):	Yanlış yazılan sözcük → Düzeltme (her satıra bir tane):
+Miter	Gönye
+Miter Limit:	Ucu Sınırı:
+Mobile	Mobil
+Mobile 1080 × 1920	Mobil 1080 × 1920
+Mobile 390 × 844	Mobil 390 × 844
+Mode	Mod
+Mode:	Mod:
+Models	Modeller
+Modified	Değiştirildi
+Modifier on	Değiştirici açık
+Mojikumi Set:	Mojikumi Kümesi:
+Monitor RGB	Monitör RGB
+Monospaced	Eşit aralıklı
+More	Daha fazla
+More Nodalia apps	Diğer Nodalia uygulamaları
+More Options	Diğer Seçenekler
+Move	Taşı
+Move Anchors	Çapaları Taşı
+Move Caret	İmleci Taşı
+Move Column	Sütunu Taşı
+Move Column Guide	Sütun Kılavuzunu Taşı
+Move Gap	Boşluğu Taşı
+Move Guide	Kılavuzu Taşı
+Move Guides	Kılavuzları Taşı
+Move Layer	Katmanı Taşı
+Move Pages	Sayfaları Taşı
+Move Pages…	Sayfaları Taşı…
+Move Panel	Paneli Taşı
+Move Panel to New Window	Paneli Yeni Pencereye Taşı
+Move Row	Satırı Taşı
+Move Selection Here	Seçimi Buraya Taşı
+Move Tab	Sekmeyi Taşı
+Move Window	Pencereyi Taşı
+Move panel column	Panel sütununu taşı
+Move panel window	Panel penceresini taşı
+Move tab group	Sekme grubunu taşı
+Move to Color Group	Renk Grubuna Taşı
+Move to Group	Gruba Taşı
+Move to Layer	Katmana Taşı
+Multiline	Çoklu Çizgi Takımı
+Multiple Objects	Birden Çok Nesne
+Multiple records	Birden çok kayıt
+N/A	Yok
+Name	Ad
+Name (A–Z)	Ad (A–Z)
+Name with Color Value	Renk Değeriyle Ad
+Name:	Ad:
+Native	Yerel
+Nested Line Styles	İç İçe Çizgi Stilleri
+Nested Styles	İç İçe Stiller
+Never (continuous)	Hiçbir zaman (sürekli)
+New	Yeni
+New Article	Yeni Makale
+New Article from Selection	Seçimden Yeni Makale Oluştur
+New Book	Yeni Kitap
+New Bookmark	Yeni Yer İmi
+New Bookmark for This Page	Bu Sayfa İçin Yeni Yer İmi
+New Book…	Yeni Kitap…
+New Cell Style	Yeni Hücre Stili
+New Cell Style…	Yeni Hücre Stili…
+New Character Style	Yeni Karakter Stili
+New Character Style…	Yeni Karakter Stili…
+New Color Group	Yeni Renk Grubu
+New Color Group with Swatch	Örnekli Yeni Renk Grubu
+New Color Swatch…	Yeni Renk Örneği…
+New Condition	Yeni Koşul
+New Condition…	Yeni Koşul…
+New Cross-Reference	Yeni Çapraz Başvuru
+New Document	Yeni Belge
+New Document…	Yeni Belge…
+New GREP Style	Yeni GREP Stili
+New Guide	Yeni Kılavuz
+New Hyperlink	Yeni Köprü
+New Hyperlink Destination	Yeni Köprü Hedefi
+New Hyperlink Destination…	Yeni Köprü Hedefi…
+New Hyperlink…	Yeni Köprü…
+New Layer	Yeni Katman
+New Layer…	Yeni Katman…
+New Library	Yeni Kitaplık
+New Library…	Yeni Kitaplık…
+New Line Style	Yeni Çizgi Stili
+New Nested Style	Yeni İç İçe Stil
+New Note	Yeni Not
+New Note at Cursor	İmlecde Yeni Not
+New Object Style…	Yeni Nesne Stili…
+New Page Reference	Yeni Sayfa Başvurusu
+New Page Reference…	Yeni Sayfa Başvurusu…
+New Paragraph Style	Yeni Paragraf Stili
+New Paragraph Style…	Yeni Paragraf Stili…
+New Parent	Yeni Üst Sayfa
+New Parent…	Yeni Üst Sayfa…
+New Section	Yeni Bölüm
+New Set…	Yeni Küme…
+New Stroke Style	Yeni Çizgi Stili
+New Stroke Style…	Yeni Çizgi Stili…
+New Swatch	Yeni Örnek
+New Table Style	Yeni Tablo Stili
+New Table Style…	Yeni Tablo Stili…
+New Tag	Yeni Etiket
+New Window	Yeni Pencere
+New Workspace	Yeni Çalışma Alanı
+New Workspace…	Yeni Çalışma Alanı…
+New condition name	Yeni koşul adı
+New file	Yeni dosya
+New group…	Yeni grup…
+New shortcut:	Yeni kısayol:
+New shortcut: {chord}	Yeni kısayol: {chord}
+New tag	Yeni etiket
+Next	Sonraki
+Next Cell	Sonraki Hücre
+Next Document	Sonraki Belge
+Next Note	Sonraki Not
+Next Object Above	Yukarıdaki Sonraki Nesne
+Next Object Below	Sonraki Nesne Aşağıda
+Next Object in Group	Gruptaki Sonraki Nesne
+Next Page	Sonraki Sayfa
+Next Page Number	Sonraki Sayfa Numarası
+Next Spread	Sonraki Çift Sayfa
+Next Style:	Sonraki Stil:
+No Adjustment	Ayarlama Yok
+No Break	Kırma Yok
+No Line Breaks	Satır Kırma Yok
+No Selection	Seçim Yok
+No Text Wrap	Metin Kaydırma Yok
+No articles: exports follow page order.	Makale yok: dışa aktarımlar sayfa sırasını izler.
+No book open.	Açık kitap yok.
+No bookmarks. They become the PDF outline.	Yer imi yok. PDF taslağı olurlar.
+No changes.	Değişiklik yok.
+No conditions. Create one, then select text and click it to apply.	Koşul yok. Bir tane oluşturun, ardından metni seçip tıklayarak uygulayın.
+No conflicts	Çakışma yok
+No contributor data was built into this copy.	Bu kopyaya katkıda bulunan veri gömülmedi.
+No data source	Veri kaynağı yok
+No document open	Hiçbir belge açık değil
+No document.	Belge yok.
+No errors	Hata yok
+No fonts match	Eşleşen yazı tipi yok
+No hyperlinks. Select text or a frame, type a URL and click New.	Köprü yok. Metin veya çerçeve seçin, bir URL yazın ve Yeni'ye tıklayın.
+No library open.	Açık kitaplık yok.
+No matches	Eşleşme yok
+No matching commands	Eşleşen komut yok
+No model credits were built into this copy.	Bu kopyaya model künyesi gömülmedi.
+No notes in this document.	Bu belgede not yok.
+No placed graphics.	Yerleştirilmiş grafik yok.
+No scripts. Add one below.	Betik yok. Aşağıdan bir tane ekleyin.
+No spot inks	Spot mürekkep yok
+No style named {name}	{name} adında stil yok
+No text anchors in this document.	Bu belgede metin çapası yok.
+No text selected	Metin seçilmedi
+Nodalia App Page	Nodalia Uygulama Sayfası
+Nodalia App Page…	Nodalia Uygulama Sayfası…
+Nodalia Website	Nodalia Web Sitesi
+Nodalia Website…	Nodalia Web Sitesi…
+Nonbreaking Hyphen	Bölünmez Tire
+Nonbreaking Space	Bölünmez Boşluk
+None	Yok
+None (keep transparency)	Yok (şeffaflığı koruyun)
+Nonprinting	Yazdırılmaz
+Normal	Normal
+Normal (W)	Normal (W)
+Norwegian: Bokmål	Norveççe: Bokmål
+Not a button	Düğme değil
+Not a form field	Form alanı değil
+Not assigned	Atanmamış
+Not changed	Değiştirilmedi
+Not matched	Eşleşmedi
+Note Tool	Not Aracı
+Note text	Not metni
+Notes	Notlar
+Nothing uses this key	Bu tuşu hiçbir şey kullanmıyor
+Now used by {label}	Şimdi {label} tarafından kullanılıyor
+Number	Numara
+Number of Columns	Sütun Sayısı
+Number of Pages	Sayfa Sayısı
+Number of Pages:	Sayfa Sayısı:
+Number of Recent Items to Display:	Gösterilecek Son Öğe Sayısı:
+Number of Sides:	Yüz Sayısı:
+Number of columns	Sütun sayısı
+Number:	Numara:
+Numbered List	Numaralı Liste
+Numbering	Numaralandırma
+Numbering & Section Options	Numaralandırma ve Bölüm Seçenekleri
+Numbering & Section Options…	Numaralandırma ve Bölüm Seçenekleri…
+Numbering and Formatting	Numaralandırma ve Biçimlendirme
+Numbers	Sayılar
+OBJECT	NESNE
+OK	Tamam
+OK changes all: text and paragraph/character styles.	Tamam tümünü değiştirir: metin ve paragraf/karakter stilleri.
+OVERSET	TAŞAN
+Object	Nesne
+Object & Layout	Nesne ve Düzen
+Object Constraints:	Nesne Kısıtlamaları:
+Object Export Options	Nesne Dışa Aktarma Seçenekleri
+Object Export Options…	Nesne Dışa Aktarma Seçenekleri…
+Object Layer Options	Nesne Katman Seçenekleri
+Object Layer Options…	Nesne Katman Seçenekleri…
+Object Layers	Nesne Katmanları
+Object Liquid Settings	Nesne Akışkan Ayarları
+Object States	Nesne Durumları
+Object Style	Nesne Stili
+Object Style Options…	Nesne Stili Seçenekleri…
+Object Styles	Nesne Stilleri
+Object is pinned relative to the page edge. Click to release.	Nesne sayfa kenarına göre sabitlenmiş. Serbest bırakmak için tıklayın.
+Object point	Nesne noktası
+Object-Based	Nesneye Dayalı
+Object-based	Nesne tabanlı
+Object/Anchored Object	Nesne/Bağlı Nesne
+Object/Arrange	Nesne/Düzenle
+Object/Captions	Nesne/Başlıklar
+Object/Clipping Path	Nesne/Kırpma Yolu
+Object/Content	Nesne/İçerik
+Object/Convert Point	Nesne/Noktayı Dönüştür
+Object/Convert Shape	Nesne/Şekli Dönüştür
+Object/Effects	Nesne/Efektler
+Object/Fitting	Nesne/Sığdırma
+Object/Pathfinder	Nesne/Pathfinder
+Object/Paths	Nesne/Yollar
+Object/Select	Nesne/Seç
+Object/Transform	Nesne/Dönüştür
+Object/Transform Again	Nesne/Tekrar Dönüştür
+Object:	Nesne:
+Odd Page Break	Tek Sayfa Kırımı
+Off	Kapalı
+Offset	Ofset
+Offset from Parent	Üst Öğeden Uzaklık
+Offset:	Konum Kayması:
+Offsets	Ofsetler
+On	Açık
+On Next Even Page	Sonraki Çift Sayfada
+On Next Odd Page	Sonraki Tek Sayfada
+On Next Page	Sonraki Sayfada
+On Release	Bırakınca
+On Release Action	Bırakma Eylemi
+On Screen:	Ekranda:
+On your computer	Bilgisayarınızda
+One record	Tek kayıt
+Only Align First Line to Grid	Yalnızca İlk Satırı Izgaraya Hizala
+Opacity	Opaklık
+Opacity:	Opaklık:
+Open	Aç
+Open Book	Kitap Aç
+Open Bytes	Baytları Aç
+Open IDML	IDML Aç
+Open Library	Kitaplık Aç
+Open Path	Açık Yol
+Open Recent	Son Kullanılanları Aç
+Open Recent File	Son Dosyayı Aç
+Open source. No telemetry.	Açık kaynak. Telemetri yok.
+OpenType	OpenType
+OpenType All Small Caps	OpenType Tüm Küçük Büyük Harf
+OpenType Denominator	OpenType Payda
+OpenType Features	OpenType Özellikleri
+OpenType Numerator	OpenType Pay
+OpenType Subscript	OpenType Alt Simge
+OpenType Superscript	OpenType Üst Simge
+OpenType font	OpenType yazı tipi
+Open…	Aç…
+Optical	Optik
+Optical Margin Alignment	Optik Kenar Boşluğu Hizalaması
+Optical Margin Size	Optik Kenar Boşluğu Boyutu
+Option	Seçenek
+Options	Seçenekler
+Options for Black on RGB and Grayscale Devices	Siyah için RGB ve Gri Tonlama Aygıtlar Seçenekleri
+Orange	Turuncu
+Ordinal	Sıra Sayısı
+Org	Kur.
+Organization:	Kuruluş:
+Orientation	Yönlendirme
+Orientation:	Yönlendirme:
+Origin:	Köken:
+Orthogonal Line	Dik Çizgi
+Other	Diğer
+Other Styles:	Diğer Stiller:
+Outer Glow	Dış Işıma
+Output	Çıkış
+Output All Blacks Accurately	Tüm Siyahların Doğru Şekilde Çıktısını Alın
+Output All Blacks as Rich Black	Tüm Siyahların Çıkışını Zengin Siyah Olarak Çıkarın
+Outside	Dışarıda
+Outside Gutter:	Dış Ciltlik Boşluk:
+Outside:	Dış:
+Overprint	Üst Baskı
+Overprint Fill	Üst Baskı Dolgusu
+Overprint Gap	Üst Baskı Boşluğu
+Overprint Preview	Üst Baskı Önizleme
+Overprint Stroke	Üst Baskı Konturu
+Overprint [Black] Swatch at 100%	[Siyah] Örneğini %100 Üst Baskı Yap
+Override All Parent Page Items	Tüm Üst Sayfa Öğelerini Geçersiz Kıl
+PDF Preset:	PDF Ön Ayarı:
+PDF import cancelled: the originating document has closed	PDF içe aktarma iptal edildi: kaynak belge kapandı
+PDF/A-2b	PDF/A-2b
+PDF/X-1a:2003	PDF/X-1a:2003
+PDF/X-4	PDF/X-4
+PRs	PR'lar
+Package	Paket
+Packaged {count} files into {dir}	{count} dosya {dir} klasörüne paketlendi
+Package…	Paketle…
+Page	Sayfa
+Page (1–{count}):	Sayfa (1–{count}):
+Page Break	Sayfa Sonu
+Page Information	Sayfa Bilgileri
+Page Number:	Sayfa Numarası:
+Page Numbering	Sayfa Numaralandırma
+Page Options	Sayfa Seçenekleri
+Page Range	Sayfa Aralığı
+Page Range:	Sayfa Aralığı:
+Page Size	Sayfa Boyutu
+Page Size:	Sayfa Boyutu:
+Page Tool	Sayfa Aracı
+Page Transition	Sayfa Geçişi
+Page Transitions	Sayfa Geçişleri
+Page break before	Öncesinde sayfa sonu
+Page layout	Sayfa düzeni
+Page layout for print and screen — fast, open and scriptable.	Baskı ve ekran için sayfa düzeni — hızlı, açık ve betiklenebilir.
+Page · PPI	Sayfa · PPI
+Page:	Sayfa:
+Pages	Sayfalar
+Pages Fixed	Sayfalar Sabit
+Pages on Top	Sayfalar Üstte
+Pages:	Sayfalar:
+Panel Layout	Panel Düzeni
+Panel Locations	Panel Konumları
+Panel Options	Panel Seçenekleri
+Panel Options…	Panel Seçenekleri…
+Panel or context	Panel veya bağlam
+Panels	Paneller
+Para style	Paragraf stili
+Paragraph	Paragraf
+Paragraph Border	Paragraf Kenarlığı
+Paragraph Borders and Shading	Paragraf Kenarlıkları ve Gölgeleme
+Paragraph Borders and Shading…	Paragraf Kenarlıkları ve Gölgeleme…
+Paragraph Composer	Paragraf Derleyici
+Paragraph Formatting	Paragraf Biçimlendirme
+Paragraph Formatting Controls	Paragraf Biçimlendirme Denetimleri
+Paragraph Layout:	Paragraf Düzeni:
+Paragraph Return	Paragraf Dönüşü
+Paragraph Rules	Paragraf Çizgileri
+Paragraph Rules…	Paragraf Çizgileri…
+Paragraph Shading	Paragraf Gölgeleme
+Paragraph Spacing Limit:	Paragraf Aralığı Sınırı:
+Paragraph Style	Paragraf Stili
+Paragraph Style Options	Paragraf Stili Seçenekleri
+Paragraph Style Options…	Paragraf Stili Seçenekleri…
+Paragraph Style:	Paragraf Stili:
+Paragraph Styles	Paragraf Stilleri
+Paragraph Styles panel	Paragraf Stilleri paneli
+Paragraph Symbol	Paragraf Sembolü
+Paragraph alignment	Paragraf hizalaması
+Paragraphs	Paragraflar
+Parent	Üst
+Parent Character Spacing:	Üst Karakter Aralığı:
+Parent Options	Üst Sayfa Seçenekleri
+Parent Options…	Üst Sayfa Seçenekleri…
+Parent Page Size	Üst Sayfa Boyutu
+Parent Pages	Üst Sayfalar
+Parent's Font	Üst Yazı Tipi
+Parent:	Üst Sayfa:
+Parents	Üstler
+Parents Fixed	Üstler Sabit
+Parents on Top	Üstler Üstte
+Part of the Nodalia suite of open creative tools.	Nodalia açık yaratıcı araçları paketinin bir parçası.
+Pass csv, rows, or bytes from the control channel.	Kontrol kanalından csv, satır veya bayt gönderin.
+Paste	Yapıştır
+Paste Into	İçine Yapıştır
+Paste Vector Art	Vektör Grafiği Yapıştır
+Paste in Place	Yerine Yapıştır
+Paste without Formatting	Formatlamadan Yapıştır
+Pasteboard Options	Pasteboard Seçenekleri
+Path	Yol
+Pathfinder	Pathfinder
+Pathfinder:	Pathfinder:
+Paths	Yollar
+Paths:	Yollar:
+Pattern	Desen
+Pdf	Pdf
+Pdf crop	Pdf kırpma
+Pdf page	Pdf sayfası
+Pen Tool	Kalem Aracı
+Pencil Tool	Kurşun Kalem Aracı
+Per-Character Ruby	Karakter Başına Ruby
+Perceptual	Algısal
+Phone	Telefon
+Phone:	Telefon:
+Picas	Pica
+Pick a file in the folder holding the moved graphics	Taşınan grafikleri içeren klasördeki bir dosyayı seçin
+Pin Bar Position	Pim Çubuğu Konumu
+Pin bottom	Altı sabitle
+Pin left	Solu sabitle
+Pin right	Sağı sabitle
+Pin top	Üstü sabitle
+Pin:	Sabitle:
+Pixels	Piksel
+Place	Yerleştir
+Place Caret	İmleci Yerleştir
+Place Item	Öğe Yerleştir
+Place Loaded Graphic	Yüklü Grafiği Yerleştir
+Place PDF	PDF Yerleştir
+Place Snippet	Parça Yerleştir
+Place and Link	Yerleştir ve Bağla
+Place the insertion point in a table, or create one.	İmleci bir tabloya yerleştirin veya bir tane oluşturun.
+Place with Import Options	İçe Aktarma Seçenekleriyle Yerleştir
+Place with Import Options…	İçe Aktarma Seçenekleriyle Yerleştir…
+Place…	Yerleştir…
+Plain	Düz
+Plain Text	Düz Metin
+Play on Page Load	Sayfa yüklendiğinde oynat
+Plays in EPUB export; print and PDF show the poster.	EPUB dışa aktarımında oynatılır; baskı ve PDF afişi gösterir.
+Pliego	Pliego
+Pliego Updates	Pliego Güncellemeleri
+Pliego Website	Pliego Web Sitesi
+Pliego Website…	Pliego Web Sitesi…
+Pliego on GitHub	Pliego GitHub'da
+Pliego on GitHub…	Pliego GitHub'da…
+Pliego page	Pliego sayfası
+Points	Noktalar
+Polish	Lehçe
+Polygon	Çokgen
+Polygon Frame Tool	Çokgen Çerçeve Aracı
+Polygon Settings	Çokgen Ayarları
+Polygon Settings…	Çokgen Ayarları…
+Polygon Tool	Çokgen Aracı
+Portrait	Dikey
+Portuguese	Portekizce
+Portuguese: Brazilian	Portekizce: Brezilya
+Pos	Konum
+Position	Konum
+Position panel above text frame	Konum paneli metin çerçevesinin üstünde
+Position:	Konum:
+Postcard	Kartpostal
+Poster	Poster
+Precise	Hassas
+Preferences	Tercihler
+Preferences…	Tercihler…
+Prefix	Önek
+Prefix:	Önek:
+Preflight	Ön Kontrol
+Preflight Document	Belgeyi Ön Kontrol Et
+Preflight Panel…	Ön Kontrol Paneli…
+Presentation	Sunum
+Preset	Ön Ayar
+Preset Details	Ön Ayar Ayrıntıları
+Preset Name	Ön Ayar Adı
+Preset name	Ön ayar adı
+Preset saved.	Ön ayar kaydedildi.
+Preset:	Ön ayar:
+Press keys…	Tuşlara basın…
+Preview	Önizleme
+Preview (W)	Önizleme (W)
+Preview Change	Değişikliği Önizle
+Preview Record	Önizleme Kaydı
+Previous	Önceki
+Previous Cell	Önceki Hücre
+Previous Document	Önceki Belge
+Previous Note	Önceki Not
+Previous Object in Group	Gruptaki Önceki Nesne
+Previous Page	Önceki Sayfa
+Previous Page Number	Önceki Sayfa Numarası
+Previous Spread	Önceki Çift Sayfa
+Primary Text Frame	Ana Metin Çerçevesi
+Primary text frame	Ana metin çerçevesi
+Print	Yazdır
+Print Booklet	Kitapçık Yazdır
+Print Booklet…	Kitapçık Yazdır…
+Print Layer	Katmanı Yazdır
+Print each layout separately	Her düzeni ayrı yazdır
+Print: marks + bleed	Yazdır: işaretler + taşma
+Printer	Yazıcı
+Printer's Marks	Baskı İşaretleri
+Printer:	Yazıcı:
+Printers	Yazıcılar
+Printing / Exporting:	Baskı / Dışa Aktarma:
+Printing Instructions	Baskı Talimatları
+Printing and Proofing	Baskı ve Prova
+Print…	Yazdır…
+Prioritize Adjustment Amount	Ayarlama Miktarına Öncelik Ver
+Process	Süreç
+Process Black	Proses Siyahı
+Process Cyan	Proses Camgöbeği
+Process Magenta	Proses Macenta
+Process Yellow	Proses Sarı
+Projecting	Taşan
+Proof Colors	Prova Renkleri
+Proof Setup	Prova Kurulumu
+Properties	Özellikler
+Properties Panel	Özellikler Paneli
+Proportional	Orantılı
+Proportional Lining	Orantılı Satır İçi Rakamlar
+Proportional Metrics	Orantılı Metrikler
+Proportional Oldstyle	Orantılı Eski Stil
+Punctuation Space	Noktalama İşareti Alanı
+Push	İtme
+Push In First	Önce İçeri İt
+Push Out First	Önce Dışarı
+Push Out Only	Yalnızca Dışarı İt
+Put each version in its own folder	Her sürümü kendi klasörüne koy
+Quality\s	Kalite
+Quarter Space	Çeyrek Boşluk
+Quick Actions	Hızlı Eylemler
+Quick Apply	Hızlı Uygula
+Quick Apply…	Hızlı Uygula…
+Quit Pliego	Pliego'dan Çık
+Quotation Marks	Tırnak İşaretleri
+RGB	RGB
+RGB Color Space View	RGB Renk Alanı Görünümü
+RGB:	RGB:
+Radial	Radyal
+Radio Button	Seçenek Düğmesi
+Range	Aralık
+Range:	Aralık:
+Rasterize	Rasterleştir
+Re-center	Yeniden ortala
+Real name	Gerçek ad
+Recent	Son kullanılanlar
+Recent Files	Son Dosyalar
+Recent files	Son dosyalar
+Recently Used	Son Kullanılanlar
+Record	Kayıt
+Records per page	Sayfa başına kayıt
+Recover Documents	Belgeleri Kurtar
+Recovery Data	Kurtarma Verileri
+Rect	Dikdörtgen
+Rectangle	Dikdörtgen
+Rectangle Frame Tool	Dikdörtgen Çerçeve Aracı
+Rectangle Tool	Dikdörtgen Aracı
+Red	Kırmızı
+Redefine Character Style	Karakter Stilini Yeniden Tanımlayın
+Redefine Document Style	Belge Stilini Yeniden Tanımla
+Redefine Paragraph Style	Paragraf Stilini Yeniden Tanımlayın
+Redefine Style	Stili Yeniden Tanımla
+Redefine styles	Stilleri yeniden tanımla
+Redo	Yinele
+Ref	Başv.
+Ref char style	Başv. karakter stili
+Ref position	Başv. konumu
+Reference Point	Referans Noktası
+Registered Trademark Symbol	Kayıtlı Ticari Marka Sembolü
+Reject	Reddet
+Reject All	Tümünü Reddet
+Reject All Changes	Tüm Değişiklikleri Reddet
+Reject Change	Değişikliği Reddet
+Relative Colorimetric	Bağıl Kolorimetrik
+Relative To:	Göreli:
+Release	Bırak
+Release Compound Path	Bileşik Yolu Serbest Bırak
+Release State to Objects	Durumu Nesnelere Bırak
+Release to Objects	Nesnelere Bırak
+Relink	Yeniden Bağla
+Relink to Folder	Klasöre Yeniden Bağla
+Relink to Folder…	Klasöre Yeniden Bağlan…
+Relinked {count}	{count} yeniden bağlandı
+Relink…	Yeniden Bağla…
+Reload Fonts	Yazı Tiplerini Yeniden Yükle
+Remove	Kaldır
+Remove All Local Overrides	Tüm Yerel Geçersiz Kılmaları Kaldır
+Remove Conditions from Selection	Seçimden Koşulları Kaldır
+Remove Data Source	Veri Kaynağını Kaldır
+Remove Document	Belgeyi Kaldır
+Remove Existing Ruler Guides	Mevcut Cetvel Kılavuzlarını Kaldır
+Remove Field	Alanı Kaldır
+Remove Flex Layout	Esnek Düzeni Kaldır
+Remove Frame from Thread	Çerçeveyi Zincirden Kaldır
+Remove Hyphenation Exception	Heceleme İstisnasını Kaldır
+Remove Styles and Formatting from Text and Tables	Metin ve Tablolardan Stilleri ve Biçimlendirmeyi Kaldır
+Remove existing	Mevcut olanı kaldır
+Remove from Article	Makaleden Kaldır
+Remove from Recent	Son Kullanılanlardan Kaldır
+Remove version	Sürümü kaldır
+Remove {chord} from {label}	{label} için {chord} kaldır
+Remove »	Kaldır »
+Rename	Yeniden Adlandır
+Rename Bookmark	Yer İmini Yeniden Adlandır
+Rename…	Yeniden Adlandır…
+Render	İşleme
+Rensuuji	Rensuuji
+Reorder Objects	Nesneleri Yeniden Sırala
+Reorder in Flex Layout	Esnek Düzende Yeniden Sırala
+Repeat	Tekrarla
+Repeat Header Rows	Başlık Satırlarını Tekrarla
+Repeat Tab	Sekmeyi Yinele
+Replace All	Tümünü Değiştir
+Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	Tümünü Değiştir bu yazı tipini metin ve stillerde günceller. Bitti kalan yedek yazı tiplerini korur.
+Replace Existing Table of Contents	Mevcut İçindekiler Tablosunu Değiştir
+Replace File?	Dosya Değiştirilsin mi?
+Replace With	Şununla Değiştir
+Replace with:	Şununla değiştir:
+Report an Issue	Sorun Bildir
+Report an Issue…	Sorun Bildir…
+Report an issue	Sorun bildir
+Required	Gerekli
+Reset	Sıfırla
+Reset All	Tümünü Sıfırla
+Reset All to Defaults	Tümünü Varsayılanlara Sıfırla
+Reset All…	Tümünü Sıfırla…
+Reset Bar Position	Çubuk Konumunu Sıfırla
+Reset Indents	Girintileri Sıfırla
+Reset Shortcuts	Kısayolları Sıfırla
+Reset To Base	Temele Sıfırla
+Reset Workspace	Çalışma Alanını Sıfırla
+Resize	Yeniden Boyutlandır
+Resize Page	Sayfa Boyutunu Ayarla
+Resize Row or Column	Satır veya Sütun Boyutunu Ayarla
+Resize Window	Pencere Boyutunu Ayarla
+Resize height	Yüksekliği yeniden boyutlandır
+Resize panel window	Panel penceresini yeniden boyutlandır
+Resize panels	Panelleri yeniden boyutlandır
+Resize width	Genişliği yeniden boyutlandır
+Resize with Page:	Sayfayla Birlikte Boyutlandır:
+Resize:	Boyutlandır:
+Restart	Yeniden başlat
+Restart Numbering	Numaralandırmayı Yeniden Başlat
+Restart Numbering Every:	Numaralandırmayı Her Şu Kadar Yeniden Başlat:
+Restart Numbers at This Level After:	Bu düzeyde numaraları şundan sonra yeniden başlat:
+Restart/Continue Numbering	Numaralandırmayı Yeniden Başlat/Devam Et
+Restore	Geri Yükle
+Restore Frame Size	Çerçeve Boyutunu Geri Yükle
+Restore every default shortcut in this set?	Bu kümedeki her varsayılan kısayol geri yüklensin mi?
+Restore the default for {label}	{label} için varsayılanı geri yükle
+Reverse	Ters
+Reverse Column	Sütunu Ters Çevir
+Reverse Path	Yolu Ters Çevir
+Reverse Row	Satırı Ters Çevir
+Reverse the gradient	Degradeyi ters çevir
+Reverse the order	Sırayı ters çevir
+Revert	Geri Döndür
+Revert Set	Kümeyi Geri Al
+Right	Sağ
+Right Indent	Sağ Girinti
+Right Indent Tab	Sağ Girinti Sekmesi
+Right Indent:	Sağ Girinti:
+Right to Left	Sağdan Sola
+Right-aligned tab	Sağa hizalı sekme
+Right-click: stroke, groups	Sağ tıklayın: çizgi, gruplar
+Right/Bottom	Sağ/Alt
+Right:	Sağ:
+Roman Baseline	Roma Taban Çizgisi
+Roman Italics	Roma İtalik
+Roman Word Break	Roma Sözcük Kırımı
+Rotate	Döndür
+Rotate 180°	180° Döndür
+Rotate 90° Clockwise	90° Saat Yönünde Döndür
+Rotate 90° Counterclockwise	90° Saat Yönünün Tersine Döndür
+Rotate Roman Characters in Vertical Text	Dikey metinde Roma karakterlerini döndür
+Rotate Spread	Çift Sayfayı Döndür
+Rotate Tool	Döndürme Aracı
+Rotation	Döndürme
+Rotation Angle	Döndürme Açısı
+Round	Yuvarlak
+Rounded	Yuvarlak
+Rounded Rectangle	Yuvarlatılmış Dikdörtgen
+Row	Satır
+Row Height	Satır Yüksekliği
+Row Separator	Satır Ayırıcı
+Row gutter	Satır oluğu
+Row spacing	Satır aralığı
+Row ↑	Satır ↑
+Row ↓	Satır ↓
+Rows	Satırlar
+Rows first	Önce satırlar
+Rows:	Satırlar:
+Ruby	Ruby
+Ruby Color	Ruby Rengi
+Ruby Font and Size	Ruby Yazı Tipi ve Boyutu
+Ruby Overhang:	Ruby Taşması:
+Ruby Placement and Spacing	Ruby Yerleşimi ve Aralığı
+Ruby Type:	Ruby Türü:
+Ruby:	Ruby:
+Ruby…	Ruby…
+Rule	Çizgi
+Rule Above	Üstte Çizgi
+Rule Below	Altta Çizgi
+Rule On	Çizgi Açık
+Ruler Guide	Cetvel Kılavuzu
+Ruler Units	Cetvel Birimleri
+Ruler Zero Point	Cetvel Sıfır Noktası
+Rulers	Cetveller
+Rulers & Grids	Cetveller ve Izgaralar
+Run	Çalıştır
+Run Script	Betiği Çalıştır
+Run in	Satır içinde başlat
+Russian	Rusça
+Same as Previous Document in the Book	Kitaptaki önceki belgeyle aynı
+Sample	Örnek
+Sample Color (Eyedropper)	Renk Örneği Al (Damlalık)
+Sample Document	Örnek Belge
+Sample Magazine	Örnek Dergi
+Sans Serif	Tırnaksız
+Satin	Saten
+Saturation	Doygunluk
+Save	Kaydet
+Save As	Farklı Kaydet
+Save As…	Farklı Kaydet…
+Save Document Preset	Belge Ön Ayarını Kaydet
+Save Document Preset As:	Belge Ön Ayarını Şöyle Kaydet:
+Save Export Preset	Dışa Aktarma Ön Ayarını Kaydet
+Save Preset	Ön Ayarı Kaydet
+Save Recovery Data	Kurtarma Verilerini Kaydet
+Save Swatches for Exchange	Değişim İçin Örnekleri Kaydet
+Save Swatches for Exchange…	Örnekleri Değişim İçin Kaydet…
+Save a Copy	Bir Kopyasını Kaydet
+Save a Copy…	Bir Kopyasını Kaydet…
+Save changes to “{set}”?	“{set}” üzerindeki değişiklikler kaydedilsin mi?
+Save recovery data every:	Kurtarma verilerini her şu kadar kaydet:
+Saved	Kaydedildi
+Saved Presets	Kaydedilmiş Ön Ayarlar
+Saved to {path}	{path} konumuna kaydedildi
+Saves which bars show and where the panels are.	Hangi çubukların görüneceğini ve panellerin nerede olacağını kaydeder.
+Scale	Ölçek
+Scale Tool	Ölçekleme Aracı
+Scale X Percentage	X Ölçek Yüzdesi
+Scale Y Percentage	Y Ölçek Yüzdesi
+Scale for Descenders	Alt Çizgiler için Ölçek
+Scissors Tool	Makas Aracı
+Scope	Kapsam
+Scope:	Kapsam:
+Screen	Ekran
+Screen Mode	Ekran Modu
+Screen and Email	Ekran ve E-posta
+Script	Betik
+Script Label	Betik Etiketi
+Scripts	Betikler
+Search	Ara
+Search by key	Tuşa göre ara
+Search commands	Komutlarda ara
+Search fonts	Yazı tiplerinde ara
+Search styles and commands…	Stil ve komutlarda ara…
+Search:	Ara:
+Search: character or U+code	Ara: karakter veya U+kod
+Section	Bölüm
+Section Marker	Bölüm İşaretçisi
+Section Marker:	Bölüm İşaretçisi:
+Section Prefix:	Bölüm Öneki:
+Section Symbol	Bölüm Sembolü
+Section headings	Bölüm başlıkları
+Select	Seç
+Select All	Tümünü Seç
+Select All Guides	Tüm Kılavuzları Seç
+Select All on Layer	Katmandaki Tümünü Seç
+Select Cells	Hücreleri Seç
+Select Column	Tablo Sütunu Seç
+Select Data Source…	Veri Kaynağı Seç…
+Select Frame	Çerçeveyi Seç
+Select Guide	Kılavuz Seç
+Select Page	Sayfa Seç
+Select Paragraph	Paragraf Seç
+Select Parent Page	Üst Sayfayı Seç
+Select Row	Tablo Satırı Seç
+Select Sentence	Cümle Seç
+Select Story	Hikâye Seç
+Select Table	Tablo Seç
+Select Text	Metin Seç
+Select Text Unit	Metin Birimi Seç
+Select Tool	Araç Seç
+Select Word	Sözcük Seç
+Select a command first	Önce bir komut seçin
+Select a command to see and change its shortcuts	Kısayollarını görmek ve değiştirmek için bir komut seçin
+Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	Yerleştirilmiş bir video veya ses seçin (Dosya › .mp4, .mov, .mp3, .wav … yerleştirin).
+Select an object or text to color its fill or stroke.	Dolgusunu veya çizgisini renklendirmek için bir nesne veya metin seçin.
+Select an object to color its fill or stroke.	Dolgusunu veya çizgisini renklendirmek için bir nesne seçin.
+Select an object to give its fill a gradient.	Dolgusuna degrade vermek için bir nesne seçin.
+Select an object to make it a button.	Düğme yapmak için bir nesne seçin.
+Select an object.	Bir nesne seçin.
+Select text or a text frame.	Metin veya metin çerçevesi seçin.
+Select text to apply a condition	Koşul uygulamak için metin seçin
+Select two or more objects (or a group) to make a multi-state object.	Çok durumlu nesne yapmak için iki veya daha fazla nesne (ya da bir grup) seçin.
+Select; drag to move the selection to another layer	Seç; seçimi başka bir katmana taşımak için sürükleyin
+Selected Text	Seçili Metin
+Selection	Seçim
+Selection Attributes	Seçim Öznitelikleri
+Selection Tool	Seçim Aracı
+Send Backward	Geriye Gönder
+Send to Back	En Arkaya Gönder
+Sent {count} page(s) to {printer}	{count} sayfa {printer} yazıcısına gönderildi
+Sentence case	Cümle başlığı
+Separated by commas	Virgülle ayrılmış
+Separating…	Ayrılıyor…
+Separations Preview	Ayrımlar Önizlemesi
+Separator	Ayırıcı
+Separator:	Ayırıcı:
+Serialize	Seri Hale Getir
+Serif	Tırnaklı
+Sesame Dot	Susam Noktası
+Set	Ayarla
+Set Active Layer	Etkin Katmanı Ayarla
+Set Anchor	Çapa Ayarla
+Set Composite Font	Bileşik Yazı Tipi Ayarla
+Set Cross-Reference Format	Çapraz Başvuru Biçimini Ayarla
+Set Footnote Text	Dipnot Metnini Ayarla
+Set OpenType Features	OpenType Özelliklerini Ayarla
+Set Shortcut	Kısayol Ata
+Set Story Text	Hikâye Metnini Ayarla
+Set Visibility / Lock	Görünürlük / Kilit Ayarla
+Set name:	Küme adı:
+Set over the selected text; empty removes it.	Seçili metnin üstüne yazılır; boş bırakılırsa kaldırılır.
+Set:	Küme:
+Settings for:	Şunun için ayarlar:
+Settings…	Ayarlar…
+Shading	Gölgeleme
+Shadow:	Gölge:
+Shape	Şekil
+Share	Paylaş
+Sharp	Keskin
+Shatai	Shatai
+Shear	Kesme
+Shear Tool	Eğme Aracı
+Shear X Angle	X Eğiklik Açısı
+Shift	Shift
+Shortcut	Kısayol
+Shortcut Sets	Kısayol Kümeleri
+Show	Göster
+Show / hide text with this condition	Bu koşulla metni göster / gizle
+Show All Layers	Tüm Katmanları Göster
+Show All Menu Items	Tüm Menü Öğelerini Göster
+Show All on Spread	Çift Sayfadakilerin Tümünü Göster
+Show Baseline Grid	Taban Izgarasını Göster
+Show CJK Features	CJK Özelliklerini Göster
+Show Controls	Denetimleri Göster
+Show Document Grid	Belge Izgarasını Göster
+Show Favorites Only	Yalnızca Sık Kullanılanları Göster
+Show Flex Controls	Esnek Denetimleri Göster
+Show Font Names in English	İngilizce Yazı Tipi Adlarını Göster
+Show Guides	Kılavuzları Göster
+Show Hidden Characters	Gizli Karakterleri Göster
+Show Layer	Katmanı Göster
+Show Note Anchors in Layout View	Düzen Görünümünde Not Çapalarını Göster
+Show Panel	Paneli Göster
+Show Parent Page Overlay	Üst Sayfa Kaplamasını Göster
+Show Prefix/Suffix in:	Önek/Sonek Gösterimi:
+Show Problems Only	Yalnızca Sorunları Göster
+Show Recently Added	Yakında Eklenenleri Göster
+Show Rulers	Cetvelleri Göster
+Show Similar Fonts	Benzer Yazı Tiplerini Göster
+Show State	Durumu Göster
+Show Styles	Stilleri göster
+Show Tag Markers	Etiket İşaretlerini Göster
+Show Thumbnails	Küçük Resimleri Göster
+Show Vertically	Dikey Göster
+Show in the text	Metinde göster
+Show the Loading Banner	Yükleme Afişini Göster
+Show the Typography panel	Tipografi panelini göster
+Show/Hide Baseline Grid	Taban Çizgisi Izgarasını Göster/Gizle
+Show/Hide Depth Ruler	Derinlik Cetvelini Göster/Gizle
+Show/Hide Document Grid	Belge Izgarasını Göster/Gizle
+Show/Hide Frame Edges	Çerçeve Kenarlarını Göster/Gizle
+Show/Hide Guides	Kılavuzları Göster/Gizle
+Show/Hide Hidden Characters	Gizli Karakterleri Göster/Gizle
+Show/Hide Panels	Panelleri Göster/Gizle
+Show/Hide Panels Except Tools	Araçlar Dışındaki Panelleri Göster/Gizle
+Show/Hide Rulers	Cetveli Göster/Gizle
+Show/Hide Tagged Frames	Etiketli Çerçeveleri Göster/Gizle
+Show/Hide Text Threads	Metin Zincirlerini Göster/Gizle
+Show:	Göster:
+Shows the plates the exported PDF prints.	Dışa aktarılan PDF'in basacağı plakaları gösterir.
+Shrink Ruby Width Automatically	Ruby Genişliğini Otomatik Daralt
+Signature	İmza
+Signature Field	İmza Alanı
+Similar to {family}	{family} benzeri
+Simple	Basit
+Simple - Wide	Basit - Geniş
+Simplified Chinese Kinsoku	Basitleştirilmiş Çince Kinsoku
+Simulate Paper Color	Kağıt Rengini Simüle Et
+Single Column	Tek Sütun
+Single Left Quotation Mark	Tek Sol Tırnak İşareti
+Single Paragraph Style	Tek Paragraf Stili
+Single Right Quotation Mark	Tek Sağ Tırnak İşareti
+Single record	Tek kayıt
+Single-line	Tek satır
+Single-line Composer	Tek Satır Derleyici
+Sixth Space	Altıda Bir Boşluk
+Size	Boyut
+Size:	Boyut:
+Skew (False Italic)	Eğiklik (Sahte İtalik)
+Skew:	Eğiklik:
+Skipped	Atlandı
+Slab Serif	Kalın tırnaklı
+Slashed Zero	Eğik Çizgili Sıfır
+Slug	Taşma
+Slug:	Taşma:
+Small	Küçük
+Small Black Circle	Küçük Siyah Daire
+Small Caps	Küçük Büyük Harf
+Small Sample Text Size	Küçük Örnek Metin Boyutu
+Small White Circle	Küçük Beyaz Daire
+Smart Dimensions	Akıllı Ölçüler
+Smart Guide Options	Akıllı Kılavuz Seçenekleri
+Smart Guides	Akıllı Kılavuzlar
+Smart Spacing	Akıllı Aralık
+Smart Text Reflow	Akıllı Metin Yeniden Akışı
+Smooth	Yumuşat
+Smooth Tool	Yumuşatma Aracı
+Snap to Document Grid	Belge Izgarasına Yapış
+Snap to Guides	Kılavuzlara Yapış
+Snap to Zone	Bölgeye Yapış
+Soft Kinsoku	Yumuşak Kinsoku
+Softer	Daha yumuşak
+Solid	Düz
+Sort	Sırala
+Sort Entries in Alphabetical Order	Girdileri Alfabetik Sırala
+Source	Kaynak
+Source:	Kaynak:
+Space	Boşluk
+Space After	Sonraki Boşluk
+Space After Span:	Aralık Sonrası Boşluk:
+Space After Split:	Bölme Sonrası Boşluk:
+Space After:	Sonra Boşluk:
+Space Around	Çevresine Boşluk
+Space Before	Önceki Boşluk
+Space Before Span:	Aralık Öncesi Boşluk:
+Space Before Split:	Bölme Öncesi Boşluk:
+Space Before:	Önce Boşluk:
+Space Between	Arasına Boşluk
+Space Between Footnotes:	Dipnotlar Arası Boşluk:
+Space Between Paragraphs Using Same Style	Aynı Stildeki Paragraflar Arasında Boşluk Bırak
+Space Evenly	Eşit Aralıklı
+Space after	Sonra boşluk
+Space before	Önce boşluk
+Space between	Arasındaki boşluk
+Spacing	Aralık
+Spacing Options	Aralık Seçenekleri
+Span Columns	Sütunları Birleştir
+Span Columns…	Sütunları Birleştir…
+Span Footnotes Across Columns	Dipnotları Sütunlar Boyunca Yay
+Span columns	Sütunları birleştir
+Spanish	İspanyolca
+Specify attributes to change	Değiştirilecek öznitelikleri belirtin
+Specify attributes to find	Bulunacak öznitelikleri belirtin
+Speed	Hız
+Spelling	Yazım
+Spine	Sırt
+Split	Bölme
+Split Cell Horizontally	Hücreyi Yatay Böl
+Split Cell Vertically	Hücreyi Dikey Böl
+Split Column	Sütunu Böl
+Split Document	Belgeyi Böl
+Split Document (EPUB only)	Belgeyi Böl (yalnızca EPUB)
+Split Note	Notu Böl
+Split Path	Yolu Böl
+Split Window	Pencereyi Böl
+Spot	Spot
+Spread	Yayılma
+Spread:	Karşılıklı sayfa:
+Spreads	Çift Sayfalar
+Spreads of up to 10 pages	En fazla 10 sayfalık çift sayfalar
+Square	Kare
+Square - Solid	Kare - Dolu
+Standard	Standart
+Standard:	Standart:
+Star Inset:	Yıldız Girintisi:
+Start	Başlangıç
+Start #	Başlangıç #
+Start At	Başlangıç Noktası
+Start Chapter Numbering at:	Bölüm numaralandırmasını şuradan başlat:
+Start Opacity:	Başlangıç Saydamlığı:
+Start Page #	Başlangıç Sayfa #
+Start Page #:	Başlangıç Sayfa #:
+Start Page Numbering at:	Sayfa numaralandırmasını şuradan başlat:
+Start Paragraph:	Paragraf başlangıcı:
+Start Section	Bölüm Başlat
+Start a new document	Yeni belge başlat
+Start at	Başlangıç
+Start at:	Başlangıç:
+Start number	Başlangıç numarası
+Start page	Başlangıç sayfası
+Start/End:	Başlangıç/Bitiş:
+Start:	Başlangıç:
+Starting…	Başlatılıyor…
+State Options	Durum Seçenekleri
+Status	Durum
+Step and Repeat	Adım ve Tekrar
+Step and Repeat…	Adım ve Tekrar…
+Stop Color:	Durak Rengi:
+Stop Preview	Önizlemeyi Durdur
+Story	Metin
+Story Column Direction	Hikâye Sütun Yönü
+Story Direction	Metin Yönü
+Story Editor	Hikâye Düzenleyici
+Story Editor Display	Hikâye Düzenleyici Görünümü
+Story Editor — {count} words	Hikâye Düzenleyici — {count} sözcük
+Story Options	Hikâye Seçenekleri
+Story {story} ← story {parent}	Hikâye {story} ← hikâye {parent}
+Straight Double Quotation Marks	Düz Çift Tırnak İşaretleri
+Straight Hash	Düz Taralı
+Straight Single Quotation Mark (Apostrophe)	Düz Tek Tırnak İşareti (Kesme İşareti)
+Strikethrough	Üstü çizili
+Strikethrough On	Üstü Çizili Açık
+Strikethrough Options	Üstü Çizili Seçenekleri
+Stripes	Çizgili
+Stroke	Kontur
+Stroke (X)	Çizgi (X)
+Stroke Behind Fill	Çizgi Dolgunun Arkasında
+Stroke Styles	Çizgi Stilleri
+Stroke Type	Çizgi Türü
+Stroke Weight	Çizgi Kalınlığı
+Strokes and Fills…	Çizgiler ve Dolgular…
+Structure	Yapı
+Style	Stil
+Style Mapping	Stil Eşlemesi
+Style Name	Stil Adı
+Style Name Conflicts	Stil Adı Çakışmaları
+Style Name:	Stil Adı:
+Style Options	Stil Seçenekleri
+Style Settings:	Stil Ayarları:
+Style Source	Stil Kaynağı
+Style source	Stil kaynağı
+Style:	Stil:
+Styles	Stiller
+Styles in Table of Contents	İçindekiler Tablosundaki Stiller
+Styles panel	Stiller paneli
+Stylistic Alternates	Stilistik Alternatifler
+Stylistic Set	Stilistik Küme
+Stylistic Sets	Stilistik Kümeler
+Subdivisions:	Alt bölüm sayısı:
+Subject	Konu
+Subject:	Konu:
+Subpath	Alt yol
+Subscript	Alt simge
+Subscript:	Alt simge:
+Substituted	Yerine Konuldu
+Substituted Fonts	Yerine Konan Yazı Tipleri
+Subtract	Çıkar
+Suffix	Sonek
+Suffix:	Sonek:
+Suggestions	Öneriler
+Suggestions ({n})	Öneriler ({n})
+Summarize…	Özetle…
+Summary	Özet
+Super	Üst simge
+Superscript	Üst simge
+Superscript:	Üst simge:
+Suppress Text Wrap When Layer is Hidden	Katman gizliyken metin kaydırmayı bastır
+Swap Fill and Stroke	Dolgu ve Konturu Değiştir
+Swap Fill and Stroke (Shift+X)	Dolgu ve Konturu Değiştir (Shift+X)
+Swap Text Fill and Stroke	Metin Dolgusunu ve Çizgisini Değiştir
+Swash	Süslü
+Swatch Name	Örnek Adı
+Swatch Name:	Örnek Adı:
+Swatch Options	Renk Örneği Seçenekleri
+Swatch Options…	Renk Örneği Seçenekleri…
+Swatches	Renk Örnekleri
+Swedish	İsveççe
+Symbol	Sembol
+Symbols	Semboller
+Symmetrical	Simetrik
+Synchronize	Eşitle
+Synchronize Book	Kitabı Eşitle
+System default	Sistem varsayılanı
+Tab	Sekme
+Tab Character	Sekme Karakteri
+Tab Position:	Sekme Konumu:
+Tab aligned on a character	Bir karaktere hizalı sekme
+Table	Tablo
+Table Dimensions	Tablo Boyutları
+Table Options	Tablo Seçenekleri
+Table Panel	Tablo Paneli
+Table Style	Tablo Stili
+Table Style Options…	Tablo Stili Seçenekleri…
+Table of Contents	İçindekiler Tablosu
+Table of Contents Entries	İçindekiler Girdileri
+Table of Contents…	İçindekiler…
+Table/Convert Cell Type	Tablo/Hücre Türünü Dönüştür
+Table/Delete	Tablo/Sil
+Table/Insert	Tablo/Ekle
+Table/Select	Tablo/Seç
+Tablet 1024 × 1366	Tablet 1024 × 1366
+Tabloid	Tabloid
+Tabs	Sekmeler
+Tabular Lining	Tablo Biçimli Satır İçi Rakamlar
+Tabular Oldstyle	Tablo Biçimli Eski Stil Rakamlar
+Tag Frame	Çerçeveyi Etiketle
+Tag Text	Metni Etiketle
+Tag the selection	Seçimi etiketle
+Tag:	Etiket:
+Tagged	Etiketli
+Tagged PDF	Etiketli PDF
+Tags	Etiketler
+Take It	Al
+Take It and Go to Conflict	Al ve Çakışmaya Git
+Taken from other commands	Diğer komutlardan alındı
+Takes effect the next time Pliego starts.	Bir sonraki Pliego başlatışında geçerli olur.
+Tan	Ten
+Target	Hedef
+Tate-Chu-Yoko	Tate-Chu-Yoko
+Tate-chu-yoko Digits:	Tate-chu-yoko Rakamları:
+Tate-chu-yoko Settings	Tate-chu-yoko Ayarları
+Teal	Deniz mavisi
+Technique:	Teknik:
+Text	Metin
+Text After:	Sonraki metin:
+Text Anchor	Metin Çapası
+Text Anchors	Metin Çapaları
+Text Color	Metin Rengi
+Text Display Options	Metin Görüntüleme Seçenekleri
+Text Field	Metin Alanı
+Text Frame	Metin Çerçevesi
+Text Frame Options	Metin Çerçevesi Seçenekleri
+Text Frame Options…	Metin Çerçevesi Seçenekleri…
+Text Message	Metin İletisi
+Text Style	Metin Stili
+Text Variables	Metin Değişkenleri
+Text Wrap	Metin Kaydırma
+Text:	Metin:
+The affected page contains objects. Delete the page anyway?	Etkilenen sayfa nesneler içeriyor. Yine de sayfa silinsin mi?
+The affected pages contain objects. Delete the pages anyway?	Etkilenen sayfalar nesneler içeriyor. Yine de sayfalar silinsin mi?
+The document has one layout: all its pages are exported.	Belgenin tek düzeni var: tüm sayfaları dışa aktarılır.
+The file is too large	Dosya çok büyük
+The fill isn't a gradient.	Dolgu bir degrade değil.
+The library is empty. Select objects and Add Selection.	Kitaplık boş. Nesneleri seçin ve Seçimi Ekle'ye tıklayın.
+The name is empty, too long or has control characters	Ad boş, çok uzun veya denetim karakterleri içeriyor
+The object changes height as the page changes height. Click to lock the object height.	Sayfa yüksekliği değiştikçe nesnenin yüksekliği de değişir. Nesne yüksekliğini kilitlemek için tıklayın.
+The object changes width as the page changes width. Click to lock the object width.	Sayfa genişliği değiştikçe nesnenin genişliği de değişir. Nesne genişliğini kilitlemek için tıklayın.
+The object's height is locked. Click to let the object change height as the page changes height.	Nesnenin yüksekliği kilitli. Sayfa yüksekliği değiştikçe nesne yüksekliğinin değişmesi için tıklayın.
+The object's width is locked. Click to let the object change width as the page changes width.	Nesnenin genişliği kilitli. Sayfa genişliği değiştikçe nesne genişliğinin değişmesi için tıklayın.
+The scope {scope} is unknown	{scope} kapsamı bilinmiyor
+The selected fonts have no OpenType features.	Seçili yazı tiplerinde OpenType özellikleri yok.
+The set was not found	Küme bulunamadı
+The stroke isn't a gradient.	Çizgi bir degrade değil.
+The structure is valid.	Yapı geçerli.
+There are too many sets	Çok fazla küme var
+Thick - Thick	Kalın - Kalın
+Thick - Thin	Kalın - İnce
+Thick - Thin - Thick	Kalın - İnce - Kalın
+Thin - Thick	İnce - Kalın
+Thin - Thick - Thin	İnce - Kalın - İnce
+Thin - Thin	İnce - İnce
+Thin Space	İnce Boşluk
+Third Space	Üçte Bir Boşluk
+This PDF has no layers.	Bu PDF'in katmanı yok.
+This command is unknown	Bu komut bilinmiyor
+This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	Bu belge kullanılamayan yazı tiplerini kullanıyor. Yerine koyacak yazı tiplerini seçin veya yedek yazı tipleriyle devam etmek için Bitti'yi seçin.
+This file is from a newer version (format {n})	Bu dosya daha yeni bir sürümden (biçim {n})
+This is not a nodalia-keymap file	Bu bir nodalia-keymap dosyası değil
+This is not a shortcut set file	Bu bir kısayol kümesi dosyası değil
+This page	Bu sayfa
+This page is	Bu sayfa
+This story was edited in the layout: you'll be asked before those edits are replaced	Bu hikâye düzende düzenlendi: bu düzenlemeler değiştirilmeden önce size sorulacak
+This style is in use. Text using it will be reassigned to:	Bu stil kullanımda. Bu stili kullanan metin şuraya atanacak:
+This swatch can't be edited.	Bu örnek düzenlenemez.
+Thread Text Frames	Zincir Metin Çerçeveleri
+Threshold	Eşik
+Tint	Renk tonu
+Tint %	Ton %
+Tint:	Ton:
+Title	Başlık
+Title Case	Her Sözcüğü Büyük Harfle Yaz
+Title:	Başlık:
+Titling Alternates	Başlık Alternatifleri
+To Body	Gövdeye
+To Footer	Alt Bilgiye
+To Header	Üst Bilgiye
+To Text:	Metne:
+To family	Aileye
+To spread	Çift sayfaya
+To style	Stile
+Toc title	İçindekiler başlığı
+Toggle Fill and Stroke	Dolgu ve Çizgiyi Değiştir
+Toggle Normal/Preview	Normal/Önizleme Arasında Geçiş Yap
+Toggle Presentation	Sunumu Aç/Kapat
+Toggle Selection	Seçimi Değiştir
+Toggle Text and Cell Selection	Metin ve Hücre Seçimini Aç/Kapat
+Toggle double column	Çift sütunu aç/kapat
+Tolerance	Tolerans
+Too many shortcuts are assigned	Çok fazla kısayol atanmış
+Tools	Araçlar
+Tools Panel:	Araçlar Paneli:
+Tools: Double Column	Araçlar: Çift Sütun
+Top	Üst
+Top Edge:	Üst kenar:
+Top Inset	Üst İç Boşluk
+Top Left Corner	Sol Üst Köşe
+Top Left:	Sol Üst:
+Top Margin	Üst Kenar Boşluğu
+Top Right Corner	Sağ Üst Köşe
+Top Right:	Sağ Üst:
+Top of Page	Sayfa Üstü
+Top:	Üst:
+Topics	Konular
+Track Changes	Değişiklikleri İzle
+Track Changes in All Stories	Tüm Metinlerde Değişiklikleri İzle
+Tracking	Izleme
+Tracking:	Izleme:
+Trademark Symbol	Ticari Marka Sembolü
+Traditional Chinese Kinsoku	Geleneksel Çince Kinsoku
+Transform	Dönüştür
+Transform Again	Yeniden Dönüştür
+Transform Again Individually	Dönüşümü Tek Tek Tekrarla
+Transform Panel	Paneli Dönüştür
+Transform Sequence Again	Dönüşüm Dizisini Tekrarla
+Transform Sequence Again Individually	Dönüşüm Dizisini Tek Tek Tekrarla
+Transform Values	Dönüşüm Değerleri
+Transformations are Totals	Dönüşümler Toplamdır
+Transition	Geçiş
+Transitions play in interactive PDF (full-screen mode).	Geçişler etkileşimli PDF'de (tam ekran modu) oynar.
+Transparency	Saydamlık
+Transparency Blend Space	Saydamlık Karışım Alanı
+Transparency Flattener	Saydamlık Düzleştirici
+Transparency Flattener Presets	Şeffaflık Düzleştirici Ön Ayarları
+Transparency…	Saydamlık…
+Triangle	Üçgen
+Triangle - Wide	Üçgen - Geniş
+Trim	Kırp
+TrueType font	TrueType yazı tipi
+Turkish	Türkçe
+Type	Yazı
+Type & Tables	Yazı ve Tablolar
+Type Options	Metin Seçenekleri
+Type Tool	Yazı Aracı
+Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	Izin verilen her kesme noktasında ~ ile bir sözcük yazın (ör~nek~); ~ yoksa sözcük hiçbir zaman hecelenmez.
+Type on a Path	Bir Yola Yazın
+Type on a Path Options	Yol Seçenekleri Üzerine Yazma
+Type on a Path Options…	Yol Seçenekleri Üzerine Yazma…
+Type on a Path Tool	Yola Yazma Aracı
+Type/Bulleted and Numbered Lists	Yazı/Madde İşaretli ve Numaralı Listeler
+Type/Change Case	Yazı/Büyük/Küçük Harf Değiştir
+Type/Hyperlinks & Cross-References	Yazı/Köprüler ve Çapraz Başvurular
+Type/Insert Break Character	Yazı/Kesme Karakteri Ekle
+Type/Insert Special Character/Hyphens and Dashes	Yazı/Özel Karakter Ekle/Tireler ve Çizgiler
+Type/Insert Special Character/Markers	Yazı/Özel Karakter Ekle/İşaretçiler
+Type/Insert Special Character/Other	Yazı/Özel Karakter Ekle/Diğer
+Type/Insert Special Character/Quotation Marks	Yazı/Özel Karakter Ekle/Tırnak İşaretleri
+Type/Insert Special Character/Symbols	Yazı/Özel Karakter Ekle/Simgeler
+Type/Insert White Space	Yazı/Boşluk Ekle
+Type/Proof Setup	Tip/Prova Ayarı
+Type/Rotate Spread	Tip/Çift Sayfayı Döndür
+Type/Separations Preview	Tip/Renk Ayrımı Önizlemesi
+Type/Story Direction	Yazı/Metin Yönü
+Type/Text Variables	Yazı/Metin Değişkenleri
+Type/Track Changes	Yazı/Değişiklikleri İzle
+Type/Type on a Path	Yazı/Yol Üzerinde Yazı
+Type:	Tür:
+Type…	Yazı…
+Typical	Tipik
+Typical Display	Tipik Görünüm
+Typography	Tipografi
+UI Scaling	Arayüz Ölçeklendirme
+UI Size:	Arayüz Boyutu:
+UPPERCASE	BÜYÜK HARF
+URL:	URL:
+US Business Card	ABD İş Kartı
+Ukrainian	Ukraynaca
+Unassigned	Atanmamış
+Uncover	Açma
+Underline	Altı çizili
+Underline On	Altı Çizili Açık
+Underline Options	Altı Çizili Seçenekleri
+Undo	Geri Al
+Ungroup	Grubu Çöz
+Ungroup Color Group	Renk Grubunun Grubunu Çöz
+Units	Birimler
+Units & Increments	Birimler ve Artışlar
+Unlimited	Sınırsız
+Unlink	Bağlantıyı Kaldır
+Unlock	Kilidi Aç
+Unlock All Layers	Tüm Katmanların Kilidini Aç
+Unlock All on Spread	Çift Sayfadakilerin Tümünün Kilidini Aç
+Unlock Zero Point	Sıfır Noktasını Serbest Bırak
+Unmerge	Birleştirmeyi Kaldır
+Unmerge Cells	Hücrelerin Birleşimini Kaldır
+Unreadable	Okunamıyor
+Unsaved Changes	Kaydedilmemiş Değişiklikler
+Untag Selection	Seçimin Etiketini Kaldır
+Until the app is ready	Uygulama hazır olana kadar
+Up/Down Position:	Yukarı/Aşağı Konum:
+Update	Güncelle
+Update Data Source	Veri Kaynağını Güncelle
+Update Index	Dizini Güncelle
+Update Link	Bağlantıyı Güncelle
+Update Numbering	Numaralandırmayı Güncelle
+Update Table of Contents	İçindekiler Tablosunu Güncelle
+Update check is not supported in the web browser.	Güncelleme denetimi web tarayıcısında desteklenmiyor.
+Url	URL
+Use	Kullan
+Use Black Point Compensation	Siyah Nokta Telafisi Kullan
+Use Custom Baseline Grid	Özel Taban Izgarası Kullan
+Use Default	Varsayılanı Kullan
+Use Document Style Definition	Belge Stili Tanımını Kullan
+Use File Defaults	Dosya Varsayılanlarını Kullan
+Use Global Light	Genel Işığı Kullan
+Use OpenType Pro Ruby Glyphs	OpenType Pro Ruby Glifleri Kullan
+Use Paragraph Gyoudori	Paragraf Gyoudori Kullan
+Use Typographer's Quotes	Tipografın Sözlerini Kullan
+Use minimum height	Minimum yüksekliği kullan
+Use minimum width	Minimum genişliği kullan
+Use the Desktop's Title Bar	Masaüstünün Başlık Çubuğunu Kullan
+User Dictionary	Kullanıcı Sözlüğü
+User Dictionary (this document)	Kullanıcı Sözlüğü (bu belge)
+User Dictionary Words	Kullanıcı Sözlüğü Sözcükleri
+User Dictionary…	Kullanıcı Sözlüğü…
+Username	Kullanıcı adı
+Utilities	Yardımcı Programlar
+VA	VA
+Validate	Doğrula
+Validate from Root Element	Kök öğeden doğrula
+Value	Değer
+Variable Font	Değişken Yazı Tipi
+Variable font	Değişken yazı tipi
+Version	Sürüm
+Versions	Sürümler
+Vertical	Dikey
+Vertical Gridline Every:	Her Şu Kadar Dikey Kılavuz Çizgisi:
+Vertical Justification	Dikey Yaslama
+Vertical Margins:	Dikey Kenar Boşlukları:
+Vertical Scale	Dikey Ölçek
+Vertical Scale:	Dikey Ölçek:
+Vertical Spacing	Dikey Aralık
+Vertical Type Tool	Dikey Metin Aracı
+Vertical Type on a Path Tool	Dikey Yola Yazma Aracı
+Vertical justification	Dikey hizalama
+Vertical:	Dikey:
+View	Görünüm
+View Options	Görünüm Seçenekleri
+View Threshold:	Görünüm Eşiği:
+View/Display Performance	Görünüm/Görüntüleme Performansı
+View/Extras	Görünüm/Ekstralar
+View/Grids & Guides	Görünüm/Izgaralar ve Kılavuzlar
+View/Proof Setup	Görünüm/Prova Ayarı
+View/Rotate Spread	Görünüm/Çift Sayfayı Döndür
+View/Screen Mode	Görünüm/Ekran Modu
+View/Separations Preview	Görünüm/Renk Ayrımı Önizlemesi
+View/Structure	Görünüm/Yapı
+Violet	Menekşe
+Visible	Görünür
+W:	G:
+Warichu	Warichu
+Warichu Settings	Warichu Ayarları
+Warichu Size:	Warichu Boyutu:
+Warning	Uyarı
+Wavy	Dalgalı
+Web	Web
+Web 1024 × 768	Web 1024 × 768
+Web 1366 × 768	Web 1366 × 768
+Web 1920 × 1080	Web 1920 × 1080
+Web Hyperlink	Web Köprüsü
+Website	Web sitesi
+Weight	Ağırlık
+Weight:	Ağırlık:
+Welcome to Pliego	Pliego'ya Hoş Geldiniz
+When Scaling	Ölçeklendirirken
+White Circle	Beyaz Daire
+White Sesame Dot	Beyaz Susam Noktası
+White Triangle	Beyaz Üçgen
+Whole word	Tam sözcük
+Width	Genişlik
+Width Only	Yalnızca Genişlik
+Width only	Yalnızca genişlik
+Width:	Genişlik:
+Will change	Değişecek
+Win	Win
+Window	Pencere
+Window/Arrange	Pencere/Düzenle
+Window/Interactive	Pencere/Etkileşimli
+Window/Interface Color Theme	Pencere/Arayüz Renk Teması
+Window/Output	Pencere/Çıktı
+Window/Panels	Pencere/Paneller
+Window/Type & Tables	Pencere/Yazı ve Tablolar
+Window/Utilities	Pencere/Yardımcı Programlar
+Wipe	Silme
+With Shortcut	Kısayollu
+With a Change Format and nothing in Change to, the found text stays and is only formatted	Değiştirilecek Biçim kullanılıp Şuna değiştir boş bırakılırsa bulunan metin olduğu gibi kalır ve yalnızca biçimlendirilir
+With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Bulunacak Biçim ile yalnızca bu biçime sahip metin bulunur; Ne bulunacak alanı boşsa bu biçime sahip tüm metin bulunur
+Word	Sözcük
+Word Spacing:	Sözcük Aralığı:
+Words with at Least:	En az sözcük uzunluğu:
+Words, one per line:	Sözcükler, her satıra bir tane:
+Working CMYK	Çalışma CMYK
+Workspace	Çalışma alanı
+Wrap Around Bounding Box	Sınırlayıcı Kutuya Göre Kaydır
+Wrap Around Object Shape	Nesne Şekline Göre Kaydır
+Wrap Content	İçeriği Kaydır
+X Offset:	X Ofseti:
+X offset	X ofseti
+X relative	X göreli
+X:	X:
+Y Offset:	Y Ofseti:
+Y offset	Y ofseti
+Y:	Y:
+Yellow	Sarı
+Your Recent Items	Son Öğeleriniz
+Zoom In	Yakınlaştır
+Zoom Out	Uzaklaştır
+Zoom To	Yakınlaştır
+Zoom Tool	Yakınlaştırma Aracı
+[Any Style]	[Herhangi bir stil]
+[Automatic]	[Otomatik]
+[Basic Paragraph]	[Temel Paragraf]
+[Basic] (working) ▾	[Temel] (çalışma) ▾
+[Black] Overprint	[Siyah] Üst Baskı
+[Custom]	[Özel]
+[Default]	[Varsayılan]
+[No Group]	[Grup Yok]
+[No Language]	[Dil Yok]
+[No Paragraph Style]	[Paragraf Stili Yok]
+[None]	[Yok]
+[None] — choose a colour on the ramp.	[Yok] — renk skalasından bir renk seçin.
+[Same style]	[Aynı stil]
+a, b, c, d...	a, b, c, d...
+bottom	alt
+center	orta
+characters	karakter
+chars	karakter
+digits	rakam
+document	belge
+dropcap	dropcap
+emSpace	emSpace
+empty shortcut	boş kısayol
+enSpace	enSpace
+error	hata
+errors	hata
+for	için
+forcedLineBreak	forcedLineBreak
+github.com/getnodalia/pliego/issues — help, feedback and show-and-tell	github.com/getnodalia/pliego/issues — yardım, geri bildirim ve paylaşım
+graphic	grafik
+hyphens	tire
+i, ii, iii, iv...	i, ii, iii, iv...
+image editing	görüntü düzenleme
+in a context that is not imported	içe aktarılmamış bir bağlamda
+interface design and prototyping	arayüz tasarımı ve prototip oluşturma
+items	öğe
+justify	iki yana yasla
+key sequences are not supported	tuş dizileri desteklenmiyor
+layer	katman
+layers	katmanlar
+letters	harf
+line	satır
+line {n}	satır {n}
+lines	satır
+lowercase	küçük harf
+modifier {key} given twice	{key} değiştiricisi iki kez verilmiş
+more than one command fits	birden fazla komut uyuyor
+motion graphics and visual effects	hareketli grafikler ve görsel efektler
+no command has this name	bu adda komut yok
+not separated	ayrılmamış
+numeric keypad key read as main key	sayısal tuş takımı tuşu ana tuş olarak okundu
+objects	nesne
+only a command of the other kind fits (tool or menu command)	yalnızca diğer türden bir komut uyuyor (araç veya menü komutu)
+page {n}	sayfa {n}
+pages	sayfa
+photo library and raw development	fotoğraf kitaplığı ve ham geliştirme
+press keys	tuşlara basın
+reading, organizing and protecting PDFs	PDF'leri okuma, düzenleme ve koruma
+reserved by the system	sistem tarafından ayrılmış
+selection	seçim
+sentences	cümle
+stories	hikâye
+story	hikâye
+tab	sekme
+taken by a later entry	sonraki bir girdi tarafından alınmış
+taken by {label}	{label} tarafından alınmış
+text	metin
+the default printer	varsayılan yazıcı
+the scope is unknown	kapsam bilinmiyor
+the scope name is not valid	kapsam adı geçerli değil
+the set's shortcuts could not be added	kümenin kısayolları eklenemedi
+the shortcut has no key	kısayolda tuş yok
+the shortcut is too long	kısayol çok uzun
+the shortcuts could not be removed	kısayollar kaldırılamadı
+through	ile
+top	üst
+unassigned	atanmamış
+unknown key {key}	bilinmeyen tuş {key}
+unknown modifier {key}	bilinmeyen değiştirici {key}
+unsupported modifier {key}	desteklenmeyen değiştirici {key}
+unused	kullanılmayan
+up to	en fazla
+vector illustration	vektör illüstrasyon
+video editing, color and sound	video düzenleme, renk ve ses
+warnings	uyarı
+words	sözcük
+x Height	x Yüksekliği
+{chord} (Default)	{chord} (Varsayılan)
+{chord} (press again for a double press)	{chord} (çift basış için tekrar basın)
+{chord} ({scope})	{chord} ({scope})
+{chord} is reserved by the system	{chord} sistem tarafından ayrılmış
+{chord} was removed from {label}	{chord} {label} komutundan kaldırıldı
+{chord}: {label}	{chord}: {label}
+{contributors} contributors · {commits} commits	{contributors} katkıda bulunan · {commits} commit
+{count} characters don't fit	{count} karakter sığmıyor
+{count} conflict(s): {names}	{count} çakışma: {names}
+{count} glyphs — click to insert at the text cursor	{count} glif — metin imlecine eklemek için tıklayın
+{count} match(es)	{count} eşleşme
+{count} replacement(s) made	{count} değiştirme yapıldı
+{count} shortcuts are reserved by the system and were left out.	{count} kısayol sistem tarafından ayrılmış ve dışarıda bırakıldı.
+{key}: listed more than once	{key}: birden fazla kez listelenmiş
+{key}: no command has this name	{key}: bu adda komut yok
+{key}: part of the entry was dropped	{key}: girdinin bir kısmı atıldı
+{key}: the scope in “{text}” is unknown	{key}: “{text}” içindeki kapsam bilinmiyor
+{key}: {text} is reserved by the system	{key}: {text} sistem tarafından ayrılmış
+{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” bir kısayol değil ({error})
+{label} (Changed)	{label} (Değiştirildi)
+{label} (cycles)	{label} (döngüler)
+{label} ({scope})	{label} ({scope})
+{label} ({scope}, both work)	{label} ({scope}, ikisi de çalışır)
+{label} keeps its shortcuts (matched by a panel menu name)	{label} kısayollarını korur (bir panel menü adıyla eşleşti)
+{label}: press keys	{label}: tuşlara basın
+{label}: {chord}	{label}: {chord}
+{label}: {chord} (Now used by {holder})	{label}: {chord} (Şimdi {holder} tarafından kullanılıyor)
+{label}: {name} (double-click: Color Picker)	{label}: {name} (çift tıklayın: Renk Seçici)
+{menu} Menu	{menu} Menüsü
+{name} → process	{name} → işlem
+{name}: import cancelled while a dialog is open; choose the file again	{name}: iletişim kutusu açıkken içe aktarma iptal edildi; dosyayı yeniden seçin
+{name}: {count} step(s) done	{name}: {count} adım tamamlandı
+{n} command changed	{n} komut değiştirildi
+{n} command will change	{n} komut değişecek
+{n} commands changed	{n} komut değiştirildi
+{n} commands will change	{n} komut değişecek
+{n} entries cut at a limit	{n} girdi bir sınırda kesildi
+{n} entries were ignored: too many commands	{n} girdi yoksayıldı: çok fazla komut
+{n} entry cut at a limit	{n} girdi bir sınırda kesildi
+{n} entry was ignored: too many commands	{n} girdi yoksayıldı: çok fazla komut
+{n} item could not be read	{n} öğe okunamadı
+{n} item not matched	{n} öğe eşleşmedi
+{n} item without a shortcut	{n} öğe kısayolsuz
+{n} items could not be read	{n} öğe okunamadı
+{n} items not matched	{n} öğe eşleşmedi
+{n} items without a shortcut	{n} öğe kısayolsuz
+{n} key read approximately	{n} tuş yaklaşık olarak okundu
+{n} keys read approximately	{n} tuş yaklaşık olarak okundu
+{n} saved shortcut could not be used	{n} kayıtlı kısayol kullanılamadı
+{n} saved shortcuts could not be used	{n} kayıtlı kısayol kullanılamadı
+{n} shortcut also works in another scope	{n} kısayol başka bir kapsamda da çalışır
+{n} shortcut is assigned more than once	{n} kısayol birden fazla kez atanmış
+{n} shortcuts also work in another scope	{n} kısayol başka bir kapsamda da çalışır
+{n} shortcuts are assigned more than once	{n} kısayol birden fazla kez atanmış
+{pages} Pages in {spreads} Spreads	{spreads} çift sayfada {pages} sayfa
+{panel} Panel	{panel} Paneli
+{title} ({n})	{title} ({n})
+{title}: {set}	{title}: {set}
+« Add	« Ekle
+ΔLOC	ΔLOC
+“{file}” already exists. Do you want to replace it?	“{file}” zaten var. Değiştirmek ister misiniz?
+“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}” bu düzende düzenlendi. Güncelleme bu düzenlemeleri dosyadaki metinle değiştirir.
+“{}” has changes that are not saved. Save them before closing?	“{}” kaydedilmemiş değişiklikler içeriyor. Kapatmadan önce kaydedilsin mi?
+⇧	⇧
+−Bin	−Bin
+−LOC	−LOC
+⌃	⌃
+⌘	⌘
+⌥	⌥
+⌥-click clears overrides	⌥-tıklama geçersiz kılmaları temizler
+▲ Modified	▲ Değiştirilmiş
+⚠ Missing	⚠ Eksik
+⚠ out of date	⚠ güncel değil
+⚠ {chord} is used by {label}	⚠ {chord} {label} tarafından kullanılıyor
