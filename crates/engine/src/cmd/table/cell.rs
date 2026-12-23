@@ -81,8 +81,7 @@ fn swatch_in(doc: &Document, v: &Value, keys: &[&str], cmd: &str) -> Result<Opti
 }
 
 /// The cell stroke type names of `type`.
-const CELL_STROKE_TYPES: &[&str] =
-    &["solid", "dashed", "dotted", "thickThin", "thinThick", "thinThin", "thickThick", "thinThickThin", "thickThinThick", "wavy", "hashed"];
+const CELL_STROKE_TYPES: &[&str] = &StrokeType::BUILT_IN;
 
 /// The attributes a stroke edit sets. A plain `"dashed"` gets a pattern scaled to the
 /// resulting weight of each edge.

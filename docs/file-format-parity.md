@@ -1,6 +1,6 @@
 # File format parity
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-23 · **Change:** minor (IDML XML structure; IDML alt text, export options, script labels and QR code content; package PDF soft effects, hyperlinks and export warnings; PDF/X-4 visible unembedded font detection, #909; IDML liquid guide types, #872; .indd and .indt open through indd-utils; XLSX cached values preserve numeric precision and text; shared print spooler; Windows CI passes; content-indexed asset deduplication, #727) · **Target:** Adobe InDesign 2026 (21.6)
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-23 · **Change:** minor (IDML stroke types; IDML XML structure; IDML alt text, export options, script labels and QR code content; package PDF soft effects, hyperlinks and export warnings; PDF/X-4 visible unembedded font detection, #909; IDML liquid guide types, #872; .indd and .indt open through indd-utils; XLSX cached values preserve numeric precision and text; shared print spooler; Windows CI passes; content-indexed asset deduplication, #727) · **Target:** Adobe InDesign 2026 (21.6)
 
 Every format InDesign 2026 reads or writes, with Pliego's support, fidelity and tests. The
 InDesign list comes from its bundle's `Info.plist` (`CFBundleDocumentTypes`,
@@ -122,6 +122,7 @@ up to 30 points.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-23 | minor | IDML keeps all 18 built-in stroke types (tested on generated files, not reopened in InDesign) |
 | 2026-12-23 | minor | IDML keeps the XML structure of tagged files (16 of 17 public ones whole); score unchanged until a corpus runs in CI |
 | 2026-12-23 | minor | IDML keeps object alt text and export options, script labels and the content of QR codes, checked on 64 public InDesign files; score unchanged until a corpus runs in CI |
 | 2026-10-19 | minor | PDF/X-4 export and `validate-pdf` report visible unembedded fonts by name and page, including placed forms; invisible text is exempt, operation- or depth-limited checks report incompleteness, and automatic font repair remains missing (#909) |

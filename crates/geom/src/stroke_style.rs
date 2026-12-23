@@ -144,9 +144,109 @@ pub fn hashed(bp: &BezPath, weight: f64, tol: f64) -> BezPath {
     kurbo::stroke(ticks.iter(), &s, &kurbo::StrokeOpts::default(), tol)
 }
 
+fn polygon(out: &mut BezPath, points: &[Point]) {
+    for (i, p) in points.iter().enumerate() {
+        if i == 0 { out.move_to(*p) } else { out.line_to(*p) }
+    }
+    out.close_path();
+}
+
+/// A slanted-hash stroke: ticks at 45° across the path that keep inside the weight. They lean
+/// back (`\\`) on a line drawn from left to right when `left`, forward (`/`) otherwise.
+pub fn slant_hashed(bp: &BezPath, weight: f64, left: bool) -> BezPath {
+    let mut out = BezPath::new();
+    let step = (weight * 0.6).max(1.0);
+    let half = weight / 2.0;
+    let thick = (weight * 0.13).max(0.18);
+    let lean = if left { half } else { -half };
+    for sub in subpaths(bp) {
+        let ticks = subpath_samples(&sub, step);
+        let length = (ticks.len().saturating_sub(1)) as f64 * step;
+        let closed = matches!(sub.elements().last(), Some(kurbo::PathEl::ClosePath));
+        for (i, (p, t)) in ticks.iter().enumerate() {
+            // A tick at an open end would reach past it.
+            let at = i as f64 * step;
+            if !closed && length > weight && (at < half || at > length - half) {
+                continue;
+            }
+            let down = Vec2::new(-t.y, t.x) * half + *t * lean;
+            let side = *t * thick;
+            polygon(&mut out, &[*p - down - side, *p - down + side, *p + down + side, *p + down - side]);
+        }
+    }
+    out
+}
+
+/// A white-diamond stroke: a line with a chain of diamonds, as high as the weight, cut out.
+pub fn white_diamonds(bp: &BezPath, weight: f64) -> BezPath {
+    let mut out = BezPath::new();
+    let half = weight / 2.0;
+    for pts in samples(bp, half.max(0.5)) {
+        // Diamonds are centred on the even points and meet on the odd ones.
+        for three in pts.windows(3).step_by(2) {
+            let [(a, ta), (m, _), (b, tb)] = three else { continue };
+            let (na, nb) = (Vec2::new(-ta.y, ta.x) * half, Vec2::new(-tb.y, tb.x) * half);
+            polygon(&mut out, &[*a - na, *b - nb, *m]);
+            polygon(&mut out, &[*b + nb, *a + na, *m]);
+        }
+    }
+    out
+}
+
+/// Most dashes [`weight_dashes`] cuts a path into; past it the stroke is solid.
+const MAX_WEIGHT_DASHES: f64 = 10_000.0;
+
+/// A dashed stroke whose `[dash, gap]` are in stroke weights. A dash of 0 is a round dot.
+pub fn weight_dashes(bp: &BezPath, weight: f64, [dash, gap]: [f64; 2], tol: f64) -> BezPath {
+    let mut s = Stroke::new(weight).with_join(kurbo::Join::Miter);
+    let period = (dash + gap) * weight;
+    let length: f64 = bp.segments().map(|s| s.arclen(1e-2)).sum();
+    s = s.with_caps(if dash > 0.0 { kurbo::Cap::Butt } else { kurbo::Cap::Round });
+    if period > 0.0 && length.is_finite() && length / period <= MAX_WEIGHT_DASHES {
+        // kurbo draws no cap on a dash of no length: a dot is a sliver that takes its place.
+        let on = if dash > 0.0 { dash * weight } else { weight * 0.01 };
+        s = s.with_dashes(0.0, [on, period - on]);
+    }
+    kurbo::stroke(bp.iter(), &s, &kurbo::StrokeOpts::default(), tol)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn slanted_hashes_lean_their_way_and_keep_inside_the_weight() {
+        for left in [true, false] {
+            let h = slant_hashed(&line(), 10.0, left);
+            let b = h.bounding_box();
+            assert!((b.height() - 10.0).abs() < 1e-6 && b.x0 > -2.0 && b.x1 < 102.0, "{b:?}");
+            // The first corners of a tick are its top ones (y grows downwards).
+            let tick: Vec<Point> = h.elements().iter().filter_map(|e| e.end_point()).take(3).collect();
+            assert!(tick[0].y < tick[2].y);
+            assert_eq!(tick[0].x < tick[2].x - 5.0, left, "{tick:?}");
+        }
+        assert!(slant_hashed(&BezPath::new(), 10.0, true).elements().is_empty());
+    }
+
+    #[test]
+    fn white_diamonds_leave_the_middle_open() {
+        let d = white_diamonds(&line(), 10.0);
+        assert!(!d.contains(Point::new(50.0, 1.0)), "inside a diamond");
+        assert!(d.contains(Point::new(55.0, -4.0)) && d.contains(Point::new(55.0, 4.0)), "between two");
+        assert!((d.bounding_box().height() - 10.0).abs() < 1e-6);
+    }
+
+    #[test]
+    fn weight_dashes_scale_with_the_weight_and_stay_bounded() {
+        let d = weight_dashes(&line(), 4.0, [3.0, 2.0], 0.01);
+        assert!(d.contains(Point::new(6.0, 0.0)) && !d.contains(Point::new(16.0, 0.0)) && d.contains(Point::new(26.0, 0.0)));
+        let dots = weight_dashes(&line(), 4.0, [0.0, 2.0], 0.01);
+        assert!(dots.contains(Point::new(8.0, 1.5)) && !dots.contains(Point::new(12.0, 0.0)));
+        let mut long = BezPath::new();
+        long.move_to((0.0, 0.0));
+        long.line_to((1e9, 0.0));
+        assert!(weight_dashes(&long, 0.01, [3.0, 2.0], 0.01).elements().len() < 20, "solid");
+    }
 
     #[test]
     fn stripes_draw_at_most_the_band_cap() {

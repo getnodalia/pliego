@@ -259,7 +259,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "Stroke",
             [],
             None,
-            "{swatch?, tint?, weight?, align?: center|inside|outside, type?: {kind: solid|dashed|dotted|thickThin|thinThick|thinThin|thickThick|thinThickThin|thickThinThick|wavy|hashed|stripes|style, pattern?: [dash, gap, …] (dashed: required, points), bands?: [[start, width], …] (stripes: required, fractions of stroke weight), name?: string (style: required, document stroke style name)} (other kinds take no extra fields; unknown type fields are errors), cap?: butt|round|projecting, join?: miter|round|bevel, miterLimit?, start?, end?: none|simple|simpleWide|triangle|triangleWide|barbed|curved|circle|circleSolid|square|squareSolid|bar, gapSwatch?, gapTint?, gapOverprint?: bool, ids?}",
+            "{swatch?, tint?, weight?, align?: center|inside|outside, type?: {kind: solid|dashed|dotted|thickThin|thinThick|thinThin|thickThick|thinThickThin|thickThinThick|wavy|hashed|leftSlantHash|rightSlantHash|triple|whiteDiamond|japaneseDots|dashed3And2|dashed4And4|stripes|style, pattern?: [dash, gap, …] (dashed: required, points), bands?: [[start, width], …] (stripes: required, fractions of stroke weight), name?: string (style: required, document stroke style name)} (other kinds take no extra fields; unknown type fields are errors), cap?: butt|round|projecting, join?: miter|round|bevel, miterLimit?, start?, end?: none|simple|simpleWide|triangle|triangleWide|barbed|curved|circle|circleSolid|square|squareSolid|bar, gapSwatch?, gapTint?, gapOverprint?: bool, ids?}",
             has_doc,
             |s, p| {
                 let kind: Option<pliego_doc::StrokeType> = p
@@ -5274,6 +5274,10 @@ mod stroke_type_tests {
 
     #[test]
     fn stroke_types_apply_all_supported_variants() {
+        for kind in pliego_doc::StrokeType::BUILT_IN.into_iter().filter(|k| *k != "dashed") {
+            let t: pliego_doc::StrokeType = serde_json::from_value(json!({ "kind": kind })).unwrap();
+            assert_eq!(serde_json::to_value(&t).unwrap()["kind"], kind);
+        }
         let mut s = crate::Session::new();
         s.execute("file.new", &json!({})).unwrap();
         let id = s.execute("frame.create", &json!({"rect": [0, 0, 100, 100]})).unwrap()["id"].as_u64().unwrap();
@@ -5289,6 +5293,13 @@ mod stroke_type_tests {
             json!({"kind": "thickThinThick"}),
             json!({"kind": "wavy"}),
             json!({"kind": "hashed"}),
+            json!({"kind": "leftSlantHash"}),
+            json!({"kind": "rightSlantHash"}),
+            json!({"kind": "triple"}),
+            json!({"kind": "whiteDiamond"}),
+            json!({"kind": "japaneseDots"}),
+            json!({"kind": "dashed3And2"}),
+            json!({"kind": "dashed4And4"}),
             json!({"kind": "stripes", "bands": [[0, 0.3], [0.7, 0.3]]}),
             json!({"kind": "style", "name": "Rails"}),
         ] {

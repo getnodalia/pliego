@@ -462,10 +462,19 @@ impl<'a> Exporter<'a> {
             StrokeType::ThickThin => "thickThin",
             StrokeType::ThinThick => "thinThick",
             StrokeType::ThinThin | StrokeType::ThickThick => "dbl",
-            StrokeType::ThinThickThin | StrokeType::ThickThinThick => "tri",
+            StrokeType::ThinThickThin | StrokeType::ThickThinThick | StrokeType::Triple => "tri",
             _ => "sng",
         };
-        if matches!(s.kind, StrokeType::Wavy | StrokeType::Hashed | StrokeType::Stripes { .. } | StrokeType::Style { .. }) {
+        if matches!(
+            s.kind,
+            StrokeType::Wavy
+                | StrokeType::Hashed
+                | StrokeType::LeftSlantHash
+                | StrokeType::RightSlantHash
+                | StrokeType::WhiteDiamond
+                | StrokeType::Stripes { .. }
+                | StrokeType::Style { .. }
+        ) {
             self.warn("wavy, hashed, striped and custom stroke styles are exported as solid lines");
         }
         let algn = match s.align {
@@ -492,7 +501,9 @@ impl<'a> Exporter<'a> {
                 d.push_str("</a:custDash>");
                 d
             }
-            StrokeType::Dotted => "<a:prstDash val=\"sysDot\"/>".into(),
+            StrokeType::Dotted | StrokeType::JapaneseDots => "<a:prstDash val=\"sysDot\"/>".into(),
+            StrokeType::Dashed3And2 => "<a:custDash><a:ds d=\"300000\" sp=\"200000\"/></a:custDash>".into(),
+            StrokeType::Dashed4And4 => "<a:custDash><a:ds d=\"400000\" sp=\"400000\"/></a:custDash>".into(),
             _ => "<a:prstDash val=\"solid\"/>".into(),
         };
         let join = match s.join {
