@@ -241,7 +241,9 @@ impl DesignApp {
     }
 
     pub(crate) fn open_os_documents(&mut self) {
-        for path in std::mem::take(&mut self.os_documents) {
+        // One at a time: a file that is still being read keeps the others waiting.
+        while self.opening.is_none() && !self.os_documents.is_empty() {
+            let path = self.os_documents.remove(0);
             if let Err(e) = self.open_file("file.open", json!({"path": path})) {
                 log::warn!("{path}: {e}");
             }
@@ -265,20 +267,29 @@ impl DesignApp {
             Some(path) => std::path::Path::new(path).file_name().map_or_else(|| path.to_string(), |n| n.to_string_lossy().to_string()),
             None => params.get("name").and_then(Value::as_str).unwrap_or_default().to_string(),
         };
-        self.open_named_file(cmd, params, file)
+        match params.get("path").and_then(Value::as_str) {
+            Some(path) if cmd == "file.open" => self.open_document(path, file),
+            _ => self.open_named_file(cmd, params, file),
+        }
     }
 
     /// [`Self::open_file`] for a command whose params don't name the file: `file` is shown in the
     /// alert or warnings.
     pub fn open_named_file(&mut self, cmd: &str, params: Value, file: String) -> Result<Value, String> {
         let r = self.run(cmd, params);
-        if let Err(e) = &r {
+        self.report_opened(cmd, &file, &r);
+        r
+    }
+
+    /// Say why `file` could not be opened or placed, or what its import warns about.
+    pub(crate) fn report_opened(&mut self, cmd: &str, file: &str, r: &Result<Value, String>) {
+        if let Err(e) = r {
             let title = if cmd == "file.place" { "Can't Place the File" } else { "Can't Open the File" };
             if self.ui.dialog.as_ref().is_some_and(|d| d.id == "findChange") {
                 self.session.reset_find_scope();
             }
             self.ui.dialog = Some(dialogs::Dialog::new("alert", json!({"title": title, "file": file, "message": e})));
-        } else if let Ok(result) = &r {
+        } else if let Ok(result) = r {
             // Each warning with the frame it is about (`warningItems`), if any.
             let items = result.get("warningItems").and_then(Value::as_array);
             let (warnings, lines): (Vec<&str>, Vec<Value>) = result
@@ -303,7 +314,6 @@ impl DesignApp {
                 }
             }
         }
-        r
     }
 
     /// Deliver window actions to the host without persisting them in UI preferences.

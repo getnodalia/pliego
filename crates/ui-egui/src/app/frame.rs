@@ -33,6 +33,7 @@ impl DesignApp {
             #[cfg(not(target_arch = "wasm32"))]
             self.handle_file_dialog_answers();
             self.drain_inbox();
+            self.poll_opening(ctx);
             self.open_os_documents();
         }
         if self.host_order_pending() {

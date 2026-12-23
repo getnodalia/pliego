@@ -242,7 +242,10 @@ Kind: **F** feature · **U** UI/UX · **T** typography · **FF** file format · 
 - **Missing:** incremental composition (recompose from the edited paragraph; 8 ms keystroke
   budget), benchmarks against InDesign on long books and image-heavy catalogues.
 - **Have:** compose 300k characters ~38 ms warm, damage-region repaint (< 1 ms while typing),
-  parallel story composition.
+  parallel story composition, files read on another thread behind a progress window that can be
+  cancelled (0.7.0; in the browser the page still waits).
+- **Measured (2026-12-22, a chapter of a real InDesign book as IDML, 4 cores, no GPU):** opens in
+  1.3 s, composes cold in 124 ms, and a spread draws in 35–58 ms on the render thread (budget 16).
 - **Estimate:** 40–80 h.
 
 ### 26. Autoflow flows into the primary text frame of the pages that follow (F)
@@ -298,3 +301,4 @@ Cue. These are excluded from every percentage.
 | 2026-10-10 | minor | Gap 0 added and marked alpha blocker: manual text threading is missing (stage re-normalized to pre-alpha) |
 | 2026-10-10 | major | Created: 25 ranked gaps from the full re-measure against InDesign 2026 21.6 and issues #1–#352 |
 | 2026-12-21 | minor | Gap 0 shrunk: Smart Text Reflow stops when a page can't hold the text and removes empty pages; a check by hand on macOS remains; 5–7 h → 1–2 h |
+| 2026-12-23 | minor | Gap 20: files are read off the window's thread (0.7.0); first times of a real book; estimate unchanged |

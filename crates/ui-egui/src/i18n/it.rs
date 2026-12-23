@@ -1829,6 +1829,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("All Documents", "Tutti i documenti"),
     ("On", "Attivato"),
     ("Can't Open the File", "Impossibile aprire il file"),
+    ("Opening {name}…", "Apertura di {name}…"),
     ("Can't Place the File", "Impossibile inserire il file"),
     ("Column Rules", "Filetti tra colonne"),
     ("Insert Column Rule", "Inserisci filetto tra colonne"),

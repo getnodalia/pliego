@@ -1651,6 +1651,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Warichu", "Warichu"),
     ("Bleed Marks", "Značky spadávky"),
     ("Can't Open the File", "Soubor nelze otevřít"),
+    ("Opening {name}…", "Otevírá se {name}…"),
     ("Can't Place the File", "Soubor nelze umístit"),
     ("Crop Marks", "Ořezové značky"),
     ("Export PDF", "Exportovat PDF"),
