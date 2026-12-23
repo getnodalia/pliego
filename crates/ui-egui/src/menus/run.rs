@@ -275,10 +275,15 @@ fn run_ui_part1(app: &mut DesignApp, id: &str, p: &Value) -> Option<Result<Value
         }
         "app.language" => {
             let Some(v) = p.get("lang").and_then(Value::as_str) else { return Some(app.run("app.preferences", json!({}))) };
-            if !crate::i18n::LANGUAGES.iter().any(|(c, _)| *c == v) {
+            if v == "auto" {
+                app.ui.language_auto = Some(true);
+                app.ui.language = crate::i18n::system_language().to_string();
+            } else if crate::i18n::LANGUAGES.iter().any(|(c, _)| *c == v) {
+                app.ui.language_auto = Some(false);
+                app.ui.language = v.to_string();
+            } else {
                 return Some(Err(format!("unknown language `{v}`")));
             }
-            app.ui.language = v.to_string();
             Ok(json!(v))
         }
         "app.flattener" => {
@@ -609,7 +614,7 @@ fn run_ui_part2(app: &mut DesignApp, id: &str, p: &Value) -> Option<Result<Value
             f["cjkFeatures.initial"] = json!(cjk);
             f["section"] = json!("general");
             // The language previews as it changes; Cancel goes back to this one.
-            f["openedLanguage"] = json!(app.ui.language);
+            f["openedLanguage"] = json!(if app.ui.language_auto == Some(true) { "auto" } else { app.ui.language.as_str() });
             app.ui.dialog = Some(crate::dialogs::Dialog::new("preferences", f));
             Ok(Value::Null)
         }

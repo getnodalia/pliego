@@ -11,7 +11,8 @@ const CREDIT: &str = "Kelmscott Press, 1896";
 
 /// The banner in the saved theme and language, or `None` when it was switched off.
 pub fn banner() -> Option<Splash> {
-    let ui = crate::saved_ui().unwrap_or_default();
+    let mut ui = crate::saved_ui().unwrap_or_default();
+    ui.follow_system_language(i18n::system_language());
     let mut splash = from_ui(&ui)?;
     splash = splash.with_home(crate::profile::config_dir().filter(|_| !crate::no_prefs()), &["ui.json"], &ui.language);
     // Preferences: keep the banner at least this long.

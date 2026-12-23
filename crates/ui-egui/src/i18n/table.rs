@@ -3518,7 +3518,7 @@ pub(super) const TABLE: &[(&str, [&str; 5])] = &[
         ["Style Name Conflicts", "Conflits de noms de style", "Conflictos de nombres de estilo", "Style Name Conflicts", "样式名称冲突"],
     ),
     ("Symbols", ["Symbols", "Symboles", "Símbolos", "Symbols", "符号"]),
-    ("System default", ["System default", "Valeur par défaut du système", "Predeterminado del sistema", "System default", "系统默认"]),
+    ("System default", ["Systemstandard", "Valeur par défaut du système", "Predeterminado del sistema", "システムのデフォルト", "系统默认"]),
     ("Table Dimensions", ["Table Dimensions", "Dimensions du tableau", "Dimensiones de la tabla", "Table Dimensions", "表格尺寸"]),
     (
         "Text Display Options",

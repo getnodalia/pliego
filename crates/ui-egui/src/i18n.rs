@@ -22,8 +22,11 @@ mod pl;
 mod pt_br;
 mod ru;
 mod sv;
+mod system;
 mod uk;
 mod zh;
+
+pub use system::{from_locale, system_language};
 
 /// Supported interface languages: (code, name in that language).
 pub const LANGUAGES: &[(&str, &str)] = &[
