@@ -1,6 +1,4 @@
-Pliego 0.8.0 estrena los iconos propios de Nodalia y un icono de aplicación nuevo.
-
-*Pliego 0.8.0 brings Nodalia's own icons and a new app icon.*
+# Pendiente para la próxima versión · Pending for the next release
 
 ## Español
 
@@ -21,18 +19,3 @@ Pliego 0.8.0 estrena los iconos propios de Nodalia y un icono de aplicación nue
 - **Sharp in light and dark.** Edges are fitted to the pixels of the screen, and a disabled command is drawn in a single tone.
 - **A new app icon.** Benjamin Franklin is still the face of Pliego, now drawn by Nodalia, in front of a folded sheet, on blue. The Creator apps are in full colour, so they are recognised together at a glance.
 - **More of InDesign is kept.** Saving to IDML keeps the alternative text and export options of objects, script labels and the content of QR codes made in InDesign, which can now be edited too.
-
-## Descargas · Downloads
-
-| Sistema · System | Archivo · File |
-|---|---|
-| macOS (Apple Silicon e Intel) | `pliego-0.8.0-macos-universal.dmg` |
-| macOS · línea de comandos / CLI | `pliego-cli-0.8.0-macos-universal.zip` |
-| Windows x64 | `pliego-0.8.0-windows-x64.msi` · `pliego-0.8.0-windows-x64-portable.zip` |
-| Linux x86_64 · AppImage | `pliego-0.8.0-linux-x86_64.AppImage` |
-| Debian, Ubuntu | `pliego-0.8.0-linux-x86_64.deb` |
-| Fedora, openSUSE | `pliego-0.8.0-linux-x86_64.rpm` |
-| Linux x86_64 · tar.gz | `pliego-0.8.0-linux-x86_64.tar.gz` |
-
-- **AppImage:** `chmod +x pliego-0.8.0-linux-x86_64.AppImage` y ábrela · *then run it*.
-- Sumas SHA-256 en `SHA256SUMS`, `SHA256SUMS-macos` y `SHA256SUMS-windows`.
