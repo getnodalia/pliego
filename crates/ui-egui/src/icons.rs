@@ -1427,11 +1427,13 @@ pub fn ndl_name(name: &str) -> Option<&'static str> {
 
 /// Paint icon `name` into `r`: in the Nodalia look, NDL's bold icon where there is one.
 pub fn paint(p: &Painter, r: Rect, name: &str, c: Color32) {
-    let nodalia = crate::theme::Tokens::get(p.ctx()).nodalia;
+    let t = crate::theme::Tokens::get(p.ctx());
+    let nodalia = t.nodalia;
     if nodalia && let Some(icon) = ndl_name(name).and_then(nodalia_theme::icons::get) {
         let side = r.width().min(r.height());
         let square = Rect::from_center_size(r.center(), vec2(side, side));
-        if nodalia_theme::icons::paint(p, square, icon, nodalia_theme::icons::Style::bold(c)) {
+        let accent = if c == t.text_disabled { c } else { t.accent };
+        if nodalia_theme::icons::suite::paint_tool(p, square, icon, c, accent) {
             return;
         }
     }

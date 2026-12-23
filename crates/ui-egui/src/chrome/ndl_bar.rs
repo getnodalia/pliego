@@ -41,7 +41,7 @@ fn main_menu(app: &mut DesignApp, ui: &mut egui::Ui, size: f32) {
                 .horizontal(|ui| {
                     let (glyph, _) = ui.allocate_exact_size(egui::vec2(16.0, 16.0), Sense::hover());
                     if let Some(i) = nodalia_theme::icons::get(icon) {
-                        nodalia_theme::icons::paint(ui.painter(), glyph, i, nodalia_theme::icons::Style::bold(t.icon));
+                        nodalia_theme::icons::suite::paint_tool(ui.painter(), glyph, i, t.icon, t.accent);
                     }
                     ui.add(egui::Button::new(crate::rtl::widget(ui, crate::i18n::tr(&lang, label))).frame(false).shortcut_text(shortcut))
                 })
