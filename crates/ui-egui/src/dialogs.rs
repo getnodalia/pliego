@@ -2650,6 +2650,13 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                         }
                     });
                     ui.add_space(8.0);
+                    // The web build installs no icon to choose. Cancel keeps the drawing picked: it
+                    // is already in the dock.
+                    if nodalia_app_icon::installed(ui.ctx()) {
+                        crate::rtl::label(ui, nodalia_app_icon::texts(&lang).title);
+                        nodalia_app_icon::preferences(ui, &lang);
+                        ui.add_space(8.0);
+                    }
                     crate::rtl::label(ui, egui::RichText::new(crate::i18n::tr(&lang, "Panels")).font(semibold(12.0)));
                     ui.horizontal(|ui| {
                         let name = crate::rtl::label(ui, crate::i18n::tr(&lang, "Tools Panel:"));

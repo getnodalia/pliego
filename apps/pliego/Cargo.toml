@@ -21,6 +21,7 @@ nodalia-region.workspace = true
 nodalia-caption = { workspace = true }
 nodalia-open = { workspace = true }
 # The loading banner (NDL), shared by the Engineering and Creator apps.
+nodalia-app-icon = { workspace = true }
 nodalia-splash = { workspace = true, features = ["boot", "jpeg"] }
 pliego-engine = { workspace = true }
 pliego-ui-egui = { workspace = true }
