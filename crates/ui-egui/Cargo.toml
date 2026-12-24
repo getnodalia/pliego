@@ -51,6 +51,9 @@ egui_kittest = { workspace = true, features = ["wgpu", "snapshot"] }
 pliego-fonts = { workspace = true, features = ["testing"] }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+# The suite's AI assistant and the MCP tools it works with.
+nodalia-assistant = { workspace = true, features = ["egui"] }
+pliego-mcp = { workspace = true }
 nodalia-update = { workspace = true }
 # File and message dialogs that never block the frame; the browser build uses its own path.
 nodalia-dialogs = { workspace = true }

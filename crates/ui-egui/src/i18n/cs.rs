@@ -179,6 +179,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Find/Change…", "Najít/Změnit…"),
     ("Check Spelling…", "Zkontrolovat pravopis…"),
     ("Preferences…", "Předvolby…"),
+    ("Assistant", "Asistent"),
     ("Keyboard Shortcuts…", "Klávesové zkratky…"),
     ("Interface Language", "Jazyk rozhraní"),
     ("Pages", "Stránky"),

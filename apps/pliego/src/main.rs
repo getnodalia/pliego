@@ -301,7 +301,25 @@ fn control_port_from(source: &str, value: Option<String>) -> Option<u16> {
     port
 }
 
+/// `pliego --mcp` answers the person's own agents over stdio, through the open window.
+fn agent_pipe() -> Option<std::process::ExitCode> {
+    if !nodalia_assistant::live::wanted() {
+        return None;
+    }
+    Some(match nodalia_assistant::live::stdio("pliego", "Pliego") {
+        Ok(()) => std::process::ExitCode::SUCCESS,
+        Err(e) => {
+            eprintln!("pliego: {e}");
+            std::process::ExitCode::FAILURE
+        }
+    })
+}
+
 fn main() -> std::process::ExitCode {
+    // Before anything is read or started: stdout carries only the protocol.
+    if let Some(code) = agent_pipe() {
+        return code;
+    }
     // First, so every start-up record (and the engine's panic hook, installed with the first
     // Session) is captured; see `logging`.
     let logger = logging::install();
@@ -484,6 +502,7 @@ fn main() -> std::process::ExitCode {
                     let recovered = session.execute("file.recovery.open", &serde_json::json!({})).ok();
                     let mut app = DesignApp::new(session, services());
                     app.set_startup_update_check(true);
+                    app.enable_assistant();
                     if let Some(line) = restarted.or_else(|| created.status_line()) {
                         app.status(line);
                     }

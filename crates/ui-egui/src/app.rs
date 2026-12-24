@@ -73,6 +73,8 @@ impl DesignApp {
             clipboard_guard_installed: false,
             story_editor: None,
             control_rx: None,
+            #[cfg(not(target_arch = "wasm32"))]
+            assistant_rt: Default::default(),
             pending_shots: vec![],
             queued_shots: vec![],
             shot_token: 0,
@@ -183,6 +185,8 @@ impl DesignApp {
             self.logic_tick_ticks += 1;
         }
         self.logic_tick(ctx);
+        #[cfg(not(target_arch = "wasm32"))]
+        self.tick_assistant(ctx);
     }
 
     /// Lay out the whole window.
@@ -231,6 +235,10 @@ impl DesignApp {
             if dbg {
                 eprintln!("after app bar {:?}", ui.available_rect_before_wrap());
             }
+        }
+        #[cfg(not(target_arch = "wasm32"))]
+        if !presenting {
+            self.assistant_panel(ui);
         }
         // Nodalia: the islands sit on the window's colour, a gap from its edges.
         let islands = t.nodalia && !presenting;

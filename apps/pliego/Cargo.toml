@@ -26,6 +26,8 @@ pliego-engine = { workspace = true }
 pliego-ui-egui = { workspace = true }
 eframe = { workspace = true, features = ["default_fonts", "wgpu", "accesskit", "wayland", "x11", "links", "clipboard"] }
 egui = { workspace = true }
+# `--mcp`: the pipe from the person's agents into the open window.
+nodalia-assistant = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
 log = { workspace = true }

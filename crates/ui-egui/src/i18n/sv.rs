@@ -90,6 +90,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Find/Change", "Sök/ändra"),
     ("Check Spelling…", "Kontrollera stavning…"),
     ("Preferences…", "Inställningar…"),
+    ("Assistant", "Assistent"),
     ("Preferences", "Inställningar"),
     ("Keyboard Shortcuts…", "Kortkommandon…"),
     ("Keyboard Shortcuts", "Kortkommandon"),

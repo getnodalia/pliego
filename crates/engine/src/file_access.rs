@@ -83,6 +83,11 @@ impl AutomationRoots {
         Ok(Some(Arc::new(Self { read: open(read, Access::Read)?, write: open(write, Access::Write)? })))
     }
 
+    /// Roots that grant nothing: no file is read or written while they are in force.
+    pub fn sealed() -> Arc<Self> {
+        Arc::new(Self { read: Vec::new(), write: Vec::new() })
+    }
+
     /// The roots for people: `read A, B; write C` (`none` for a kind without any), absolute with
     /// their links followed.
     pub fn describe(&self) -> String {

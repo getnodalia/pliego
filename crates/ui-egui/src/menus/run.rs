@@ -538,6 +538,11 @@ fn run_ui_part2(app: &mut DesignApp, id: &str, p: &Value) -> Option<Result<Value
             app.ui.palette = Some(String::new());
             Ok(Value::Null)
         }
+        "app.assistant" => {
+            #[cfg(not(target_arch = "wasm32"))]
+            app.toggle_assistant();
+            Ok(Value::Null)
+        }
         "app.preferences" => {
             let mut f = app.session.execute("prefs.set", &json!({})).unwrap_or_default();
             if app.session.active().is_some() {
