@@ -4668,7 +4668,6 @@ dependencies = [
  "pliego-fonts",
  "pliego-geom",
  "pliego-idml",
- "pliego-images",
  "pliego-mcp",
  "pliego-render",
  "pliego-textimport",
