@@ -1260,6 +1260,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Poster", "Poszter"),
     ("Preferences", "Beállítások"),
     ("Preferences…", "Beállítások…"),
+    ("Assistant", "Asszisztens"),
     ("Prefix:", "Előtag:"),
     ("Preflight", "Nyomdai előellenőrzés"),
     ("Preflight Document", "Dokumentum nyomdai előellenőrzése"),

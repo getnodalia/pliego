@@ -7,6 +7,10 @@
 use super::{DesignApp, MAC_APP_BAR, MAC_CONTENT_LEFT, Sense, Tokens, json};
 use nodalia_theme::titlebar::{Placement, Side};
 
+/// The side of the assistant's button.
+#[cfg(not(target_arch = "wasm32"))]
+const ASSISTANT_W: f32 = 28.0;
+
 /// The bar's height: room for its 28 pt controls with a margin above and below them.
 pub const NDL_APP_BAR: f32 = 44.0;
 
@@ -246,12 +250,21 @@ pub(super) fn ndl_app_bar(app: &mut DesignApp, ui: &mut egui::Ui) {
                 // Search and the workspace selector fill the room after the menus from the right;
                 // in a narrow window the selector narrows, then search goes (the palette keeps its
                 // shortcut).
-                let room = (right_edge - menus_end - 12.0).max(0.0);
+                #[cfg(not(target_arch = "wasm32"))]
+                let button_w = if app.assistant_offered() { ASSISTANT_W + 8.0 } else { 0.0 };
+                #[cfg(target_arch = "wasm32")]
+                let button_w = 0.0;
+                let room = (right_edge - menus_end - 12.0 - button_w).max(0.0);
                 let selector = room >= 96.0;
                 let selector_w = room.clamp(96.0, nodalia_theme::creator::layout::WORKSPACE_WIDTH.max(66.0) + 30.0);
                 let search = selector && room >= selector_w + 8.0 + super::app_bar::NDL_SEARCH_W;
                 let right = egui::Rect::from_min_max(egui::pos2(menus_end + 12.0, full.min.y), egui::pos2(right_edge, full.max.y));
                 let mut rui = ui.new_child(egui::UiBuilder::new().max_rect(right).layout(egui::Layout::right_to_left(egui::Align::Center)));
+                #[cfg(not(target_arch = "wasm32"))]
+                if app.assistant_offered() {
+                    app.assistant_button(&mut rui, ASSISTANT_W);
+                    rui.add_space(8.0);
+                }
                 if selector {
                     workspaces(app, &mut rui, selector_w);
                     rui.add_space(8.0);

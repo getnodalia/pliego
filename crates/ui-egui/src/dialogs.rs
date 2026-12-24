@@ -2373,7 +2373,7 @@ fn confirm_document_setup(app: &mut DesignApp, d: &Dialog) -> Result<Value, Stri
 /// Preferences: a section list and the section's options. Application options always; with a
 /// document open, its own settings (InDesign keeps those with the document); with none, Units &
 /// Increments for new documents.
-fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_height: f32) {
+fn preferences(app: &mut crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_height: f32) {
     let has_doc = d.fields.contains_key("horizontalUnits") && !d.b("defaults");
     let sections: &[(&str, &str)] = if has_doc {
         &[
@@ -2395,6 +2395,8 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
             ("display", "Display Performance"),
             ("black", "Appearance of Black"),
             ("files", "File Handling"),
+            #[cfg(not(target_arch = "wasm32"))]
+            (crate::assistant::PAGE, "Assistant"),
         ]
     } else {
         &[
@@ -2411,6 +2413,8 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
             ("storyEditor", "Story Editor Display"),
             ("display", "Display Performance"),
             ("files", "File Handling"),
+            #[cfg(not(target_arch = "wasm32"))]
+            (crate::assistant::PAGE, "Assistant"),
         ]
     };
     let cur = d.s("section");
@@ -2435,6 +2439,8 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
             egui::ScrollArea::vertical().id_salt(("preferences_options", &cur)).min_scrolled_height(1.0).max_height(height).show(ui, |ui| match cur
                 .as_str()
             {
+                #[cfg(not(target_arch = "wasm32"))]
+                crate::assistant::PAGE => app.assistant_preferences(ui),
                 "dictionary" => {
                     ui.label(crate::rtl::widget(
                         ui,
@@ -2650,6 +2656,13 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                         }
                     });
                     ui.add_space(8.0);
+                    // The web build installs no icon to choose. Cancel keeps the drawing picked: it
+                    // is already in the dock.
+                    if nodalia_app_icon::installed(ui.ctx()) {
+                        crate::rtl::label(ui, nodalia_app_icon::texts(&lang).title);
+                        nodalia_app_icon::preferences(ui, &lang);
+                        ui.add_space(8.0);
+                    }
                     crate::rtl::label(ui, egui::RichText::new(crate::i18n::tr(&lang, "Panels")).font(semibold(12.0)));
                     ui.horizontal(|ui| {
                         let name = crate::rtl::label(ui, crate::i18n::tr(&lang, "Tools Panel:"));

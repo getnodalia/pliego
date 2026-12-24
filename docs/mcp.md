@@ -97,6 +97,16 @@ If the app lives elsewhere, use its actual path. Updating the app updates its bu
 it requires updating any saved command or MCP configuration path. Removing the app removes this
 CLI too. An independently installed CLI is unaffected, and the DMG adds nothing to `PATH`.
 
+## The open window
+
+The desktop app has its own door for your agents, separate from `pliego-cli mcp`. Turn on **Preferences → Assistant → let agents use this app**, keep Pliego open, and register `pliego --mcp`:
+
+```bash
+claude mcp add pliego-window -- pliego --mcp
+```
+
+It gives the tools of the assistant in the window: read the document, run commands, write stories and look at pages. The connection is loopback with a new secret at each launch. Agents cannot open, save, export or place files, run scripts or change your preferences. It is off until you turn it on.
+
 ## Confining file access
 
 ```sh

@@ -178,6 +178,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Find/Change…", "Znajdź/zmień…"),
     ("Check Spelling…", "Sprawdź pisownię…"),
     ("Preferences…", "Preferencje…"),
+    ("Assistant", "Asystent"),
     ("Keyboard Shortcuts…", "Skróty klawiaturowe…"),
     ("Interface Language", "Język interfejsu"),
     ("Pages", "Strony"),

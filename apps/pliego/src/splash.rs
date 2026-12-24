@@ -1,4 +1,4 @@
-//! The loading banner: Pliego's portrait beside a page of the Kelmscott Press while the window gets
+//! The loading banner: Pliego's icon beside a page of the Kelmscott Press while the window gets
 //! ready. The Nodalia apps share it (`nodalia-splash`).
 
 use nodalia_splash::{Colors, Splash};
@@ -32,7 +32,8 @@ fn from_ui(ui: &UiState) -> Option<Splash> {
         .with_status(i18n::tr(&ui.language, "Starting…"))
         .with_backdrop_jpeg(BACKDROP)
         .with_credit(CREDIT);
-    if let Some(icon) = crate::app_icon() {
+    let icon = crate::app_icon().picture(256);
+    if icon.width > 0 {
         splash = splash.with_icon_rgba(icon.rgba, icon.width, icon.height);
     }
     Some(splash)

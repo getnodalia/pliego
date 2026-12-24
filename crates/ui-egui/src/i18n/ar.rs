@@ -287,6 +287,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Find/Change", "البحث/التغيير"),
     ("Check Spelling…", "تدقيق إملائي…"),
     ("Preferences…", "تفضيلات…"),
+    ("Assistant", "المساعد"),
     ("Settings…", "الإعدادات…"),
     ("Preferences", "تفضيلات"),
     ("Keyboard Shortcuts…", "اختصارات لوحة المفاتيح…"),

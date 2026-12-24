@@ -280,14 +280,10 @@ fn services() -> Services {
 /// Desktop app ID: the Linux `.desktop` file name and hicolor icon name (Wayland matches windows by it).
 const APP_ID: &str = "dev.danielmiguelt.Pliego";
 
-/// The window, Dock, taskbar and Alt-Tab icon. macOS gets Apple's icon grid (transparent margin);
-/// elsewhere the full tile. Regenerate with `packaging/icons.sh`.
-fn app_icon() -> Option<egui::IconData> {
-    #[cfg(target_os = "macos")]
-    let png: &[u8] = include_bytes!("../../../assets/app-icon/pliego-macos-512.png");
-    #[cfg(not(target_os = "macos"))]
-    let png: &[u8] = include_bytes!("../../../assets/app-icon/hicolor/256x256/apps/dev.danielmiguelt.Pliego.png");
-    eframe::icon_data::from_png_bytes(png).map_err(|e| log::warn!("app icon: {e}")).ok()
+/// The app's icon, in the drawing the person chose in Preferences (La cara until they do). The
+/// macOS and Windows bundles carry the official one in `assets/app-icon`.
+fn app_icon() -> nodalia_app_icon::Chooser {
+    nodalia_app_icon::Chooser::load(&nodalia_app_icon::apps::PLIEGO, profile::config_dir().filter(|_| !no_prefs()))
 }
 
 /// The control port from `--control <port>` or `PLIEGO_CONTROL_PORT` (`source`); a value that
@@ -301,7 +297,25 @@ fn control_port_from(source: &str, value: Option<String>) -> Option<u16> {
     port
 }
 
+/// `pliego --mcp` answers the person's own agents over stdio, through the open window.
+fn agent_pipe() -> Option<std::process::ExitCode> {
+    if !nodalia_assistant::live::wanted() {
+        return None;
+    }
+    Some(match nodalia_assistant::live::stdio("pliego", "Pliego") {
+        Ok(()) => std::process::ExitCode::SUCCESS,
+        Err(e) => {
+            eprintln!("pliego: {e}");
+            std::process::ExitCode::FAILURE
+        }
+    })
+}
+
 fn main() -> std::process::ExitCode {
+    // Before anything is read or started: stdout carries only the protocol.
+    if let Some(code) = agent_pipe() {
+        return code;
+    }
     // First, so every start-up record (and the engine's panic hook, installed with the first
     // Session) is captured; see `logging`.
     let logger = logging::install();
@@ -371,9 +385,7 @@ fn main() -> std::process::ExitCode {
         ..Default::default()
     };
     options.viewport = options.viewport.with_app_id(APP_ID);
-    if let Some(icon) = app_icon() {
-        options.viewport = options.viewport.with_icon(icon);
-    }
+    options.viewport = options.viewport.with_icon(app_icon().window_icon());
     // The adapter's largest texture side and buffer instead of eframe's 8192 and wgpu's 256 MiB, so a
     // window across several monitors keeps its surface and a large frame its vertex buffer (see `gpu_limits`).
     gpu_limits::request_adapter_sizes(&mut options);
@@ -437,6 +449,9 @@ fn main() -> std::process::ExitCode {
             Box::new(move |cc| {
                 // Number fields and sliders follow the system's decimal mark.
                 cc.egui_ctx.options_mut(|o| o.decimal_separator = nodalia_region::system().decimal);
+                if let Err(e) = app_icon().install(&cc.egui_ctx) {
+                    log::warn!("the app icon was not shown in the system: {e}");
+                }
                 let mut restarted = None;
                 let mut device = None;
                 if let Some(rs) = &cc.wgpu_render_state {
@@ -484,6 +499,7 @@ fn main() -> std::process::ExitCode {
                     let recovered = session.execute("file.recovery.open", &serde_json::json!({})).ok();
                     let mut app = DesignApp::new(session, services());
                     app.set_startup_update_check(true);
+                    app.enable_assistant();
                     if let Some(line) = restarted.or_else(|| created.status_line()) {
                         app.status(line);
                     }
