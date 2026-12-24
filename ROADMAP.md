@@ -387,6 +387,7 @@ list) · [roadmap.md](docs/roadmap.md) (milestones, plan) · [parity-checklist.m
 
 ## Progress log
 
+- **2026-12-23** · A missing font no longer pushes the first line out of its frame: with the Ascent first baseline offset the substitute's tall typographic ascender put the baseline a whole em down, so a large letter in a tight frame showed as overset. It now stands about a "d" below the top. Over 64 public InDesign files about 600 false overset findings are gone. No readiness percentage change.
 - **2026-12-23** · IDML keeps every built-in InDesign stroke type: Left and Right Slant Hash, Triple, White Diamond, Japanese Dots and the 3-and-2 and 4-and-4 dashes were opened as something else (a slanted hash came back straight). Pliego draws each one, in its own shapes; they have not been compared with InDesign's on screen. No readiness percentage change.
 - **2026-12-23** · IDML keeps the XML structure of tagged files: tags and their colours, style maps, and every element with its nesting, attributes and the text, frame or image it holds; every export dropped them. Checked on 17 public tagged files: 16 whole, one with two empty elements moved. No readiness percentage change.
 - **2026-12-23** · Documents are read on another thread: a big book no longer stops the window while it opens, and opening it can be cancelled (0.7.1).

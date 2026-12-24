@@ -3659,6 +3659,15 @@ fn em_box_first_baseline_ignores_baseline_shift() {
 }
 
 #[test]
+fn a_missing_fonts_substitute_does_not_push_the_ascent_first_baseline_down() {
+    // InDesign's Ascent offset keeps the top of a "d" inside the frame. The substitute's own
+    // typographic ascender can be far taller (1.02 em), which left one-line frames overset.
+    let top = 36.0 + 4.0;
+    let b = first_baseline_in("No Such Family 07", |_| {});
+    assert!(b - top > 20.0 * 0.65 && b - top < 20.0 * 0.8, "{}", b - top);
+}
+
+#[test]
 fn ascent_first_baseline_falls_back_to_the_ascent_without_a_usable_typo_ascender() {
     let db = pliego_fonts::FontDb::global();
     // No OS/2 table, a negative and an absurd typo ascender: the (hhea) ascent, 1 em.

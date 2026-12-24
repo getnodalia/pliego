@@ -4181,7 +4181,10 @@ fn line_metrics(
     if src.is_empty() {
         let face = face();
         let k = base_size / face.upem;
-        let tops = Tops { typo_ascent: face.typo_ascent * k, cap: face.cap_height * k, xh: face.x_height * k, em: em_box_top(&face, base_size) };
+        let mut tops = Tops { typo_ascent: face.typo_ascent * k, cap: face.cap_height * k, xh: face.x_height * k, em: em_box_top(&face, base_size) };
+        if !db.has_family(&base.font_family) {
+            tops.typo_ascent = shape::substitute_top(tops.typo_ascent, tops.cap);
+        }
         return (face.ascent * k, tops, face.descent * k, base_leading);
     }
     let mut asc: f64 = 0.0;

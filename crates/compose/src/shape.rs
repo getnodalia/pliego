@@ -608,7 +608,20 @@ fn shape_pieces(input: &ShapeInput<'_, '_>, table: &mut StyleTable<'_>, pieces: 
         }
         i = j;
     }
+    for g in &mut glyphs {
+        if table.styles.get(g.style as usize).is_some_and(|s| s.missing_font) {
+            g.typo_ascent = substitute_top(g.typo_ascent, g.cap);
+        }
+    }
     glyphs
+}
+
+/// The Ascent first baseline height of a substitute for a missing font. InDesign's offset keeps the
+/// top of a "d" inside the frame; a substitute whose typographic ascender is far taller than that
+/// (1 em or more in some) would push a one-line frame's text out of it.
+pub(crate) fn substitute_top(typo_ascent: f64, cap_height: f64) -> f64 {
+    // A "d" stands a little above the capitals in Latin fonts.
+    if cap_height > 0.0 { typo_ascent.min(cap_height * 1.1) } else { typo_ascent }
 }
 
 /// Combining marks that start a run are shaped with the letter before them when the two runs
