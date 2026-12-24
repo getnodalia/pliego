@@ -127,7 +127,7 @@ impl DesignApp {
     }
 
     /// True when synthetic input, a queued native action or a pending native-event notification remains.
-    pub(super) fn host_order_pending(&self) -> bool {
+    pub(crate) fn host_order_pending(&self) -> bool {
         self.synthetic_input_pending() || !self.native_actions.is_empty() || self.native_events_pending.load(std::sync::atomic::Ordering::Acquire)
     }
 

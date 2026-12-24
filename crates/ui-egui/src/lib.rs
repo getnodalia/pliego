@@ -12,6 +12,8 @@ pub const UPDATE_APP: nodalia_update::App =
     nodalia_update::App { name: "Pliego", repo: "getnodalia/pliego", bundle: "Pliego.app", version: env!("CARGO_PKG_VERSION"), edition: None };
 
 pub mod about;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod assistant;
 pub mod canvas;
 pub mod chrome;
 pub mod control;
@@ -175,6 +177,8 @@ pub struct DesignApp {
     /// Story open in the Story Editor.
     pub story_editor: Option<story_editor::Target>,
     control_rx: Option<Receiver<ControlRequest>>,
+    #[cfg(not(target_arch = "wasm32"))]
+    assistant_rt: assistant::Runtime,
     pending_shots: Vec<ShotRequest>,
     queued_shots: Vec<(u64, f64, u32)>,
     shot_token: u64,
