@@ -236,6 +236,10 @@ pub struct UiState {
     pub color_picker_component: String,
     /// Preferences › General › Interface Language: supported codes are listed in `i18n::LANGUAGES`.
     pub language: String,
+    /// Whether `language` follows the system. `None` in preferences saved before this was
+    /// recorded: those follow it unless a language had been picked.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub language_auto: Option<bool>,
     /// Edit › Transparency Flattener Presets: "" (none), "high", "medium" or "low" for PDF export.
     pub flattener: String,
     /// File › Export PDF… options (persisted; see `PdfExportSettings`).
@@ -434,6 +438,7 @@ impl Default for UiState {
             proof_setup: Default::default(),
             dynamic_spelling: false,
             language: String::new(),
+            language_auto: None,
             flattener: String::new(),
             pdf_export: PdfExportSettings::default(),
             export_batch: None,
@@ -610,4 +615,14 @@ pub struct Perf {
     pub frame_ms: f64,
     pub render_ms: f64,
     pub fps: f64,
+}
+
+impl UiState {
+    /// Show `system` (a code of [`crate::i18n::LANGUAGES`]) unless a language was picked.
+    pub fn follow_system_language(&mut self, system: &str) {
+        if self.language_auto.unwrap_or(self.language.is_empty()) {
+            self.language_auto = Some(true);
+            self.language = system.to_string();
+        }
+    }
 }

@@ -2478,6 +2478,13 @@ Story Options	Опције приче
 Story {story} ← story {parent}	Текст {story} ← текст {parent}
 Straight Double Quotation Marks	Право двоструки наводници
 Straight Hash	Права црта
+Left Slant Hash	Шрафура нагнута улево
+Right Slant Hash	Шрафура нагнута удесно
+Triple	Троструко
+White Diamond	Бели ромбови
+Japanese Dots	Јапанске тачке
+Dashed (3 and 2)	Испрекидано (3 и 2)
+Dashed (4 and 4)	Испрекидано (4 и 4)
 Straight Single Quotation Mark (Apostrophe)	Право једноструки наводник (апостроф)
 Strikethrough	Прецртано
 Strikethrough On	Прецртавање укључено

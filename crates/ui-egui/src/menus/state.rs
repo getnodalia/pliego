@@ -137,7 +137,10 @@ pub fn checked(app: &DesignApp, id: &str, params: &Value) -> Option<bool> {
             _ => return None,
         },
         "edit.dynamicSpelling" => app.ui.dynamic_spelling,
-        "app.language" => app.ui.language == params.get("lang").and_then(Value::as_str).unwrap_or(""),
+        "app.language" => match params.get("lang").and_then(Value::as_str).unwrap_or("") {
+            "auto" => app.ui.language_auto == Some(true),
+            lang => app.ui.language_auto != Some(true) && app.ui.language == lang,
+        },
         "app.flattener" => app.ui.flattener == params.get("preset").and_then(Value::as_str).unwrap_or(""),
         "window.taskBar" => app.ui.task_bar,
         "window.taskBarPin" => app.ui.task_bar_pin.is_some(),

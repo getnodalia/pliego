@@ -140,6 +140,19 @@ pub enum StrokeType {
     ThickThinThick,
     Wavy,
     Hashed,
+    /// Ticks that lean back, like `\`, on a line drawn from left to right.
+    LeftSlantHash,
+    /// Ticks that lean forward, like `/`.
+    RightSlantHash,
+    Triple,
+    WhiteDiamond,
+    JapaneseDots,
+    /// Dashes 3 weights long, 2 apart.
+    #[serde(rename = "dashed3And2")]
+    Dashed3And2,
+    /// Dashes 4 weights long, 4 apart.
+    #[serde(rename = "dashed4And4")]
+    Dashed4And4,
     /// A custom striped stroke: bands (start, width) as fractions of the weight from the left edge.
     Stripes {
         bands: Vec<(f64, f64)>,
@@ -151,6 +164,28 @@ pub enum StrokeType {
 }
 
 impl StrokeType {
+    /// The built-in types a stroke type menu lists, by their serialized `kind`.
+    pub const BUILT_IN: [&'static str; 18] = [
+        "solid",
+        "dashed",
+        "dashed3And2",
+        "dashed4And4",
+        "dotted",
+        "japaneseDots",
+        "thickThin",
+        "thinThick",
+        "thinThin",
+        "thickThick",
+        "thinThickThin",
+        "thickThinThick",
+        "triple",
+        "wavy",
+        "hashed",
+        "leftSlantHash",
+        "rightSlantHash",
+        "whiteDiamond",
+    ];
+
     pub fn label(&self) -> &'static str {
         match self {
             StrokeType::Solid => "Solid",
@@ -164,6 +199,13 @@ impl StrokeType {
             StrokeType::ThickThinThick => "Thick - Thin - Thick",
             StrokeType::Wavy => "Wavy",
             StrokeType::Hashed => "Straight Hash",
+            StrokeType::LeftSlantHash => "Left Slant Hash",
+            StrokeType::RightSlantHash => "Right Slant Hash",
+            StrokeType::Triple => "Triple",
+            StrokeType::WhiteDiamond => "White Diamond",
+            StrokeType::JapaneseDots => "Japanese Dots",
+            StrokeType::Dashed3And2 => "Dashed (3 and 2)",
+            StrokeType::Dashed4And4 => "Dashed (4 and 4)",
             StrokeType::Stripes { .. } => "Stripes",
             StrokeType::Style { .. } => "Custom",
         }
@@ -200,18 +242,26 @@ impl StrokeType {
             StrokeType::ThickThick => vec![(0.0, 0.4), (0.6, 0.4)],
             StrokeType::ThinThickThin => vec![(0.0, 0.2), (0.35, 0.3), (0.8, 0.2)],
             StrokeType::ThickThinThick => vec![(0.0, 0.35), (0.45, 0.1), (0.65, 0.35)],
+            StrokeType::Triple => vec![(0.0, 0.2), (0.4, 0.2), (0.8, 0.2)],
             StrokeType::Stripes { bands } => bands.clone(),
             _ => return None,
         })
     }
 
-    /// The filled area for types drawn as fills (stripes, wavy, hash); `None` for solid, dashed
-    /// and dotted strokes (and unresolved named styles).
+    /// The filled area for types drawn as fills (stripes, wavy, hashes, diamonds and the types
+    /// whose dashes or dots follow the weight); `None` for solid, dashed and dotted strokes (and
+    /// unresolved named styles).
     pub fn outline(&self, bp: &pliego_geom::BezPath, weight: f64, tol: f64) -> Option<pliego_geom::BezPath> {
         use pliego_geom::stroke_style as ss;
         match self {
             StrokeType::Wavy => Some(ss::wavy(bp, weight, tol)),
             StrokeType::Hashed => Some(ss::hashed(bp, weight, tol)),
+            StrokeType::LeftSlantHash => Some(ss::slant_hashed(bp, weight, true)),
+            StrokeType::RightSlantHash => Some(ss::slant_hashed(bp, weight, false)),
+            StrokeType::WhiteDiamond => Some(ss::white_diamonds(bp, weight)),
+            StrokeType::JapaneseDots => Some(ss::weight_dashes(bp, weight, [0.0, 2.0], tol)),
+            StrokeType::Dashed3And2 => Some(ss::weight_dashes(bp, weight, [3.0, 2.0], tol)),
+            StrokeType::Dashed4And4 => Some(ss::weight_dashes(bp, weight, [4.0, 4.0], tol)),
             t => t.bands().map(|b| ss::stripes(bp, weight, &b, tol)),
         }
     }

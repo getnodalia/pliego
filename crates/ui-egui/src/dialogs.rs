@@ -2862,14 +2862,21 @@ fn preferences(app: &crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, max_he
                 _ => {
                     crate::rtl::label(ui, egui::RichText::new(crate::i18n::tr(&app.ui.language, "Interface Language")).font(semibold(12.0)));
                     // Each language by its own name, so the list reads the same in every interface language.
-                    let current = crate::i18n::LANGUAGES.iter().find(|(code, _)| *code == app.ui.language).map_or("English", |(_, name)| *name);
+                    let auto = app.ui.language_auto == Some(true);
+                    let system = crate::i18n::tr(&app.ui.language, "System default");
+                    let current = if auto {
+                        system
+                    } else {
+                        crate::i18n::LANGUAGES.iter().find(|(code, _)| *code == app.ui.language).map_or("English", |(_, name)| *name)
+                    };
                     nodalia_ui::ComboBox::from_id_salt("pref_language")
                         .width(180.0)
                         .height(400.0)
                         .selected_text(crate::rtl::widget(ui, current))
                         .show_ui(ui, |ui| {
-                            for (code, name) in crate::i18n::picker_languages() {
-                                if ui.selectable_label(code == app.ui.language, crate::rtl::widget(ui, name)).clicked() {
+                            for (code, name) in std::iter::once(("auto", system)).chain(crate::i18n::picker_languages()) {
+                                let selected = if code == "auto" { auto } else { !auto && code == app.ui.language };
+                                if ui.selectable_label(selected, crate::rtl::widget(ui, name)).clicked() {
                                     // Applied by `show` right after this frame, which has `&mut DesignApp`.
                                     d.fields.insert("applyLanguage".into(), json!(code));
                                 }
@@ -4106,7 +4113,7 @@ pub fn cancel(app: &mut DesignApp) {
         && d.id == "preferences"
     {
         if let Some(lang) = d.fields.get("openedLanguage").and_then(Value::as_str)
-            && lang != app.ui.language
+            && lang != if app.ui.language_auto == Some(true) { "auto" } else { app.ui.language.as_str() }
         {
             let _ = app.run("app.language", json!({"lang": lang}));
         }
@@ -6057,8 +6064,7 @@ fn swatch_menu_with(
 }
 
 /// Built-in stroke types of the paragraph border's Type menu (serialized `StrokeType`s).
-const BORDER_TYPES: [&str; 11] =
-    ["solid", "dashed", "dotted", "thickThin", "thinThick", "thinThin", "thickThick", "thinThickThin", "thickThinThick", "wavy", "hashed"];
+const BORDER_TYPES: [&str; 18] = pliego_doc::StrokeType::BUILT_IN;
 
 /// The border's stroke type: a built-in type or one of the document's stroke styles.
 fn border_type_menu(lang: &str, ui: &mut egui::Ui, d: &mut Dialog, pv: &Value, doc: &pliego_doc::Document) {
@@ -8125,7 +8131,14 @@ fn rule_types() -> Vec<pliego_doc::StrokeType> {
         T::ThinThin,
         T::Dashed { pattern: vec![12.0, 4.0] },
         T::Dotted,
+        T::Dashed3And2,
+        T::Dashed4And4,
+        T::JapaneseDots,
+        T::Triple,
         T::Hashed,
+        T::LeftSlantHash,
+        T::RightSlantHash,
+        T::WhiteDiamond,
         T::Wavy,
     ]
 }

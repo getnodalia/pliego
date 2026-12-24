@@ -59,7 +59,7 @@ Kind: **F** feature · **U** UI/UX · **T** typography · **FF** file format · 
   a sibling) and a reopen of the result in InDesign. Open bugs: frames not
   rendered without a warning (#193), `$ID/` font names reported missing (#338), no
   `PDFAttribute` on export (#339), drag-drop open of IDML on the app icon (#211). Still lost on
-  export: slanted hash strokes become straight ones, and of a tagged file the link between a tag
+  export: of a tagged file the link between a tag
   and a table, tags inside footnotes, XML comments, processing instructions and the DTD. An empty
   XML element in the middle of a text moves to its end.
 - **Evidence:** 64 public InDesign-authored files (2026-12-23, by hand, not in CI) open and export with
@@ -290,6 +290,7 @@ Cue. These are excluded from every percentage.
 | Date | Change | Summary |
 |---|---|---|
 | 2026-12-23 | minor | Gap 3 shrunk: IDML keeps the XML structure, tags and style maps of tagged files; what is still lost is listed |
+| 2026-12-23 | minor | Gap 3 shrunk: every built-in InDesign stroke type survives an IDML round trip (slanted hashes were saved as straight ones) |
 | 2026-12-23 | minor | Gaps 2 and 3: first results on real files (64 IDML, 15 INDD); IDML export keeps alt text, export options, script labels and QR code content |
 | 2026-11-04 | trivial | Gap 21 shrunk: pt-BR translates 2,936 of 2,939 strings, all but three Control panel captions (61% before) |
 | 2026-10-22 | minor | Gap 26 shrunk: autoflow threads a frame per column on the pages that follow the story's last frame, then adds pages at the end of the document |

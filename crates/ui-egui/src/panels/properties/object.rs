@@ -1,3 +1,5 @@
+use pliego_doc::StrokeType;
+
 use super::{
     CornerShape, DesignApp, FIELD_H, NumField, Rect, SelInfo, Sense, Stroke, StrokeKind, Tokens, Ui, Unit, Value, block, full_width, icon_toggle,
     icons, json, link_label, measure, more_options, place, pos2, push_button, set_temp_bool, show_panel, sub, temp_bool, units, vec2, widgets,
@@ -236,26 +238,48 @@ fn transform_angles(app: &mut DesignApp, ui: &mut Ui, rp: u8) {
 
 /// A stroke-type preview dropdown (light box with the line style).
 pub(crate) fn stroke_type_dropdown(app: &mut DesignApp, ui: &mut Ui, cur: &str, w: f32) {
-    const TYPES: &[(&str, &str)] = &[
-        ("Solid", "solid"),
-        ("Dashed", "dashed"),
-        ("Dotted", "dotted"),
-        ("Thick - Thin", "thickThin"),
-        ("Thin - Thick", "thinThick"),
-        ("Thin - Thin", "thinThin"),
-        ("Thick - Thick", "thickThick"),
-    ];
     let resp = preview_dropdown(ui, w, crate::i18n::tr(&app.ui.language, "Stroke Type"), |p, r| paint_stroke_type(p, r, cur, egui::Color32::BLACK));
     egui::Popup::menu(&resp).show(|ui| {
         ui.set_min_width(170.0);
-        for (label, kind) in TYPES {
-            if preview_row(ui, *kind == cur, crate::i18n::tr(&app.ui.language, label), 40.0, |p, r, c| paint_stroke_type(p, r, kind, c)).clicked() {
-                let ty = if *kind == "dashed" { json!({"kind": "dashed", "pattern": [12.0, 4.0]}) } else { json!({"kind": kind}) };
-                let _ = app.run("object.stroke", json!({"type": ty}));
-                ui.close();
+        egui::ScrollArea::vertical().max_height(400.0).show(ui, |ui| {
+            for kind in StrokeType::BUILT_IN {
+                let ty = if kind == "dashed" { json!({"kind": kind, "pattern": [12.0, 4.0]}) } else { json!({"kind": kind}) };
+                let Ok(parsed) = serde_json::from_value::<StrokeType>(ty.clone()) else { continue };
+                let label = crate::i18n::tr(&app.ui.language, parsed.label());
+                if preview_row(ui, kind == cur, label, 40.0, |p, r, c| paint_stroke_type(p, r, kind, c)).clicked() {
+                    let _ = app.run("object.stroke", json!({"type": ty}));
+                    ui.close();
+                }
+            }
+        });
+    });
+}
+
+/// The filled shapes of a built-in type along a short level line in `r`, as the page draws it.
+/// Each one is convex. Empty for the types that aren't made of such shapes.
+fn stroke_type_shapes(r: Rect, kind: &str) -> Vec<Vec<egui::Pos2>> {
+    // A wave is not made of convex shapes: it is painted as a line.
+    let parsed = (kind != "wavy").then(|| serde_json::from_value::<StrokeType>(json!({"kind": kind})).ok()).flatten();
+    let Some(kind) = parsed else {
+        return Vec::new();
+    };
+    let mut line = pliego_geom::BezPath::new();
+    line.move_to((f64::from(r.min.x + 5.0), f64::from(r.center().y)));
+    line.line_to((f64::from(r.max.x - 5.0), f64::from(r.center().y)));
+    // Dashes and dots are measured in weights: thinner, so more than one fits the box.
+    let weight = if matches!(kind, StrokeType::JapaneseDots | StrokeType::Dashed3And2 | StrokeType::Dashed4And4) { 5.0 } else { 9.0 };
+    let Some(outline) = kind.outline(&line, weight, 0.1) else { return Vec::new() };
+    let mut shapes: Vec<Vec<egui::Pos2>> = Vec::new();
+    pliego_geom::kurbo::flatten(outline, 0.1, |el| match el {
+        pliego_geom::PathEl::MoveTo(p) => shapes.push(vec![pos2(p.x as f32, p.y as f32)]),
+        pliego_geom::PathEl::LineTo(p) => {
+            if let Some(shape) = shapes.last_mut() {
+                shape.push(pos2(p.x as f32, p.y as f32));
             }
         }
+        _ => {}
     });
+    shapes
 }
 
 fn paint_stroke_type(p: &egui::Painter, r: Rect, kind: &str, c: egui::Color32) {
@@ -275,18 +299,21 @@ fn paint_stroke_type(p: &egui::Painter, r: Rect, kind: &str, c: egui::Color32) {
                 x += 6.0;
             }
         }
-        "thickThin" | "thinThick" | "thinThin" | "thickThick" => {
-            let (a, b) = match kind {
-                "thickThin" => (3.0, 1.0),
-                "thinThick" => (1.0, 3.0),
-                "thinThin" => (1.0, 1.0),
-                _ => (2.5, 2.5),
-            };
-            p.line_segment([pos2(x0, y - 3.0), pos2(x1, y - 3.0)], Stroke::new(a, c));
-            p.line_segment([pos2(x0, y + 3.0), pos2(x1, y + 3.0)], Stroke::new(b, c));
+        "wavy" => {
+            let points = (0u8..=48).map(|i| {
+                let t = f32::from(i) / 48.0;
+                pos2(x0 + (x1 - x0) * t, y + (t * 3.0 * std::f32::consts::TAU).sin() * 3.0)
+            });
+            p.add(egui::Shape::line(points.collect(), Stroke::new(2.0, c)));
         }
         _ => {
-            p.line_segment([pos2(x0, y), pos2(x1, y)], Stroke::new(5.0, c));
+            let shapes = stroke_type_shapes(r, kind);
+            if shapes.is_empty() {
+                p.line_segment([pos2(x0, y), pos2(x1, y)], Stroke::new(5.0, c));
+            }
+            for shape in shapes {
+                p.add(egui::Shape::convex_polygon(shape, c, Stroke::NONE));
+            }
         }
     }
 }
@@ -860,5 +887,25 @@ pub(super) fn quick_actions_object(app: &mut DesignApp, ui: &mut Ui, i: &SelInfo
     } else {
         let r = push_button(ui, crate::i18n::tr(&app.ui.language, "Convert Shape"), fw);
         convert_shape_menu(app, &r);
+    }
+}
+
+#[cfg(test)]
+mod stroke_type_preview_tests {
+    use super::*;
+
+    #[test]
+    fn every_patterned_stroke_type_previews_as_itself() {
+        let r = Rect::from_min_size(pos2(0.0, 0.0), vec2(54.0, 24.0));
+        for kind in StrokeType::BUILT_IN {
+            let shapes = stroke_type_shapes(r, kind);
+            // Painted by hand, or a plain line.
+            if matches!(kind, "solid" | "dashed" | "dotted" | "wavy") {
+                continue;
+            }
+            assert!(!shapes.is_empty(), "{kind}");
+            assert!(shapes.iter().flatten().all(|p| r.expand(2.0).contains(*p)), "{kind} stays in its box");
+        }
+        assert_ne!(stroke_type_shapes(r, "leftSlantHash"), stroke_type_shapes(r, "rightSlantHash"));
     }
 }

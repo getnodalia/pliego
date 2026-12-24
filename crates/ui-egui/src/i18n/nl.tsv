@@ -2478,6 +2478,13 @@ Story Options	Verhaalopties
 Story {story} ← story {parent}	Verhaal {story} ← verhaal {parent}
 Straight Double Quotation Marks	Rechte dubbele aanhalingstekens
 Straight Hash	Rechte arcering
+Left Slant Hash	Arcering naar links
+Right Slant Hash	Arcering naar rechts
+Triple	Driedubbel
+White Diamond	Witte ruiten
+Japanese Dots	Japanse stippen
+Dashed (3 and 2)	Gestreept (3 en 2)
+Dashed (4 and 4)	Gestreept (4 en 4)
 Straight Single Quotation Mark (Apostrophe)	Rechte enkele aanhalingsteken (apostrof)
 Strikethrough	Doorhalen
 Strikethrough On	Doorhalen aan

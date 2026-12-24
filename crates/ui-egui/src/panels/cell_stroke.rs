@@ -27,8 +27,7 @@ const PROXY_INSET: f32 = 8.0;
 const WEIGHTS: &[f64] = &[0.0, 0.25, 0.5, 0.75, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 20.0, 30.0, 40.0, 50.0, 100.0];
 
 /// Stroke types offered for cell edges (all of them draw on table edges).
-const TYPES: &[&str] =
-    &["solid", "dashed", "dotted", "thickThin", "thinThick", "thinThin", "thickThick", "thinThickThin", "thickThinThick", "wavy", "hashed"];
+const TYPES: &[&str] = &StrokeType::BUILT_IN;
 
 /// Whether the selection is table cells (or the text cursor is in a cell).
 pub fn in_cells(app: &DesignApp) -> bool {
@@ -152,19 +151,10 @@ pub fn edge_proxy(ui: &mut Ui, id: &str, edges: &mut Edges, lang: &str) -> bool 
 
 /// A built-in type by its `type` parameter name.
 fn builtin(kind: &str) -> StrokeType {
-    match kind {
-        "dashed" => StrokeType::Dashed { pattern: Vec::new() },
-        "dotted" => StrokeType::Dotted,
-        "thickThin" => StrokeType::ThickThin,
-        "thinThick" => StrokeType::ThinThick,
-        "thinThin" => StrokeType::ThinThin,
-        "thickThick" => StrokeType::ThickThick,
-        "thinThickThin" => StrokeType::ThinThickThin,
-        "thickThinThick" => StrokeType::ThickThinThick,
-        "wavy" => StrokeType::Wavy,
-        "hashed" => StrokeType::Hashed,
-        _ => StrokeType::Solid,
+    if kind == "dashed" {
+        return StrokeType::Dashed { pattern: Vec::new() };
     }
+    serde_json::from_value(serde_json::json!({ "kind": kind })).unwrap_or_default()
 }
 
 /// The type's menu label (named styles by name).

@@ -387,6 +387,7 @@ list) · [roadmap.md](docs/roadmap.md) (milestones, plan) · [parity-checklist.m
 
 ## Progress log
 
+- **2026-12-23** · IDML keeps every built-in InDesign stroke type: Left and Right Slant Hash, Triple, White Diamond, Japanese Dots and the 3-and-2 and 4-and-4 dashes were opened as something else (a slanted hash came back straight). Pliego draws each one, in its own shapes; they have not been compared with InDesign's on screen. No readiness percentage change.
 - **2026-12-23** · IDML keeps the XML structure of tagged files: tags and their colours, style maps, and every element with its nesting, attributes and the text, frame or image it holds; every export dropped them. Checked on 17 public tagged files: 16 whole, one with two empty elements moved. No readiness percentage change.
 - **2026-12-23** · Documents are read on another thread: a big book no longer stops the window while it opens, and opening it can be cancelled (0.7.1).
 - **2026-12-23** · IDML keeps the alternative text and Object Export Options of objects, script labels (and the values plug-ins store under their own keys) and what a QR code placed by InDesign encodes; every export dropped them. Object › Generate QR Code opens with the selected code's content and replaces a code InDesign placed. Checked on 64 public InDesign files. No readiness percentage change.
@@ -846,6 +847,7 @@ Newest first.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-23 | minor | 0.8.0: Nodalia's own icon set (`nodalia_theme::icons::suite`) draws the tools and the panels, and the app icon is redrawn. Scores unchanged |
 | 2026-10-12 | minor | Manual text threading landed; alpha distance 15–25 h → 5–7 h (Primary Text Frame page fixes, #165) |
 | 2026-10-11 | minor | Localized Japanese print, import and table controls; readiness estimates unchanged |
 | 2026-10-10 | minor | Full number 42% → 47% (plain weighted sum, no new evidence); readiness table with hours per audience |

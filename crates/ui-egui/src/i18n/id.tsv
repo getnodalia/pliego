@@ -2478,6 +2478,13 @@ Story Options	Opsi cerita
 Story {story} ← story {parent}	Cerita {story} ← cerita {parent}
 Straight Double Quotation Marks	Tanda kutip ganda lurus
 Straight Hash	Garis diagonal lurus
+Left Slant Hash	Arsir miring kiri
+Right Slant Hash	Arsir miring kanan
+Triple	Rangkap tiga
+White Diamond	Belah ketupat putih
+Japanese Dots	Titik Jepang
+Dashed (3 and 2)	Putus-putus (3 dan 2)
+Dashed (4 and 4)	Putus-putus (4 dan 4)
 Straight Single Quotation Mark (Apostrophe)	Tanda kutip tunggal lurus (apostrof)
 Strikethrough	Coret
 Strikethrough On	Coret aktif

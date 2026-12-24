@@ -76,6 +76,12 @@ mod swedish_tests {
         run_ui(&mut app, "app.language", &json!({"lang": "sv"})).unwrap().unwrap();
         assert_eq!(app.ui.language, "sv");
         assert_eq!(checked(&app, "app.language", &json!({"lang": "sv"})), Some(true));
+        // `auto` goes back to the system's language; a code is a choice of its own.
+        run_ui(&mut app, "app.language", &json!({"lang": "auto"})).unwrap().unwrap();
+        assert_eq!(app.ui.language, crate::i18n::system_language());
+        assert_eq!(checked(&app, "app.language", &json!({"lang": "auto"})), Some(true));
+        run_ui(&mut app, "app.language", &json!({"lang": "sv"})).unwrap().unwrap();
+        assert_eq!(checked(&app, "app.language", &json!({"lang": "auto"})), Some(false));
         assert_eq!(crate::i18n::tr("sv", "File"), "Arkiv");
         // Every menu title, item and submenu has a Swedish entry.
         let mut untranslated = Vec::new();

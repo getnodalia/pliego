@@ -2478,6 +2478,13 @@ Story Options	Tùy chọn nội dung
 Story {story} ← story {parent}	Nội dung {story} ← nội dung {parent}
 Straight Double Quotation Marks	Dấu ngoặc kép thẳng
 Straight Hash	Sọc chéo thẳng
+Left Slant Hash	Sọc chéo nghiêng trái
+Right Slant Hash	Sọc chéo nghiêng phải
+Triple	Ba nét
+White Diamond	Hình thoi trắng
+Japanese Dots	Chấm kiểu Nhật
+Dashed (3 and 2)	Nét đứt (3 và 2)
+Dashed (4 and 4)	Nét đứt (4 và 4)
 Straight Single Quotation Mark (Apostrophe)	Dấu nháy đơn thẳng (dấu lược)
 Strikethrough	Gạch ngang
 Strikethrough On	Bật gạch ngang

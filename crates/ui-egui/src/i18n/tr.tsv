@@ -2478,6 +2478,13 @@ Story Options	Hikâye Seçenekleri
 Story {story} ← story {parent}	Hikâye {story} ← hikâye {parent}
 Straight Double Quotation Marks	Düz Çift Tırnak İşaretleri
 Straight Hash	Düz Taralı
+Left Slant Hash	Sola Eğik Taralı
+Right Slant Hash	Sağa Eğik Taralı
+Triple	Üçlü
+White Diamond	Beyaz Elmas
+Japanese Dots	Japon Noktaları
+Dashed (3 and 2)	Kesik (3 ve 2)
+Dashed (4 and 4)	Kesik (4 ve 4)
 Straight Single Quotation Mark (Apostrophe)	Düz Tek Tırnak İşareti (Kesme İşareti)
 Strikethrough	Üstü çizili
 Strikethrough On	Üstü Çizili Açık

@@ -2478,6 +2478,13 @@ Story Options	文章選項
 Story {story} ← story {parent}	文章 {story} ← 文章 {parent}
 Straight Double Quotation Marks	直式雙引號
 Straight Hash	直線井字
+Left Slant Hash	左斜井字
+Right Slant Hash	右斜井字
+Triple	三線
+White Diamond	白色菱形
+Japanese Dots	日式點線
+Dashed (3 and 2)	虛線（3 和 2）
+Dashed (4 and 4)	虛線（4 和 4）
 Straight Single Quotation Mark (Apostrophe)	直式單引號（撇號）
 Strikethrough	刪除線
 Strikethrough On	開啟刪除線

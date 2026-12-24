@@ -2478,6 +2478,13 @@ Story Options	Alternativer for historie
 Story {story} ← story {parent}	Tekst {story} ← tekst {parent}
 Straight Double Quotation Marks	Rette doble anførselstegn
 Straight Hash	Rett skravering
+Left Slant Hash	Venstreskrå skravering
+Right Slant Hash	Høyreskrå skravering
+Triple	Trippel
+White Diamond	Hvite ruter
+Japanese Dots	Japanske prikker
+Dashed (3 and 2)	Stiplet (3 og 2)
+Dashed (4 and 4)	Stiplet (4 og 4)
 Straight Single Quotation Mark (Apostrophe)	Rett enkelt anførselstegn (apostrof)
 Strikethrough	Gjennomstreking
 Strikethrough On	Gjennomstrek på

@@ -2478,6 +2478,13 @@ Story Options	Опции за историята
 Story {story} ← story {parent}	История {story} ← история {parent}
 Straight Double Quotation Marks	Прави двойни кавички
 Straight Hash	Права штриховка
+Left Slant Hash	Штриховка с наклон наляво
+Right Slant Hash	Штриховка с наклон надясно
+Triple	Тройна
+White Diamond	Бели ромбове
+Japanese Dots	Японски точки
+Dashed (3 and 2)	Пунктирана (3 и 2)
+Dashed (4 and 4)	Пунктирана (4 и 4)
 Straight Single Quotation Mark (Apostrophe)	Права единична кавичка (апостроф)
 Strikethrough	Зачертаване
 Strikethrough On	Зачертаване включено

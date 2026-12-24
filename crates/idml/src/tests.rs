@@ -18,6 +18,7 @@ mod liquid_guides;
 mod object_styles;
 mod rtl_binding;
 mod spread_rotation;
+mod stroke_types;
 mod variables;
 mod wrap;
 mod xml_structure;

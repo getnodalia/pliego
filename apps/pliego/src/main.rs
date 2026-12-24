@@ -435,6 +435,8 @@ fn main() -> std::process::ExitCode {
             "Pliego",
             options,
             Box::new(move |cc| {
+                // Number fields and sliders follow the system's decimal mark.
+                cc.egui_ctx.options_mut(|o| o.decimal_separator = nodalia_region::system().decimal);
                 let mut restarted = None;
                 let mut device = None;
                 if let Some(rs) = &cc.wgpu_render_state {
@@ -490,6 +492,7 @@ fn main() -> std::process::ExitCode {
                         app.status(format!("Recovered {n} unsaved document{} from the last session.", if n == 1 { "" } else { "s" }));
                     }
                     load_prefs(&mut app);
+                    app.ui.follow_system_language(pliego_ui_egui::i18n::system_language());
                     // After `load_prefs`, which replaces the UI state and with it the status line.
                     if let Some(note) = portable_note {
                         app.status(note);

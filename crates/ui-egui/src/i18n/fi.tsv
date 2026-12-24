@@ -2478,6 +2478,13 @@ Story Options	Jutun asetukset
 Story {story} ← story {parent}	Juttu {story} ← juttu {parent}
 Straight Double Quotation Marks	Suorat kaksoislainausmerkit
 Straight Hash	Suora raidoitus
+Left Slant Hash	Vasemmalle kalteva raidoitus
+Right Slant Hash	Oikealle kalteva raidoitus
+Triple	Kolminkertainen
+White Diamond	Valkoiset vinoneliöt
+Japanese Dots	Japanilaiset pisteet
+Dashed (3 and 2)	Katkoviiva (3 ja 2)
+Dashed (4 and 4)	Katkoviiva (4 ja 4)
 Straight Single Quotation Mark (Apostrophe)	Suora yksinkertainen lainausmerkki (heittomerkki)
 Strikethrough	Yliviivaus
 Strikethrough On	Yliviivaus päällä

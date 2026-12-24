@@ -2478,6 +2478,13 @@ Story Options	스토리 옵션
 Story {story} ← story {parent}	스토리 {story} ← 스토리 {parent}
 Straight Double Quotation Marks	곧은 큰따옴표
 Straight Hash	직선 해시
+Left Slant Hash	왼쪽 기울임 해시
+Right Slant Hash	오른쪽 기울임 해시
+Triple	삼중
+White Diamond	흰색 다이아몬드
+Japanese Dots	일본식 점선
+Dashed (3 and 2)	파선(3과 2)
+Dashed (4 and 4)	파선(4와 4)
 Straight Single Quotation Mark (Apostrophe)	곧은 작은따옴표(아포스트로피)
 Strikethrough	취소선
 Strikethrough On	취소선 켜기

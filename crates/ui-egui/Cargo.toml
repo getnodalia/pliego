@@ -30,6 +30,8 @@ nodalia-theme = { workspace = true, features = ["creator"] }
 # them behind this feature. They stay bundled copies of OSI/CC0 faces from `epaint_default_fonts`.
 egui = { workspace = true, features = ["monochrome_emoji_fonts"] }
 egui_extras = { workspace = true }
+# The system language, until the person picks one (`js` reads the browser's).
+sys-locale = { version = "0.3", features = ["js"] }
 web-time = { workspace = true }
 # Unicode bidi classes are used only to bypass the label cache for ordinary LTR text.
 unicode-bidi = { workspace = true }
