@@ -15,7 +15,7 @@ nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "
 # Shared reader and writer; publish the immutable revision before this consumer.
 nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "cb68c6089884721ed70052a560e0bcf8b92a9fe6", version = "=0.1.0", default-features = false }
 # Shared keyboard bindings: chords, overrides, conflicts, egui dispatch, the Keyboard Shortcuts dialog.
-nodalia-keymap = { git = "https://github.com/getnodalia/foundation", rev = "cb68c6089884721ed70052a560e0bcf8b92a9fe6", version = "=0.1.0", features = ["egui", "ui"] }
+nodalia-keymap = { git = "https://github.com/getnodalia/foundation", rev = "683a63151749f17f6462f990324aeb38e006eeda", version = "=0.1.0", features = ["egui", "ui"] }
 # Separations, ink coverage and the ink manager; same revision as nodalia-pdf and the krilla patch.
 nodalia-prepress = { git = "https://github.com/getnodalia/foundation", rev = "cb68c6089884721ed70052a560e0bcf8b92a9fe6", version = "=0.1.0", features = ["flatten"] }
 # Documents the file manager opens: arguments, the macOS open-documents event and the hand-over to a running window.
@@ -104,7 +104,7 @@ nodalia-cms = { version = "0.1.0", git = "https://github.com/getnodalia/foundati
 
 # ui
 # Shared frontend components; keep this dependency above the engine boundary.
-nodalia-ui = { version = "0.1.0", git = "https://github.com/getnodalia/foundation", rev = "cb68c6089884721ed70052a560e0bcf8b92a9fe6", features = ["serde"] }
+nodalia-ui = { version = "0.1.0", git = "https://github.com/getnodalia/foundation", rev = "683a63151749f17f6462f990324aeb38e006eeda", features = ["serde"] }
 # The application bar as the window's title bar (nodalia-libs).
 nodalia-window = { version = "0.1.0", git = "https://github.com/getnodalia/foundation", rev = "cb68c6089884721ed70052a560e0bcf8b92a9fe6", features = ["egui"] }
 egui = "0.37"
