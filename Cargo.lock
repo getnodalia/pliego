@@ -3374,8 +3374,8 @@ dependencies = [
 
 [[package]]
 name = "nodalia-docpath"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=98a42a44e8260daa522c950fb3f2a79a62761b12#98a42a44e8260daa522c950fb3f2a79a62761b12"
 
 [[package]]
 name = "nodalia-fonts-build"
