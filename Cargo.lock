@@ -3388,14 +3388,6 @@ source = "git+https://github.com/getnodalia/foundation?rev=98a42a44e8260daa522c9
 
 [[package]]
 name = "nodalia-fonts-build"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=1dee88b886156b2c81a104b6a43820135b26ae7a#1dee88b886156b2c81a104b6a43820135b26ae7a"
-dependencies = [
- "nodalia-fonts-build 1.0.0",
-]
-
-[[package]]
-name = "nodalia-fonts-build"
 version = "1.0.0"
 source = "git+https://github.com/getnodalia/foundation?rev=98a42a44e8260daa522c950fb3f2a79a62761b12#98a42a44e8260daa522c950fb3f2a79a62761b12"
 
@@ -3406,14 +3398,6 @@ source = "git+https://github.com/getnodalia/nodalia-design?rev=fa9f561bd22930a4f
 dependencies = [
  "serde",
  "zbus",
-]
-
-[[package]]
-name = "nodalia-i18n"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=1dee88b886156b2c81a104b6a43820135b26ae7a#1dee88b886156b2c81a104b6a43820135b26ae7a"
-dependencies = [
- "nodalia-i18n 1.0.0",
 ]
 
 [[package]]
@@ -3441,10 +3425,10 @@ dependencies = [
 [[package]]
 name = "nodalia-keymap"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
+source = "git+https://github.com/getnodalia/foundation?rev=154d7f00538d53a5f4755e28f9589672212808cb#154d7f00538d53a5f4755e28f9589672212808cb"
 dependencies = [
  "egui",
- "nodalia-i18n 0.1.0",
+ "nodalia-i18n",
  "nodalia-ui",
  "serde",
  "serde_json",
@@ -3539,14 +3523,14 @@ dependencies = [
 [[package]]
 name = "nodalia-ui"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
+source = "git+https://github.com/getnodalia/foundation?rev=154d7f00538d53a5f4755e28f9589672212808cb#154d7f00538d53a5f4755e28f9589672212808cb"
 dependencies = [
  "egui",
  "epaint",
  "js-sys",
  "log",
- "nodalia-fonts-build 0.1.0",
- "nodalia-i18n 0.1.0",
+ "nodalia-fonts-build",
+ "nodalia-i18n",
  "objc2 0.6.5",
  "objc2-app-kit 0.3.2",
  "objc2-foundation 0.3.2",

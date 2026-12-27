@@ -29,6 +29,11 @@ media type inside the archive keep their old value so files stay readable both w
 
 ## Reusable Nodalia components
 
+The shared UI now depends directly on Foundation 1.0 for translations and font builds.
+The shortcut editor uses the same translation package as the rest of the interface.
+The [snapshot catalogue](https://github.com/getnodalia/foundation/blob/fe9cc98193667c786689be0b338d2c423c64c5fa/status/direct-libraries.json)
+records the source and dependency revisions. Keep the 0.x forwarding packages out of Cargo.lock when updating these libraries.
+
 getnodalia/foundation (vendored crates, fonts, translations, reusable workflows);
 getnodalia/nodalia-design (theme, icons).
 
