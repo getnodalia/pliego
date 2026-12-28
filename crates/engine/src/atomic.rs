@@ -4,7 +4,8 @@
 //! failed save leaves the old file whole. A new file gets the permissions ordinary file creation
 //! gives it (the umask applies), a replaced file keeps its permissions, a symbolic link keeps
 //! pointing at the file it names, and Windows renames are retried while a scanner holds the
-//! file.
+//! file. A detected edit during the save returns `WouldBlock`. Do not automatically retry
+//! the serialization, as doing so could overwrite the other editor's revision.
 //!
 //! The web has no file system, so this module is not built for `wasm32`.
 
@@ -51,6 +52,21 @@ mod tests {
         let mut v: Vec<String> = std::fs::read_dir(d).unwrap().map(|e| e.unwrap().file_name().to_string_lossy().into_owned()).collect();
         v.sort();
         v
+    }
+
+    #[test]
+    fn streamed_export_keeps_an_intervening_save() {
+        let d = dir("overlapping-save");
+        let path = d.join("doc.pliego");
+        write_atomic(&path, b"before").unwrap();
+        let result = write_atomic_with(&path, |stage| {
+            stage.write_all(b"in progress")?;
+            write_atomic(&path, b"new revision")
+        });
+        assert_eq!(result.map_err(|e| e.kind()), Err(io::ErrorKind::WouldBlock));
+        assert_eq!(std::fs::read(&path).unwrap(), b"new revision");
+        assert_eq!(names(&d), ["doc.pliego"]);
+        let _ = std::fs::remove_dir_all(&d);
     }
 
     #[test]

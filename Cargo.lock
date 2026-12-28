@@ -3345,8 +3345,8 @@ dependencies = [
 
 [[package]]
 name = "nodalia-atomic"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=cb68c6089884721ed70052a560e0bcf8b92a9fe6#cb68c6089884721ed70052a560e0bcf8b92a9fe6"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51#f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51"
 dependencies = [
  "rustix 1.1.5",
 ]
