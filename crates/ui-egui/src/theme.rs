@@ -642,6 +642,7 @@ pub(crate) fn font_definitions(craft: &'static [pliego_fonts::NodaliaFont], lang
         let mut seen = std::collections::HashSet::new();
         fonts.families.insert(FontFamily::Name(family.into()), stack.filter(|n| seen.insert(n.clone())).collect());
     }
+    nodalia_arco::install!(egui, fonts, UI);
     fonts
 }
 

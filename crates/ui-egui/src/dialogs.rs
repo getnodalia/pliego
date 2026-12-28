@@ -2418,13 +2418,16 @@ fn preferences(app: &mut crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, ma
         ]
     };
     let cur = d.s("section");
+    const SECTIONS_W: f32 = 150.0;
+    const OPTIONS_W: f32 = 300.0;
+    let narrow = ui.clip_rect().width() < SECTIONS_W + OPTIONS_W;
     ui.horizontal_top(|ui| {
         // Bound both panes independently so selecting a lower section keeps its options visible.
         let height = max_height.min(440.0);
         ui.set_min_height(240.0_f32.min(height));
         ui.set_max_height(height);
         ui.vertical(|ui| {
-            ui.set_width(150.0);
+            ui.set_width(SECTIONS_W);
             egui::ScrollArea::vertical().id_salt("preferences_sections").min_scrolled_height(1.0).max_height(height).show(ui, |ui| {
                 for (id, label) in sections {
                     if ui.selectable_label(cur == *id, crate::rtl::widget(ui, crate::i18n::tr(&app.ui.language, label))).clicked() {
@@ -2435,7 +2438,7 @@ fn preferences(app: &mut crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, ma
         });
         ui.separator();
         ui.vertical(|ui| {
-            ui.set_min_width(300.0);
+            ui.set_min_width(OPTIONS_W);
             egui::ScrollArea::vertical().id_salt(("preferences_options", &cur)).min_scrolled_height(1.0).max_height(height).show(ui, |ui| match cur
                 .as_str()
             {
@@ -2905,6 +2908,11 @@ fn preferences(app: &mut crate::DesignApp, ui: &mut egui::Ui, d: &mut Dialog, ma
                     ui.add_space(6.0);
                     crate::rtl::label(ui, egui::RichText::new(crate::i18n::tr(&app.ui.language, "Page Numbering")).font(semibold(12.0)));
                     check(ui, d, "absolutePageNumbers", crate::i18n::tr(&app.ui.language, "Absolute Numbering (instead of Section Numbering)"));
+                    // At the end of both scroll ranges the outer floating bar can intercept a click
+                    // at the centre of the last checkbox. Allow it to scroll fully above the bar.
+                    if narrow && ui.spacing().scroll.floating {
+                        ui.add_space(ui.spacing().scroll.bar_width + ui.spacing().item_spacing.y);
+                    }
                 }
             });
         });
