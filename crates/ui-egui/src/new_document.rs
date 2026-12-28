@@ -863,12 +863,19 @@ pub(crate) fn body(app: &mut DesignApp, ui: &mut Ui, d: &mut Dialog, width: f32,
     let mut create = false;
     if width < TWO_PANES {
         // A small window: the details first, then the presets; the dialog body scrolls.
-        ui.set_max_width(DETAILS_W.max(width));
-        details(app, ui, d);
-        ui.add_space(14.0);
-        tabs(app, ui, d);
-        ui.add_space(12.0);
-        return presets(app, ui, d);
+        // Keep the side bearings of the outer glyphs within the scroll area's clip.
+        // Consume space inside the available width on both sides, including in RTL.
+        return egui::Frame::NONE
+            .inner_margin(egui::Margin::symmetric(3, 0))
+            .show(ui, |ui| {
+                ui.set_max_width(DETAILS_W.max(width - 6.0));
+                details(app, ui, d);
+                ui.add_space(14.0);
+                tabs(app, ui, d);
+                ui.add_space(12.0);
+                presets(app, ui, d)
+            })
+            .inner;
     }
     let pane_h = height.clamp(FIELD_H, 560.0);
     let presets_w = (width - DETAILS_W - 16.0).max(CARD.x + 24.0);
