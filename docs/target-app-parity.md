@@ -1,6 +1,8 @@
 # Pliego parity with Adobe InDesign
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (file publication, scores unchanged).
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (compressed SVG placement, scores unchanged).
+> Pliego validates every gzip member of a placed SVGZ file and charges the total decoded size to the existing SVG import limit.
+> Previous update (file publication, scores unchanged).
 > Document saves and exports use Foundation 1.0. A save stops if another editor replaces the destination during serialization.
 > Previous update (Primary Text Frame page fix; percentages unchanged; pt-BR interface ~100%, Localization unchanged at 45%; Text Frame Options layout, Preview and Paragraph Spacing Limit; Swatches rows show InDesign's type columns; Keyboard Shortcuts on nodalia-keymap's shared dialog, with shortcut sets; Convert Variable to Text; list buttons with the default hanging indent; custom anchored objects honour Relative to Spine; PDF/X-4 visible unembedded font detection, #909; autoflow fills the following pages first; File ▸ Open Recent; .indd and .indt open through indd-utils; text threads by hand; image clipping paths from IDML; anchored objects wrap text; Tabs panel listed as present (#343); spring-loaded Zoom navigation; recovery checkpoint retention; cancelable macOS Dock Quit; Based on Parent; object styles carry effects; colour management on nodalia-cms, Coated FOGRA39 default CMYK; swatches on placed greyscale and bitmap images) · **Target:** Adobe InDesign 2026 (21.6.0.57, macOS)
 

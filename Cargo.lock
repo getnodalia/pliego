@@ -3423,6 +3423,11 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-inflate"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=3b5560c36ee74d9531d8ed9de2b39e8602a27cee#3b5560c36ee74d9531d8ed9de2b39e8602a27cee"
+
+[[package]]
 name = "nodalia-keymap"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=154d7f00538d53a5f4755e28f9589672212808cb#154d7f00538d53a5f4755e28f9589672212808cb"
@@ -4544,6 +4549,7 @@ dependencies = [
  "image",
  "log",
  "nodalia-cms",
+ "nodalia-inflate",
  "pliego-color",
  "pliego-fonts",
  "quick-xml",
