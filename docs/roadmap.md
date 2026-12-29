@@ -1,6 +1,7 @@
 # Pliego roadmap (detail)
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (compressed SVG placement, scores unchanged).
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (hyphenation dictionary codec, scores unchanged).
+> Foundation streams dictionary entries into raw DEFLATE. The reader limits both inflated data and the memory needed for the reconstructed words and indexes.
 > Pliego validates every gzip member of a placed SVGZ file and charges the total decoded size to the existing SVG import limit.
 > Previous update (Primary Text Frame page fix; the gate waits on a check on macOS; independent parent page resizing, #1620; .indd and .indt open through indd-utils; text threads by hand; the gate waits on the Primary Text Frame page fixes) · **Target:** Adobe InDesign 2026 (21.6)
 

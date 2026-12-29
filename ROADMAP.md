@@ -4,7 +4,8 @@
 - 2026-10-23: placed-artwork layer options survive IDML and native round trips per placement, independently of shared assets. Unsupported visibility overrides are explicit import/preflight/PDF warnings; format 4 prevents older native readers from silently discarding them. Rendering parity is still open; see [graphic-layer-options.md](docs/graphic-layer-options.md).
 - FID1: PDF export normalizes mixed emitted gradient color spaces to RGB with an explicit warning; homogeneous device-space gradients retain their components. Linear/radial, midpoint, archival and print policies have synthetic regression coverage.
 
-> **Last reviewed:** 2026-10-11 · **Last updated:** 2026-12-29 · **Change:** minor (compressed SVG placement, scores unchanged).
+> **Last reviewed:** 2026-10-11 · **Last updated:** 2026-12-29 · **Change:** minor (hyphenation dictionary codec, scores unchanged).
+> Foundation streams dictionary entries into raw DEFLATE. The reader limits both inflated data and the memory needed for the reconstructed words and indexes.
 > Pliego validates every gzip member of a placed SVGZ file and charges the total decoded size to the existing SVG import limit.
 > Previous update (Primary Text Frame page fix; Pages panel parents and alternate layouts; File ▸ Export Layouts and Versions; placed graphic layer-option preservation and explicit rendering warnings; File ▸ Open Recent; .indd and .indt open through indd-utils; text threads by hand; the alpha gate waits on Primary Text Frame page fixes; Japanese print, import and table controls localized; Live corners (#186); Optical kerning from outlines (#181); window and menu quit confirmation; failed writes preserve live save and collection state; spring-loaded Zoom navigation; orderly native exit recovery; Pages panel parents; cancelable macOS Dock Quit; text stroke behind fill; Based on Parent; object styles carry effects; table anchors keep their own paragraphs; grouped HTML/EPUB reading order; Links source paths; XLSX cached cell values retain numeric precision and text) · **Target:** Adobe InDesign 2026
 - AR1.1: Kashida justification tests verify space fallback without Tatweel fonts using an isolated font database, while retaining elongation assertions when fonts support it.
@@ -388,6 +389,7 @@ list) · [roadmap.md](docs/roadmap.md) (milestones, plan) · [parity-checklist.m
 [cjk-typography.md](docs/cjk-typography.md) · Arabic: [arabic-typography.md](docs/arabic-typography.md)
 
 ## Progress log
+- **2026-12-29** · The English hyphenation dictionary keeps its DCHYPH1 format. Foundation now handles compression and bounded decoding without changing word break rules.
 
 - **2026-12-29** · Document saves and exports use Foundation 1.0. A save stops if another editor replaces the destination during serialization.
 

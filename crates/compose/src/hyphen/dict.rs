@@ -66,26 +66,38 @@ impl Dictionary {
 
     /// Serialize (deflate-compressed).
     pub fn to_bytes(&self) -> Vec<u8> {
-        let mut raw = MAGIC.to_vec();
+        // Send front-coded entries directly to the encoder instead of staging the entire dictionary.
+        let mut encoder = nodalia_deflate::Encoder::new(9);
+        let mut out = Vec::new();
+        encoder.push(&mut out, MAGIC);
         let mut prev: Vec<u8> = Vec::new();
         for (w, m) in self.iter() {
             let h = hyphenated(w, m).into_bytes();
             let p = prev.iter().zip(&h).take_while(|(a, b)| a == b).count().min(255);
-            raw.push(p as u8);
-            raw.extend_from_slice(&h[p..]);
-            raw.push(b'\n');
+            encoder.push(&mut out, &[p as u8]);
+            encoder.push(&mut out, &h[p..]);
+            encoder.push(&mut out, b"\n");
             prev = h;
         }
-        miniz_oxide::deflate::compress_to_vec(&raw, 10)
+        encoder.finish(&mut out);
+        out
     }
 
     /// Deserialize data written by [`Dictionary::to_bytes`]. At most [`MAX_INFLATED_BYTES`] are
     /// inflated: a few compressed bytes can stand for gigabytes.
     pub fn from_bytes(data: &[u8]) -> Result<Dictionary, String> {
-        let raw = miniz_oxide::inflate::decompress_to_vec_with_limit(data, MAX_INFLATED_BYTES)
+        let raw = nodalia_inflate::read_deflate(data, MAX_INFLATED_BYTES as u64)
             .map_err(|e| format!("hyphenation dictionary: inflate failed (or over {} MB): {e:?}", MAX_INFLATED_BYTES >> 20))?;
         let body = raw.strip_prefix(MAGIC).ok_or("hyphenation dictionary: bad header")?;
-        let mut d = Dictionary { words: String::with_capacity(body.len()), offs: vec![0], masks: Vec::new() };
+        Self::from_body(body, MAX_INFLATED_BYTES)
+    }
+
+    // Prefix reuse can expand even a small inflated stream. Bound the reconstructed words
+    // and their offset/mask arrays separately from the compressed stream's output limit.
+    fn from_body(body: &[u8], limit: usize) -> Result<Dictionary, String> {
+        let over = "hyphenation dictionary: expanded entries exceed storage limit";
+        let mut remaining = limit.checked_sub(size_of::<u32>()).ok_or(over)?;
+        let mut d = Dictionary { words: String::with_capacity(body.len().min(remaining)), offs: vec![0], masks: Vec::new() };
         let mut cur: Vec<u8> = Vec::new();
         let mut i = 0;
         while i < body.len() {
@@ -99,6 +111,7 @@ impl Dictionary {
             i = end + 1;
             let s = std::str::from_utf8(&cur).map_err(|_| "hyphenation dictionary: bad utf-8")?;
             let (w, m) = parse_hyphenated(s);
+            remaining = remaining.checked_sub(size_of::<u32>() + size_of::<u64>() + w.len()).ok_or(over)?;
             d.words.push_str(&w);
             d.offs.push(d.words.len() as u32);
             d.masks.push(m);
@@ -151,6 +164,43 @@ mod tests {
         assert_eq!(back.get("cat"), Some(0));
         assert_eq!(back.get("naïveté").map(|m| hyphenated("naïveté", m)), Some("naïve-té".to_string()));
         assert!(back.get("dog").is_none());
+    }
+
+    #[test]
+    fn bundled_dictionary_keeps_every_front_coded_entry() {
+        let bytes = super::super::EN_US_DIC;
+        let old_read = |data: &[u8]| miniz_oxide::inflate::decompress_to_vec_with_limit(data, MAX_INFLATED_BYTES).unwrap();
+        let dict = Dictionary::from_bytes(bytes).unwrap();
+        let encoded = dict.to_bytes();
+        assert_eq!(old_read(&encoded), old_read(bytes));
+        let back = Dictionary::from_bytes(&encoded).unwrap();
+        assert!(dict.iter().eq(back.iter()));
+    }
+
+    #[test]
+    fn legacy_reader_and_writer_agree_on_front_coded_bytes() {
+        // Second prefix stops between the two bytes of a UTF-8 character.
+        let raw = b"DCHYPH1\n\x00ca-f\xc3\xa8\n\x05\xa9\n";
+        let legacy = miniz_oxide::deflate::compress_to_vec(raw, 10);
+        let dict = Dictionary::from_bytes(&legacy).unwrap();
+        assert_eq!(dict.iter().collect::<Vec<_>>(), [("cafè", 4), ("café", 4)]);
+        let encoded = dict.to_bytes();
+        assert_eq!(miniz_oxide::inflate::decompress_to_vec_with_limit(&encoded, raw.len()).unwrap(), raw);
+        assert!(Dictionary::from_bytes(&legacy[..legacy.len() - 1]).is_err());
+        let mut extra = legacy;
+        extra.push(0);
+        assert!(Dictionary::from_bytes(&extra).is_err());
+    }
+
+    #[test]
+    fn entry_budget_counts_repeated_prefixes_and_indexes() {
+        let body = b"\x00abc\n\x03d\n";
+        let exact = 3 + 4 + 3 * size_of::<u32>() + 2 * size_of::<u64>();
+        assert_eq!(Dictionary::from_body(body, exact).unwrap().get("abcd"), Some(0));
+        assert!(Dictionary::from_body(body, exact - 1).is_err());
+        for malformed in [b"\x01a\n".as_slice(), b"\x00a", b"\x00\xff\n"] {
+            assert!(Dictionary::from_body(malformed, exact).is_err());
+        }
     }
 
     /// Data that inflates past the limit is refused instead of being inflated to the end.

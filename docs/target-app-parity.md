@@ -1,6 +1,7 @@
 # Pliego parity with Adobe InDesign
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (compressed SVG placement, scores unchanged).
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (hyphenation dictionary codec, scores unchanged).
+> Foundation streams dictionary entries into raw DEFLATE. The reader limits both inflated data and the memory needed for the reconstructed words and indexes.
 > Pliego validates every gzip member of a placed SVGZ file and charges the total decoded size to the existing SVG import limit.
 > Previous update (file publication, scores unchanged).
 > Document saves and exports use Foundation 1.0. A save stops if another editor replaces the destination during serialization.
@@ -63,7 +64,7 @@ they receive, setting type exactly, and basic editing that never fails.
 | Dimension | Weight | Ready | Remaining (Opus 5.5 h) | Evidence | Doc |
 |---|---|---|---|---|---|
 | Features (depth of each area) | 25% | 55% | 250–400 | 275 catalogue rows exist; many lack options (e.g. Books is 258 lines of engine code, Liquid Layout 329); see the area table | this file |
-| Typography and composition fidelity | 15% | 45% | 120–200 | Knuth–Plass composer, keeps, grids, CJK, Arabic all exist; no comparison with InDesign's line breaks; optical kerning falls back to metrics (#181); overset rule differs (#180); hyphenation patterns for English, Spanish, Portuguese, Norwegian, Danish, Greek, German 2006, French, Italian and Dutch only | [typography-parity.md](typography-parity.md) |
+| Typography and composition fidelity | 15% | 45% | 120–200 | English dictionary tests cross-read the old and new codecs. Knuth–Plass composer, keeps, grids, CJK, Arabic all exist; no comparison with InDesign's line breaks; optical kerning falls back to metrics (#181); overset rule differs (#180); hyphenation patterns for English, Spanish, Portuguese, Norwegian, Danish, Greek, German 2006, French, Italian and Dutch only | [typography-parity.md](typography-parity.md) |
 | File formats | 20% | 40% | 150–250 (+10–30 for an INDD corpus) | INDD and INDT open through indd-utils, measured on synthetic bytes only (#21); IDML both ways and verified in InDesign 2026, but real-file bugs open (#193, #338, #339, #340); PDF export strong; PDF/X-4 only | [file-format-parity.md](file-format-parity.md) |
 | UI/UX fidelity | 15% | 45% | 120–180 | Measured InDesign 2026 look; but users report object copy/paste (#351, #348, #185, #164), right-click menus (#238, #187, #160), out-port threading (#352, #194, #165) failing | [ui-parity.md](ui-parity.md) |
 | Stability | 10% | 45% | 60–100 | Never-crash rules and last-resort guards; startup failures on some GPUs and machines (#334, #273, #220, #192, #167, #166); no CI runs the tests on pull requests | [gaps.md](gaps.md) |
