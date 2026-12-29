@@ -20,9 +20,12 @@ pliego-fonts = { workspace = true }
 log = { workspace = true }
 regex = { workspace = true }
 fancy-regex = { workspace = true }
-miniz_oxide = "0.8"
+nodalia-deflate = { workspace = true }
+nodalia-inflate = { workspace = true }
 hypher = { version = "0.1.8", default-features = false, features = ["alloc", "dutch", "french", "german", "greek", "italian", "portuguese", "spanish", "norwegian", "danish"] }
 
 [dev-dependencies]
+# Compatibility checks against the previous dictionary codec.
+miniz_oxide = "0.8"
 pliego-fonts = { workspace = true, features = ["testing"] }
 proptest = { workspace = true }
