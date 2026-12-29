@@ -16,11 +16,13 @@ tiff = { workspace = true }
 resvg = { workspace = true }
 skrifa = { workspace = true }
 quick-xml = { workspace = true }
-flate2 = "1"
+nodalia-inflate.workspace = true
 log = { workspace = true }
 nodalia-cms = { workspace = true }
 zune-core = { version = "0.5", default-features = false }
 zune-jpeg = "0.5"
 
 [dev-dependencies]
+# Independent compression for SVGZ fixtures.
+flate2 = "1"
 pliego-fonts = { workspace = true, features = ["testing"] }

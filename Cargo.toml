@@ -11,6 +11,7 @@ rust-version = "1.95"
 repository = "https://github.com/getnodalia/pliego"
 
 [workspace.dependencies]
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "3b5560c36ee74d9531d8ed9de2b39e8602a27cee", version = "=1.0.0" }
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
 # Shared reader and writer; publish the immutable revision before this consumer.
 nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "cb68c6089884721ed70052a560e0bcf8b92a9fe6", version = "=0.1.0", default-features = false }
