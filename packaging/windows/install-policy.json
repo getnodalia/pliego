@@ -42,6 +42,12 @@
     [
       "-1",
       "Software\\Classes\\Applications\\pliego.exe\\SupportedTypes",
+      ".pli",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pliego.exe\\SupportedTypes",
       ".pliego",
       ""
     ],

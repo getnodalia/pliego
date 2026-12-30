@@ -149,9 +149,9 @@ fn recent_files(app: &mut DesignApp, ui: &mut egui::Ui) {
                 }
             }
             let color = if there { t.text_strong } else { t.text_dim };
-            // The name without `.pliego`, on up to two lines (broken after a space or dash).
+            // The name without `.pli`, on up to two lines (broken after a space or dash).
             let label = crate::menus::recent_label(&path);
-            let name = label.strip_suffix(".pliego").unwrap_or(&label).to_string();
+            let name = label.strip_suffix(".pli").or_else(|| label.strip_suffix(".pliego")).unwrap_or(&label).to_string();
             let mut job = egui::text::LayoutJob::simple(name, semibold(12.0), color, cr.width() - 12.0);
             job.wrap.max_rows = 2;
             job.halign = egui::Align::Center;
@@ -378,7 +378,7 @@ fn ndl_recents(app: &mut DesignApp, ui: &mut egui::Ui, look: &nodalia_theme::cre
         .map(|path| {
             let p = std::path::Path::new(path);
             let label = crate::menus::recent_label(path);
-            let name = label.strip_suffix(".pliego").unwrap_or(&label).to_string();
+            let name = label.strip_suffix(".pli").or_else(|| label.strip_suffix(".pliego")).unwrap_or(&label).to_string();
             let folder = p.parent().map(|f| f.to_string_lossy().into_owned()).unwrap_or_default();
             let stat = recent_file_stat(ui.ctx(), path);
             let thumb = stat.exists.then_some(stat.modified).and_then(|m| recent_preview_texture(ui.ctx(), path, m)).map(|t| (t.id(), t.size_vec2()));

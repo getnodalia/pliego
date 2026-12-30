@@ -8,8 +8,8 @@ use std::path::Path;
 use pliego_engine::Session;
 use serde_json::json;
 
-/// Pliego's own format, with the older name that still opens, and IDML.
-const NATIVE: &[&str] = &["pliego", "designcraft"];
+/// Pliego's own format, with the older names that still open, and IDML.
+const NATIVE: &[&str] = &["pli", "pliego", "designcraft"];
 const INTERCHANGE: &[&str] = &["idml", "indd", "indt"];
 
 fn packaging(path: &str) -> String {
@@ -31,6 +31,7 @@ fn every_installer_names_the_formats_it_associates() {
         assert!(plist.contains(&format!("<string>{ext}</string>")), "Info.plist.in: .{ext}");
     }
     // Windows registers the current name and IDML; the older name is read but not advertised.
+    assert!(wix.contains("Extension Id=\"pli\""), "pliego.wxs: .pli");
     assert!(wix.contains("Extension Id=\"pliego\""), "pliego.wxs: .pliego");
     assert!(wix.contains("Software\\Classes\\.idml\\OpenWithProgids"), "pliego.wxs: .idml");
 }
@@ -51,7 +52,7 @@ fn every_native_extension_opens_the_saved_document_in_any_case() {
     let dir = tempfile::tempdir().unwrap();
     let mut s = Session::new();
     s.execute("file.newSample", &json!({})).unwrap();
-    let saved = dir.path().join("source.pliego");
+    let saved = dir.path().join("source.pli");
     s.execute("file.saveAs", &json!({"path": saved})).unwrap();
     let pages = s.doc().unwrap().doc.page_count();
     assert!(pages > 0);

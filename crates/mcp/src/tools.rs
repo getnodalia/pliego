@@ -210,14 +210,14 @@ pub fn tool_definitions() -> Vec<Value> {
         tool(
             "open_document",
             "Open document",
-            "Open a .pliego file as a new, active document.",
+            "Open a .pli file as a new, active document.",
             obj(json!({"path": string("File path")}), &["path"]),
             false,
         ),
         tool(
             "save_document",
             "Save document",
-            "Save the active document in the native .pliego format.",
+            "Save the active document in the native .pli format.",
             obj(json!({"path": string("Destination (default: the document's current path)")}), &[]),
             false,
         ),

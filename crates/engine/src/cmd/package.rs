@@ -410,7 +410,7 @@ fn package(s: &mut Session, p: &Value) -> Result<Value> {
     let d = s.doc()?.doc.clone();
     let links_dir = root.child(LINKS_FOLDER)?;
     let (packed, mut files) = write_links(&d, &root, &links_dir, None, Some(LINKS_FOLDER))?;
-    let doc_path = package_output_path(&dir, &title, "pliego")?;
+    let doc_path = package_output_path(&dir, &title, pliego_format::EXTENSION)?;
     root.write(&doc_path, &super::to_bytes(&packed)?)?;
     files.insert(0, doc_path);
     // The font files, and what the report says about each font.

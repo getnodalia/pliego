@@ -85,7 +85,7 @@
     <dict>
       <key>CFBundleTypeName</key>
       <string>IDML Document</string>
-      <!-- Opens as a new, unsaved document; saving writes a .pliego file. -->
+      <!-- Opens as a new, unsaved document; saving writes a .pli file. -->
       <key>CFBundleTypeRole</key>
       <string>Viewer</string>
       <key>LSHandlerRank</key>
@@ -141,7 +141,7 @@
       <key>UTTypeTagSpecification</key>
       <dict>
         <key>public.filename-extension</key>
-        <array><string>pliego</string><string>designcraft</string></array>
+        <array><string>pli</string><string>pliego</string><string>designcraft</string></array>
         <key>public.mime-type</key>
         <array><string>application/x-pliego</string></array>
       </dict>
