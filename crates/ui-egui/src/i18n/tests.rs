@@ -134,11 +134,12 @@ fn hungarian_catalog_glyphs_exist_in_the_bundled_ui_fonts() {
         .filter(|c| c.is_alphabetic() && *c <= '\u{024f}')
         .collect();
     for (name, family, style, ui_family) in [
-        ("ui", "Source Sans 3", "Regular", egui::FontFamily::Proportional),
-        ("ui-semibold", "Source Sans 3", "Semibold", egui::FontFamily::Name("semibold".into())),
-        ("mono", "JetBrains Mono", "Regular", egui::FontFamily::Monospace),
+        ("ui", "Nodalia Arco", "Regular", egui::FontFamily::Proportional),
+        ("ui-semibold", "Nodalia Arco", "SemiBold", egui::FontFamily::Name("semibold".into())),
+        ("mono", "Nodalia Arco Mono", "Regular", egui::FontFamily::Monospace),
     ] {
         assert_eq!(definitions.families[&ui_family].first().map(String::as_str), Some(name));
+        db.add_font(definitions.font_data[name].bytes().to_vec());
         let face = db.face(family, style);
         assert_eq!(face.data(), definitions.font_data[name].bytes(), "configured UI face {name}");
         for letter in &letters {
@@ -146,7 +147,7 @@ fn hungarian_catalog_glyphs_exist_in_the_bundled_ui_fonts() {
         }
     }
     eprintln!(
-        "Hungarian glyph coverage: {} Latin catalog letters, including ŐőŰű, in Source Sans 3 Regular/Semibold and JetBrains Mono Regular; no system/craft fallback",
+        "Hungarian glyph coverage: {} Latin catalog letters, including ŐőŰű, in Nodalia Arco Regular/SemiBold and Arco Mono Regular; no system/craft fallback",
         letters.len()
     );
     if let Some(dir) = std::env::var_os("PLIEGO_HU_REVIEW_SHOTS") {
@@ -161,9 +162,9 @@ fn hungarian_catalog_glyphs_exist_in_the_bundled_ui_fonts() {
                 ui.painter().rect_filled(ui.ctx().content_rect(), 0.0, egui::Color32::WHITE);
                 ui.heading("Magyar ékezetek · ő, ű / Ő, Ű");
                 for (name, family) in [
-                    ("Source Sans 3 Regular", egui::FontFamily::Proportional),
-                    ("Source Sans 3 Semibold", egui::FontFamily::Name("semibold".into())),
-                    ("JetBrains Mono Regular", egui::FontFamily::Monospace),
+                    ("Nodalia Arco Regular", egui::FontFamily::Proportional),
+                    ("Nodalia Arco SemiBold", egui::FontFamily::Name("semibold".into())),
+                    ("Nodalia Arco Mono Regular", egui::FontFamily::Monospace),
                 ] {
                     ui.label(egui::RichText::new(name).color(egui::Color32::DARK_GRAY));
                     ui.label(

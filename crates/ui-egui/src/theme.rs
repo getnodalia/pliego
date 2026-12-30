@@ -514,8 +514,10 @@ fn installed_ui_fonts(db: &pliego_fonts::FontDb, craft: &[pliego_fonts::NodaliaF
     faces
 }
 
-/// The UI face every family starts with (Source Sans 3; the semibold shares its line metrics).
-const UI_FONT: &[u8] = include_bytes!("../../../assets/fonts/SourceSans3-Regular.ttf");
+/// The UI face every family starts with (Nodalia Arco; the semibold shares its line metrics).
+const UI_FONT: &[u8] = nodalia_arco::UI[0];
+/// The size the UI face is drawn at, for each point asked.
+const UI_FACE_SCALE: f32 = 0.92;
 
 /// The tweak that puts a fallback face's baseline on the UI face's. egui centres a fallback's
 /// line height in the primary's instead (`pos.y = ascent + (line height − its line height) / 2`),
@@ -525,7 +527,7 @@ pub(crate) fn baseline_tweak(face: &[u8], index: u32) -> egui::FontTweak {
     let metrics = |data: &[u8], i: u32| {
         pliego_fonts::line_metrics(data, i).map(|(upem, ascent, descent, gap)| (ascent / upem, (ascent - descent + gap) / upem))
     };
-    let shift = match (metrics(UI_FONT, 0), metrics(face, index)) {
+    let shift = match (metrics(UI_FONT, 0).map(|(a, h)| (a * UI_FACE_SCALE, h * UI_FACE_SCALE)), metrics(face, index)) {
         (Some((ap, hp)), Some((af, hf))) => ap - (af + 0.5 * (hp - hf)),
         _ => 0.0,
     };
@@ -587,9 +589,14 @@ pub(crate) fn font_definitions(craft: &'static [pliego_fonts::NodaliaFont], lang
     // the requested face and the script faces (☰, ⚠, 📋) is not tofu. Captured before the
     // interface face is added.
     let last_resort: Vec<String> = fonts.families.get(&FontFamily::Proportional).cloned().unwrap_or_default();
-    add(&mut fonts, "ui", include_bytes!("../../../assets/fonts/SourceSans3-Regular.ttf"));
-    add(&mut fonts, "ui-semibold", include_bytes!("../../../assets/fonts/SourceSans3-Semibold.ttf"));
-    add(&mut fonts, "mono", include_bytes!("../../../assets/fonts/JetBrainsMono-Regular.ttf"));
+    // Nodalia Arco draws the interface, a little smaller than its size: its letters are wider than
+    // those of Source Sans, which the panels were laid out for.
+    let [regular, _, semibold, _] = nodalia_arco::UI;
+    for (name, face) in [("ui", regular), ("ui-semibold", semibold)] {
+        let tweak = egui::FontTweak { scale: UI_FACE_SCALE, ..Default::default() };
+        fonts.font_data.insert(name.into(), Arc::new(FontData::from_static(face).tweak(tweak)));
+    }
+    add(&mut fonts, "mono", nodalia_arco::MONO);
     fonts.families.entry(FontFamily::Proportional).or_default().insert(0, "ui".into());
     fonts.families.entry(FontFamily::Monospace).or_default().insert(0, "mono".into());
     fonts.families.insert(FontFamily::Name("semibold".into()), vec!["ui-semibold".into(), "ui".into()]);
@@ -627,15 +634,21 @@ pub(crate) fn font_definitions(craft: &'static [pliego_fonts::NodaliaFont], lang
     if let Some(stack) = fonts.families.get_mut(&FontFamily::Name("semibold".into())) {
         stack.extend(last_resort.iter().cloned());
     }
-    // Arabic runs: the Arabic face first, so letters and spaces shape as one run. These families
+    // Korean, Arabic and Armenian in Arco's own drawing, right behind it.
+    nodalia_arco::scripts!(egui, fonts);
+    for (name, _) in nodalia_arco::SCRIPTS.into_iter().chain(nodalia_arco::SCRIPTS_STRONG) {
+        if let Some(data) = fonts.font_data.get_mut(name) {
+            Arc::make_mut(data).tweak.scale = UI_FACE_SCALE;
+        }
+    }
+    // Arabic runs: Arco's Arabic face first, so letters and spaces shape as one run. These families
     // keep every other family's fallbacks (the interface faces, the CJK, Arabic and Georgian
     // script faces, then egui's last-resort icon/emoji faces) so Latin, symbols and emoji inside
     // Arabic text are not tofu.
     for family in ["arabic", "arabic-semibold"] {
-        let ui = if family == "arabic" { "ui" } else { "ui-semibold" };
-        let stack = arabic
-            .iter()
-            .map(|f| name(f))
+        let (ui, arco) = if family == "arabic" { ("ui", "Nodalia-UI-Arabic") } else { ("ui-semibold", "Nodalia-UI-Arabic-SemiBold") };
+        let stack = std::iter::once(arco.to_string())
+            .chain(arabic.iter().map(|f| name(f)))
             .chain([ui.to_string(), "ui".to_string()])
             .chain(japanese.iter().chain(&chinese).chain(&georgian).chain(&other).map(|f| name(f)))
             .chain(last_resort.iter().cloned());
@@ -913,6 +926,8 @@ mod japanese_font_tests {
     #[test]
     fn fallback_faces_share_the_ui_baseline() {
         let ui = pliego_fonts::line_metrics(super::UI_FONT, 0).unwrap();
+        // The UI face is drawn a little smaller than the size asked, so its line is too.
+        let drawn = |(upem, ascent, descent, gap): (f32, f32, f32, f32)| (upem / super::UI_FACE_SCALE, ascent, descent, gap);
         // A synthetic face with a taller ascent and a line gap (Hiragino-like proportions).
         let base = pliego_fonts::testing::font_with("DC Tall", &['日']).unwrap();
         let tall = pliego_fonts::testing::with_table_u16(base, b"hhea", 4, 1200u16).unwrap();
@@ -920,12 +935,14 @@ mod japanese_font_tests {
         let face = pliego_fonts::line_metrics(&tall, 0).unwrap();
         let tweak = super::baseline_tweak(&tall, 0);
         let em = |m: (f32, f32, f32, f32)| (m.1 / m.0, (m.1 - m.2 + m.3) / m.0);
-        let ((ap, hp), (af, hf)) = (em(ui), em(face));
+        let ((ap, hp), (af, hf)) = (em(drawn(ui)), em(face));
         let baseline = af + 0.5 * (hp - hf) + tweak.y_offset_factor;
         assert!((baseline - ap).abs() < 1e-4, "{baseline} vs {ap}");
         assert!(tweak.y_offset_factor.abs() > 0.01, "the synthetic face needs a shift: {}", tweak.y_offset_factor);
-        // The UI face itself needs no shift.
-        assert!(super::baseline_tweak(super::UI_FONT, 0).y_offset_factor.abs() < 1e-6);
+        // Arco's own Korean, Arabic and Armenian share its line and its size: they need no shift.
+        for (name, script) in nodalia_arco::SCRIPTS {
+            assert_eq!(em(pliego_fonts::line_metrics(script, 0).unwrap()), em(ui), "{name}");
+        }
     }
 
     /// Korean font names (the font menus show Korean families by their Hangul names) get glyphs
@@ -1055,9 +1072,10 @@ mod ukrainian_font_tests {
             .filter(|c| matches!(*c, '\u{0400}'..='\u{052f}'))
             .collect();
         for (name, family, style) in
-            [("ui", "Source Sans 3", "Regular"), ("ui-semibold", "Source Sans 3", "Semibold"), ("mono", "JetBrains Mono", "Regular")]
+            [("ui", "Nodalia Arco", "Regular"), ("ui-semibold", "Nodalia Arco", "SemiBold"), ("mono", "Nodalia Arco Mono", "Regular")]
         {
             let data = definitions.font_data[name].bytes();
+            db.add_font(data.to_vec());
             let face = db.face(family, style);
             assert_eq!(face.data(), data, "configured UI face {name}");
             for character in &characters {
@@ -1082,9 +1100,10 @@ mod russian_font_tests {
             .filter(|c| matches!(*c, '\u{0400}'..='\u{052f}'))
             .collect();
         for (name, family, style) in
-            [("ui", "Source Sans 3", "Regular"), ("ui-semibold", "Source Sans 3", "Semibold"), ("mono", "JetBrains Mono", "Regular")]
+            [("ui", "Nodalia Arco", "Regular"), ("ui-semibold", "Nodalia Arco", "SemiBold"), ("mono", "Nodalia Arco Mono", "Regular")]
         {
             let data = definitions.font_data[name].bytes();
+            db.add_font(data.to_vec());
             let face = db.face(family, style);
             assert_eq!(face.data(), data, "configured UI face {name}");
             for character in &characters {
