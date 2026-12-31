@@ -42,9 +42,9 @@ fn idml_preview(path: &str) -> Option<Vec<u8>> {
     .flatten()
 }
 
-/// The picture of a recent file's first page: the one a `.pliego` file saved, or an IDML
+/// The picture of a recent file's first page: the one a `.pli` file saved, or an IDML
 /// package's page, drawn here (so call it off the UI thread). None when the file is gone, can't
-/// be read, or is a `.pliego` saved before files had a picture (it gets one when saved again).
+/// be read, or is a `.pli` saved before files had a picture (it gets one when saved again).
 pub fn recent_preview(path: &str) -> Option<RecentPreview> {
     #[cfg(not(target_arch = "wasm32"))]
     {

@@ -1,4 +1,4 @@
-//! The native `.pliego` format: a zip archive holding
+//! The native `.pli` format: a zip archive holding
 //!
 //! - `mimetype` (stored first, uncompressed): `application/vnd.designcraft+zip`
 //! - `document.json`: the [`Document`] (pretty JSON, documented by the serde model in `pliego-doc`)
@@ -55,7 +55,7 @@ fn ext_for(mime: &str) -> &'static str {
     }
 }
 
-/// Serialize a document to `.pliego` bytes. The file holds each distinct placed file once
+/// Serialize a document to `.pli` bytes. The file holds each distinct placed file once
 /// and leaves out assets nothing references; `doc` itself keeps them (undo can bring them back).
 pub fn save(doc: &Document) -> Result<Vec<u8>, FormatError> {
     save_with_preview(doc, None)
@@ -128,11 +128,11 @@ fn save_with_large_entries_from(doc: &Document, preview: Option<&[u8]>, large_en
 }
 
 /// The file name extension of a Pliego document.
-pub const EXTENSION: &str = "pliego";
+pub const EXTENSION: &str = "pli";
 
 /// Extensions Pliego documents had before they had their own: files saved under them open and
-/// save like `.pliego` ones.
-pub const OLDER_EXTENSIONS: &[&str] = &["designcraft"];
+/// save like `.pli` ones.
+pub const OLDER_EXTENSIONS: &[&str] = &["pliego", "designcraft"];
 
 /// Whether `ext` (without the dot, any case) names a Pliego document: [`EXTENSION`] or an
 /// [`OLDER_EXTENSIONS`] one.
@@ -159,7 +159,7 @@ pub fn starts_pliego(prefix: &[u8]) -> bool {
 /// The zip entry holding the first page's picture.
 pub const PREVIEW: &str = "preview.png";
 
-/// The PNG bytes of a `.pliego` file's preview, reading only the zip's directory and that
+/// The PNG bytes of a `.pli` file's preview, reading only the zip's directory and that
 /// entry. None for files without one (saved before previews, or legacy JSON) or that aren't ours.
 pub fn read_preview<R: Read + std::io::Seek>(file: R) -> Option<Vec<u8>> {
     let mut z = zip::ZipArchive::new(file).ok()?;
@@ -177,7 +177,7 @@ pub fn read_preview<R: Read + std::io::Seek>(file: R) -> Option<Vec<u8>> {
 /// The largest preview read back (a first-page PNG is far smaller).
 const MAX_PREVIEW_BYTES: u64 = 4 << 20;
 
-/// Read `.pliego` bytes (zip, or the legacy single JSON file).
+/// Read `.pli` bytes (zip, or the legacy single JSON file).
 pub fn load(bytes: &[u8]) -> Result<Document, FormatError> {
     if bytes.starts_with(b"PK") {
         return load_zip(bytes);
@@ -185,10 +185,10 @@ pub fn load(bytes: &[u8]) -> Result<Document, FormatError> {
     load_legacy_json(bytes)
 }
 
-/// Most entries a `.pliego` archive may hold.
+/// Most entries a `.pli` archive may hold.
 const MAX_ENTRIES: usize = 100_000;
 
-/// How much a `.pliego` archive may expand to when read. The sizes an archive claims are
+/// How much a `.pli` archive may expand to when read. The sizes an archive claims are
 /// not trusted, so deflated entries are capped; a *stored* entry can't expand (its size is its
 /// bytes in the archive, which is already in memory, and all stored entries read together are
 /// held to the archive's own size), so a placed image — stored as is by [`save`] — opens whatever

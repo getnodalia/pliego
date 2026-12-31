@@ -4,7 +4,7 @@ use super::bytes::{base64_encode, from_bytes, to_bytes};
 use super::place::read_source;
 use super::{ItemId, Rect, Result, Selection, Session, Value, bad, json, str_param};
 
-/// The selection as `.pliego` snippet bytes.
+/// The selection as `.pli` snippet bytes.
 pub(crate) fn snippet_bytes(s: &mut Session) -> Result<Vec<u8>> {
     to_bytes(&crate::cmd::edit::clip_doc(s)?)
 }

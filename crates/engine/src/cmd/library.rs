@@ -12,7 +12,7 @@ use crate::{Result, Session};
 pub struct LibraryItem {
     pub name: String,
     pub description: String,
-    /// A `.pliego` snippet, base64.
+    /// A `.pli` snippet, base64.
     pub snippet: String,
 }
 

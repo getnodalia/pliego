@@ -374,7 +374,7 @@ fn open_filters(purpose: &str) -> &'static [OpenFilter] {
                 name: "Graphics and text",
                 extensions: &[
                     "png", "jpg", "jpeg", "gif", "webp", "tif", "tiff", "bmp", "psd", "svg", "pdf", "ai", "eps", "txt", "docx", "rtf", "md", "xlsx",
-                    "idml", "pliego", "mp4", "m4v", "mov", "webm", "mp3", "m4a", "wav", "ogg",
+                    "idml", "pli", "pliego", "mp4", "m4v", "mov", "webm", "mp3", "m4a", "wav", "ogg",
                 ],
             },
             OpenFilter { name: "Graphics", extensions: GRAPHICS },
@@ -382,8 +382,8 @@ fn open_filters(purpose: &str) -> &'static [OpenFilter] {
             OpenFilter { name: "Video and sound", extensions: &["mp4", "m4v", "mov", "webm", "mp3", "m4a", "wav", "ogg"] },
         ],
         _ => &[
-            OpenFilter { name: "Pliego, IDML or InDesign", extensions: &["pliego", "designcraft", "idml", "indd", "indt"] },
-            OpenFilter { name: "Pliego", extensions: &["pliego", "designcraft"] },
+            OpenFilter { name: "Pliego, IDML or InDesign", extensions: &["pli", "pliego", "designcraft", "idml", "indd", "indt"] },
+            OpenFilter { name: "Pliego", extensions: &["pli", "pliego", "designcraft"] },
             OpenFilter { name: "InDesign Markup (IDML)", extensions: &["idml"] },
             OpenFilter { name: "InDesign document or template (INDD, INDT)", extensions: &["indd", "indt"] },
             // Files saved without an extension; `file.open` tells the formats apart by content.
@@ -397,7 +397,7 @@ fn open_filters(purpose: &str) -> &'static [OpenFilter] {
 #[cfg(not(target_arch = "wasm32"))]
 const ALL_FILES: &str = if cfg!(target_os = "macos") { "public.data" } else { "*" };
 
-/// The extension of the file name a save dialog suggests (`Brochure.pliego`), if it has one.
+/// The extension of the file name a save dialog suggests (`Brochure.pli`), if it has one.
 /// The dialog filters on it, so the macOS and Windows dialogs add it to a name typed without it.
 #[cfg(not(target_arch = "wasm32"))]
 fn suggested_extension(name: &str) -> Option<&str> {
@@ -405,7 +405,7 @@ fn suggested_extension(name: &str) -> Option<&str> {
 }
 
 /// The file a save dialog's answer writes: `picked` with the suggested extension added when it has
-/// none (Linux dialogs don't add it). A document always ends in `.pliego`, as `file.save`
+/// none (Linux dialogs don't add it). A document always ends in `.pli`, as `file.save`
 /// writes it.
 #[cfg(not(target_arch = "wasm32"))]
 fn picked_save_path(picked: std::path::PathBuf, ext: Option<&str>) -> std::path::PathBuf {
@@ -520,9 +520,9 @@ mod tests {
     #[test]
     fn save_dialog_answers_get_the_suggested_extension() {
         let save = |picked: &str, name: &str| picked_save_path(PathBuf::from(picked), suggested_extension(name));
-        assert_eq!(save("/d/Brochure", "Untitled.pliego"), PathBuf::from("/d/Brochure.pliego"));
-        assert_eq!(save("/d/Brochure.idml", "Untitled.pliego"), PathBuf::from("/d/Brochure.idml.pliego"));
-        assert_eq!(save("/d/Brochure.pliego", "Untitled.pliego"), PathBuf::from("/d/Brochure.pliego"));
+        assert_eq!(save("/d/Brochure", "Untitled.pli"), PathBuf::from("/d/Brochure.pli"));
+        assert_eq!(save("/d/Brochure.idml", "Untitled.pli"), PathBuf::from("/d/Brochure.idml.pli"));
+        assert_eq!(save("/d/Brochure.pliego", "Untitled.pli"), PathBuf::from("/d/Brochure.pliego"));
         assert_eq!(save("/d/Brochure", "Untitled.pdf"), PathBuf::from("/d/Brochure.pdf"));
         assert_eq!(save("/d/Brochure.txt", "Untitled.rtf"), PathBuf::from("/d/Brochure.txt"), "another export format is kept");
         assert_eq!(save("/d/Package", "Untitled 1.2 Folder"), PathBuf::from("/d/Package"), "a folder has no extension");

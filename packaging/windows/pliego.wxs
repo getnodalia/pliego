@@ -52,11 +52,12 @@
           <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="Pliego" Description="Pliego page layout and publishing" WorkingDirectory="INSTALLFOLDER" Advertise="yes" Icon="PliegoIcon.ico" IconIndex="0" />
         </File>
 
-        <!-- .pliego: Pliego's own format; Pliego is its default app. -->
+        <!-- .pli: Pliego's own format; Pliego is its default app. .pliego is its earlier extension. -->
         <ProgId Id="Pliego.Document" Description="Pliego Document" Icon="PliegoExe" IconIndex="0">
-          <Extension Id="pliego" ContentType="application/x-pliego">
+          <Extension Id="pli" ContentType="application/x-pliego">
             <Verb Id="open" Command="Open" TargetFile="PliegoExe" Argument="&quot;%1&quot;" />
           </Extension>
+          <Extension Id="pliego" />
         </ProgId>
         <!-- IDML: offered under "Open with", never forced as the default. -->
         <ProgId Id="Pliego.Idml" Description="IDML Document" Icon="PliegoExe" IconIndex="0" />
@@ -66,6 +67,7 @@
         <!-- "Open with" app list and the Run dialog (Win+R "pliego"). -->
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\pliego.exe" Name="FriendlyAppName" Value="Pliego" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\pliego.exe\shell\open\command" Value="&quot;[#PliegoExe]&quot; &quot;%1&quot;" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\pliego.exe\SupportedTypes" Name=".pli" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\pliego.exe\SupportedTypes" Name=".pliego" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\pliego.exe\SupportedTypes" Name=".idml" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Microsoft\Windows\CurrentVersion\App Paths\pliego.exe" Value="[#PliegoExe]" Type="string" />

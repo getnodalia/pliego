@@ -278,7 +278,7 @@ impl Document {
             VarKind::ChapterNumber => self.chapter_label(),
             VarKind::FileName { extension } => {
                 if *extension {
-                    format!("{}.pliego", self.title)
+                    format!("{}.pli", self.title)
                 } else {
                     self.title.clone()
                 }

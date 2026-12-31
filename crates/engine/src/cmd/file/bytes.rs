@@ -2,7 +2,7 @@
 use super::FAIL_TO_BYTES;
 use super::{Document, EngineError, Result};
 
-/// The document as `.pliego` bytes, or an error when it can't be written; never an empty file.
+/// The document as `.pli` bytes, or an error when it can't be written; never an empty file.
 pub fn to_bytes(d: &Document) -> Result<Vec<u8>> {
     save_bytes(d, None)
 }
@@ -16,7 +16,7 @@ fn save_bytes(d: &Document, preview: Option<&[u8]>) -> Result<Vec<u8>> {
     pliego_format::save_with_preview(d, preview).map_err(|e| EngineError::Other(format!("could not write the document: {e}")))
 }
 
-/// `path` ending in `.pliego`: the extension is added when it is missing or another one, so
+/// `path` ending in `.pli`: the extension is added when it is missing or another one, so
 /// the file opens from the file manager. A path without a file name is left for the write to fail.
 pub fn with_document_extension(path: &str) -> String {
     let p = std::path::Path::new(path);
@@ -27,9 +27,9 @@ pub fn with_document_extension(path: &str) -> String {
     format!("{path}.{}", pliego_format::EXTENSION)
 }
 
-/// `name` without a trailing `.pliego` (any case): the title of a document opened from bytes
+/// `name` without a trailing `.pli` (any case): the title of a document opened from bytes
 /// under its file name. Save, Save As and the File Name variable add the extension back, so a title
-/// that kept it would name the file `Brochure.pliego.pliego`. A bare `.pliego` stays.
+/// that kept it would name the file `Brochure.pliego.pli`. A bare `.pli` stays.
 pub(super) fn without_native_extension(name: &str) -> &str {
     match name.rsplit_once('.') {
         Some((stem, ext)) if !stem.is_empty() && pliego_format::is_extension(ext) => stem,
@@ -69,7 +69,7 @@ pub fn from_bytes(b: &[u8]) -> Result<Document> {
     load_bytes(b).map(|(d, _)| d)
 }
 
-/// Read `.pliego` bytes and repair what a hand-edited file can get wrong without failing the
+/// Read `.pli` bytes and repair what a hand-edited file can get wrong without failing the
 /// open, with a warning for each repair.
 pub(super) fn load_bytes(b: &[u8]) -> Result<(Document, Vec<String>)> {
     let mut d = pliego_format::load(b).map_err(|e| EngineError::Other(e.to_string()))?;
@@ -123,9 +123,9 @@ mod extension_tests {
 
     #[test]
     fn the_document_extension_is_added_when_missing_or_different() {
-        assert_eq!(with_document_extension("/a/Brochure"), "/a/Brochure.pliego");
-        assert_eq!(with_document_extension("/a/Brochure.idml"), "/a/Brochure.idml.pliego");
-        assert_eq!(with_document_extension("/a/v1.2 Brochure"), "/a/v1.2 Brochure.pliego");
+        assert_eq!(with_document_extension("/a/Brochure"), "/a/Brochure.pli");
+        assert_eq!(with_document_extension("/a/Brochure.idml"), "/a/Brochure.idml.pli");
+        assert_eq!(with_document_extension("/a/v1.2 Brochure"), "/a/v1.2 Brochure.pli");
         assert_eq!(with_document_extension("/a/Brochure.Pliego"), "/a/Brochure.Pliego");
         // Files saved before Pliego had its own extension save back under theirs.
         assert_eq!(with_document_extension("/a/Brochure.designcraft"), "/a/Brochure.designcraft");
@@ -141,13 +141,13 @@ mod extension_tests {
         s.execute("file.new", &json!({})).unwrap();
 
         let bare = dir.join("Brochure");
-        let written = dir.join("Brochure.pliego");
+        let written = dir.join("Brochure.pli");
         let r = s.execute("file.saveAs", &json!({"path": bare.to_string_lossy()})).unwrap();
         assert_eq!(r["path"], json!(written.to_string_lossy()), "{r}");
         assert!(written.is_file() && !bare.exists());
         assert_eq!(s.doc().unwrap().path.as_deref(), written.to_str());
         let r = s.execute("file.saveACopy", &json!({"path": dir.join("Copy").to_string_lossy()})).unwrap();
-        assert_eq!(r["path"], json!(dir.join("Copy.pliego").to_string_lossy()), "{r}");
+        assert_eq!(r["path"], json!(dir.join("Copy.pli").to_string_lossy()), "{r}");
 
         // A native file without the extension opens, and Save writes back to that same file.
         std::fs::rename(&written, &bare).unwrap();

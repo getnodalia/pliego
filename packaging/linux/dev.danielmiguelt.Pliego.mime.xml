@@ -6,6 +6,8 @@
     <comment>Pliego document</comment>
     <sub-class-of type="application/zip"/>
     <generic-icon name="dev.danielmiguelt.Pliego"/>
+    <glob pattern="*.pli"/>
+    <!-- Documents saved with the earlier extension. -->
     <glob pattern="*.pliego"/>
     <glob pattern="*.designcraft"/>
   </mime-type>

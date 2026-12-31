@@ -553,3 +553,15 @@ fn svg_reference_loops_are_refused_before_usvg_runs() {
     let own = clip(r##"<clipPath id="a"><rect clip-path="url(#a)" width="5" height="5"/></clipPath>"##);
     assert!(svg_tree(own.as_bytes()).is_some());
 }
+
+#[test]
+fn split_svgz_members_cannot_bypass_the_placement_limit() {
+    let (a, b) = SVG.as_bytes().split_at(35);
+    let mut packed = [gzip(a), gzip(b)].concat();
+    assert_eq!(svg_data(&packed, SVG.len()).as_deref(), Some(SVG.as_bytes()));
+    assert!(svg_data(&packed, SVG.len() - 1).is_none());
+    let crc = packed.len() - 8;
+    packed[crc] ^= 1;
+    assert!(svg_data(&packed, SVG.len()).is_none());
+    assert!(svg_data(&packed[..packed.len() - 9], SVG.len()).is_none());
+}

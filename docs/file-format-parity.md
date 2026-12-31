@@ -1,6 +1,8 @@
 # File format parity
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-23 · **Change:** minor (IDML stroke types; IDML XML structure; IDML alt text, export options, script labels and QR code content; package PDF soft effects, hyperlinks and export warnings; PDF/X-4 visible unembedded font detection, #909; IDML liquid guide types, #872; .indd and .indt open through indd-utils; XLSX cached values preserve numeric precision and text; shared print spooler; Windows CI passes; content-indexed asset deduplication, #727) · **Target:** Adobe InDesign 2026 (21.6)
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (compressed SVG placement, scores unchanged).
+> Pliego validates every gzip member of a placed SVGZ file and charges the total decoded size to the existing SVG import limit.
+> Previous update (IDML stroke types; IDML XML structure; IDML alt text, export options, script labels and QR code content; package PDF soft effects, hyperlinks and export warnings; PDF/X-4 visible unembedded font detection, #909; IDML liquid guide types, #872; .indd and .indt open through indd-utils; XLSX cached values preserve numeric precision and text; shared print spooler; Windows CI passes; content-indexed asset deduplication, #727) · **Target:** Adobe InDesign 2026 (21.6)
 
 Every format InDesign 2026 reads or writes, with Pliego's support, fidelity and tests. The
 InDesign list comes from its bundle's `Info.plist` (`CFBundleDocumentTypes`,

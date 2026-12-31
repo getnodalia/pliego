@@ -300,15 +300,12 @@ fn charge_nested_svg(n: usize) -> Option<()> {
 
 /// Enforce the encoded-size cap, gunzip SVGZ data to at most `limit` bytes, and return the decoded content as an owned or borrowed `Cow`.
 fn svg_data(bytes: &[u8], limit: usize) -> Option<std::borrow::Cow<'_, [u8]>> {
-    use std::io::Read;
-
     if bytes.len() > MAX_SVG_BYTES {
         return None;
     }
     if bytes.starts_with(&[0x1f, 0x8b]) {
-        let mut xml = Vec::new();
-        flate2::read::GzDecoder::new(bytes).take(limit as u64 + 1).read_to_end(&mut xml).ok()?;
-        (xml.len() <= limit).then_some(std::borrow::Cow::Owned(xml))
+        let xml = nodalia_inflate::read_gzip_members(bytes, limit as u64).ok()?;
+        Some(std::borrow::Cow::Owned(xml))
     } else {
         Some(std::borrow::Cow::Borrowed(bytes))
     }

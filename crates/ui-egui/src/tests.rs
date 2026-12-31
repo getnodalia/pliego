@@ -100,7 +100,7 @@ fn save_dialogs_start_beside_the_document_or_in_the_last_folder() {
     };
 
     app.run("file.new", json!({})).unwrap();
-    let untitled = format!("{}.pliego", app.session.active().unwrap().doc.title);
+    let untitled = format!("{}.pli", app.session.active().unwrap().doc.title);
     save_dialog(&mut app);
     assert_eq!(last(&asked), untitled, "never saved, nothing remembered: the system's own folder");
 
@@ -116,7 +116,7 @@ fn save_dialogs_start_beside_the_document_or_in_the_last_folder() {
     assert_eq!(last(&asked), home.path().join("Report.pdf").to_string_lossy(), "a saved document exports beside itself");
 
     app.run("file.new", json!({})).unwrap();
-    let untitled = format!("{}.pliego", app.session.active().unwrap().doc.title);
+    let untitled = format!("{}.pli", app.session.active().unwrap().doc.title);
     save_dialog(&mut app);
     assert_eq!(last(&asked), elsewhere.path().join(untitled).to_string_lossy(), "a new document starts in the last folder used");
 }

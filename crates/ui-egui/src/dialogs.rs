@@ -137,7 +137,7 @@ impl Dialog {
 
 fn text_field(ui: &mut egui::Ui, d: &mut Dialog, key: &str, w: f32) {
     let mut s = d.s(key);
-    if ui.add(egui::TextEdit::singleline(&mut s).desired_width(w).align(egui::Align2::LEFT_TOP)).changed() {
+    if ui.add(egui::TextEdit::singleline(&mut s).desired_width(w).align(egui::Align2::LEFT_CENTER)).changed() {
         d.fields.insert(key.into(), Value::String(s));
     }
 }
@@ -146,7 +146,7 @@ fn text_field(ui: &mut egui::Ui, d: &mut Dialog, key: &str, w: f32) {
 /// label, hint or `labelled_by` is an unnamed input).
 fn text_field_named(ui: &mut egui::Ui, d: &mut Dialog, key: &str, w: f32, name: &str) {
     let mut s = d.s(key);
-    let resp = ui.add(egui::TextEdit::singleline(&mut s).desired_width(w).align(egui::Align2::LEFT_TOP)).accessible_name(name.to_owned());
+    let resp = ui.add(egui::TextEdit::singleline(&mut s).desired_width(w).align(egui::Align2::LEFT_CENTER)).accessible_name(name.to_owned());
     if resp.changed() {
         d.fields.insert(key.into(), Value::String(s));
     }
@@ -1811,7 +1811,7 @@ fn create_guides_dialog(app: &mut DesignApp, ui: &mut egui::Ui, d: &mut Dialog) 
 /// InDesign shows it ("click in another field to see the value multiplied by two").
 fn measure_field(ui: &mut egui::Ui, d: &mut Dialog, key: &str, w: f32) {
     let mut s = d.s(key);
-    let r = ui.add(egui::TextEdit::singleline(&mut s).desired_width(w).align(egui::Align2::LEFT_TOP));
+    let r = ui.add(egui::TextEdit::singleline(&mut s).desired_width(w).align(egui::Align2::LEFT_CENTER));
     if r.changed() {
         d.fields.insert(key.into(), Value::String(s));
     }
@@ -3885,6 +3885,11 @@ pub fn show(app: &mut DesignApp, ctx: &egui::Context) {
                         alert_message(app, ui, &mut d);
                     }
                     _ => {}
+                }
+                // The sideways bar floats over the last row: room below it keeps that row in reach.
+                if ui.min_rect().width() > body_width {
+                    let bar = ui.spacing().scroll;
+                    ui.add_space(bar.bar_width + bar.bar_outer_margin);
                 }
             });
         if d.id == "colorPicker" {
@@ -8605,7 +8610,7 @@ fn toc_dialog(app: &mut DesignApp, ui: &mut egui::Ui, d: &mut Dialog) {
         // 200 pt, reserved: a desired width alone is squeezed by the grid to a few characters.
         // Narrower when the dialog is, so the style selector beside it stays in view.
         let w = 200.0_f32.min(title_room.max(80.0));
-        let field = ui.add_sized([w, ui.spacing().interact_size.y], egui::TextEdit::singleline(&mut title).align(egui::Align2::LEFT_TOP));
+        let field = ui.add_sized([w, ui.spacing().interact_size.y], egui::TextEdit::singleline(&mut title).align(egui::Align2::LEFT_CENTER));
         if field.accessible_name(tr("Title:")).changed() {
             d.fields.insert("title".into(), json!(title));
         }
@@ -8701,7 +8706,7 @@ fn toc_dialog(app: &mut DesignApp, ui: &mut egui::Ui, d: &mut Dialog) {
             ui.end_row();
             let between = crate::rtl::label(ui, tr("Between Entry and Number:")).id;
             ui.horizontal(|ui| {
-                ui.add(egui::TextEdit::singleline(&mut r.separator).desired_width(80.0).align(egui::Align2::LEFT_TOP)).labelled_by(between);
+                ui.add(egui::TextEdit::singleline(&mut r.separator).desired_width(80.0).align(egui::Align2::LEFT_CENTER)).labelled_by(between);
                 ui.menu_button("▸", |ui| {
                     for (label, code) in [("Tab Character", "^t"), ("Right Indent Tab", "^y"), ("Em Space", "^m"), ("En Space", "^>")] {
                         if ui.button(tr(label)).clicked() {
