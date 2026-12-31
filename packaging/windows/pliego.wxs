@@ -57,7 +57,7 @@
           <Extension Id="pli" ContentType="application/x-pliego">
             <Verb Id="open" Command="Open" TargetFile="PliegoExe" Argument="&quot;%1&quot;" />
           </Extension>
-          <Extension Id="pliego" ContentType="application/x-pliego" />
+          <Extension Id="pliego" />
         </ProgId>
         <!-- IDML: offered under "Open with", never forced as the default. -->
         <ProgId Id="Pliego.Idml" Description="IDML Document" Icon="PliegoExe" IconIndex="0" />
