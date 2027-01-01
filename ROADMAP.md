@@ -389,6 +389,8 @@ list) · [roadmap.md](docs/roadmap.md) (milestones, plan) · [parity-checklist.m
 [cjk-typography.md](docs/cjk-typography.md) · Arabic: [arabic-typography.md](docs/arabic-typography.md)
 
 ## Progress log
+- **2027-01-01** · New Home in the Nodalia theme, shared with the other Creator apps: every print format as a blank sheet in its real shape, in one row, and every recent publication underneath.
+
 - **2026-12-29** · The English hyphenation dictionary keeps its DCHYPH1 format. Foundation now handles compression and bounded decoding without changing word break rules.
 
 - **2026-12-29** · Document saves and exports use Foundation 1.0. A save stops if another editor replaces the destination during serialization.
