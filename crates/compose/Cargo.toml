@@ -26,6 +26,6 @@ hypher = { version = "0.1.8", default-features = false, features = ["alloc", "du
 
 [dev-dependencies]
 # Compatibility checks against the previous dictionary codec.
-miniz_oxide = "0.8"
+miniz_oxide = "0.9"
 pliego-fonts = { workspace = true, features = ["testing"] }
 proptest = { workspace = true }
