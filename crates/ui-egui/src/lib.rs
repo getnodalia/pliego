@@ -165,6 +165,8 @@ pub struct DesignApp {
     pub power_zoom: Option<(f64, pliego_geom::Point)>,
     /// The persisted colour settings have been applied this session.
     pub color_applied: bool,
+    /// What the Creator Home remembers between frames.
+    pub(crate) home_start: nodalia_theme::creator_start::State,
     pub perf: Perf,
     pub synthetic: Vec<egui::Event>,
     /// Control input stays separate from native-menu input until its frame is processed.

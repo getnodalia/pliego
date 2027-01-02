@@ -4,7 +4,7 @@ members = ["crates/*", "apps/*", "xtask"]
 default-members = ["crates/*", "apps/pliego", "apps/pliego-cli", "xtask"]
 
 [workspace.package]
-version = "0.10.0"
+version = "0.11.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
@@ -30,8 +30,8 @@ nodalia-app-icon = { git = "https://github.com/getnodalia/nodalia-design", rev =
 nodalia-splash = { git = "https://github.com/getnodalia/nodalia-design", rev = "b015b4a21a26275705ae4d8d24bdbe20ecb3936d" }
 # Nodalia's own typefaces: the interface is drawn in Nodalia Arco.
 nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "9b0cbafc101ee15a931d1e24282c58ba44459e0b" }
-nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979" }
-nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979" }
+nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "e746ed62d5098b27e71bd36310f2e82ed5a82b22" }
+nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "e746ed62d5098b27e71bd36310f2e82ed5a82b22" }
 # internal
 pliego-geom = { path = "crates/geom" }
 pliego-color = { path = "crates/color" }

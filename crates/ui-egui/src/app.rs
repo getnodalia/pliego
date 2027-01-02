@@ -64,6 +64,7 @@ impl DesignApp {
             other_pane: None,
             power_zoom: None,
             color_applied: false,
+            home_start: Default::default(),
             perf: Perf::default(),
             synthetic: vec![],
             control_synthetic: vec![],
