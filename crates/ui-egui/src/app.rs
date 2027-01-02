@@ -222,8 +222,8 @@ impl DesignApp {
         }
         let t0 = now_ms();
         let t = theme::Tokens::get(&ctx);
-        let presenting = self.ui.screen_mode == ScreenMode::Presentation;
-        if presenting || self.ui.hidden_panels != 0 {
+        let presenting = self.session.active().is_some() && self.ui.screen_mode == ScreenMode::Presentation;
+        if self.session.active().is_none() || presenting || self.ui.hidden_panels != 0 {
             panel_docking::cancel_gesture(&ctx);
         }
         canvas::begin_frame(&ctx);
@@ -238,7 +238,7 @@ impl DesignApp {
             }
         }
         #[cfg(not(target_arch = "wasm32"))]
-        if !presenting {
+        if !presenting && self.session.active().is_some() {
             self.assistant_panel(ui);
         }
         // Nodalia: the islands sit on the window's colour, a gap from its edges.
@@ -256,8 +256,10 @@ impl DesignApp {
 
     /// Everything under the app bar: the Control panel, status bar, Tools and the docked canvas.
     fn ui_body(&mut self, ui: &mut egui::Ui, t: &theme::Tokens, presenting: bool, dbg: bool) {
-        if !presenting {
-            if self.ui.control_bar && self.session.active().is_some() && self.ui.hidden_panels == 0 {
+        // Home uses the full body. Keep the saved workspace intact for the next document.
+        let home = self.session.active().is_none();
+        if !home && !presenting {
+            if self.ui.control_bar && self.ui.hidden_panels == 0 {
                 chrome::control_bar(self, ui);
             }
             chrome::status_bar(self, ui);
@@ -272,7 +274,7 @@ impl DesignApp {
         let central = if t.nodalia && !presenting { t.app_bar } else { t.pasteboard };
         egui::CentralPanel::default().frame(egui::Frame::NONE.fill(central)).show(ui, |ui| {
             // The panel layout holds the canvas as its protected `canvas` panel.
-            if presenting || self.ui.hidden_panels != 0 {
+            if home || presenting || self.ui.hidden_panels != 0 {
                 self.canvas_area(ui, presenting);
             } else {
                 panel_docking::show(self, ui);
@@ -324,7 +326,7 @@ impl DesignApp {
             self.end_second_ime_viewport();
         }
         // Tab, Shift+Tab and Presentation hide the floating panels with the docked ones.
-        if !presenting && self.ui.hidden_panels == 0 {
+        if self.session.active().is_some() && !presenting && self.ui.hidden_panels == 0 {
             dock::float_only_windows(self, &ctx);
         }
         story_editor::show(self, &ctx);

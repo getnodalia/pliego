@@ -1,6 +1,7 @@
 # Pliego parity with Adobe InDesign
 
-> **Last reviewed:** 2026-10-10 · **Last updated:** 2026-12-29 · **Change:** minor (hyphenation dictionary codec, scores unchanged).
+> **Last reviewed:** 2026-10-10 · **Last updated:** 2027-01-02 · **Change:** minor (hyphenation dictionary codec, scores unchanged).
+> Home fills the window below the menus. The toolbar, control strip, status, panels and workspace controls return when a document opens. Scores unchanged.
 > Foundation streams dictionary entries into raw DEFLATE. The reader limits both inflated data and the memory needed for the reconstructed words and indexes.
 > Pliego validates every gzip member of a placed SVGZ file and charges the total decoded size to the existing SVG import limit.
 > Previous update (file publication, scores unchanged).
