@@ -4,7 +4,7 @@ pub fn start_screen(app: &mut DesignApp, ui: &mut egui::Ui) {
     let t = Tokens::get(ui.ctx());
     let r = ui.available_rect_before_wrap();
     if t.nodalia {
-        ndl_home(app, ui, r);
+        creator_home(app, ui, r);
         return;
     }
     ui.painter().rect_filled(r, 0.0, t.panel_darker);
@@ -254,75 +254,96 @@ fn start_preview(ctx: &egui::Context, path: &str, slot: &std::sync::Arc<std::syn
     }
 }
 
-/// The Home screen in the Nodalia Design Language: the creator suite's Home
-/// (`nodalia_theme::creator::home`), the same screen as Lienzo's and Pluma's. The rail holds New
-/// file, Open…, Home, the sample magazine and the links; the page, Recent Files and the print
-/// presets to start from.
-fn ndl_home(app: &mut DesignApp, ui: &mut egui::Ui, rect: egui::Rect) {
-    use nodalia_theme::creator::home;
+/// The sheets the Creator Home shows first.
+const FIRST_SHEETS: [&str; 6] = ["A4", "Letter", "A3", "A5", "Tabloid", "Business Card"];
+
+/// The Creator Home (`nodalia_theme::creator_start`): the presets as blank sheets, and the recent
+/// files on a tray under them.
+fn creator_home(app: &mut DesignApp, ui: &mut egui::Ui, rect: egui::Rect) {
+    use nodalia_theme::creator_start as start;
     let t = Tokens::get(ui.ctx());
-    let look = t.creator();
     let lang = app.ui.language.clone();
     let tr = |s: &'static str| crate::i18n::tr(&lang, s);
-    let website = pliego_engine::links::get("website").unwrap_or_default();
-    let github = pliego_engine::links::get("github").unwrap_or_default();
-    let links = [home::Link { icon: "globe", label: tr("Website"), url: website }, home::Link { icon: "code", label: tr("GitHub"), url: github }];
-    let rail = home::Rail { new_file: tr("New file"), open: tr("Open…"), home: tr("Home"), learn: Some(tr("Sample Magazine")), links: &links };
-    let mark = |p: &egui::Painter, r: egui::Rect| paint_mark(p, r, &t);
-    let mut recent_pick = None;
-    let mut preset = None;
-    // Home fills the canvas island, rounded like it.
-    ui.painter().rect_filled(rect, 0.0, t.app_bar);
-    let picked = home::view(ui, &look, rect, "Pliego", &mark, &rail, |ui| {
-        recent_pick = ndl_recents(app, ui, &look);
-        ui.add_space(30.0);
-        home::section_heading(ui, &look, tr("Start a new document"));
-        ui.add_space(12.0);
-        ui.horizontal_wrapped(|ui| {
-            ui.spacing_mut().item_spacing = vec2(14.0, 14.0);
-            for p in pliego_doc::build::PRESETS.iter().filter(|p| p.intent == pliego_doc::Intent::Print) {
-                if preset_card(ui, &t, &lang, p).clicked() {
-                    preset = Some(p.name);
-                }
-            }
-        });
-    });
+
+    // All that Preferences keeps: the tray scrolls, and "See all" shows the whole list.
+    let paths: Vec<String> = app.session.prefs.recent_files.clone();
+    let recent: Vec<_> = paths
+        .iter()
+        .map(|path| {
+            let label = crate::menus::recent_label(path);
+            let name = label.strip_suffix(".pli").or_else(|| label.strip_suffix(".pliego")).unwrap_or(&label).to_string();
+            let stat = recent_file_stat(ui.ctx(), path);
+            let thumb = stat.exists.then_some(stat.modified).and_then(|m| recent_preview_texture(ui.ctx(), path, m)).map(|t| (t.id(), t.size_vec2()));
+            (name, thumb)
+        })
+        .collect();
+    let remove = [tr("Remove from Recent"), tr("Clear Recent Files")];
+    let works: Vec<start::Work> = paths
+        .iter()
+        .zip(&recent)
+        .map(|(path, (name, thumb))| start::Work { title: name, path, thumb: *thumb, menu: &remove, ..start::Work::default() })
+        .collect();
+
+    // Every print preset, so that none needs New Document (#248); the usual ones first, as the row
+    // of sheets scrolls.
+    let mut presets: Vec<_> = pliego_doc::build::PRESETS.iter().filter(|p| p.intent == pliego_doc::Intent::Print).collect();
+    presets.sort_by_key(|p| FIRST_SHEETS.iter().position(|name| *name == p.name).unwrap_or(FIRST_SHEETS.len()));
+    let details: Vec<String> = presets
+        .iter()
+        .map(|p| format!("{} × {}", pliego_geom::format_measure(p.width, p.units), pliego_geom::format_measure(p.height, p.units)))
+        .collect();
+    let sheets: Vec<start::Sheet> = presets
+        .iter()
+        .zip(&details)
+        .map(|(p, detail)| start::Sheet { name: tr(p.name), detail, size: (p.width.round() as u32, p.height.round() as u32) })
+        .collect();
+
+    let shelves = [start::Shelf { title: "", works: &works, empty: tr("Drop a Pliego, IDML or PDF file anywhere to open it.") }];
+    let extras = [tr("Sample Magazine"), tr("Website")];
+    let page =
+        start::Home { words: start::words(&lang), kind: start::Kind::Publication, sheets: &sheets, custom: true, shelves: &shelves, extras: &extras };
+    let mut state = std::mem::take(&mut app.home_start);
+    let picked = start::view(ui, &home_style(&t), nodalia_theme::Accent::Pliego, rect, &page, &mut state);
+    app.home_start = state;
+
     match picked {
-        Some(home::Pick::NewFile) => {
+        Some(start::Pick::Sheet(i)) => {
+            if let Some(p) = presets.get(i) {
+                let _ = app.run("file.new", json!({"preset": p.name}));
+            }
+        }
+        Some(start::Pick::Custom) => {
             let _ = app.run("app.newDocumentDialog", json!({}));
         }
-        Some(home::Pick::Open) => {
+        Some(start::Pick::Open) => {
             let _ = app.run("app.openDialog", json!({}));
         }
-        Some(home::Pick::Learn) => {
+        Some(start::Pick::Extra(0)) => {
             let _ = app.run("file.newSample", json!({}));
         }
-        Some(home::Pick::Link(0)) => {
+        Some(start::Pick::Extra(_)) => {
             let _ = app.run("help.website", json!({}));
         }
-        Some(home::Pick::Link(_)) => {
-            let _ = app.run("help.github", json!({}));
+        Some(start::Pick::Work { index, .. }) => {
+            let _ = app.run("app.openRecent", json!({"index": index}));
         }
-        Some(home::Pick::Home) | None => {}
-    }
-    match recent_pick {
-        Some(home::RecentPick::Open(i)) => {
-            let _ = app.run("app.openRecent", json!({"index": i}));
-        }
-        Some(home::RecentPick::Remove(i)) => {
-            if i < app.session.prefs.recent_files.len() {
-                app.session.prefs.recent_files.remove(i);
+        Some(start::Pick::Menu { index, item, .. }) => {
+            if item != 0 {
+                app.session.prefs.recent_files.clear();
+            } else if index < app.session.prefs.recent_files.len() {
+                app.session.prefs.recent_files.remove(index);
             }
-        }
-        Some(home::RecentPick::Clear) => app.session.prefs.recent_files.clear(),
-        Some(home::RecentPick::OpenDialog) => {
-            let _ = app.run("app.openDialog", json!({}));
         }
         None => {}
     }
-    if let Some(name) = preset {
-        let _ = app.run("file.new", json!({"preset": name}));
-    }
+}
+
+/// The Home's colours and fonts: it fills the canvas island, in its colour.
+fn home_style(t: &Tokens) -> nodalia_theme::shell::Style {
+    let mut colors = nodalia_theme::shell::Colors::new(t.dark, nodalia_theme::Accent::Pliego);
+    colors.bg = nodalia_theme::Rgba::new(t.app_bar.r(), t.app_bar.g(), t.app_bar.b(), 255);
+    let semibold = egui::FontFamily::Name("semibold".into());
+    nodalia_theme::shell::Style::new(colors).strong_family(semibold.clone()).medium_family(semibold)
 }
 
 /// Pliego's mark: the app icon, or, should it not decode, a folded sheet (a *pliego*) on Pliego's
@@ -344,61 +365,4 @@ pub(crate) fn paint_mark(p: &egui::Painter, r: egui::Rect, t: &Tokens) {
         paper.gamma_multiply(0.82),
         Stroke::NONE,
     ));
-}
-
-/// A print preset as a Home card: the page's shape, its name and size.
-fn preset_card(ui: &mut egui::Ui, t: &Tokens, lang: &str, p: &pliego_doc::build::Preset) -> egui::Response {
-    let name = crate::i18n::tr(lang, p.name);
-    let (cr, resp) = ui.allocate_exact_size(vec2(132.0, 160.0), Sense::click());
-    let resp = resp.on_hover_cursor(egui::CursorIcon::PointingHand);
-    ui.painter().rect_filled(cr, t.radius, if resp.hovered() { t.hover } else { t.panel_darker });
-    let k = (82.0 / p.width.max(p.height)) as f32;
-    let pr = egui::Rect::from_center_size(cr.center() - vec2(0.0, 16.0), vec2(p.width as f32 * k, p.height as f32 * k));
-    ui.painter().rect_filled(pr, 2.0, Color32::from_gray(248));
-    ui.painter().rect_stroke(pr, 2.0, Stroke::new(1.0, t.divider), egui::StrokeKind::Outside);
-    ui.painter().text(egui::pos2(cr.center().x, cr.max.y - 28.0), egui::Align2::CENTER_CENTER, name, semibold(12.5), t.text_strong);
-    ui.painter().text(
-        egui::pos2(cr.center().x, cr.max.y - 12.0),
-        egui::Align2::CENTER_CENTER,
-        format!("{} × {}", pliego_geom::format_measure(p.width, p.units), pliego_geom::format_measure(p.height, p.units)),
-        egui::FontId::proportional(10.5),
-        t.text_dim,
-    );
-    resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, name));
-    resp
-}
-
-/// Recent Files on the Home page, as cards with the first page's picture or as a list.
-fn ndl_recents(app: &mut DesignApp, ui: &mut egui::Ui, look: &nodalia_theme::creator::Look) -> Option<nodalia_theme::creator::home::RecentPick> {
-    use nodalia_theme::creator::home;
-    let lang = app.ui.language.clone();
-    let files: Vec<String> = app.session.prefs.recent_files.iter().take(START_SCREEN_RECENT).cloned().collect();
-    let rows: Vec<(String, String, Option<(egui::TextureId, egui::Vec2)>)> = files
-        .iter()
-        .map(|path| {
-            let p = std::path::Path::new(path);
-            let label = crate::menus::recent_label(path);
-            let name = label.strip_suffix(".pli").or_else(|| label.strip_suffix(".pliego")).unwrap_or(&label).to_string();
-            let folder = p.parent().map(|f| f.to_string_lossy().into_owned()).unwrap_or_default();
-            let stat = recent_file_stat(ui.ctx(), path);
-            let thumb = stat.exists.then_some(stat.modified).and_then(|m| recent_preview_texture(ui.ctx(), path, m)).map(|t| (t.id(), t.size_vec2()));
-            (name, folder, thumb)
-        })
-        .collect();
-    let list: Vec<home::Recent> =
-        files.iter().zip(&rows).map(|(path, (name, folder, thumb))| home::Recent { name, folder, path, thumb: *thumb }).collect();
-    let labels = home::RecentLabels {
-        heading: crate::i18n::tr(&lang, "Recent Files"),
-        grid: crate::i18n::tr(&lang, "Grid view"),
-        list: crate::i18n::tr(&lang, "List view"),
-        remove: crate::i18n::tr(&lang, "Remove from Recent"),
-        clear: crate::i18n::tr(&lang, "Clear Recent Files"),
-        no_folder: crate::i18n::tr(&lang, "On your computer"),
-        drop: crate::i18n::tr(&lang, "Drop a Pliego, IDML or PDF file anywhere to open it."),
-        drop_icon: "file",
-    };
-    let mut grid = !app.ui.home_recent_list;
-    let pick = home::recents(ui, look, &labels, &list, &mut grid);
-    app.ui.home_recent_list = !grid;
-    pick
 }

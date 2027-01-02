@@ -263,8 +263,6 @@ pub struct UiState {
     pub loading_banner: bool,
     /// Preferences › Interface › Keep the banner on screen: seconds it stays at least.
     pub loading_banner_stay: String,
-    /// Home › Recent Files as a list instead of cards.
-    pub home_recent_list: bool,
     /// Preferences › Appearance of Black: 100% K on screen as rich black (InDesign's default,
     /// Display All Blacks as Rich Black; off: accurately, as dark grey).
     pub rich_black: bool,
@@ -449,7 +447,6 @@ impl Default for UiState {
             system_title_bar: false,
             loading_banner: true,
             loading_banner_stay: "0".into(),
-            home_recent_list: false,
             rich_black: true,
             overprint_preview: false,
             shortcuts: Default::default(),

@@ -3112,8 +3112,34 @@ fn open_recent_of_a_missing_file_alerts_and_the_start_screen_lists_recent_files(
     assert!(app.run("app.openRecent", json!({"index": 9})).is_err(), "out of range: an error, not a panic");
     app.ui.dialog = None;
     let texts = start_screen_texts(&mut app);
-    assert!(texts.iter().any(|t| t == "Recent Files"), "{texts:?}");
+    assert!(texts.iter().any(|t| t == "Your publications"), "{texts:?}");
     assert!(texts.iter().any(|t| t == "gone"), "the card names it without `.pliego`: {texts:?}");
+}
+
+/// The Home holds every recent file that is kept, not only the first few.
+#[test]
+fn the_home_shows_every_recent_file() {
+    let dir = tempfile::tempdir().unwrap();
+    let mut app = crate::DesignApp::new(pliego_engine::Session::new(), crate::Services::default());
+    for i in 0..12 {
+        let path = dir.path().join(format!("doc-{i:02}.pliego"));
+        std::fs::write(&path, b"x").unwrap();
+        app.session.prefs.note_recent_file(&path.to_string_lossy());
+    }
+    let ctx = egui::Context::default();
+    crate::theme::install_fonts(&ctx, "");
+    for _ in 0..3 {
+        let input =
+            egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(6000.0, 1000.0))), ..Default::default() };
+        let mut out = ctx.run_ui(input, |ui| {
+            app.logic(&ui.ctx().clone());
+            app.ui(ui);
+        });
+        out.textures_delta.clear();
+    }
+    let works = app.home_start.spots().iter().filter(|(pick, _)| matches!(pick, nodalia_theme::creator_start::Pick::Work { .. })).count();
+    assert_eq!(works, app.session.prefs.recent_files.len());
+    assert_eq!(works, 12);
 }
 
 /// On a short window (1366 x 768 laptops) the start screen is taller than the window; the part
