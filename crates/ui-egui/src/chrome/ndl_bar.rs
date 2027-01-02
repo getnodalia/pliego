@@ -247,6 +247,9 @@ pub(super) fn ndl_app_bar(app: &mut DesignApp, ui: &mut egui::Ui) {
                     crate::menus::menu_bar(app, ui);
                 }
                 menus_end = ui.min_rect().max.x;
+                if app.session.active().is_none() {
+                    return;
+                }
                 // Search and the workspace selector fill the room after the menus from the right;
                 // in a narrow window the selector narrows, then search goes (the palette keeps its
                 // shortcut).

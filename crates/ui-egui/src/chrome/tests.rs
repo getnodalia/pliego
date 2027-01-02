@@ -698,6 +698,23 @@ fn a_narrow_window_scrolls_the_app_bar() {
 }
 
 #[test]
+fn home_hides_editor_controls_until_the_next_document() {
+    for (app, control) in [(app(), "Essentials"), (classic_app(), "Share")] {
+        let mut h = test_window::open(app, vec2(1400.0, 900.0));
+        assert!(h.query_by_label(control).is_some());
+        h.state_mut().app.session = pliego_engine::Session::new();
+        h.run_steps(4);
+        assert!(h.query_by_label(control).is_none());
+        assert!(h.query_by_label(FIRST_CONTROL).is_none());
+        assert!(h.query_by_label("Help").is_some());
+        h.state_mut().app.run("file.new", serde_json::json!({})).unwrap();
+        h.run_steps(4);
+        assert!(h.query_by_label(control).is_some());
+        assert!(h.state().app.ui.control_bar);
+    }
+}
+
+#[test]
 fn the_nodalia_app_bar_keeps_its_menus_clear_of_the_workspace_selector() {
     for w in [900.0, 1400.0] {
         let h = test_window::open(app(), vec2(w, 700.0));
