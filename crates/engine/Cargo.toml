@@ -45,8 +45,8 @@ same-file = { workspace = true }
 [dev-dependencies]
 pliego-fonts = { workspace = true, features = ["testing"] }
 zip = { workspace = true }
-hayro-syntax = "0.7.2"
-hayro-interpret = { version = "0.7.0", default-features = false, features = ["embed-fonts"] }
+hayro-syntax = "0.10.0"
+hayro-interpret = { version = "0.10.0", default-features = false, features = ["embed-fonts"] }
 hayro-cmap = "0.1"
 kurbo = { workspace = true }
 

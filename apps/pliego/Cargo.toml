@@ -52,12 +52,12 @@ winit = { version = "0.30", default-features = false, features = ["x11"] }
 # that shows it; drawing on a GPU without a monitor reset the display driver. Safe wrappers over
 # Win32 (MIT); the `user` feature is User32.dll only. Also the window frame for the custom title
 # bar (src/window_frame.rs, window styles).
-winsafe = { version = "0.0.29", default-features = false, features = ["user"] }
+winsafe = { version = "0.1.0", default-features = false, features = ["user"] }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 # The same winit as eframe; only the native termination opt-in is used.
 winit = { version = "0.30", default-features = false }
-muda = { version = "0.21", default-features = false }
+muda = { version = "0.22", default-features = false }
 # The input context, to drop the IME's marked text when the Type tool ends a composition. The
 # versions muda uses, through safe methods.
 objc2 = "0.6"
@@ -69,7 +69,7 @@ nodalia-window = { workspace = true }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 # The desktop's global menu (src/linux_menu.rs): the shared exporter from nodalia-design.
-nodalia-global-menu = { git = "https://github.com/getnodalia/nodalia-design", rev = "fa9f561bd22930a4f75dad023234125e4f8192ae" }
+nodalia-global-menu = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
 # Native GNOME/Wayland controls without a bundled title font.
 winit = { version = "0.30", default-features = false, features = ["wayland-csd-adwaita-notitle"] }
 
